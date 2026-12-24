@@ -1,37 +1,37 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-24 16:12（上海时间 UTC+8）
+- 更新时间：2026-12-24 16:42（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 317 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 318 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 2 位 · 1083 分 · 148 条讨论。
+   - 摘要：HN 热榜第 2 位 · 1097 分 · 148 条讨论。
    - 链接：https://eieio.games/shellvetica
 2. **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 14:01
-   - 摘要：HN 热榜第 1 位 · 160 分 · 35 条讨论。
+   - 摘要：HN 热榜第 1 位 · 209 分 · 53 条讨论。
    - 链接：https://fermionresearch.com/research/neutrino-2
-3. **「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华**
+3. **AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-24 17:00
+   - 摘要：AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路。
+   - 链接：https://infoq.cn/article/YAUuIQdtXST0KjXFB0Y7
+4. **「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-24 16:00
    - 摘要：「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华。
    - 链接：https://infoq.cn/article/Vl5qzju3IdoC4xpRuKpG
-4. **ruvnet/RuView**
+5. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57
    - 摘要：Rust · 649 stars today π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
    - 链接：https://github.com/ruvnet/RuView
-5. **nextlevelbuilder/ui-ux-pro-max-skill**
+6. **nextlevelbuilder/ui-ux-pro-max-skill**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57
    - 摘要：Python · 1,249 stars today An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
    - 链接：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-6. **Guarding the Planet from Solar Storms**
-   - 来源：IEEE Spectrum ｜ 时间：2026-12-23 22:00
-   - 摘要：European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms.
-   - 链接：https://spectrum.ieee.org/guarding-from-solar-storms
 
-## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 175 条）
+## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 241 条）
 
 1. **Palo Alto Networks to Buy Cybersecurity Startup Terra Security** 【多源 · 2 家报道】
    - 来源：The Information ｜ 时间：2026-12-24 07:15
@@ -43,24 +43,24 @@
    - 摘要：A week after meeting with lawmakers in Washington, D.C., OpenAI CEO Sam Altman on Wednesday laid out his proposal for a new federal agency designed to regulate AI.
    - 链接：https://theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government)
-3. **ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner**
+3. **香港金管局要求节假日期间银行配备充足人手，以应对网络安全风险**
+   - 来源：36氪 ｜ 时间：2026-12-24 16:37
+   - 摘要：香港金管局近日发布指引，要求各银行董事会及管理层确保节假日期间配备充足人手，以应对日益严峻的AI带来的网络风险，及假日期间可能涌现的针对性诈骗活动。
+   - 链接：https://36kr.com/newsflashes/4125951166501384
+4. **兆易创新：实控人朱一明完成增持计划，累计增持金额约10.11亿元**
+   - 来源：36氪 ｜ 时间：2026-12-24 16:36
+   - 摘要：兆易创新公告，公司控股股东、实际控制人朱一明于2026年12月14日至12月24日期间，通过集中竞价交易方式累计增持公司股份456.48万股，占公司总股本的0.65%，累计增持金额约10.11亿元。
+   - 链接：https://36kr.com/newsflashes/4125972644762372
+5. **ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner**
    - 来源：ServeTheHome ｜ 时间：2026-12-24 12:16
    - 摘要：We take a look at the ASRock Rack VENICED16-2L+ motherboard.
    - 链接：https://servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner
-4. **恒指收盘涨0.46%，恒生科技指数涨0.81%**
-   - 来源：36氪 ｜ 时间：2026-12-24 16:12
-   - 摘要：恒指收盘涨0.46%，恒生科技指数涨0.81%；造纸与包装、硬件设备、机械板块领涨，东方科脉涨超10%，玖龙纸业涨超8%，鼎泰高科涨超4%；煤炭、耐用消费品、半导体板块跌幅居前，乐欣户外跌超5%，澜起科技跌近3%。
-   - 链接：https://36kr.com/newsflashes/4125948654227968
-5. **派斯林：签订约5.09亿元仓储自动化销售订单**
-   - 来源：36氪 ｜ 时间：2026-12-24 16:03
-   - 摘要：派斯林公告，公司全资子公司Paslin近日与某客户签订销售订单，为其提供仓储自动化输送与搬运系统，订单金额约5.09亿元。
-   - 链接：https://36kr.com/newsflashes/4125914217632513
 6. **Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal**
    - 来源：EE Times ｜ 时间：2026-12-24 07:00
    - 摘要：As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products.
    - 链接：https://eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 242 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 244 条）
 
 1. **SpaceX says it slowed Starlink in Ukraine over unauthorised drone use** 【多源 · 7 家报道】
    - 来源：The Guardian World ｜ 时间：2026-12-24 13:02
@@ -93,36 +93,35 @@
    - 链接：https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
    - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 139 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 138 条）
 
 1. **U.S. and China extend trade truce by six months as tensions mount over chip-export bill** 【多源 · 5 家报道】
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-24 16:03
    - 摘要：China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.
    - 链接：https://marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
    - 关联报道：[WSJ World News](https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce)；[CNBC Top News](https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)；[Al Jazeera](https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says)
-2. **Imperial Brands board ‘minded’ to back £30bn takeover bid** 【多源 · 2 家报道】
+2. **Imperial Brands board ‘minded’ to back £30bn takeover bid** 【多源 · 3 家报道】
    - 来源：Financial Times ｜ 时间：2026-12-24 15:17
    - 摘要：Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco.
    - 链接：https://ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1
-   - 关联报道：[The Guardian World](https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse)
-3. **Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung**
-   - 来源：欧洲央行 ECB 新闻稿 ｜ 时间：2026-12-24 15:00
-   - 摘要：Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung.
-   - 链接：https://ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
-4. **Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets** 【多源 · 2 家报道】
+   - 关联报道：[The Guardian World](https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse)；[Investing.com News](https://investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5103700)
+3. **Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-23 21:50
    - 摘要：Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.
    - 链接：https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews)
-5. **Oil falls on Trump comments ruling out immediate Iran action** 【多源 · 2 家报道】
-   - 来源：Investing.com News ｜ 时间：2026-12-24 15:42
-   - 摘要：Oil falls on Trump comments ruling out immediate Iran action.
-   - 链接：https://investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601
-   - 关联报道：[The Guardian World](https://theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran)
-6. **Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal**
-   - 来源：WSJ Markets ｜ 时间：2026-12-24 15:32
-   - 摘要：The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover deadline to Jan. 15.
-   - 链接：https://wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main
+4. **Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung**
+   - 来源：欧洲央行 ECB 新闻稿 ｜ 时间：2026-12-24 15:00
+   - 摘要：Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung.
+   - 链接：https://ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
+5. **European Stock Indexes Rise as Stoxx 600 Extends Winning Streak**
+   - 来源：WSJ Markets ｜ 时间：2026-12-24 16:34
+   - 摘要：European stock indexes rose a open in holiday-shortened trading, extending a winning run for the continent as banking and tech stocks gain.
+   - 链接：https://wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main
+6. **Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates**
+   - 来源：CNBC Top News ｜ 时间：2026-12-24 16:24
+   - 摘要：Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.
+   - 链接：https://cnbc.com/2026/12/23/stock-market-today-live-updates.html
 
 ## 数码与手机圈（精选 6 条 / 近 7 天共 231 条）
 
@@ -151,10 +150,10 @@
    - 摘要：Now it’s time to see how many of those preorders turn into real orders.
    - 链接：https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck)
-6. **Huawei nova 17 View design revealed ahead of January 5 debut**
-   - 来源：GSMArena ｜ 时间：2026-12-24 14:40
-   - 摘要：Following a recent leak that hinted at the launch date for Huawei's nova 17 lineup, the company has now officially confirmed the date.
-   - 链接：https://gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php
+6. **Samsung Galaxy S23 FE finally gets One UI 9 beta**
+   - 来源：GSMArena ｜ 时间：2026-12-24 16:22
+   - 摘要：Samsung rolled out the stable One UI 9 update for the Galaxy S23 series in October, but it wasn't clear when it would release the update for the Galaxy S23 FE, since it wasn't even part of the beta program.
+   - 链接：https://gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 47 条）
 

@@ -1787,6 +1787,94 @@
       "tagline": "华语优质深度影评与电影史专题",
       "max_items": 15,
       "enabled": true
+    },
+    {
+      "id": "datacenterdynamics",
+      "name": "Data Center Dynamics",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.datacenterdynamics.com/rss/",
+      "weight": 1.2,
+      "language": "en",
+      "max_items": 20,
+      "enabled": true
+    },
+    {
+      "id": "datacenterknowledge",
+      "name": "Data Center Knowledge",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.datacenterknowledge.com/rss.xml",
+      "weight": 1.1,
+      "language": "en",
+      "max_items": 15,
+      "enabled": true
+    },
+    {
+      "id": "nextplatform",
+      "name": "The Next Platform",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.nextplatform.com/feed/",
+      "weight": 1.3,
+      "language": "en",
+      "max_items": 15,
+      "enabled": true
+    },
+    {
+      "id": "fibre_systems",
+      "name": "Fibre Systems (Optical Networking)",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.fibre-systems.com/rss.xml",
+      "weight": 1.2,
+      "language": "en",
+      "max_items": 10,
+      "enabled": true
+    },
+    {
+      "id": "semiconductor_digest",
+      "name": "Semiconductor Digest",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.semiconductor-digest.com/feed/",
+      "weight": 1.2,
+      "language": "en",
+      "max_items": 15,
+      "enabled": true
+    },
+    {
+      "id": "chargedevs",
+      "name": "Charged EVs (Battery Tech)",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.chargedevs.com/feed/",
+      "weight": 1.1,
+      "language": "en",
+      "max_items": 10,
+      "enabled": true
+    },
+    {
+      "id": "battery_power_online",
+      "name": "Battery Power Online",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.batterypoweronline.com/feed/",
+      "weight": 1.2,
+      "language": "en",
+      "max_items": 10,
+      "enabled": true
+    },
+    {
+      "id": "power_electronics_news",
+      "name": "Power Electronics News (SiC/GaN)",
+      "category": "vc_hardtech",
+      "type": "rss",
+      "url": "https://www.powerelectronicsnews.com/feed/",
+      "weight": 1.2,
+      "language": "en",
+      "max_items": 10,
+      "enabled": true
     }
   ],
   "radar_topics": [
