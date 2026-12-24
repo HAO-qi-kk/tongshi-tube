@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-24 14:16（上海时间 UTC+8）
-- 数据更新：2026-12-24 14:16（上海时间 UTC+8）
+- 生成时间：2026-12-24 14:18（上海时间 UTC+8）
+- 数据更新：2026-12-24 14:18（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 170 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 171 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 3 位 · 1010 分 · 140 条讨论
+   - 摘要：HN 热榜第 3 位 · 1011 分 · 140 条讨论
    - 链接：https://eieio.games/shellvetica ｜ 讨论：https://news.ycombinator.com/item?id=51025885
 2. **A sonnet for another machine**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 10:13
-   - 摘要：HN 热榜第 1 位 · 305 分 · 304 条讨论
+   - 摘要：HN 热榜第 1 位 · 308 分 · 306 条讨论
    - 链接：https://openai.com/index/surprising-agent-behavior-in-eim1 ｜ 讨论：https://news.ycombinator.com/item?id=51032133
 3. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57 首次收录
@@ -31,7 +31,7 @@
    - 摘要：European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids…
    - 链接：https://spectrum.ieee.org/guarding-from-solar-storms
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 120 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 125 条）
 
 1. **ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner**
    - 来源：ServeTheHome ｜ 时间：2026-12-24 12:16
@@ -119,18 +119,18 @@
 
 ## 数码与手机圈（6 条 / 24h 内共 199 条）
 
-1. **TrendForce 预测：三星电子 2027 年有望拿下四成 HBM 总营收，重返市占第一**
-   - 来源：IT之家 ｜ 时间：2026-12-24 14:07
-   - 摘要：IT之家 12 月 24 日消息，TrendForce（集邦）今日发布 2027 年 HBM 市场营收份额预测：整体报价相对较高的三星电子和美光将实现更大市占，其中 三星电子有望以 40% 重返 HBM 营收第一 。
-   - 链接：https://ithome.com/1/046/813.htm
-2. **微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。**
-   - 来源：IT之家 ｜ 时间：2026-12-24 13:58
-   - 摘要：IT之家 12 月 24 日消息，科技媒体 Windows Central 于 12 月 22 日发布博文，报道称微软计划于 2027 年 1 月开始升级 Windows 11 AI+ PC（也称 Copilot+ PC）的本地 AI 模型， 从现有的 Phi Silica 升级到 Aion…
-   - 链接：https://ithome.com/1/046/812.htm
-3. **Moto G88's complete specs and colors revealed in new leak**
+1. **Lemokey 推出 LM7 HE 磁光微动鼠标：43g 碳纤机身，首发价 599 元**
+   - 来源：IT之家 ｜ 时间：2026-12-24 13:51
+   - 摘要：IT之家 12 月 24 日消息，渴创系外设品牌 Lemokey 本月 22 日发售了 LM7 HE 鼠标。
+   - 链接：https://ithome.com/1/046/811.htm
+2. **Moto G88's complete specs and colors revealed in new leak**
    - 来源：GSMArena ｜ 时间：2026-12-24 13:40
    - 摘要：A tipster recently shared an official-looking render of an upcoming Moto G smartphone, which is now said to be called the Moto G88.
    - 链接：https://gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php
+3. **2441 个仓库被下架：Take-Two 打压民间《GTA6》游戏 PC 移植，开发者火速转移阵地继续更新**
+   - 来源：IT之家 ｜ 时间：2026-12-24 13:36
+   - 摘要：IT之家 12 月 24 日消息，科技媒体 TechPowerUp 今天（12 月 24 日）发布博文，报道称 Rockstar 母公司 Take-Two 于 12 月 22 日再发 DMCA 通知， 点名热门《侠盗猎车手 VI》（GTA 6）非官方 PC 移植版 Vodka 及另外 8…
+   - 链接：https://ithome.com/1/046/808.htm
 4. **Huawei Mate 90 Pro Max with active cooling fan said to launch soon**
    - 来源：GSMArena ｜ 时间：2026-12-24 12:37
    - 摘要：Huawei unveiled the Mate 80 Pro Max Wind Edition with an active cooling fan back in March this year.

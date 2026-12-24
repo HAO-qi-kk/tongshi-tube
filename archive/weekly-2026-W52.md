@@ -1,18 +1,18 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-24 14:16（上海时间 UTC+8）
+- 更新时间：2026-12-24 14:18（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 317 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 318 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 3 位 · 1010 分 · 140 条讨论
+   - 摘要：HN 热榜第 3 位 · 1011 分 · 140 条讨论
    - 链接：https://eieio.games/shellvetica
 2. **A sonnet for another machine**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 10:13
-   - 摘要：HN 热榜第 1 位 · 305 分 · 304 条讨论
+   - 摘要：HN 热榜第 1 位 · 308 分 · 306 条讨论
    - 链接：https://openai.com/index/surprising-agent-behavior-in-eim1
 3. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57
@@ -151,10 +151,10 @@
    - 摘要：Now it’s time to see how many of those preorders turn into real orders.
    - 链接：https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck)
-6. **TrendForce 预测：三星电子 2027 年有望拿下四成 HBM 总营收，重返市占第一**
-   - 来源：IT之家 ｜ 时间：2026-12-24 14:07
-   - 摘要：IT之家 12 月 24 日消息，TrendForce（集邦）今日发布 2027 年 HBM 市场营收份额预测：整体报价相对较高的三星电子和美光将实现更大市占，其中 三星电子有望以 40% 重返 HBM 营收第一 。 制造商 2026 年 2027 年 变化 三星电子 34% 40% +6 个百分点 SK 海力士 45% 32% -13 个百分点 美光 21% 23% +2 个百分点 整体来看，HBM 产业呈现产能提升、产品升级的格局，但各供应商由于差异化的客户组成、定价策略，营收并未齐头并进。
-   - 链接：https://ithome.com/1/046/813.htm
+6. **Lemokey 推出 LM7 HE 磁光微动鼠标：43g 碳纤机身，首发价 599 元**
+   - 来源：IT之家 ｜ 时间：2026-12-24 13:51
+   - 摘要：IT之家 12 月 24 日消息，渴创系外设品牌 Lemokey 本月 22 日发售了 LM7 HE 鼠标。这一型号 搭载 MagOptic 磁-光双模按键微动 ，机身为碳纤维复合材料，质量仅 43g，首发价 599 元。 IT之家了解到，Lemokey LM7 HE 采用 对称式右手模具 ，高背收腰，设有手指导引槽。其搭载 Nordic nRF54LM20 主控、原相 PAW3955 光学传感器，内置 350mAh 电池，支持 8kHz 回报率、20000fps 帧率。
+   - 链接：https://ithome.com/1/046/811.htm
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 49 条）
 
