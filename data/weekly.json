@@ -1,40 +1,16 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-24 20:36",
- "total_items_7d": 1210,
+ "updated_at_shanghai": "2026-12-24 23:35",
+ "total_items_7d": 1203,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 314,
+   "count_7d": 315,
    "items": [
-    {
-     "id": "0512a3b8980f351b",
-     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-     "url": "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 9 位 · 80 分 · 44 条讨论。",
-     "published_shanghai": "2026-12-24 19:23",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-       "url": "https://cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
-      },
-      {
-       "source_name": "MacRumors",
-       "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
-       "url": "https://macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley"
-      }
-     ],
-     "weekly_score": 3.4888
-    },
     {
      "id": "ec5289f1cbcdae26",
      "title": "Meta Glasses Banned in the Netherlands",
@@ -42,17 +18,51 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 95 分 · 13 条讨论。",
+     "summary": "HN 热榜第 3 位 · 447 分 · 72 条讨论。",
      "published_shanghai": "2026-12-24 19:45",
-     "cluster_count": 2,
+     "cluster_count": 4,
      "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Sale of Meta smart glasses banned in Netherlands",
+       "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o"
+      },
       {
        "source_name": "The Verge",
        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      },
+      {
+       "source_name": "Engadget",
+       "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+       "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns"
       }
      ],
-     "weekly_score": 2.7446
+     "weekly_score": 5.9112
+    },
+    {
+     "id": "f0a3e625728a29b0",
+     "title": "Sale of Meta glasses banned in the Netherlands",
+     "url": "https://rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 5 位 · 168 分 · 15 条讨论。",
+     "published_shanghai": "2026-12-24 19:28",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+       "url": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+      },
+      {
+       "source_name": "TechCrunch",
+       "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks"
+      }
+     ],
+     "weekly_score": 3.6482
     },
     {
      "id": "8ce43c5a1e76e11b",
@@ -65,7 +75,20 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.4369
+     "weekly_score": 1.351
+    },
+    {
+     "id": "3d47c2339fb414b9",
+     "title": "Humanoid Robots Take a Step Back From Legs",
+     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+     "source_name": "IEEE Spectrum",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
+     "published_shanghai": "2026-12-24 22:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2579
     },
     {
      "id": "4747a804fd458486",
@@ -78,30 +101,17 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3196
+     "weekly_score": 1.2407
     },
     {
-     "id": "66d28f785e26202d",
-     "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
-     "url": "https://infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8",
+     "id": "515f6dce46d73594",
+     "title": "所有 IoT 终端都值得被 AI 重做一遍",
+     "url": "https://infoq.cn/article/3EWp6pxHAFjII2tE6jNv",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路。",
-     "published_shanghai": "2026-12-24 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1
-    },
-    {
-     "id": "c31d81d60eda88e1",
-     "title": "AI 开发中的伦理与监管差异",
-     "url": "https://infoq.cn/article/UNrf3QuU4K9goh9m5OFw",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "AI 开发中的伦理与监管差异。",
-     "published_shanghai": "2026-12-24 21:00",
+     "summary": "所有 IoT 终端都值得被 AI 重做一遍。",
+     "published_shanghai": "2026-12-25 00:04",
      "cluster_count": 1,
      "related_links": [],
      "weekly_score": 1.1
@@ -112,7 +122,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 241,
+   "count_7d": 240,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -123,7 +133,7 @@
      "kind": "article",
      "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
      "published_shanghai": "2026-12-24 06:55",
-     "cluster_count": 6,
+     "cluster_count": 7,
      "related_links": [
       {
        "source_name": "France 24",
@@ -146,7 +156,7 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 5.2104
+     "weekly_score": 5.9179
     },
     {
      "id": "a7d02f5167710796",
@@ -165,7 +175,26 @@
        "url": "https://wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7451
+     "weekly_score": 1.6423
+    },
+    {
+     "id": "4b03962b19e2c6ba",
+     "title": "Sivers lands $5.8M InP laser order for AI data centers",
+     "url": "https://eenewseurope.com/en/sivers-lands-5-8m-inp-laser-order-for-ai-data-centers",
+     "source_name": "EE News Europe",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Swedish photonics and semiconductor specialist Sivers Semiconductors has received an initial $5.8 million purchase order from global electronic components distributor WT Microelectronics for its indium phosphide (InP).",
+     "published_shanghai": "2026-12-24 20:49",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Semiconductor Digest",
+       "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
+       "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
+      }
+     ],
+     "weekly_score": 1.567
     },
     {
      "id": "d4eb075c8dd2b0f3",
@@ -184,7 +213,7 @@
        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
       }
      ],
-     "weekly_score": 1.3891
+     "weekly_score": 1.3146
     },
     {
      "id": "5b114a012c5e5984",
@@ -197,33 +226,20 @@
      "published_shanghai": "2026-12-24 20:05",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2864
+     "weekly_score": 1.2099
     },
     {
-     "id": "998f01f370056433",
-     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-     "url": "https://eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia",
-     "source_name": "EE Times",
+     "id": "859394779926410b",
+     "title": "Maroc Telecom to merge Moov Africa and Celtiis in Benin",
+     "url": "https://datacenterdynamics.com/en/news/maroc-telecom-to-merge-moov-africa-and-celtiis-in-benin",
+     "source_name": "Data Center Dynamics",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories.",
-     "published_shanghai": "2026-12-24 17:00",
+     "summary": "As part of an agreement with Beninese government.",
+     "published_shanghai": "2026-12-24 23:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2072
-    },
-    {
-     "id": "04857babd46e0020",
-     "title": "2026 YEAR IN REVIEW: Must-See VC Twitter Fights Starring Vinod Khosla, Matthew Prince, Keith Rabois, A16z, Sarah Guo, Brendan Foody, and More",
-     "url": "https://newcomer.co/p/2026-year-in-review-must-see-vc-twitter",
-     "source_name": "Newcomer",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "X came into its own this year as the place where Silicon Valley talks, preens, and mixes it up.",
-     "published_shanghai": "2026-12-24 20:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1859
+     "weekly_score": 1.1924
     }
    ]
   },
@@ -231,165 +247,23 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 241,
+   "count_7d": 240,
    "items": [
     {
-     "id": "bd59254fe06dc111",
-     "title": "Russia and Ukraine begin holiday ceasefire",
-     "url": "https://ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump.",
-     "published_shanghai": "2026-12-24 19:40",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Ukraine, Russia Begin Fragile Christmas Truce",
-       "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
-      },
-      {
-       "source_name": "The Guardian World",
-       "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-       "url": "https://theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-       "url": "https://npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
-      }
-     ],
-     "weekly_score": 3.4794
-    },
-    {
-     "id": "3fb7a33dc3acb320",
-     "title": "US and China agree 6-month extension to trade truce",
-     "url": "https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July.",
-     "published_shanghai": "2026-12-24 13:28",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "US and China agree to extend trade truce by six months",
-       "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o"
-      },
-      {
-       "source_name": "France 24",
-       "title": "US and China extend trade truce by six months, freezing tariffs until July",
-       "url": "https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
-      }
-     ],
-     "weekly_score": 2.2158
-    },
-    {
-     "id": "287990c712fbaa53",
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "url": "https://npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "source_name": "NPR World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-     "published_shanghai": "2026-12-24 19:13",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Suicide attack kills several at funeral in Pakistan",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan"
-      }
-     ],
-     "weekly_score": 2.0737
-    },
-    {
-     "id": "0fc2cdd56b86d319",
-     "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-     "url": "https://bbc.co.uk/news/articles/cmvggevxrdzno",
+     "id": "bfabd325acc1bfc5",
+     "title": "US and China agree to extend trade truce by six months",
+     "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-     "published_shanghai": "2026-12-24 20:14",
-     "cluster_count": 2,
+     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "published_shanghai": "2026-12-24 22:25",
+     "cluster_count": 5,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-       "url": "https://france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
-      }
-     ],
-     "weekly_score": 1.7958
-    },
-    {
-     "id": "e5d2efbe4fd1e0ac",
-     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "url": "https://bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-     "published_shanghai": "2026-12-23 23:26",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-       "url": "https://theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-       "url": "https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-      }
-     ],
-     "weekly_score": 1.7073
-    },
-    {
-     "id": "724a2ea87759414c",
-     "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-     "url": "https://theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week.",
-     "published_shanghai": "2026-12-24 20:27",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Christmas truce takes effect in war-weary Ukraine",
-       "url": "https://france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine"
-      }
-     ],
-     "weekly_score": 1.6542
-    }
-   ]
-  },
-  {
-   "id": "markets_macro",
-   "name": "二级市场与美股宏观",
-   "short": "市场宏观",
-   "count_7d": 139,
-   "items": [
-    {
-     "id": "a088c55560c87d28",
-     "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-     "url": "https://wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.",
-     "published_shanghai": "2026-12-24 20:21",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "U.S. Extends Trade Truce With China to July",
-       "url": "https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews"
+       "source_name": "Financial Times · World",
+       "title": "US and China agree 6-month extension to trade truce",
+       "url": "https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
       },
       {
        "source_name": "NPR World",
@@ -400,28 +274,158 @@
        "source_name": "CNBC Top News",
        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+      },
+      {
+       "source_name": "France 24",
+       "title": "US and China extend trade truce by six months, freezing tariffs until July",
+       "url": "https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
       }
      ],
-     "weekly_score": 3.5288
+     "weekly_score": 4.7849
     },
     {
-     "id": "7b3579965442a582",
-     "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-     "url": "https://ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
+     "id": "eccd9dd3d7e419bf",
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://bbc.co.uk/news/articles/c3j44v14x8wzo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
      "kind": "article",
-     "summary": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco.",
-     "published_shanghai": "2026-12-24 15:17",
+     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+     "published_shanghai": "2026-12-24 23:31",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+       "url": "https://nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+       "url": "https://npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+      },
+      {
+       "source_name": "France 24",
+       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+       "url": "https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+      }
+     ],
+     "weekly_score": 3.5422
+    },
+    {
+     "id": "40b1605deea31c76",
+     "title": "Ukraine, Russia Begin Fragile Christmas Truce",
+     "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews",
+     "source_name": "WSJ World News",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The two-day pause comes after a day of heavy Russian bombardment of Ukrainian cities.",
+     "published_shanghai": "2026-12-24 22:58",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+       "url": "https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
+       "url": "https://france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+      }
+     ],
+     "weekly_score": 2.3171
+    },
+    {
+     "id": "bd59254fe06dc111",
+     "title": "Russia and Ukraine largely observe holiday ceasefire",
+     "url": "https://ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump.",
+     "published_shanghai": "2026-12-24 22:02",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "The Guardian World",
-       "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-       "url": "https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+       "source_name": "NPR World",
+       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+       "url": "https://npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
       }
      ],
-     "weekly_score": 1.6234
+     "weekly_score": 1.7526
+    },
+    {
+     "id": "d07eb95b338ea3d1",
+     "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+     "url": "https://theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks.",
+     "published_shanghai": "2026-12-24 21:52",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+      }
+     ],
+     "weekly_score": 1.6011
+    },
+    {
+     "id": "90dc21767623aac5",
+     "title": "Ben Wallace charged with terrorism by Russian military court",
+     "url": "https://ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Former UK defence secretary is accused in absentia of ‘assisting terrorist activity’.",
+     "published_shanghai": "2026-12-24 21:15",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1434
+    }
+   ]
+  },
+  {
+   "id": "markets_macro",
+   "name": "二级市场与美股宏观",
+   "short": "市场宏观",
+   "count_7d": 137,
+   "items": [
+    {
+     "id": "a088c55560c87d28",
+     "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+     "url": "https://wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.",
+     "published_shanghai": "2026-12-24 20:21",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "U.S. Extends Trade Truce With China to July",
+       "url": "https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.6927
+    },
+    {
+     "id": "d7bbfe870f6bcf23",
+     "title": "Embattled asset managers notch up record dealmaking streak",
+     "url": "https://ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits.",
+     "published_shanghai": "2026-12-24 21:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1376
     },
     {
      "id": "70dd3af94d736ca1",
@@ -440,46 +444,46 @@
        "url": "https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1735
+     "weekly_score": 1.1161
     },
     {
-     "id": "f054ad28ba345603",
-     "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-     "url": "https://ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-     "source_name": "欧洲央行 ECB 新闻稿",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung.",
-     "published_shanghai": "2026-12-24 15:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1595
-    },
-    {
-     "id": "509f97d055f19980",
-     "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-     "url": "https://cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
-     "published_shanghai": "2026-12-24 20:28",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.097
-    },
-    {
-     "id": "bbcad39308a8f1d9",
-     "title": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
-     "url": "https://marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+     "id": "930725c90fc8aedb",
+     "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+     "url": "https://marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Investors have piled into these complex products in search of alternative sources of income.",
-     "published_shanghai": "2026-12-24 20:00",
+     "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations.",
+     "published_shanghai": "2026-12-24 23:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0863
+     "weekly_score": 1.0949
+    },
+    {
+     "id": "4eef2d18f073a056",
+     "title": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+     "url": "https://cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+     "published_shanghai": "2026-12-24 23:21",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0947
+    },
+    {
+     "id": "9bf0381ec3177b22",
+     "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+     "url": "https://marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Some software engineers dread babysitting AI agents all day.",
+     "published_shanghai": "2026-12-24 23:19",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0938
     }
    ]
   },
@@ -487,7 +491,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 226,
+   "count_7d": 225,
    "items": [
     {
      "id": "a55dbce2da981bcf",
@@ -506,7 +510,7 @@
        "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
       }
      ],
-     "weekly_score": 1.4439
+     "weekly_score": 1.3588
     },
     {
      "id": "af49446a88be609d",
@@ -525,7 +529,7 @@
        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
       }
      ],
-     "weekly_score": 1.2273
+     "weekly_score": 1.1625
     },
     {
      "id": "edb9e79812954134",
@@ -544,7 +548,33 @@
        "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month"
       }
      ],
-     "weekly_score": 1.1807
+     "weekly_score": 1.1108
+    },
+    {
+     "id": "fcf1781c6dd0e1dd",
+     "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+     "url": "https://theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort.",
+     "published_shanghai": "2026-12-24 23:07",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0895
+    },
+    {
+     "id": "0d22c7404a819ce5",
+     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+     "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+     "published_shanghai": "2026-12-24 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0867
     },
     {
      "id": "4ccb4f90f9527e98",
@@ -563,45 +593,7 @@
        "url": "https://androidauthority.com/roku-home-screen-promoting-fox-3749859"
       }
      ],
-     "weekly_score": 1.1433
-    },
-    {
-     "id": "7952386916922788",
-     "title": "iPhone Duo 2 to get a redesigned camera island",
-     "url": "https://gsmarena.com/iphone_duo_2_to_get_a_redesigned_camera_island-news-76043.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple launched its first folding smartphone this year, the iPhone Duo, and the company is rumored to be already working on its successor which we'll call the iPhone Duo 2 for simplicity.",
-     "published_shanghai": "2026-12-24 06:17",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
-       "url": "https://macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau"
-      }
-     ],
-     "weekly_score": 1.1369
-    },
-    {
-     "id": "024d4da340e884c2",
-     "title": "Slate starts truck production, says deliveries will start in 2026",
-     "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-     "published_shanghai": "2026-12-23 22:41",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "TechCrunch",
-       "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-       "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck"
-      }
-     ],
-     "weekly_score": 1.0917
+     "weekly_score": 1.0853
     }
    ]
   },
@@ -609,8 +601,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 49,
+   "count_7d": 46,
    "items": [
+    {
+     "id": "7cafc27a0f72c435",
+     "title": "AI in 2027: faster than anyone expects | The Economist",
+     "url": "https://www.youtube.com/watch?v=NcjogL087yU",
+     "source_name": "The Economist",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "How dangerous is artificial intelligence becoming, and how fast? Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 The Economist’s Zanny Minton Beddoes, Alex Hern, Charlotte Howard and Robert Guest look at AI risks, the progress of the past year, American voters’ demand for safeguards and Elon Musk’s…",
+     "published_shanghai": "2026-12-24 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0867
+    },
     {
      "id": "a85d5a8c3a417fa9",
      "title": "充電寶大洗牌，小米贏了？",
@@ -622,7 +627,20 @@
      "published_shanghai": "2026-12-24 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0643
+     "weekly_score": 1.0014
+    },
+    {
+     "id": "871629703ea4d57f",
+     "title": "The Hackintosh is BACK (and it's on Arm)",
+     "url": "https://www.youtube.com/watch?v=0pWoH1fNruA",
+     "source_name": "Jeff Geerling",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "The Hackintosh is back! We're building a Metal GPU driver for AMD and maxing out macOS's CPU core limits. These are the projects I mentioned in the video - Pectin: https://github.com/Cosmo/pectin - Project Malum: https://github.com/Cam396/ProjectMalum - Windfall (AMD Metal Driver)…",
+     "published_shanghai": "2026-12-24 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9878
     },
     {
      "id": "8d44b05fe275602c",
@@ -635,7 +653,7 @@
      "published_shanghai": "2026-12-24 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9478
+     "weekly_score": 0.8922
     },
     {
      "id": "ecf7aff4de7f644c",
@@ -648,7 +666,7 @@
      "published_shanghai": "2026-12-24 09:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7996
+     "weekly_score": 0.7558
     },
     {
      "id": "82f92deff3689c95",
@@ -661,33 +679,7 @@
      "published_shanghai": "2026-12-23 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6691
-    },
-    {
-     "id": "945a467d31730711",
-     "title": "VR 玩家生存现状",
-     "url": "https://www.youtube.com/watch?v=_OS10p_zRTo",
-     "source_name": "电丸科技AK",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "电丸科技淘宝店铺地址，进店即可领取优惠 https://shop325416677.taobao.com/shop/view_shop.htm?spm=a21n57.1.2.1.7b4f523cSUjBwk&appUid=RAzN8HWVcbjecAovcAytaNtzbMXK8KC8Z5X5cwXLhn3TCoupqy1 播客订阅地址 （各平台搜索‘电丸’ 或 'SIGNOW'） 每周视频版更新完结后上线 Apple Podcasts： https://cyberdot.tech/podcast 喜马拉雅： https://cyberdot.tech/ximalaya 小宇宙： https://reurl.cc/3jGmxV…",
-     "published_shanghai": "2026-12-23 23:38",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.669
-    },
-    {
-     "id": "ed92bac9d46cfa50",
-     "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
-     "url": "https://www.youtube.com/watch?v=7Oom6WV2P-U",
-     "source_name": "影视飓风 Mediastorm",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "眼花缭乱的刀工、让人直咽口水的美食，还有一言不合就摔盘子的主厨……电影里的厨房，现实中真是这样吗？这次，我们邀请到了国宴主厨@chef-jacklin ，一起拉片美食电影，看看那些让我们惊叹的场面，在专业厨师眼里究竟是什么样的。如果你喜欢这期视频，请多多支持我们，并把视频分享给你的朋友们！ 我们的其他频道也在持续更新更多有趣的内容，欢迎订阅关注～⬇️ https://www.youtube.com/@One-In-a-Billion https://www.youtube.com/@STORMCREW-YSJF https://www.youtube.com/@MediaStorm_en…",
-     "published_shanghai": "2026-12-23 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6583
+     "weekly_score": 0.6377
     }
    ]
   }
