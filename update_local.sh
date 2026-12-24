@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 通事资讯站 · 本地一键刷新（含 V3 周报 / 论文雷达 / SEC 宏观 / 去噪 RSS / 信源体检）
+# 通事资讯站 · 本地一键刷新（含 V3 周报 / 论文雷达 / SEC 宏观 / 信源体检）
 # 用法：./update_local.sh            正常更新
 #       ./update_local.sh --skip-durations   跳过 YouTube 时长补全（更快）
 #       ./update_local.sh --category youtube 只更新某一分类

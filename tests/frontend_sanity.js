@@ -21,10 +21,9 @@ ok(D && D.macro_calendar && D.macro_calendar.sec_filings.length > 0 && D.macro_c
 
 const html = fs.readFileSync(path.join(site, 'index.html'), 'utf8');
 ok(!/<\\\//.test(html), 'index.html has no escaped closing tags');
-ok(/href="\.\/feed\.xml"/.test(html), 'RSS link present in index.html');
+ok(!/feed\.xml|application\/rss\+xml|rss-btn/.test(html), 'no feed.xml / RSS subscription links in index.html');
 
-const rss = fs.readFileSync(path.join(site, 'feed.xml'), 'utf8');
-ok(rss.includes('<rss ') && rss.includes('<channel>') && rss.includes('<item>'), 'site/feed.xml exists and has RSS 2.0 structure');
+ok(!fs.existsSync(path.join(site, 'feed.xml')), 'site/feed.xml removed');
 
 // 2. Headless Chrome CDP checks
 const port = 9335;

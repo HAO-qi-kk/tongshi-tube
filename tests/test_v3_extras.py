@@ -3,7 +3,6 @@ import json
 import sys
 import tempfile
 import unittest
-import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest import mock
 
@@ -158,21 +157,6 @@ class TestV3Extras(unittest.TestCase):
             got, status = be.fetch_sec_company(comp, cache, self.NOW.timestamp())
         self.assertEqual(status, "cached")
         self.assertEqual(len(got), 2)
-
-    def test_rss_xml_validity_and_filtering(self):
-        xml_str = be.build_rss_xml(self._sample_data(), self.NOW, max_items=80)
-        root = ET.fromstring(xml_str)
-        self.assertEqual(root.tag, "rss")
-        self.assertEqual(root.attrib.get("version"), "2.0")
-        items = root.findall("./channel/item")
-        titles = [el.findtext("title") for el in items]
-        self.assertEqual(len(items), 4)  # ad1 filtered out
-        self.assertFalse(any("接盘" in t for t in titles))
-        self.assertTrue(any("[多源·3家]" in t for t in titles))
-        for el in items:
-            self.assertTrue(el.findtext("pubDate"))
-            guid = el.find("guid")
-            self.assertEqual(guid.attrib.get("isPermaLink"), "true")
 
     def test_health_audit_consecutive_failures(self):
         with tempfile.TemporaryDirectory() as tmp:

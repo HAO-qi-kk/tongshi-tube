@@ -6,13 +6,11 @@
 1. 每周硬核周报归档：archive/weekly-YYYY-WXX.md + data/weekly.json + feeds.json["weekly"]
 2. 前沿论文定向雷达：feeds.json["papers"]（含 arXiv PDF 直链自动推导）
 3. 宏观与重点公司 SEC EDGAR 公告日历：data/sec_cache.json + feeds.json["macro_calendar"]
-4. 反向输出去噪 RSS 2.0：site/feed.xml（约 80 条高信噪比去重去软广条目）
 并同步写回 data/feeds.json 与 site/feeds-data.js。
 """
 
 import argparse
 import datetime as dt
-import email.utils
 import gzip
 import json
 import os
@@ -21,7 +19,6 @@ import sys
 import time
 import urllib.error
 import urllib.request
-import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -81,7 +78,6 @@ SEC_FORM_LABELS = {
     "6-K": "外国发行人临时报告",
 }
 
-SITE_BASE_URL = "https://hao-qi-kk.github.io/tongshi-tube/site"
 REPO_BLOB_BASE = "https://github.com/HAO-qi-kk/tongshi-tube/blob/main"
 
 
@@ -501,67 +497,6 @@ def build_macro_calendar(data: dict, cfg: dict, sec_cache_path: Path, now_utc: d
     return macro_doc, cache
 
 
-def build_rss_xml(data: dict, now_utc: dt.datetime, max_items: int = 80) -> str:
-    cat_map = {c["id"]: c.get("name", c["id"]) for c in data.get("categories", [])}
-    cands = []
-    seen_urls = set()
-    for it in data.get("items", []):
-        if it.get("is_short") or it.get("clustered_into"):
-            continue
-        title = (it.get("title") or "").strip()
-        url = (it.get("url") or "").strip()
-        if not title or not url or url in seen_urls:
-            continue
-        if _SOFT_AD_RE.search(title):
-            continue
-        seen_urls.add(url)
-        cands.append(it)
-
-    cands.sort(key=lambda x: (float(x.get("score") or 0.0), x.get("published_utc") or ""), reverse=True)
-    top_items = cands[:max_items]
-
-    ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
-    rss = ET.Element("rss", {"version": "2.0"})
-    channel = ET.SubElement(rss, "channel")
-    ET.SubElement(channel, "title").text = "通事资讯站 · 去噪精选 RSS"
-    ET.SubElement(channel, "link").text = SITE_BASE_URL + "/"
-    ET.SubElement(channel, "description").text = (
-        "通事资讯站自动去重、去软广、跨源聚类后的高信噪比科技、硬科技、地缘、宏观与硬核视频精选。"
-    )
-    ET.SubElement(channel, "language").text = "zh-CN"
-    ET.SubElement(channel, "lastBuildDate").text = email.utils.format_datetime(now_utc)
-    ET.SubElement(
-        channel,
-        "{http://www.w3.org/2005/Atom}link",
-        {"href": SITE_BASE_URL + "/feed.xml", "rel": "self", "type": "application/rss+xml"},
-    )
-
-    for it in top_items:
-        el = ET.SubElement(channel, "item")
-        cluster_n = int(it.get("cluster_count") or 1)
-        prefix = f"[多源·{cluster_n}家] " if cluster_n > 1 else ""
-        ET.SubElement(el, "title").text = prefix + it["title"]
-        ET.SubElement(el, "link").text = it["url"]
-        guid = ET.SubElement(el, "guid", {"isPermaLink": "true"})
-        guid.text = it["url"]
-        ts = item_time_utc(it) or now_utc
-        ET.SubElement(el, "pubDate").text = email.utils.format_datetime(ts)
-        cat_label = cat_map.get(it.get("category", ""), it.get("category", ""))
-        if cat_label:
-            ET.SubElement(el, "category").text = cat_label
-        desc_parts = [f"来源：{it.get('source_name', '')}"]
-        if it.get("summary"):
-            desc_parts.append(it["summary"])
-        if it.get("related_links"):
-            rels = "；".join(f"{r.get('source_name', '')}: {r.get('url', '')}" for r in it["related_links"][:3])
-            desc_parts.append("关联报道：" + rels)
-        ET.SubElement(el, "description").text = " | ".join(desc_parts)
-
-    ET.indent(rss, space="  ")
-    xml_bytes = ET.tostring(rss, encoding="utf-8", xml_declaration=True)
-    return xml_bytes.decode("utf-8") + "\n"
-
-
 def run(root: Path = ROOT, no_sec_network: bool = False, sec_timeout: float = 10.0) -> dict:
     now_utc = dt.datetime.now(UTC)
     feeds_path = root / "data/feeds.json"
@@ -570,7 +505,6 @@ def run(root: Path = ROOT, no_sec_network: bool = False, sec_timeout: float = 10
     archive_dir = root / "archive"
     weekly_json_path = root / "data/weekly.json"
     sec_cache_path = root / "data/sec_cache.json"
-    rss_path = root / "site/feed.xml"
 
     data = json.loads(feeds_path.read_text(encoding="utf-8"))
     cfg = json.loads(sources_path.read_text(encoding="utf-8"))
@@ -590,9 +524,6 @@ def run(root: Path = ROOT, no_sec_network: bool = False, sec_timeout: float = 10
     atomic_write(sec_cache_path, json.dumps(sec_cache, ensure_ascii=False, indent=1) + "\n")
     data["macro_calendar"] = macro_doc
 
-    rss_xml = build_rss_xml(data, now_utc, max_items=80)
-    atomic_write(rss_path, rss_xml)
-
     atomic_write(feeds_path, json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     atomic_write(
@@ -602,19 +533,16 @@ def run(root: Path = ROOT, no_sec_network: bool = False, sec_timeout: float = 10
         + ";\n",
     )
 
-    rss_count = len(ET.fromstring(rss_xml).findall("./channel/item"))
     print(
         f"[V3 extras] 周报 {week_id}: {weekly_doc['total_selected']} 条（近7天 {weekly_doc['total_items_7d']} 条）"
         f" | 论文雷达: {papers_doc['total_matched']}/{papers_doc['total_scanned']} 篇"
         f" | SEC 公告: {len(macro_doc['sec_filings'])} 条（{macro_doc['sec_ok_count']}/{macro_doc['sec_total_count']} 家公司）"
         f" + 官方宏观 {len(macro_doc['macro_releases'])} 条"
-        f" | RSS: {rss_count} 条 -> site/feed.xml"
     )
     return {
         "weekly": weekly_doc,
         "papers": papers_doc,
         "macro_calendar": macro_doc,
-        "rss_count": rss_count,
     }
 
 
