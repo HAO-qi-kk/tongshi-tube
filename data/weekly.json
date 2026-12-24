@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 02:27",
- "total_items_7d": 1194,
+ "updated_at_shanghai": "2026-12-25 05:25",
+ "total_items_7d": 1183,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 309,
+   "count_7d": 306,
    "items": [
     {
      "id": "0512a3b8980f351b",
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 4 位 · 363 分 · 849 条讨论。",
+     "summary": "HN 热榜第 7 位 · 527 分 · 939 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
      "cluster_count": 8,
      "related_links": [
@@ -43,20 +43,20 @@
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
       }
      ],
-     "weekly_score": 14.6117
+     "weekly_score": 14.0875
     },
     {
-     "id": "d259095bd86aa2f9",
-     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "id": "b37816112f406033",
+     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "url": "https://github.com/openai/codex/issues/70477",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 846 分 · 501 条讨论。",
-     "published_shanghai": "2026-12-24 19:33",
+     "summary": "HN 热榜第 2 位 · 153 分 · 42 条讨论。",
+     "published_shanghai": "2026-12-25 04:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1222
+     "weekly_score": 1.8767
     },
     {
      "id": "8ce43c5a1e76e11b",
@@ -69,7 +69,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2751
+     "weekly_score": 1.2028
     },
     {
      "id": "3d47c2339fb414b9",
@@ -82,7 +82,7 @@
      "published_shanghai": "2026-12-24 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1865
+     "weekly_score": 1.1184
     },
     {
      "id": "4747a804fd458486",
@@ -95,20 +95,20 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.171
+     "weekly_score": 1.1046
     },
     {
-     "id": "5790bf36d8d8c08a",
-     "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
-     "url": "https://infoq.cn/article/Il2JDxUoMkVl9rtV8swV",
+     "id": "6130764af44928e6",
+     "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
+     "url": "https://infoq.cn/article/pivjDEOI7Md80TJMqav0",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案。",
-     "published_shanghai": "2026-12-25 02:43",
+     "summary": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡。",
+     "published_shanghai": "2026-12-25 03:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1
+     "weekly_score": 1.0503
     }
    ]
   },
@@ -116,7 +116,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 242,
+   "count_7d": 240,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -150,7 +150,7 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 5.6212
+     "weekly_score": 5.3394
     },
     {
      "id": "a7d02f5167710796",
@@ -174,7 +174,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 2.1951
+     "weekly_score": 2.0721
     },
     {
      "id": "4b03962b19e2c6ba",
@@ -193,7 +193,7 @@
        "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
       }
      ],
-     "weekly_score": 1.4787
+     "weekly_score": 1.3948
     },
     {
      "id": "6bab177159c0d3c2",
@@ -212,7 +212,7 @@
        "url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton"
       }
      ],
-     "weekly_score": 1.4238
+     "weekly_score": 1.3411
     },
     {
      "id": "d4eb075c8dd2b0f3",
@@ -231,7 +231,7 @@
        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
       }
      ],
-     "weekly_score": 1.2486
+     "weekly_score": 1.1858
     },
     {
      "id": "0bb7defdf0dfa0d6",
@@ -244,7 +244,7 @@
      "published_shanghai": "2026-12-25 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1887
+     "weekly_score": 1.1185
     }
    ]
   },
@@ -252,7 +252,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 238,
+   "count_7d": 237,
    "items": [
     {
      "id": "eccd9dd3d7e419bf",
@@ -281,7 +281,7 @@
        "url": "https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
       }
      ],
-     "weekly_score": 3.3391
+     "weekly_score": 3.1455
     },
     {
      "id": "40b1605deea31c76",
@@ -292,39 +292,58 @@
      "kind": "article",
      "summary": "The two-day pause comes after a day of heavy Russian bombardment of Ukrainian cities.",
      "published_shanghai": "2026-12-24 22:58",
-     "cluster_count": 3,
+     "cluster_count": 4,
      "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+       "url": "https://france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+      },
       {
        "source_name": "NYT World",
        "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
        "url": "https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-       "url": "https://france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
       }
      ],
-     "weekly_score": 2.1846
+     "weekly_score": 2.8517
     },
     {
-     "id": "056bdb87f7b9a88b",
-     "title": "Democrats say they will oppose any US military action in Cuba",
-     "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "10f2d991ed2228b7",
+     "title": "Why talk of US military action against Cuba is growing",
+     "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes.",
-     "published_shanghai": "2026-12-25 00:33",
+     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+     "published_shanghai": "2026-12-25 03:30",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "BBC World",
-       "title": "Why talk of US military action against Cuba is growing",
-       "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o"
+       "source_name": "Financial Times · World",
+       "title": "Democrats say they will oppose any US military action in Cuba",
+       "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 1.7401
+     "weekly_score": 1.7394
+    },
+    {
+     "id": "31131e8ad8b92366",
+     "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+     "url": "https://ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information.",
+     "published_shanghai": "2026-12-25 02:13",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Investing.com News",
+       "title": "KPMG global bosses approve bailout of Australian business, FT reports",
+       "url": "https://investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025"
+      }
+     ],
+     "weekly_score": 1.6945
     },
     {
      "id": "bd59254fe06dc111",
@@ -343,26 +362,7 @@
        "url": "https://npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
       }
      ],
-     "weekly_score": 1.653
-    },
-    {
-     "id": "3e6efaa4bdca3eef",
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "url": "https://bbc.co.uk/news/articles/crn44yd9q1d5o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-     "published_shanghai": "2026-12-24 20:46",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-       "url": "https://nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
-      }
-     ],
-     "weekly_score": 1.6111
+     "weekly_score": 1.5582
     },
     {
      "id": "9dd5b47fce3a913c",
@@ -381,7 +381,7 @@
        "url": "https://solidot.org/story?sid=86250"
       }
      ],
-     "weekly_score": 1.2354
+     "weekly_score": 1.1646
     }
    ]
   },
@@ -389,7 +389,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 135,
+   "count_7d": 131,
    "items": [
     {
      "id": "a088c55560c87d28",
@@ -423,7 +423,7 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 4.6194
+     "weekly_score": 4.3515
     },
     {
      "id": "293ce24a82134958",
@@ -442,59 +442,65 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7497
+     "weekly_score": 1.6472
     },
     {
-     "id": "f82768b8b2e00694",
-     "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-     "url": "https://marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-     "published_shanghai": "2026-12-25 02:24",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0987
-    },
-    {
-     "id": "95d54b23eee79919",
-     "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-     "url": "https://marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-     "published_shanghai": "2026-12-25 02:08",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0926
-    },
-    {
-     "id": "509f97d055f19980",
-     "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates",
-     "url": "https://cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+     "id": "4da20a9603ddac33",
+     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+     "url": "https://cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-     "published_shanghai": "2026-12-25 02:05",
+     "summary": "Oil eased on Thursday after President Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply.",
+     "published_shanghai": "2026-12-25 02:38",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Investing.com News",
+       "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+       "url": "https://investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
+      }
+     ],
+     "weekly_score": 1.5666
+    },
+    {
+     "id": "4ca7df2a85fe9f1b",
+     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+     "url": "https://marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+     "published_shanghai": "2026-12-25 05:03",
      "cluster_count": 1,
      "related_links": [],
      "weekly_score": 1.0916
     },
     {
-     "id": "15f93a00709c389d",
-     "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-     "url": "https://cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-     "source_name": "CNBC Top News",
+     "id": "954f7c8f947fa854",
+     "title": "Former BP boss lined up as chair of trading house Mercuria",
+     "url": "https://ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
-     "published_shanghai": "2026-12-25 01:46",
+     "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025.",
+     "published_shanghai": "2026-12-25 00:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0846
+     "weekly_score": 1.0841
+    },
+    {
+     "id": "b4510fabf9805586",
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "published_shanghai": "2026-12-25 04:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0681
     }
    ]
   },
@@ -502,8 +508,46 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 223,
+   "count_7d": 220,
    "items": [
+    {
+     "id": "4c7a7193ff87db80",
+     "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+     "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot",
+     "source_name": "9to5Mac",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows.",
+     "published_shanghai": "2026-12-25 03:29",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
+       "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
+      }
+     ],
+     "weekly_score": 1.3041
+    },
+    {
+     "id": "3bebf0ce1bdd7b81",
+     "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+     "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in",
+     "source_name": "9to5Mac",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg.",
+     "published_shanghai": "2026-12-25 02:08",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
+       "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
+      }
+     ],
+     "weekly_score": 1.2688
+    },
     {
      "id": "a55dbce2da981bcf",
      "title": "Nothing Phone (4c) to launch next week, design teased",
@@ -521,7 +565,7 @@
        "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
       }
      ],
-     "weekly_score": 1.2838
+     "weekly_score": 1.2122
     },
     {
      "id": "399d076bc00f40be",
@@ -540,7 +584,7 @@
        "url": "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9"
       }
      ],
-     "weekly_score": 1.1475
+     "weekly_score": 1.0808
     },
     {
      "id": "af49446a88be609d",
@@ -559,58 +603,20 @@
        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
       }
      ],
-     "weekly_score": 1.1052
+     "weekly_score": 1.0507
     },
     {
-     "id": "6d367b67e29680b0",
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "url": "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-     "published_shanghai": "2026-12-25 00:13",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0503
-    },
-    {
-     "id": "edb9e79812954134",
-     "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-     "url": "https://macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15",
-     "source_name": "MacRumors",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "OpenAI will end support for the ChatGPT desktop app, the Codex command-line tool, and the Codex IDE extension on Intel-based Macs on January 15, 2027.",
-     "published_shanghai": "2026-12-24 19:34",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Mac",
-       "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-       "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month"
-      }
-     ],
-     "weekly_score": 1.0488
-    },
-    {
-     "id": "4ccb4f90f9527e98",
-     "title": "Roku's home screen is recommending Fox apps following acquisition",
-     "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition",
+     "id": "ec902d212964e33e",
+     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+     "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
      "source_name": "Ars Technica",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Users can opt out of recommendations.",
-     "published_shanghai": "2026-12-24 01:20",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Android Authority",
-       "title": "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion",
-       "url": "https://androidauthority.com/roku-home-screen-promoting-fox-3749859"
-      }
-     ],
-     "weekly_score": 1.034
+     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs.",
+     "published_shanghai": "2026-12-25 02:44",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0409
     }
    ]
   },
@@ -618,8 +624,34 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 47,
+   "count_7d": 49,
    "items": [
+    {
+     "id": "88ea5b94b66b2f0c",
+     "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
+     "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
+     "source_name": "SemiAnalysis",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is \"yeah, that's a given.\" Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to…",
+     "published_shanghai": "2026-12-25 04:31",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.178
+    },
+    {
+     "id": "3bee911751320700",
+     "title": "How do Video Game Consoles Work?",
+     "url": "https://www.youtube.com/watch?v=6Vz6FdzikMQ",
+     "source_name": "Branch Education",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Watch the behind-the-scenes fight over the PlayStation controller on Nebula, 50% off: https://go.nebula.tv/brancheducation I always thought video game consoles were simply cheaper desktop computers that, you know, could only run video games.",
+     "published_shanghai": "2026-12-25 02:55",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0446
+    },
     {
      "id": "7cafc27a0f72c435",
      "title": "AI in 2027: faster than anyone expects | The Economist",
@@ -631,7 +663,20 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0246
+     "weekly_score": 0.9654
+    },
+    {
+     "id": "fd9862cc91e32270",
+     "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+     "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+     "source_name": "Latent Space",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today? His answer depends a lot on whether the diff touches billing. A developer in London built a code reviewer on top of Greptile’s API before the founders did.",
+     "published_shanghai": "2026-12-25 03:22",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9585
     },
     {
      "id": "4298c4d9df334204",
@@ -644,7 +689,7 @@
      "published_shanghai": "2026-12-25 01:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9854
+     "weekly_score": 0.9273
     },
     {
      "id": "a85d5a8c3a417fa9",
@@ -657,46 +702,7 @@
      "published_shanghai": "2026-12-24 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9458
-    },
-    {
-     "id": "871629703ea4d57f",
-     "title": "The Hackintosh is BACK (and it's on Arm)",
-     "url": "https://www.youtube.com/watch?v=0pWoH1fNruA",
-     "source_name": "Jeff Geerling",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "The Hackintosh is back! We're building a Metal GPU driver for AMD and maxing out macOS's CPU core limits. These are the projects I mentioned in the video - Pectin: https://github.com/Cosmo/pectin - Project Malum: https://github.com/Cam396/ProjectMalum - Windfall (AMD Metal Driver)…",
-     "published_shanghai": "2026-12-24 23:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9313
-    },
-    {
-     "id": "8d44b05fe275602c",
-     "title": "筆電為何漲價？我找了四位不同身份的人聊了聊，看看他們怎麼說 | 笔吧评测室",
-     "url": "https://www.youtube.com/watch?v=qE2jBmTNo98",
-     "source_name": "笔吧评测室",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "#笔记本 #笔记本测评 #猪王测评 🔥 熱門影片 🔥 ThinkStation P620评测，地表最强电脑：鲁大师300万跑分！ | 笔吧评测室 👉https://bit.ly/3tLpR3O 爆肝测试164台笔记本，是时候告诉大家真实感受了！| 笔吧评测室 👉https://bit.ly/3LloJK5 联想拯救者Y9000P 2022首发评测：游戏本界“春晚”可别错过！",
-     "published_shanghai": "2026-12-24 18:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.843
-    },
-    {
-     "id": "b79269f50028d446",
-     "title": "DONT TELL MY WIFE",
-     "url": "https://www.youtube.com/watch?v=3MV0iJGU2j4",
-     "source_name": "JerryRigEverything",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Its time to start sleepmaxxing with the smartest matress mattress cover on the planet. Get $200 dollars off with my code 'JRE' here: https://www.eightsleep.com/jerryrig and HUGE thanks to Eight Sleep for donating $57,000 to the Wheelchair factory!!!",
-     "published_shanghai": "2026-12-25 01:59",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7923
+     "weekly_score": 0.8928
     }
    ]
   }
