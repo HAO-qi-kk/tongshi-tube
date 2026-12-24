@@ -80,6 +80,8 @@
     view: 'news',
     news: { window: '24', cat: 'all', q: '', source: '', sort: 'rank', hideRead: false, limit: PAGE },
     yt: { window: '48', track: 'all', q: '', channel: '', duration: 'all', hideWatched: false, hideShorts: true, limit: PAGE },
+    papers: { topic: 'all', q: '' },
+    macro: { sub: 'all', ticker: 'all' },
     fav: load(LS.fav, {}),
     read: load(LS.read, {}),
     later: load(LS.later, {}),
@@ -117,6 +119,9 @@
       it._hay = ((it.title || '') + ' ' + (it.source_name || '') + ' ' + (it.summary || '') + ' ' + (it.also_in || []).join(' ')).toLowerCase();
       state.index[it.id] = it;
     });
+    if (d.papers && Array.isArray(d.papers.items)) {
+      d.papers.items.forEach(function (x) { if (!state.index[x.id]) state.index[x.id] = x; });
+    }
     return d;
   }
 
@@ -425,15 +430,148 @@
     updateCounts();
   }
 
+  // ---------------------------------------------------------------- render: weekly / papers / macro
+  function renderWeekly() {
+    var w = state.data && state.data.weekly;
+    if (!w) {
+      $('#weeklyContent').innerHTML = '<div class="empty">暂无本周精华数据，请先运行 ./update_local.sh。</div>';
+      return;
+    }
+    $('#weeklyTitle').textContent = '本周硬核精华 · ' + (w.week_id || '');
+    $('#weeklyMeta').textContent = (w.range_label || '') + ' · 精选 ' + (w.total_selected || 0) + ' 条（近 7 天共 ' + (w.total_items_7d || 0) + ' 条）· 更新于 ' + (w.updated_at_shanghai || '') + ' (UTC+8)';
+    var arcs = (w.archives || []).slice(0, 6);
+    var isFile = location.protocol === 'file:';
+    $('#weeklyArchives').innerHTML = arcs.length
+      ? '<div class="archive-pills">' + arcs.map(function (a) {
+          var href = isFile ? a.local_path : a.github_url;
+          return '<a class="archive-pill" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">归档 ' + esc(a.week_id) + '</a>';
+        }).join('') + '</div>'
+      : '';
+    var html = (w.categories || []).map(function (cat) {
+      if (!cat.items || !cat.items.length) return '';
+      var rows = cat.items.map(function (it) {
+        var full = state.index[it.id] || it;
+        return newsRow(full);
+      }).join('');
+      return '<div class="weekly-cat"><div class="weekly-cat-head"><h3>' + esc(cat.name) + '</h3><span class="muted">精选 ' + cat.items.length + ' / 近 7 天 ' + (cat.count_7d || 0) + ' 条</span></div><div class="news-list">' + rows + '</div></div>';
+    }).join('');
+    $('#weeklyContent').innerHTML = html || '<div class="empty">本周暂无精选条目。</div>';
+  }
+
+  function renderPapers() {
+    var pr = state.data && state.data.papers;
+    if (!pr) {
+      $('#paperList').innerHTML = '<div class="empty">暂无论文雷达数据，请先运行 ./update_local.sh。</div>';
+      return;
+    }
+    var pf = state.papers;
+    $('#papersMeta').textContent = '定向追踪 ' + (pr.topics ? pr.topics.length : 0) + ' 个前沿方向 · 扫描 ' + (pr.total_scanned || 0) + ' 篇，命中 ' + (pr.total_matched || 0) + ' 篇';
+    var thtml = '<button class="cat-tab' + (pf.topic === 'all' ? ' active' : '') + '" data-ptopic="all">全部命中<span class="n">' + (pr.items ? pr.items.length : 0) + '</span></button>';
+    (pr.topics || []).forEach(function (t) {
+      thtml += '<button class="cat-tab' + (pf.topic === t.id ? ' active' : '') + '" data-ptopic="' + esc(t.id) + '">' + esc(t.name) + '<span class="n">' + (t.count || 0) + '</span></button>';
+    });
+    $('#paperTopics').innerHTML = thtml;
+
+    var q = (pf.q || '').trim().toLowerCase();
+    var list = (pr.items || []).filter(function (x) {
+      if (pf.topic !== 'all' && (!x.topics || x.topics.indexOf(pf.topic) === -1)) return false;
+      if (q) {
+        var hay = ((x.title || '') + ' ' + (x.summary || '') + ' ' + (x.source_name || '') + ' ' + (x.arxiv_id || '')).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+
+    if (!list.length) {
+      $('#paperList').innerHTML = '<div class="empty">当前筛选条件下暂无匹配论文。</div>';
+      return;
+    }
+    $('#paperList').innerHTML = list.map(function (x) {
+      var tags = (x.topic_names || []).map(function (n) { return '<span class="paper-tag">' + esc(n) + '</span>'; }).join('');
+      var links = '<div class="paper-links">' +
+        '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer" data-open="' + esc(x.id) + '">阅读原文</a>' +
+        (x.arxiv_url && x.arxiv_url !== x.url ? '<a href="' + esc(x.arxiv_url) + '" target="_blank" rel="noopener noreferrer" data-open="' + esc(x.id) + '">arXiv 摘要</a>' : '') +
+        (x.pdf_url ? '<a class="pdf-link" href="' + esc(x.pdf_url) + '" target="_blank" rel="noopener noreferrer" data-open="' + esc(x.id) + '">直达 PDF</a>' : '') +
+        '</div>';
+      return '<article class="news-item' + (state.read[x.id] ? ' is-read' : '') + '" data-id="' + esc(x.id) + '">' +
+        '<div class="news-time"><span class="abs">' + esc((x.published_shanghai || '').slice(5) || '近期') + '</span></div>' +
+        '<div class="news-body"><h3 class="news-title"><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer" data-open="' + esc(x.id) + '">' + esc(x.title) + '</a></h3>' +
+        '<div class="news-meta"><span class="src-name">' + esc(x.source_name) + '</span>' + tags + '</div>' +
+        (x.summary ? '<p class="news-sum">' + esc(x.summary) + '</p>' : '') +
+        links + '</div>' +
+        '<div class="news-actions">' + actionButtons(x) + '</div></article>';
+    }).join('');
+  }
+
+  function renderMacro() {
+    var mc = state.data && state.data.macro_calendar;
+    if (!mc) {
+      $('#macroContent').innerHTML = '<div class="empty">暂无宏观与 SEC 公告数据，请先运行 ./update_local.sh。</div>';
+      return;
+    }
+    var mf = state.macro;
+    $('#macroMeta').textContent = 'SEC EDGAR 官方公告 ' + (mc.sec_filings ? mc.sec_filings.length : 0) + ' 条（' + (mc.sec_ok_count || 0) + '/' + (mc.sec_total_count || 0) + ' 家公司）· 央行与宏观官方发布 ' + (mc.macro_releases ? mc.macro_releases.length : 0) + ' 条';
+    $$('#macroSub button').forEach(function (b) { b.classList.toggle('active', b.dataset.sub === mf.sub); });
+
+    var showTickers = mf.sub !== 'macro';
+    var tbox = $('#macroTickers');
+    tbox.hidden = !showTickers;
+    if (showTickers) {
+      var thtml = '<button class="cat-tab' + (mf.ticker === 'all' ? ' active' : '') + '" data-ticker="all">全部公司<span class="n">' + (mc.sec_filings ? mc.sec_filings.length : 0) + '</span></button>';
+      (mc.companies || []).forEach(function (c) {
+        thtml += '<button class="cat-tab' + (mf.ticker === c.ticker ? ' active' : '') + '" data-ticker="' + esc(c.ticker) + '" title="' + esc(c.name) + '">' + esc(c.ticker) + '<span class="n">' + (c.count || 0) + '</span></button>';
+      });
+      tbox.innerHTML = thtml;
+    }
+
+    var blocks = [];
+    if (mf.sub === 'all' || mf.sub === 'sec') {
+      var filings = (mc.sec_filings || []).filter(function (f) {
+        return mf.ticker === 'all' || f.ticker === mf.ticker;
+      });
+      var rows = filings.length ? filings.map(function (f) {
+        return '<div class="sec-row">' +
+          '<span class="sec-date">' + esc(f.filing_date) + '</span>' +
+          '<span class="sec-ticker">' + esc(f.ticker) + '</span>' +
+          '<span class="sec-form">' + esc(f.form) + '</span>' +
+          '<div class="sec-desc"><span class="co">' + esc(f.company) + '</span><span class="tx">' + esc(f.description || '') + '</span></div>' +
+          '<a class="sec-open" href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">SEC 原文</a>' +
+          '</div>';
+      }).join('') : '<div class="empty">当前公司暂无已抓取的重大公告。</div>';
+      blocks.push('<div class="macro-block"><h3><span>重点公司 SEC EDGAR 官方公告</span><span class="muted">8-K / 10-Q / 10-K / 20-F / 6-K</span></h3>' + rows + '</div>');
+    }
+
+    if (mf.sub === 'all' || mf.sub === 'macro') {
+      var rels = mc.macro_releases || [];
+      var mrows = rels.length ? rels.map(function (m) {
+        return '<article class="news-item" data-id="' + esc(m.id) + '">' +
+          '<div class="news-time"><span class="abs">' + esc((m.published_shanghai || '').slice(5) || '官方发布') + '</span></div>' +
+          '<div class="news-body"><h3 class="news-title"><a href="' + esc(m.url) + '" target="_blank" rel="noopener noreferrer">' + esc(m.title) + '</a></h3>' +
+          '<div class="news-meta"><span class="src-name">' + esc(m.source_name) + '</span><span class="tag">官方发布</span></div>' +
+          (m.summary ? '<p class="news-sum">' + esc(m.summary) + '</p>' : '') +
+          '</div><div class="news-actions">' + actionButtons(m) + '</div></article>';
+      }).join('') : '<div class="empty">暂无官方宏观发布条目。</div>';
+      blocks.push('<div class="macro-block"><h3><span>央行与宏观官方发布时间线</span><span class="muted">BLS · BEA · Fed · ECB · SEC · BIS</span></h3><div class="news-list">' + mrows + '</div></div>');
+    }
+
+    $('#macroContent').innerHTML = '<div class="macro-grid">' + blocks.join('') + '</div>';
+  }
+
   // ---------------------------------------------------------------- views
   function setView(view) {
     state.view = view;
     $$('.view-btn').forEach(function (b) { b.classList.toggle('active', b.dataset.view === view); });
     $('#view-news').hidden = view !== 'news';
     $('#view-youtube').hidden = view !== 'youtube';
+    $('#view-weekly').hidden = view !== 'weekly';
+    $('#view-papers').hidden = view !== 'papers';
+    $('#view-macro').hidden = view !== 'macro';
     $('#view-library').hidden = !(view in LIB);
     if (view === 'news') renderNews();
     else if (view === 'youtube') renderYouTube();
+    else if (view === 'weekly') renderWeekly();
+    else if (view === 'papers') renderPapers();
+    else if (view === 'macro') renderMacro();
     else if (view in LIB) renderLibrary();
     try { history.replaceState(null, '', '#' + view); } catch (e) { /* file:// 某些环境不允许 */ }
     window.scrollTo(0, 0);
@@ -441,6 +579,9 @@
   function rerender() {
     if (state.view === 'news') renderNews();
     else if (state.view === 'youtube') renderYouTube();
+    else if (state.view === 'weekly') renderWeekly();
+    else if (state.view === 'papers') renderPapers();
+    else if (state.view === 'macro') renderMacro();
     else if (state.view in LIB) renderLibrary();
   }
 
@@ -797,6 +938,21 @@
     // news filters
     $('#newsWindow').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; state.news.window = b.dataset.window; state.news.limit = PAGE; savePrefs(); renderNews(); });
     $('#newsCats').addEventListener('click', function (e) { var b = e.target.closest('.cat-tab'); if (!b) return; state.news.cat = b.dataset.cat; state.news.limit = PAGE; renderNews(); });
+    $('#paperTopics').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-ptopic]'); if (!b) return;
+      state.papers.topic = b.dataset.ptopic; renderPapers();
+    });
+    $('#paperSearch').addEventListener('input', function (e) {
+      state.papers.q = e.target.value; renderPapers();
+    });
+    $('#macroSub').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-sub]'); if (!b) return;
+      state.macro.sub = b.dataset.sub; renderMacro();
+    });
+    $('#macroTickers').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-ticker]'); if (!b) return;
+      state.macro.ticker = b.dataset.ticker; renderMacro();
+    });
     $('#newsSearch').addEventListener('input', debounce(function (e) { state.news.q = e.target.value.trim(); state.news.limit = PAGE; renderNews(); }, 150));
     $('#newsSource').addEventListener('change', function (e) { state.news.source = e.target.value; state.news.limit = PAGE; renderNews(); });
     $('#newsSort').addEventListener('change', function (e) { state.news.sort = e.target.value; savePrefs(); renderNews(); });
@@ -902,7 +1058,7 @@
       renderHealth();
       updateCounts();
       var h = (location.hash || '').replace('#', '');
-      setView(h === 'youtube' || h in LIB ? h : 'news');
+      setView(h === 'youtube' || h === 'weekly' || h === 'papers' || h === 'macro' || h in LIB ? h : 'news');
     });
   }
 

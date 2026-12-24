@@ -1824,5 +1824,218 @@
       "max_items": 15,
       "enabled": true
     }
+  ],
+  "radar_topics": [
+    {
+      "id": "compute_arch",
+      "name": "算力芯片与体系结构",
+      "keywords": [
+        "chip",
+        "gpu",
+        "tpu",
+        "npu",
+        "asic",
+        "fpga",
+        "hbm",
+        "cuda",
+        "triton",
+        "systolic",
+        "accelerator",
+        "semiconductor",
+        "silicon",
+        "memory bandwidth",
+        "nvlink",
+        "chiplet",
+        "sram",
+        "dram",
+        "wafer",
+        "lithography",
+        "risc-v",
+        "microarchitecture",
+        "cache",
+        "interconnect",
+        "datacenter",
+        "hardware",
+        "算力",
+        "芯片",
+        "体系结构",
+        "半导体",
+        "光刻",
+        "显存"
+      ]
+    },
+    {
+      "id": "inference_quant",
+      "name": "大模型推理与量化",
+      "keywords": [
+        "quantization",
+        "quantized",
+        "int4",
+        "int8",
+        "fp8",
+        "fp4",
+        "kv cache",
+        "kv-cache",
+        "speculative decoding",
+        "pruning",
+        "distillation",
+        "vllm",
+        "sglang",
+        "tensorrt",
+        "flashattention",
+        "flash-attention",
+        "inference",
+        "serving",
+        "throughput",
+        "latency",
+        "compression",
+        "sparsity",
+        "pagedattention",
+        "low-bit",
+        "bitnet",
+        "推理",
+        "量化",
+        "剪枝",
+        "蒸馏",
+        "加速"
+      ]
+    },
+    {
+      "id": "agent_embodied",
+      "name": "Agent 与具身智能",
+      "keywords": [
+        "agent",
+        "agents",
+        "agentic",
+        "tool use",
+        "tool-use",
+        "mcp",
+        "embodied",
+        "robotics",
+        "robot",
+        "manipulation",
+        "humanoid",
+        "vla",
+        "vision-language-action",
+        "world model",
+        "autonomous",
+        "planning",
+        "multi-agent",
+        "code agent",
+        "computer use",
+        "rlvr",
+        "智能体",
+        "具身",
+        "机器人",
+        "世界模型"
+      ]
+    },
+    {
+      "id": "materials_mfg",
+      "name": "新材料与智能制造",
+      "keywords": [
+        "material",
+        "materials",
+        "battery",
+        "solid-state",
+        "photovoltaic",
+        "perovskite",
+        "catalyst",
+        "superconductor",
+        "alloy",
+        "polymer",
+        "crystal",
+        "molecular",
+        "manufacturing",
+        "digital twin",
+        "industrial",
+        "photonics",
+        "metamaterial",
+        "gan",
+        "sic",
+        "新材料",
+        "智能制造",
+        "固态电池",
+        "材料"
+      ]
+    },
+    {
+      "id": "frontier_training",
+      "name": "前沿架构与训练",
+      "keywords": [
+        "transformer",
+        "mamba",
+        "state space",
+        "ssm",
+        "diffusion",
+        "mixture of experts",
+        "moe",
+        "pretraining",
+        "post-training",
+        "scaling law",
+        "attention",
+        "long context",
+        "reasoning",
+        "test-time",
+        "rlhf",
+        "grpo",
+        "dpo",
+        "synthetic data",
+        "multimodal",
+        "alignment",
+        "interpretability",
+        "架构",
+        "预训练",
+        "后训练",
+        "多模态"
+      ]
+    }
+  ],
+  "sec_companies": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "cik": "0001045810"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "cik": "0000320193"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "cik": "0000789019"
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "cik": "0000002488"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "cik": "0001730168"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "cik": "0001326801"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "cik": "0001652044"
+    },
+    {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "cik": "0001046179"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML",
+      "cik": "0000937966"
+    }
   ]
 }

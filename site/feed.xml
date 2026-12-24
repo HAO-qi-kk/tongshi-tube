@@ -1,0 +1,651 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>通事资讯站 · 去噪精选 RSS</title>
+    <link>https://hao-qi-kk.github.io/tongshi-tube/site/</link>
+    <description>通事资讯站自动去重、去软广、跨源聚类后的高信噪比科技、硬科技、地缘、宏观与硬核视频精选。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 24 Dec 2026 06:16:55 +0000</lastBuildDate>
+    <atom:link href="https://hao-qi-kk.github.io/tongshi-tube/site/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Shellvetica</title>
+      <link>https://eieio.games/shellvetica</link>
+      <guid isPermaLink="true">https://eieio.games/shellvetica</guid>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 3 位 · 1010 分 · 140 条讨论</description>
+    </item>
+    <item>
+      <title>A sonnet for another machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid isPermaLink="true">https://openai.com/index/surprising-agent-behavior-in-eim1</guid>
+      <pubDate>Thu, 24 Dec 2026 02:13:48 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 1 位 · 305 分 · 304 条讨论</description>
+    </item>
+    <item>
+      <title>[多源·6家] SpaceX says it slowed Starlink in Ukraine over unauthorised drone use</title>
+      <link>https://theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use</link>
+      <guid isPermaLink="true">https://theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use</guid>
+      <pubDate>Thu, 24 Dec 2026 05:02:56 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：The Guardian World | At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. | 关联报道：BBC World: https://bbc.co.uk/news/articles/cxyvv777r1rdo；The Information: https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine；CNBC Top News: https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html</description>
+    </item>
+    <item>
+      <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
+      <link>https://micjm.com/blog/opus-5.6-most-condescending</link>
+      <guid isPermaLink="true">https://micjm.com/blog/opus-5.6-most-condescending</guid>
+      <pubDate>Wed, 23 Dec 2026 23:53:32 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 6 位 · 368 分 · 197 条讨论</description>
+    </item>
+    <item>
+      <title>Neon vs. Opus: we measured what benchmarks can't tell you</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <guid isPermaLink="true">https://devin.ai/blog/neon-vs-opus</guid>
+      <pubDate>Wed, 23 Dec 2026 23:51:07 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 5 位 · 228 分 · 81 条讨论</description>
+    </item>
+    <item>
+      <title>OpenAI just banned Codex from composing music through code</title>
+      <link>https://reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music</link>
+      <guid isPermaLink="true">https://reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music</guid>
+      <pubDate>Thu, 24 Dec 2026 05:23:39 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 10 位 · 33 分 · 13 条讨论</description>
+    </item>
+    <item>
+      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://adriankrebs.ch/hn-lab-sentiment</link>
+      <guid isPermaLink="true">https://adriankrebs.ch/hn-lab-sentiment</guid>
+      <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 7 位 · 397 分 · 186 条讨论</description>
+    </item>
+    <item>
+      <title>Warn HN: Vultr server down for 3 days, support unreachable</title>
+      <link>https://news.ycombinator.com/item?id=51031812</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51031812</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:28 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 11 位 · 100 分 · 36 条讨论</description>
+    </item>
+    <item>
+      <title>DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</title>
+      <link>https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</link>
+      <guid isPermaLink="true">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:15 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 8 位 · 175 分 · 97 条讨论</description>
+    </item>
+    <item>
+      <title>I Stand with ASML</title>
+      <link>https://lithowar.com/stand-with-asml</link>
+      <guid isPermaLink="true">https://lithowar.com/stand-with-asml</guid>
+      <pubDate>Wed, 23 Dec 2026 23:10:10 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 12 位 · 177 分 · 142 条讨论</description>
+    </item>
+    <item>
+      <title>Paged Out Issue #10 [pdf]</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <guid isPermaLink="true">https://pagedout.institute/download/PagedOut_010.pdf</guid>
+      <pubDate>Wed, 23 Dec 2026 20:57:30 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 13 位 · 190 分 · 13 条讨论</description>
+    </item>
+    <item>
+      <title>[多源·3家] US and China agree 6-month extension to trade truce</title>
+      <link>https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:28:15 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July | 关联报道：BBC World: https://bbc.co.uk/news/articles/cwr55m6j35r9o；Al Jazeera: https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says</description>
+    </item>
+    <item>
+      <title>Beating optimized CUDA with ordinary Rust</title>
+      <link>https://vectorware.com/blog/beating-cuda-with-ordinary-rust</link>
+      <guid isPermaLink="true">https://vectorware.com/blog/beating-cuda-with-ordinary-rust</guid>
+      <pubDate>Wed, 23 Dec 2026 16:29:20 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 14 位 · 331 分 · 128 条讨论</description>
+    </item>
+    <item>
+      <title>Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)</title>
+      <link>https://righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</link>
+      <guid isPermaLink="true">https://righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</guid>
+      <pubDate>Wed, 23 Dec 2026 20:02:11 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 15 位 · 161 分 · 40 条讨论</description>
+    </item>
+    <item>
+      <title>Exercise does not cause atrial fibrillation in men, new research suggests</title>
+      <link>https://hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men</link>
+      <guid isPermaLink="true">https://hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men</guid>
+      <pubDate>Wed, 23 Dec 2026 21:04:41 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 16 位 · 109 分 · 37 条讨论</description>
+    </item>
+    <item>
+      <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
+      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+      <guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+      <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 17 位 · 149 分 · 75 条讨论</description>
+    </item>
+    <item>
+      <title>[多源·2家] Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</title>
+      <link>https://bbc.co.uk/news/articles/c9m228j70d4go</link>
+      <guid isPermaLink="true">https://bbc.co.uk/news/articles/c9m228j70d4go</guid>
+      <pubDate>Thu, 24 Dec 2026 05:21:40 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：BBC World | Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war. | 关联报道：Al Jazeera: https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes</description>
+    </item>
+    <item>
+      <title>Ask HN: Books where one page holds what took you years to learn?</title>
+      <link>https://news.ycombinator.com/item?id=51028704</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028704</guid>
+      <pubDate>Wed, 23 Dec 2026 20:49:18 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 33 位 · 256 分 · 265 条讨论</description>
+    </item>
+    <item>
+      <title>[多源·4家] U.S. Extends Trade Truce With China to July</title>
+      <link>https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews</link>
+      <guid isPermaLink="true">https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews</guid>
+      <pubDate>Wed, 23 Dec 2026 23:23:00 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：WSJ World News | The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China. | 关联报道：CNBC Top News: https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html；MarketWatch Top Stories: https://marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories；France 24: https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july</description>
+    </item>
+    <item>
+      <title>Ono-Sendai Model 7</title>
+      <link>https://runbeyondreality.com/</link>
+      <guid isPermaLink="true">https://runbeyondreality.com/</guid>
+      <pubDate>Wed, 23 Dec 2026 23:06:06 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 19 位 · 52 分 · 25 条讨论</description>
+    </item>
+    <item>
+      <title>The Tragedy of WebRTC</title>
+      <link>https://pion.ly/blog/the-tragedy-of-webrtc</link>
+      <guid isPermaLink="true">https://pion.ly/blog/the-tragedy-of-webrtc</guid>
+      <pubDate>Wed, 23 Dec 2026 22:12:22 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 20 位 · 98 分 · 37 条讨论</description>
+    </item>
+    <item>
+      <title>Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill</title>
+      <link>https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main</link>
+      <guid isPermaLink="true">https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main</guid>
+      <pubDate>Thu, 24 Dec 2026 05:29:00 +0000</pubDate>
+      <category>二级市场与美股宏观</category>
+      <description>来源：WSJ Markets | Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year.</description>
+    </item>
+    <item>
+      <title>Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</title>
+      <link>https://nissestyrelsen.dk/en/index.html</link>
+      <guid isPermaLink="true">https://nissestyrelsen.dk/en/index.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:50:46 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 23 位 · 21 分 · 6 条讨论</description>
+    </item>
+    <item>
+      <title>The SpaceX moonshot | FT Film</title>
+      <link>https://ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1</link>
+      <guid isPermaLink="true">https://ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:01:35 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | SpaceX’s $1.8tn IPO: can Musk deliver?</description>
+    </item>
+    <item>
+      <title>Pimco weighs $300mn football transfer rights deal with Apollo</title>
+      <link>https://ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:27 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Package includes rights to payments owed to Premier League clubs for player purchases</description>
+    </item>
+    <item>
+      <title>US eyes $45bn windfall from EU ban on Russian LNG</title>
+      <link>https://ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:27 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill</description>
+    </item>
+    <item>
+      <title>UK imports of prefabricated Chinese steel more than doubled in 2026</title>
+      <link>https://ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:27 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences</description>
+    </item>
+    <item>
+      <title>National Lottery under pressure to meet giving pledges as ticket sales fall</title>
+      <link>https://ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10</link>
+      <guid isPermaLink="true">https://ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:27 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Contributions by UK prize draw operator to ‘good causes’ hit lowest quarterly figure on record this year</description>
+    </item>
+    <item>
+      <title>Scottish salmon farms paid too little rent for the seabed, say experts</title>
+      <link>https://ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/070050c7-27e8-45e6-8ad6-b6c83a28df27?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:18 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Crown Estate Scotland collected just £12.5mn in rents from the aquaculture industry in the year to March 2025</description>
+    </item>
+    <item>
+      <title>What 48 cathedrals tell us about the state of our faith</title>
+      <link>https://ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf</link>
+      <guid isPermaLink="true">https://ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:18 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | We found extravagant beauty but also many places that seem lost and confused</description>
+    </item>
+    <item>
+      <title>Wall Street buybacks hit record $1.2tn despite AI spending boom</title>
+      <link>https://ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5</link>
+      <guid isPermaLink="true">https://ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:18 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’</description>
+    </item>
+    <item>
+      <title>Trump family crypto ventures hard hit in digital assets slump</title>
+      <link>https://ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:18 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes</description>
+    </item>
+    <item>
+      <title>The row over military service that threatens Israel’s new government</title>
+      <link>https://ft.com/content/bdc1bfa0-a6a6-4b36-85f9-d816184e75cb?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/bdc1bfa0-a6a6-4b36-85f9-d816184e75cb?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:17 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Exemption for ultra-Orthodox religious students threatens to divide Gadi Eisenkot’s coalition ahead of budget</description>
+    </item>
+    <item>
+      <title>Global trade: a nativity story</title>
+      <link>https://ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:17 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | The Markangel Carney, the three wise men and a Starlink in the east</description>
+    </item>
+    <item>
+      <title>Inside Moderna’s cancer vaccine factory</title>
+      <link>https://ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:09 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?</description>
+    </item>
+    <item>
+      <title>China’s export curbs on mini jet engines punish Ukraine’s war effort</title>
+      <link>https://ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:09 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies</description>
+    </item>
+    <item>
+      <title>Democrats acquire the ‘Jesus-speak secret sauce’</title>
+      <link>https://ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:09 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Party’s popularity with Christians comes after decades of ceding the faith’s voters to Republicans</description>
+    </item>
+    <item>
+      <title>Climate change cost London’s economy £2.5bn this summer</title>
+      <link>https://ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:09 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Flash flooding one of the biggest threats with 320,000 homes and businesses at high risk, says mayor Sadiq Khan</description>
+    </item>
+    <item>
+      <title>Steel coil to welded pipes: what linking UK and EU carbon markets will mean for British industry</title>
+      <link>https://ft.com/content/a3404d6e-10f3-4eac-8058-de79986a183e?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/a3404d6e-10f3-4eac-8058-de79986a183e?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:09 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | UK import tariffs on steel will be lower than the EU’s country-specific charges</description>
+    </item>
+    <item>
+      <title>Slow medical evacuations from Gaza leave many Palestinians at risk of dying</title>
+      <link>https://ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:09 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Complex process of getting the sick and injured out of enclave has led to ‘more deaths’, says WHO</description>
+    </item>
+    <item>
+      <title>Britain’s grid operator pays the price for unrealistic green targets</title>
+      <link>https://ft.com/content/451786a5-da02-4384-aa60-fe2f7ac84bba?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/451786a5-da02-4384-aa60-fe2f7ac84bba?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:09 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | The UK took a number of decisions in the interest of speed that make managing its electricity system harder</description>
+    </item>
+    <item>
+      <title>Is the world heading for a debt crisis?</title>
+      <link>https://ft.com/content/e4eafd46-f367-4f7a-a854-5c14efe076b7?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/e4eafd46-f367-4f7a-a854-5c14efe076b7?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | Ray Dalio explains how countries 'go broke'</description>
+    </item>
+    <item>
+      <title>This year’s stock market winners are…</title>
+      <link>https://ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1</link>
+      <guid isPermaLink="true">https://ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：Financial Times · World | We wrap up 2026 by looking at the stocks that thrived and the stocks that dived</description>
+    </item>
+    <item>
+      <title>ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner</title>
+      <link>https://servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner</link>
+      <guid isPermaLink="true">https://servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner</guid>
+      <pubDate>Thu, 24 Dec 2026 04:16:23 +0000</pubDate>
+      <category>全球商业、VC 与硬科技产业</category>
+      <description>来源：ServeTheHome | We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory The post ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner appeared first on ServeTheHome .</description>
+    </item>
+    <item>
+      <title>Singapore bus driver shot dead by police after dramatic chase on expressways</title>
+      <link>https://bbc.co.uk/news/articles/ckq66lg6p7e0o</link>
+      <guid isPermaLink="true">https://bbc.co.uk/news/articles/ckq66lg6p7e0o</guid>
+      <pubDate>Thu, 24 Dec 2026 04:06:39 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：BBC World | Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.</description>
+    </item>
+    <item>
+      <title>DOSember 2026: Super VGA and the Edge of Yesterday</title>
+      <link>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday</link>
+      <guid isPermaLink="true">https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday</guid>
+      <pubDate>Wed, 23 Dec 2026 23:22:17 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 27 位 · 28 分 · 1 条讨论</description>
+    </item>
+    <item>
+      <title>UAE-Linked Firm Offloads Stake in Trump Family’s Crypto Venture</title>
+      <link>https://theinformation.com/briefings/uae-linked-firm-offloads-stake-trump-familys-crypto-venture</link>
+      <guid isPermaLink="true">https://theinformation.com/briefings/uae-linked-firm-offloads-stake-trump-familys-crypto-venture</guid>
+      <pubDate>Thu, 24 Dec 2026 03:39:16 +0000</pubDate>
+      <category>全球商业、VC 与硬科技产业</category>
+      <description>来源：The Information | A company linked to a top United Arab Emirates official has offloaded its stake in World Liberty Financial, a cryptocurrency company co-owned by President Donald Trump, the Wall Street Journal and other news outlets reported.</description>
+    </item>
+    <item>
+      <title>Peru landslide death toll jumps as rescue efforts continue</title>
+      <link>https://bbc.co.uk/news/articles/c84gg2pgvzgzo</link>
+      <guid isPermaLink="true">https://bbc.co.uk/news/articles/c84gg2pgvzgzo</guid>
+      <pubDate>Thu, 24 Dec 2026 03:38:18 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：BBC World | Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.</description>
+    </item>
+    <item>
+      <title>Ironies of Automation [pdf] (1983)</title>
+      <link>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</link>
+      <guid isPermaLink="true">https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</guid>
+      <pubDate>Wed, 23 Dec 2026 21:53:41 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 30 位 · 71 分 · 6 条讨论</description>
+    </item>
+    <item>
+      <title>South Korea's 'divorce of the century' closes as court confirms $700m settlement</title>
+      <link>https://bbc.co.uk/news/articles/cmn44v8jndqvo</link>
+      <guid isPermaLink="true">https://bbc.co.uk/news/articles/cmn44v8jndqvo</guid>
+      <pubDate>Thu, 24 Dec 2026 03:20:17 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：BBC World | The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.</description>
+    </item>
+    <item>
+      <title>Integer Factorization Reduces to Finding Nash Equilibrium</title>
+      <link>https://hexagonmath.org/2612.06298v1</link>
+      <guid isPermaLink="true">https://hexagonmath.org/2612.06298v1</guid>
+      <pubDate>Wed, 23 Dec 2026 20:45:35 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 22 位 · 95 分 · 17 条讨论</description>
+    </item>
+    <item>
+      <title>Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal</title>
+      <link>https://eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal</link>
+      <guid isPermaLink="true">https://eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal</guid>
+      <pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+      <category>全球商业、VC 与硬科技产业</category>
+      <description>来源：EE Times | As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .</description>
+    </item>
+    <item>
+      <title>ruvnet/RuView</title>
+      <link>https://github.com/ruvnet/RuView</link>
+      <guid isPermaLink="true">https://github.com/ruvnet/RuView</guid>
+      <pubDate>Thu, 24 Dec 2026 03:57:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：GitHub Trending | Rust · 649 stars today　π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
+    </item>
+    <item>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <pubDate>Thu, 24 Dec 2026 03:57:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：GitHub Trending | Python · 1,249 stars today　An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="true">https://github.com/kalil0321/reverse-api-engineer</guid>
+      <pubDate>Thu, 24 Dec 2026 03:57:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：GitHub Trending | Python · 851 stars today　Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+    </item>
+    <item>
+      <title>NVIDIA/NOCA</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid isPermaLink="true">https://github.com/NVIDIA/NOCA</guid>
+      <pubDate>Thu, 24 Dec 2026 03:57:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：GitHub Trending | Python · 2,957 stars today　NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
+    </item>
+    <item>
+      <title>earendil-works/pi</title>
+      <link>https://github.com/earendil-works/pi</link>
+      <guid isPermaLink="true">https://github.com/earendil-works/pi</guid>
+      <pubDate>Thu, 24 Dec 2026 03:57:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：GitHub Trending | TypeScript · 526 stars today　AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
+    </item>
+    <item>
+      <title>[多源·2家] 腾讯混元发布并开源Hy4.1 flash</title>
+      <link>https://36kr.com/newsflashes/4125741043339781</link>
+      <guid isPermaLink="true">https://36kr.com/newsflashes/4125741043339781</guid>
+      <pubDate>Thu, 24 Dec 2026 04:53:44 +0000</pubDate>
+      <category>全球商业、VC 与硬科技产业</category>
+      <description>来源：36氪 | 36氪获悉，腾讯混元发布并开源全新flash模型Hy4.1 flash。Hy4.1 flash进一步扩大了后训练规模，在日常工作、前端、电脑操作（Computer Use）上较Hy4 flash进步显著，尤其适用于高频生产力任务。在性能大幅提升的同时，Hy4.1 flash的API价格与Hy4 flash相同，输入为每百万Tokens 0.5元，输出为每百万Tokens 2元，命中缓存每百万Tokens 0.02元。 | 关联报道：IT之家: https://ithome.com/1/046/799.htm</description>
+    </item>
+    <item>
+      <title>Perplexity for Engineering</title>
+      <link>https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
+      <guid isPermaLink="true">https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering</guid>
+      <pubDate>Wed, 23 Dec 2026 20:41:53 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 24 位 · 69 分 · 32 条讨论</description>
+    </item>
+    <item>
+      <title>极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了</title>
+      <link>https://infoq.cn/article/rADmzZSNGgcxChBfemXA</link>
+      <guid isPermaLink="true">https://infoq.cn/article/rADmzZSNGgcxChBfemXA</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>Netflix 发布预览版 ja：面向 Java 模块、Maven 与 Gradle 的终端开发环境</title>
+      <link>https://infoq.cn/article/YpdVdvToxUXdKFwryJb0</link>
+      <guid isPermaLink="true">https://infoq.cn/article/YpdVdvToxUXdKFwryJb0</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路</title>
+      <link>https://infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8</link>
+      <guid isPermaLink="true">https://infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>AI 开发中的伦理与监管差异</title>
+      <link>https://infoq.cn/article/UNrf3QuU4K9goh9m5OFw</link>
+      <guid isPermaLink="true">https://infoq.cn/article/UNrf3QuU4K9goh9m5OFw</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>re:Invent｜《 2026 · Quick 新发布》</title>
+      <link>https://infoq.cn/video/zQZpduY2xkpAlXVqxCeO</link>
+      <guid isPermaLink="true">https://infoq.cn/video/zQZpduY2xkpAlXVqxCeO</guid>
+      <pubDate>Thu, 24 Dec 2026 12:03:50 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”</title>
+      <link>https://infoq.cn/article/TD1Ja5hxkUspAEWrRLIX</link>
+      <guid isPermaLink="true">https://infoq.cn/article/TD1Ja5hxkUspAEWrRLIX</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战</title>
+      <link>https://infoq.cn/article/2uias3zoHNgK1eXlm9OB</link>
+      <guid isPermaLink="true">https://infoq.cn/article/2uias3zoHNgK1eXlm9OB</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放</title>
+      <link>https://infoq.cn/article/hljjhlVhYxQSfgjU95Gl</link>
+      <guid isPermaLink="true">https://infoq.cn/article/hljjhlVhYxQSfgjU95Gl</guid>
+      <pubDate>Thu, 24 Dec 2026 11:28:12 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算</title>
+      <link>https://infoq.cn/article/gVI3R84XyoOflhtsJRkb</link>
+      <guid isPermaLink="true">https://infoq.cn/article/gVI3R84XyoOflhtsJRkb</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里</title>
+      <link>https://infoq.cn/article/IZ65ce9PmI7pFefRUebh</link>
+      <guid isPermaLink="true">https://infoq.cn/article/IZ65ce9PmI7pFefRUebh</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动</title>
+      <link>https://infoq.cn/article/DfofolV2FLrIJRLGOqW8</link>
+      <guid isPermaLink="true">https://infoq.cn/article/DfofolV2FLrIJRLGOqW8</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围</title>
+      <link>https://infoq.cn/article/34C1LOR6xj1MOfB5b7Zo</link>
+      <guid isPermaLink="true">https://infoq.cn/article/34C1LOR6xj1MOfB5b7Zo</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路</title>
+      <link>https://infoq.cn/article/YAUuIQdtXST0KjXFB0Y7</link>
+      <guid isPermaLink="true">https://infoq.cn/article/YAUuIQdtXST0KjXFB0Y7</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华</title>
+      <link>https://infoq.cn/article/Vl5qzju3IdoC4xpRuKpG</link>
+      <guid isPermaLink="true">https://infoq.cn/article/Vl5qzju3IdoC4xpRuKpG</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：InfoQ 中文 | 点击查看原文&gt;</description>
+    </item>
+    <item>
+      <title>沪深两市成交额超1万亿元</title>
+      <link>https://36kr.com/newsflashes/4125833017479686</link>
+      <guid isPermaLink="true">https://36kr.com/newsflashes/4125833017479686</guid>
+      <pubDate>Thu, 24 Dec 2026 06:14:22 +0000</pubDate>
+      <category>全球商业、VC 与硬科技产业</category>
+      <description>来源：36氪 | 36氪获悉，沪深两市成交额超1万亿元，较上日此时缩量575亿元。</description>
+    </item>
+    <item>
+      <title>The controversial Rosebank oil field in Britain highlights a global energy tension</title>
+      <link>https://cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html</link>
+      <guid isPermaLink="true">https://cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html</guid>
+      <pubDate>Thu, 24 Dec 2026 06:07:43 +0000</pubDate>
+      <category>二级市场与美股宏观</category>
+      <description>来源：CNBC Top News | Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.</description>
+    </item>
+    <item>
+      <title>What happened to SkyMall's IP addresses?</title>
+      <link>https://quin.fyi/posts/skymall.html</link>
+      <guid isPermaLink="true">https://quin.fyi/posts/skymall.html</guid>
+      <pubDate>Wed, 23 Dec 2026 17:58:39 +0000</pubDate>
+      <category>前沿科技与学术开源</category>
+      <description>来源：Hacker News 热榜 | HN 热榜第 25 位 · 154 分 · 49 条讨论</description>
+    </item>
+    <item>
+      <title>鲁花在松原成立高端食用油公司，注册资本3000万</title>
+      <link>https://36kr.com/newsflashes/4125812806505225</link>
+      <guid isPermaLink="true">https://36kr.com/newsflashes/4125812806505225</guid>
+      <pubDate>Thu, 24 Dec 2026 06:03:16 +0000</pubDate>
+      <category>全球商业、VC 与硬科技产业</category>
+      <description>来源：36氪 | 36氪获悉，天眼查App显示，近日，扶余鲁花高端食用油有限公司成立，法定代表人为孙东风，注册资本3000万人民币，经营范围包括食品生产、食品销售，食品用塑料包装容器工具制品生产等，由山东鲁花集团股份有限公司全资持股。</description>
+    </item>
+    <item>
+      <title>中央企业资产总额首次突破百万亿元</title>
+      <link>https://36kr.com/newsflashes/4125820793787139</link>
+      <guid isPermaLink="true">https://36kr.com/newsflashes/4125820793787139</guid>
+      <pubDate>Thu, 24 Dec 2026 06:01:56 +0000</pubDate>
+      <category>全球商业、VC 与硬科技产业</category>
+      <description>来源：36氪 | 在12月23日至24日举行的中央企业负责人会议上，国务院国资委主任程福波介绍，今年1至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业资产总额首次突破百万亿元。国民经济压舱石作用充分彰显。“十五五”开局之年，中央企业在推动科技自立自强、现代化产业体系建设等方面发挥重要作用。其中，组建中央企业科技成果产业化联合体，开放中试服务近2000项。深入实施科技成果应用拓展工程，促进2000余项成果产业化落地。（新华社）</description>
+    </item>
+    <item>
+      <title>Denmark’s ‘aggressive’ green targets not holding back economy, says minister</title>
+      <link>https://theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard</link>
+      <guid isPermaLink="true">https://theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:54 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：The Guardian World | Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.</description>
+    </item>
+    <item>
+      <title>Severe weather sweeps across US on busiest travel day before Christmas</title>
+      <link>https://bbc.co.uk/news/articles/ckgjj77x61neo</link>
+      <guid isPermaLink="true">https://bbc.co.uk/news/articles/ckgjj77x61neo</guid>
+      <pubDate>Thu, 24 Dec 2026 01:46:12 +0000</pubDate>
+      <category>国际政治与地缘局势</category>
+      <description>来源：BBC World | Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.</description>
+    </item>
+  </channel>
+</rss>

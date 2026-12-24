@@ -1,0 +1,63 @@
+name: 信源每日自动体检
+
+on:
+  schedule:
+    - cron: "0 1 * * *"      # 每天 09:00 上海时间（UTC+8）
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: health-check
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 执行信源连续异常体检
+        id: audit
+        run: |
+          SUMMARY=$(python3 scripts/health_audit.py --json)
+          echo "$SUMMARY"
+          COUNT=$(python3 -c "import json,sys; print(json.loads(sys.argv[1])['persistent_count'])" "$SUMMARY")
+          echo "persistent_count=$COUNT" >> "$GITHUB_OUTPUT"
+      - name: 提交体检记录
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/health_history.json data/health_report.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 更新信源体检报告 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') (UTC+8)"
+            git push
+          fi
+      - name: 维护连续异常汇总 Issue（单 Issue 幂等更新/自动关闭）
+        run: |
+          TITLE="[信源体检] 连续异常信源汇总"
+          EXISTING=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n 1)
+          COUNT="${{ steps.audit.outputs.persistent_count }}"
+          if [ "$COUNT" -gt 0 ]; then
+            if [ -n "$EXISTING" ]; then
+              gh issue edit "$EXISTING" --body-file data/health_report.md
+              echo "已更新异常 Issue #$EXISTING"
+            else
+              gh issue create --title "$TITLE" --body-file data/health_report.md
+              echo "已创建异常 Issue"
+            fi
+          else
+            if [ -n "$EXISTING" ]; then
+              gh issue comment "$EXISTING" --body "本次每日体检未发现连续异常信源，已恢复健康，自动关闭。"
+              gh issue close "$EXISTING"
+              echo "已自动关闭已恢复的 Issue #$EXISTING"
+            else
+              echo "信源健康，无需创建 Issue"
+            fi
+          fi

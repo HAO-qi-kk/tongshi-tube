@@ -1,0 +1,722 @@
+{
+ "0001045810": {
+  "ticker": "NVDA",
+  "name": "NVIDIA",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_NVDA_000104581026000101",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "cik": "0001045810",
+    "form": "10-Q",
+    "filing_date": "2026-12-09",
+    "report_date": "2026-10-25",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "accession_number": "0001045810-26-000101"
+   },
+   {
+    "id": "sec_NVDA_000104581026000100",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "cik": "0001045810",
+    "form": "8-K",
+    "filing_date": "2026-12-09",
+    "report_date": "2026-12-07",
+    "description": "重大事项临时报告（Items: 5.02）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+    "accession_number": "0001045810-26-000100"
+   },
+   {
+    "id": "sec_NVDA_000104581026000090",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "cik": "0001045810",
+    "form": "8-K",
+    "filing_date": "2026-11-23",
+    "report_date": "2026-11-22",
+    "description": "重大事项临时报告（Items: 5.02,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "accession_number": "0001045810-26-000090"
+   },
+   {
+    "id": "sec_NVDA_000104581026000088",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "cik": "0001045810",
+    "form": "8-K",
+    "filing_date": "2026-11-17",
+    "report_date": "2026-11-17",
+    "description": "重大事项临时报告（Items: 2.02,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+    "accession_number": "0001045810-26-000088"
+   },
+   {
+    "id": "sec_NVDA_000104581026000082",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "cik": "0001045810",
+    "form": "8-K",
+    "filing_date": "2026-11-12",
+    "report_date": "2026-11-11",
+    "description": "重大事项临时报告（Items: 5.02,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+    "accession_number": "0001045810-26-000082"
+   },
+   {
+    "id": "sec_NVDA_000104581026000078",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "cik": "0001045810",
+    "form": "8-K",
+    "filing_date": "2026-09-03",
+    "report_date": "2026-09-02",
+    "description": "重大事项临时报告（Items: 8.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+    "accession_number": "0001045810-26-000078"
+   }
+  ]
+ },
+ "0000320193": {
+  "ticker": "AAPL",
+  "name": "Apple",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_AAPL_000114036126042798",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "cik": "0000320193",
+    "form": "8-K",
+    "filing_date": "2026-11-09",
+    "report_date": "2026-11-05",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
+    "accession_number": "0001140361-26-042798"
+   },
+   {
+    "id": "sec_AAPL_000032019326000026",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "cik": "0000320193",
+    "form": "10-K",
+    "filing_date": "2026-11-03",
+    "report_date": "2026-09-26",
+    "description": "年度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+    "accession_number": "0000320193-26-000026"
+   },
+   {
+    "id": "sec_AAPL_000032019326000024",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "cik": "0000320193",
+    "form": "8-K",
+    "filing_date": "2026-11-02",
+    "report_date": "2026-11-02",
+    "description": "重大事项临时报告（Items: 2.02,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+    "accession_number": "0000320193-26-000024"
+   },
+   {
+    "id": "sec_AAPL_000114036126035325",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "cik": "0000320193",
+    "form": "8-K/A",
+    "filing_date": "2026-09-01",
+    "report_date": "2026-04-17",
+    "description": "重大事项临时报告（修订）（Items: 5.02）",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035325/ef20081427_8ka.htm",
+    "accession_number": "0001140361-26-035325"
+   },
+   {
+    "id": "sec_AAPL_000032019326000020",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "cik": "0000320193",
+    "form": "10-Q",
+    "filing_date": "2026-07-31",
+    "report_date": "2026-06-27",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+    "accession_number": "0000320193-26-000020"
+   },
+   {
+    "id": "sec_AAPL_000032019326000018",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "cik": "0000320193",
+    "form": "8-K",
+    "filing_date": "2026-07-30",
+    "report_date": "2026-07-30",
+    "description": "重大事项临时报告（Items: 2.02,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/aapl-20260730.htm",
+    "accession_number": "0000320193-26-000018"
+   }
+  ]
+ },
+ "0000789019": {
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_MSFT_000119312526492053",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "form": "8-K",
+    "filing_date": "2026-12-09",
+    "report_date": "2026-12-08",
+    "description": "重大事项临时报告（Items: 5.07）",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+    "accession_number": "0001193125-26-492053"
+   },
+   {
+    "id": "sec_MSFT_000119312526448357",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "form": "8-K",
+    "filing_date": "2026-11-05",
+    "report_date": "2026-11-04",
+    "description": "重大事项临时报告（Items: 5.02）",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm",
+    "accession_number": "0001193125-26-448357"
+   },
+   {
+    "id": "sec_MSFT_000119312526447173",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "form": "8-K",
+    "filing_date": "2026-11-04",
+    "report_date": "2026-10-29",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+    "accession_number": "0001193125-26-447173"
+   },
+   {
+    "id": "sec_MSFT_000119312526436149",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "form": "8-K",
+    "filing_date": "2026-10-28",
+    "report_date": "2026-10-28",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
+    "accession_number": "0001193125-26-436149"
+   },
+   {
+    "id": "sec_MSFT_000119312526436133",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "form": "10-Q",
+    "filing_date": "2026-10-28",
+    "report_date": "2026-09-30",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "accession_number": "0001193125-26-436133"
+   },
+   {
+    "id": "sec_MSFT_000119312526436122",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "cik": "0000789019",
+    "form": "8-K",
+    "filing_date": "2026-10-28",
+    "report_date": "2026-10-28",
+    "description": "重大事项临时报告（Items: 2.02,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
+    "accession_number": "0001193125-26-436122"
+   }
+  ]
+ },
+ "0000002488": {
+  "ticker": "AMD",
+  "name": "AMD",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_AMD_000000248826000223",
+    "ticker": "AMD",
+    "company": "AMD",
+    "cik": "0000002488",
+    "form": "8-K",
+    "filing_date": "2026-12-08",
+    "report_date": "2026-12-02",
+    "description": "重大事项临时报告（Items: 5.02）",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+    "accession_number": "0000002488-26-000223"
+   },
+   {
+    "id": "sec_AMD_000000248826000218",
+    "ticker": "AMD",
+    "company": "AMD",
+    "cik": "0000002488",
+    "form": "8-K",
+    "filing_date": "2026-11-20",
+    "report_date": "2026-11-18",
+    "description": "重大事项临时报告（Items: 5.03,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
+    "accession_number": "0000002488-26-000218"
+   },
+   {
+    "id": "sec_AMD_000119312526462340",
+    "ticker": "AMD",
+    "company": "AMD",
+    "cik": "0000002488",
+    "form": "8-K/A",
+    "filing_date": "2026-11-16",
+    "report_date": "2026-09-26",
+    "description": "重大事项临时报告（修订）（Items: 3.02）",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+    "accession_number": "0001193125-26-462340"
+   },
+   {
+    "id": "sec_AMD_000000248826000191",
+    "ticker": "AMD",
+    "company": "AMD",
+    "cik": "0000002488",
+    "form": "10-Q",
+    "filing_date": "2026-11-04",
+    "report_date": "2026-09-26",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "accession_number": "0000002488-26-000191"
+   },
+   {
+    "id": "sec_AMD_000000248826000188",
+    "ticker": "AMD",
+    "company": "AMD",
+    "cik": "0000002488",
+    "form": "8-K",
+    "filing_date": "2026-11-03",
+    "report_date": "2026-11-03",
+    "description": "重大事项临时报告（Items: 2.02,7.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
+    "accession_number": "0000002488-26-000188"
+   },
+   {
+    "id": "sec_AMD_000000248826000182",
+    "ticker": "AMD",
+    "company": "AMD",
+    "cik": "0000002488",
+    "form": "8-K",
+    "filing_date": "2026-09-28",
+    "report_date": "2026-09-26",
+    "description": "重大事项临时报告（Items: 3.02）",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
+    "accession_number": "0000002488-26-000182"
+   }
+  ]
+ },
+ "0001730168": {
+  "ticker": "AVGO",
+  "name": "Broadcom",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_AVGO_000173016826000094",
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "cik": "0001730168",
+    "form": "10-K",
+    "filing_date": "2026-12-16",
+    "report_date": "2026-11-01",
+    "description": "年度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "accession_number": "0001730168-26-000094"
+   },
+   {
+    "id": "sec_AVGO_000173016826000089",
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "cik": "0001730168",
+    "form": "8-K",
+    "filing_date": "2026-12-09",
+    "report_date": "2026-12-09",
+    "description": "重大事项临时报告（Items: 2.02,8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+    "accession_number": "0001730168-26-000089"
+   },
+   {
+    "id": "sec_AVGO_000119312526434271",
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "cik": "0001730168",
+    "form": "8-K",
+    "filing_date": "2026-10-27",
+    "report_date": "2026-10-26",
+    "description": "重大事项临时报告（Items: 2.03）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+    "accession_number": "0001193125-26-434271"
+   },
+   {
+    "id": "sec_AVGO_000173016826000080",
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "cik": "0001730168",
+    "form": "10-Q",
+    "filing_date": "2026-09-10",
+    "report_date": "2026-08-02",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+    "accession_number": "0001730168-26-000080"
+   },
+   {
+    "id": "sec_AVGO_000173016826000076",
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "cik": "0001730168",
+    "form": "8-K",
+    "filing_date": "2026-09-02",
+    "report_date": "2026-09-02",
+    "description": "重大事项临时报告（Items: 2.02,8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-20260902.htm",
+    "accession_number": "0001730168-26-000076"
+   },
+   {
+    "id": "sec_AVGO_000119312526295589",
+    "ticker": "AVGO",
+    "company": "Broadcom",
+    "cik": "0001730168",
+    "form": "8-K",
+    "filing_date": "2026-07-06",
+    "report_date": "2026-07-06",
+    "description": "重大事项临时报告（Items: 8.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526295589/d84378d8k.htm",
+    "accession_number": "0001193125-26-295589"
+   }
+  ]
+ },
+ "0001326801": {
+  "ticker": "META",
+  "name": "Meta Platforms",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_META_000162828026077948",
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "cik": "0001326801",
+    "form": "8-K",
+    "filing_date": "2026-12-08",
+    "report_date": "2026-12-03",
+    "description": "重大事项临时报告（Items: 5.02）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+    "accession_number": "0001628280-26-077948"
+   },
+   {
+    "id": "sec_META_000162828026075541",
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "cik": "0001326801",
+    "form": "8-K",
+    "filing_date": "2026-11-23",
+    "report_date": "2026-11-18",
+    "description": "重大事项临时报告（Items: 8.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+    "accession_number": "0001628280-26-075541"
+   },
+   {
+    "id": "sec_META_000119312526458525",
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "cik": "0001326801",
+    "form": "8-K",
+    "filing_date": "2026-11-12",
+    "report_date": "2026-11-12",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm",
+    "accession_number": "0001193125-26-458525"
+   },
+   {
+    "id": "sec_META_000119312526450074",
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "cik": "0001326801",
+    "form": "8-K",
+    "filing_date": "2026-11-05",
+    "report_date": "2026-11-03",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm",
+    "accession_number": "0001193125-26-450074"
+   },
+   {
+    "id": "sec_META_000119312526438017",
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "cik": "0001326801",
+    "form": "8-K",
+    "filing_date": "2026-10-29",
+    "report_date": "2026-10-26",
+    "description": "重大事项临时报告（Items: 1.01,3.03,5.03,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+    "accession_number": "0001193125-26-438017"
+   },
+   {
+    "id": "sec_META_000162828026066773",
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "cik": "0001326801",
+    "form": "10-Q",
+    "filing_date": "2026-10-22",
+    "report_date": "2026-09-30",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "accession_number": "0001628280-26-066773"
+   }
+  ]
+ },
+ "0001652044": {
+  "ticker": "GOOGL",
+  "name": "Alphabet",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_GOOGL_000119312526475973",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "cik": "0001652044",
+    "form": "8-K",
+    "filing_date": "2026-11-24",
+    "report_date": "2026-11-24",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
+    "accession_number": "0001193125-26-475973"
+   },
+   {
+    "id": "sec_GOOGL_000119312526449835",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "cik": "0001652044",
+    "form": "8-K",
+    "filing_date": "2026-11-05",
+    "report_date": "2026-11-05",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+    "accession_number": "0001193125-26-449835"
+   },
+   {
+    "id": "sec_GOOGL_000165204426000084",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "cik": "0001652044",
+    "form": "10-Q",
+    "filing_date": "2026-10-29",
+    "report_date": "2026-09-30",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "accession_number": "0001652044-26-000084"
+   },
+   {
+    "id": "sec_GOOGL_000165204426000080",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "cik": "0001652044",
+    "form": "8-K",
+    "filing_date": "2026-10-28",
+    "report_date": "2026-10-28",
+    "description": "重大事项临时报告（Items: 2.02,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+    "accession_number": "0001652044-26-000080"
+   },
+   {
+    "id": "sec_GOOGL_000119312526342390",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "cik": "0001652044",
+    "form": "8-K",
+    "filing_date": "2026-08-10",
+    "report_date": "2026-08-10",
+    "description": "重大事项临时报告（Items: 8.01,9.01）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526342390/d171253d8k.htm",
+    "accession_number": "0001193125-26-342390"
+   },
+   {
+    "id": "sec_GOOGL_000165204426000071",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "cik": "0001652044",
+    "form": "10-Q",
+    "filing_date": "2026-07-23",
+    "report_date": "2026-06-30",
+    "description": "季度财务报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+    "accession_number": "0001652044-26-000071"
+   }
+  ]
+ },
+ "0001046179": {
+  "ticker": "TSM",
+  "name": "TSMC",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_TSM_000104617926000884",
+    "ticker": "TSM",
+    "company": "TSMC",
+    "cik": "0001046179",
+    "form": "6-K",
+    "filing_date": "2026-12-23",
+    "report_date": "2026-11-30",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
+    "accession_number": "0001046179-26-000884"
+   },
+   {
+    "id": "sec_TSM_000104617926000878",
+    "ticker": "TSM",
+    "company": "TSMC",
+    "cik": "0001046179",
+    "form": "6-K",
+    "filing_date": "2026-12-17",
+    "report_date": "2026-12-17",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+    "accession_number": "0001046179-26-000878"
+   },
+   {
+    "id": "sec_TSM_000104617926000876",
+    "ticker": "TSM",
+    "company": "TSMC",
+    "cik": "0001046179",
+    "form": "6-K",
+    "filing_date": "2026-12-16",
+    "report_date": "2026-12-16",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+    "accession_number": "0001046179-26-000876"
+   },
+   {
+    "id": "sec_TSM_000104617926000870",
+    "ticker": "TSM",
+    "company": "TSMC",
+    "cik": "0001046179",
+    "form": "6-K",
+    "filing_date": "2026-12-10",
+    "report_date": "2026-11-30",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+    "accession_number": "0001046179-26-000870"
+   },
+   {
+    "id": "sec_TSM_000104617926000807",
+    "ticker": "TSM",
+    "company": "TSMC",
+    "cik": "0001046179",
+    "form": "6-K",
+    "filing_date": "2026-11-25",
+    "report_date": "2026-11-25",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
+    "accession_number": "0001046179-26-000807"
+   },
+   {
+    "id": "sec_TSM_000104617926000805",
+    "ticker": "TSM",
+    "company": "TSMC",
+    "cik": "0001046179",
+    "form": "6-K",
+    "filing_date": "2026-11-25",
+    "report_date": "2026-10-31",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
+    "accession_number": "0001046179-26-000805"
+   }
+  ]
+ },
+ "0000937966": {
+  "ticker": "ASML",
+  "name": "ASML",
+  "fetched_at": 1798092629.237978,
+  "fetched_at_shanghai": "2026-12-24 14:10",
+  "filings": [
+   {
+    "id": "sec_ASML_000162828026065813",
+    "ticker": "ASML",
+    "company": "ASML",
+    "cik": "0000937966",
+    "form": "6-K",
+    "filing_date": "2026-10-14",
+    "report_date": "2026-09-27",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+    "accession_number": "0001628280-26-065813"
+   },
+   {
+    "id": "sec_ASML_000162828026048235",
+    "ticker": "ASML",
+    "company": "ASML",
+    "cik": "0000937966",
+    "form": "6-K",
+    "filing_date": "2026-07-15",
+    "report_date": "2026-06-28",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
+    "accession_number": "0001628280-26-048235"
+   },
+   {
+    "id": "sec_ASML_000162828026026703",
+    "ticker": "ASML",
+    "company": "ASML",
+    "cik": "0000937966",
+    "form": "6-K",
+    "filing_date": "2026-04-23",
+    "report_date": "2026-04-23",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026026703/form6-kagmdisclosureofagmr.htm",
+    "accession_number": "0001628280-26-026703"
+   },
+   {
+    "id": "sec_ASML_000162828026025147",
+    "ticker": "ASML",
+    "company": "ASML",
+    "cik": "0000937966",
+    "form": "6-K",
+    "filing_date": "2026-04-15",
+    "report_date": "2026-03-29",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
+    "accession_number": "0001628280-26-025147"
+   },
+   {
+    "id": "sec_ASML_000162828026016671",
+    "ticker": "ASML",
+    "company": "ASML",
+    "cik": "0000937966",
+    "form": "6-K",
+    "filing_date": "2026-03-11",
+    "report_date": "2026-03-09",
+    "description": "外国发行人临时报告",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/form6-kagm.htm",
+    "accession_number": "0001628280-26-016671"
+   },
+   {
+    "id": "sec_ASML_000162828026011378",
+    "ticker": "ASML",
+    "company": "ASML",
+    "cik": "0000937966",
+    "form": "20-F",
+    "filing_date": "2026-02-25",
+    "report_date": "2025-12-31",
+    "description": "外国发行人年报",
+    "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+    "accession_number": "0001628280-26-011378"
+   }
+  ]
+ }
+}

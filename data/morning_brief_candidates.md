@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-24 14:00（上海时间 UTC+8）
-- 数据更新：2026-12-24 14:00（上海时间 UTC+8）
+- 生成时间：2026-12-24 14:16（上海时间 UTC+8）
+- 数据更新：2026-12-24 14:16（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 172 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 170 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 3 位 · 1007 分 · 140 条讨论
+   - 摘要：HN 热榜第 3 位 · 1010 分 · 140 条讨论
    - 链接：https://eieio.games/shellvetica ｜ 讨论：https://news.ycombinator.com/item?id=51025885
 2. **A sonnet for another machine**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 10:13
-   - 摘要：HN 热榜第 1 位 · 286 分 · 281 条讨论
+   - 摘要：HN 热榜第 1 位 · 305 分 · 304 条讨论
    - 链接：https://openai.com/index/surprising-agent-behavior-in-eim1 ｜ 讨论：https://news.ycombinator.com/item?id=51032133
 3. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57 首次收录
@@ -50,10 +50,10 @@
    - 摘要：36氪获悉，腾讯混元发布并开源全新flash模型Hy4.1 flash。
    - 链接：https://36kr.com/newsflashes/4125741043339781
    - 相关报道（共 2 源）：[IT之家](https://ithome.com/1/046/799.htm)
-5. **机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一**
-   - 来源：36氪 ｜ 时间：2026-12-24 13:53
-   - 摘要：36氪获悉，根据TrendForce集邦咨询最新存储器产业研究，三大DRAM原厂持续推进HBM产能扩张、产品代际转换，然而因不同供货商的客户组成、合约定价策略各异，将牵动2027年HBM营收市占变化。
-   - 链接：https://36kr.com/newsflashes/4125812486394633
+5. **沪深两市成交额超1万亿元**
+   - 来源：36氪 ｜ 时间：2026-12-24 14:14
+   - 摘要：36氪获悉，沪深两市成交额超1万亿元，较上日此时缩量575亿元。
+   - 链接：https://36kr.com/newsflashes/4125833017479686
 6. **Congress Is Sleepwalking Into War With China**
    - 来源：SemiAnalysis ｜ 时间：2026-12-23 22:03
    - 摘要：The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More
@@ -70,66 +70,67 @@
    - 来源：Financial Times · World ｜ 时间：2026-12-24 13:28
    - 摘要：Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July
    - 链接：https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1
-   - 相关报道（共 4 源）：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o) · [Al Jazeera](https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says) · [Investing.com News](https://investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603)
-3. **U.S. Extends Trade Truce With China to July**
+   - 相关报道（共 3 源）：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o) · [Al Jazeera](https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says)
+3. **Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment**
+   - 来源：BBC World ｜ 时间：2026-12-24 13:21
+   - 摘要：Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
+   - 链接：https://bbc.co.uk/news/articles/c9m228j70d4go
+   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes)
+4. **U.S. Extends Trade Truce With China to July**
    - 来源：WSJ World News ｜ 时间：2026-12-24 07:23
    - 摘要：The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.
    - 链接：https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews
    - 相关报道（共 4 源）：[CNBC Top News](https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) · [MarketWatch Top Stories](https://marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories) · [France 24](https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july)
-4. **The SpaceX moonshot \| FT Film**
+5. **The SpaceX moonshot \| FT Film**
    - 来源：Financial Times · World ｜ 时间：2026-12-24 13:01
    - 摘要：SpaceX’s $1.8tn IPO: can Musk deliver?
    - 链接：https://ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1
-5. **Peru landslide death toll jumps as rescue efforts continue**
-   - 来源：BBC World ｜ 时间：2026-12-24 11:38
-   - 摘要：Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.
-   - 链接：https://bbc.co.uk/news/articles/c84gg2pgvzgzo
-6. **South Korea's 'divorce of the century' closes as court confirms $700m settlement**
-   - 来源：BBC World ｜ 时间：2026-12-24 11:20
-   - 摘要：The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
-   - 链接：https://bbc.co.uk/news/articles/cmn44v8jndqvo
+6. **Singapore bus driver shot dead by police after dramatic chase on expressways**
+   - 来源：BBC World ｜ 时间：2026-12-24 12:06
+   - 摘要：Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
+   - 链接：https://bbc.co.uk/news/articles/ckq66lg6p7e0o
 
-## 二级市场与美股宏观（6 条 / 24h 内共 91 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 93 条）
 
 1. **Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill**
    - 来源：WSJ Markets ｜ 时间：2026-12-24 13:29
    - 摘要：Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year.
    - 链接：https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main
-2. **Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates**
-   - 来源：CNBC Top News ｜ 时间：2026-12-24 13:39
-   - 摘要：Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.
-   - 链接：https://cnbc.com/2026/12/23/stock-market-today-live-updates.html
-3. **Personal Income and Outlays, November 2026**
+2. **The controversial Rosebank oil field in Britain highlights a global energy tension**
+   - 来源：CNBC Top News ｜ 时间：2026-12-24 14:07
+   - 摘要：Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.
+   - 链接：https://cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html
+3. **AI is accelerating cyberattacks — experts warn of even more damage in 2027**
+   - 来源：CNBC Top News ｜ 时间：2026-12-24 14:00
+   - 摘要：AI helped attackers move faster in 2026.
+   - 链接：https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
+4. **Personal Income and Outlays, November 2026**
    - 来源：美国经济分析局 BEA（GDP/PCE） ｜ 时间：2026-12-23 21:30
    - 摘要：Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S.
    - 链接：https://bea.gov/news/2026/personal-income-and-outlays-november-2026
-4. **GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026**
+5. **GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026**
    - 来源：美国经济分析局 BEA（GDP/PCE） ｜ 时间：2026-12-23 21:30
    - 摘要：Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to…
    - 链接：https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd
-5. **From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026**
-   - 来源：CNBC Top News ｜ 时间：2026-12-24 13:17
-   - 摘要：South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.
-   - 链接：https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html
 6. **Nikkei Rises 1.1%, Led by Chip-Related Stocks**
    - 来源：WSJ Markets ｜ 时间：2026-12-24 08:58
    - 摘要：Japanese stocks were higher thanks to eased concerns about energy prices and following overnight gains in U.S.
    - 链接：https://wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main
 
-## 数码与手机圈（6 条 / 24h 内共 198 条）
+## 数码与手机圈（6 条 / 24h 内共 199 条）
 
-1. **Moto G88's complete specs and colors revealed in new leak**
+1. **TrendForce 预测：三星电子 2027 年有望拿下四成 HBM 总营收，重返市占第一**
+   - 来源：IT之家 ｜ 时间：2026-12-24 14:07
+   - 摘要：IT之家 12 月 24 日消息，TrendForce（集邦）今日发布 2027 年 HBM 市场营收份额预测：整体报价相对较高的三星电子和美光将实现更大市占，其中 三星电子有望以 40% 重返 HBM 营收第一 。
+   - 链接：https://ithome.com/1/046/813.htm
+2. **微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。**
+   - 来源：IT之家 ｜ 时间：2026-12-24 13:58
+   - 摘要：IT之家 12 月 24 日消息，科技媒体 Windows Central 于 12 月 22 日发布博文，报道称微软计划于 2027 年 1 月开始升级 Windows 11 AI+ PC（也称 Copilot+ PC）的本地 AI 模型， 从现有的 Phi Silica 升级到 Aion…
+   - 链接：https://ithome.com/1/046/812.htm
+3. **Moto G88's complete specs and colors revealed in new leak**
    - 来源：GSMArena ｜ 时间：2026-12-24 13:40
    - 摘要：A tipster recently shared an official-looking render of an upcoming Moto G smartphone, which is now said to be called the Moto G88.
    - 链接：https://gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php
-2. **2441 个仓库被下架：Take-Two 打压民间《GTA6》游戏 PC 移植，开发者火速转移阵地继续更新**
-   - 来源：IT之家 ｜ 时间：2026-12-24 13:36
-   - 摘要：IT之家 12 月 24 日消息，科技媒体 TechPowerUp 今天（12 月 24 日）发布博文，报道称 Rockstar 母公司 Take-Two 于 12 月 22 日再发 DMCA 通知， 点名热门《侠盗猎车手 VI》（GTA 6）非官方 PC 移植版 Vodka 及另外 8…
-   - 链接：https://ithome.com/1/046/808.htm
-3. **影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395**
-   - 来源：IT之家 ｜ 时间：2026-12-24 13:34
-   - 摘要：IT之家 12 月 24 日消息，影驰 (GALAX) 今日正式发布 3 款 AI 智能体主机。
-   - 链接：https://ithome.com/1/046/807.htm
 4. **Huawei Mate 90 Pro Max with active cooling fan said to launch soon**
    - 来源：GSMArena ｜ 时间：2026-12-24 12:37
    - 摘要：Huawei unveiled the Mate 80 Pro Max Wind Edition with an active cooling fan back in March this year.

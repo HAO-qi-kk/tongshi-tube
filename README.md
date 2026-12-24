@@ -110,3 +110,12 @@ YouTube 官方 RSS 不含视频时长。脚本会为尚未缓存的视频读取�
 1. 经少爷确认后，新建一个 GitHub 仓库并推送本目录。
 2. 仓库 Settings → Pages 选择从分支部署，目录选根目录；访问地址为 `https://<用户名>.github.io/<仓库名>/site/`。
 3. Settings → Actions 允许工作流读写仓库内容，`.github/workflows/update-feeds.yml` 会每 3 小时自动刷新数据并提交。
+
+## V3 云端自动化能力（纯 Python 标准库 · 零外部依赖）
+
+1. **每周硬核周报归档（「本周精华」Tab）**：自动汇总近 7 天跨源高权重条目，生成 `archive/weekly-YYYY-WXX.md` 与 `data/weekly.json`。
+2. **前沿论文定向雷达（「论文速递」Tab）**：按 `sources.json` 中的 `radar_topics` 扫描 arXiv、Hugging Face Daily Papers 与 AI 实验室动态，自动推导 arXiv PDF 直链。
+3. **宏观与重点公司 SEC 公告日历（「宏观与公告」Tab）**：直连 SEC EDGAR 官方公开接口（NVDA / AAPL / MSFT / AMD / AVGO / META / GOOGL / TSM / ASML）并融合 BLS / BEA / Fed / ECB / SEC / BIS 官方发布。
+4. **信源每日自动体检**：`scripts/health_audit.py` 维护最近 24 次运行健康历史（`data/health_history.json`）并生成 `data/health_report.md`，配合 `.github/workflows/health-check.yml` 自动维护单一异常汇总 Issue。
+5. **反向去噪 RSS 2.0 输出**：自动生成 `site/feed.xml`（精选约 80 条去重、去软广、跨源聚类条目），可在任意 RSS 阅读器订阅：
+   - `https://hao-qi-kk.github.io/tongshi-tube/site/feed.xml`
