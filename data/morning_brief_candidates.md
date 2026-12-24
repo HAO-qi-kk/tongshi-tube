@@ -1,7 +1,7 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-24 13:59（上海时间 UTC+8）
-- 数据更新：2026-12-24 13:59（上海时间 UTC+8）
+- 生成时间：2026-12-24 14:00（上海时间 UTC+8）
+- 数据更新：2026-12-24 14:00（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 172 条）
@@ -12,7 +12,7 @@
    - 链接：https://eieio.games/shellvetica ｜ 讨论：https://news.ycombinator.com/item?id=51025885
 2. **A sonnet for another machine**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 10:13
-   - 摘要：HN 热榜第 1 位 · 285 分 · 281 条讨论
+   - 摘要：HN 热榜第 1 位 · 286 分 · 281 条讨论
    - 链接：https://openai.com/index/surprising-agent-behavior-in-eim1 ｜ 讨论：https://news.ycombinator.com/item?id=51032133
 3. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57 首次收录
@@ -22,14 +22,14 @@
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57 首次收录
    - 摘要：Python · 1,249 stars today An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
    - 链接：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-5. **Guarding the Planet from Solar Storms**
+5. **「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-24 16:00
+   - 摘要：点击查看原文>
+   - 链接：https://infoq.cn/article/Vl5qzju3IdoC4xpRuKpG
+6. **Guarding the Planet from Solar Storms**
    - 来源：IEEE Spectrum ｜ 时间：2026-12-23 22:00
    - 摘要：European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids…
    - 链接：https://spectrum.ieee.org/guarding-from-solar-storms
-6. **The Pragmatic Engineer in 2026**
-   - 来源：The Pragmatic Engineer ｜ 时间：2026-12-23 21:02
-   - 摘要：This year’s most popular articles and podcast episodes – plus some personal favorites.
-   - 链接：https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026
 
 ## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 120 条）
 
