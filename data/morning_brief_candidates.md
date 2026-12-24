@@ -1,7 +1,7 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-24 17:48（上海时间 UTC+8）
-- 数据更新：2026-12-24 17:48（上海时间 UTC+8）
+- 生成时间：2026-12-24 17:49（上海时间 UTC+8）
+- 数据更新：2026-12-24 17:49（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 169 条）
@@ -12,7 +12,7 @@
    - 链接：https://eieio.games/shellvetica ｜ 讨论：https://news.ycombinator.com/item?id=51025885
 2. **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 14:01
-   - 摘要：HN 热榜第 1 位 · 287 分 · 106 条讨论。
+   - 摘要：HN 热榜第 1 位 · 288 分 · 106 条讨论。
    - 链接：https://fermionresearch.com/research/neutrino-2 ｜ 讨论：https://news.ycombinator.com/item?id=51033885
 3. **2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-24 19:28
@@ -56,7 +56,7 @@
    - 摘要：We take a look at the ASRock Rack VENICED16-2L+ motherboard.
    - 链接：https://servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner
 
-## 国际政治与地缘局势（6 条 / 24h 内共 152 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 153 条）
 
 1. **SpaceX says it slowed Starlink in Ukraine over unauthorised drone use**
    - 来源：The Guardian World ｜ 时间：2026-12-24 13:02
@@ -133,15 +133,15 @@
    - 来源：Hackaday ｜ 时间：2026-12-24 14:00
    - 摘要：Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU…
    - 链接：https://hackaday.com/2026/12/23/merry-christmascene
-5. **T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan**
-   - 来源：Android Authority ｜ 时间：2026-12-24 17:45
-   - 摘要：The carrier tells us the T-Life warning isn't new, and explains when you can keep your phone promotions.
-   - 链接：https://androidauthority.com/t-mobile-t-mix-t-life-warning-statement-3749745
-6. **Tesla delivers first steering-wheel-less Cybercab to private buyer**
+5. **Tesla delivers first steering-wheel-less Cybercab to private buyer**
    - 来源：The Verge ｜ 时间：2026-12-24 05:15
    - 摘要：A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a…
    - 链接：https://theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
    - 相关报道（共 2 源）：[TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer)
+6. **In Memoriam: Clint Eastwood**
+   - 来源：Ars Technica ｜ 时间：2026-12-24 07:10
+   - 摘要：Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.
+   - 链接：https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood
 
 ## 精选 YouTube 硬核频道（3 条 / 24h 内共 3 条）
 

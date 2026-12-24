@@ -1,7 +1,7 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-24 17:48",
+ "updated_at_shanghai": "2026-12-24 17:49",
  "total_items_7d": 1219,
  "total_selected": 36,
  "categories": [
@@ -22,7 +22,7 @@
      "published_shanghai": "2026-12-24 01:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9462
+     "weekly_score": 1.9457
     },
     {
      "id": "a768abdb72be747b",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 287 分 · 106 条讨论。",
+     "summary": "HN 热榜第 1 位 · 288 分 · 106 条讨论。",
      "published_shanghai": "2026-12-24 14:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9257
+     "weekly_score": 1.926
     },
     {
      "id": "399673b91b3c15bb",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-24 11:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0409
+     "weekly_score": 1.0406
     },
     {
      "id": "5f850bcb52e1f03e",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-24 11:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0409
+     "weekly_score": 1.0406
     }
    ]
   },
@@ -114,7 +114,7 @@
        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
       }
      ],
-     "weekly_score": 1.4648
+     "weekly_score": 1.4644
     },
     {
      "id": "caf7789527257960",
@@ -133,7 +133,7 @@
        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
       }
      ],
-     "weekly_score": 1.4372
+     "weekly_score": 1.4368
     },
     {
      "id": "0033b6ae3418c217",
@@ -152,7 +152,7 @@
        "url": "https://ifanr.com/1704005"
       }
      ],
-     "weekly_score": 1.3455
+     "weekly_score": 1.3452
     },
     {
      "id": "998f01f370056433",
@@ -165,7 +165,7 @@
      "published_shanghai": "2026-12-24 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2783
+     "weekly_score": 1.278
     },
     {
      "id": "46860d3402b75e0f",
@@ -178,7 +178,7 @@
      "published_shanghai": "2026-12-24 17:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1894
+     "weekly_score": 1.1891
     },
     {
      "id": "433dac09bad4b18b",
@@ -191,7 +191,7 @@
      "published_shanghai": "2026-12-24 17:47",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0998
+     "weekly_score": 1.0994
     }
    ]
   },
@@ -233,7 +233,7 @@
        "url": "https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
       }
      ],
-     "weekly_score": 6.814
+     "weekly_score": 6.812
     },
     {
      "id": "f42d00fb0ed7d2ea",
@@ -257,7 +257,7 @@
        "url": "https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
       }
      ],
-     "weekly_score": 2.5042
+     "weekly_score": 2.5036
     },
     {
      "id": "3fb7a33dc3acb320",
@@ -281,7 +281,7 @@
        "url": "https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
       }
      ],
-     "weekly_score": 2.3427
+     "weekly_score": 2.3421
     },
     {
      "id": "2bf672559e23b003",
@@ -305,7 +305,7 @@
        "url": "https://marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
       }
      ],
-     "weekly_score": 1.8852
+     "weekly_score": 1.8848
     },
     {
      "id": "e5d2efbe4fd1e0ac",
@@ -329,7 +329,7 @@
        "url": "https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
       }
      ],
-     "weekly_score": 1.7934
+     "weekly_score": 1.7928
     },
     {
      "id": "0a24eea8250f5a52",
@@ -348,7 +348,7 @@
        "url": "https://theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
       }
      ],
-     "weekly_score": 1.6301
+     "weekly_score": 1.6297
     }
    ]
   },
@@ -390,7 +390,7 @@
        "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
       }
      ],
-     "weekly_score": 4.3338
+     "weekly_score": 4.3322
     },
     {
      "id": "7b3579965442a582",
@@ -409,7 +409,7 @@
        "url": "https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
       }
      ],
-     "weekly_score": 1.718
+     "weekly_score": 1.7174
     },
     {
      "id": "70dd3af94d736ca1",
@@ -428,7 +428,7 @@
        "url": "https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2316
+     "weekly_score": 1.2313
     },
     {
      "id": "f054ad28ba345603",
@@ -441,7 +441,7 @@
      "published_shanghai": "2026-12-24 15:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2268
+     "weekly_score": 1.2265
     },
     {
      "id": "85e9d7fdee465874",
@@ -454,7 +454,7 @@
      "published_shanghai": "2026-12-24 17:44",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1981
+     "weekly_score": 1.1977
     },
     {
      "id": "509f97d055f19980",
@@ -467,7 +467,7 @@
      "published_shanghai": "2026-12-24 17:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0989
+     "weekly_score": 1.0986
     }
    ]
   },
@@ -494,7 +494,7 @@
        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
       }
      ],
-     "weekly_score": 1.2928
+     "weekly_score": 1.2924
     },
     {
      "id": "4ccb4f90f9527e98",
@@ -513,7 +513,7 @@
        "url": "https://androidauthority.com/roku-home-screen-promoting-fox-3749859"
       }
      ],
-     "weekly_score": 1.2022
+     "weekly_score": 1.2019
     },
     {
      "id": "7952386916922788",
@@ -532,7 +532,7 @@
        "url": "https://macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau"
       }
      ],
-     "weekly_score": 1.1981
+     "weekly_score": 1.1978
     },
     {
      "id": "7c184602a29b17a0",
@@ -551,7 +551,7 @@
        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
       }
      ],
-     "weekly_score": 1.1683
+     "weekly_score": 1.168
     },
     {
      "id": "024d4da340e884c2",
@@ -570,7 +570,7 @@
        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck"
       }
      ],
-     "weekly_score": 1.1462
+     "weekly_score": 1.1459
     },
     {
      "id": "6e2907df17463840",
@@ -583,7 +583,7 @@
      "published_shanghai": "2026-12-24 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9919
+     "weekly_score": 0.9916
     }
    ]
   },
@@ -604,7 +604,7 @@
      "published_shanghai": "2026-12-24 09:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8439
+     "weekly_score": 0.8437
     },
     {
      "id": "945a467d31730711",
@@ -617,7 +617,7 @@
      "published_shanghai": "2026-12-23 23:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7028
+     "weekly_score": 0.7026
     },
     {
      "id": "82f92deff3689c95",
@@ -630,7 +630,7 @@
      "published_shanghai": "2026-12-23 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7009
+     "weekly_score": 0.7007
     },
     {
      "id": "ed92bac9d46cfa50",
@@ -643,7 +643,7 @@
      "published_shanghai": "2026-12-23 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6892
+     "weekly_score": 0.6891
     },
     {
      "id": "208739b0e703af19",
@@ -656,7 +656,7 @@
      "published_shanghai": "2026-12-23 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5672
+     "weekly_score": 0.567
     },
     {
      "id": "b09ae64594384dff",
@@ -669,7 +669,7 @@
      "published_shanghai": "2026-12-23 04:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5668
+     "weekly_score": 0.5667
     }
    ]
   }
