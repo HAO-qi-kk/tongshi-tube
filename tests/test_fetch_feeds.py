@@ -636,5 +636,89 @@ class TestV2RankingAndHealth(unittest.TestCase):
             self.assertIn('"health_summary"', js)
 
 
+class TestOneSentenceSummary(unittest.TestCase):
+    def s(self, summary, title="", **kw):
+        return ff.extract_one_sentence_summary(summary, title, **kw)
+
+    def test_strips_chinese_wechat_boilerplate(self):
+        out = self.s("本文来自微信公众号：机器之心，作者：张三，大模型推理成本在过去一年下降了 90%。第二句。", "标题")
+        self.assertEqual(out, "大模型推理成本在过去一年下降了 90%。")
+        self.assertNotIn("本文来自微信公众号", out)
+
+    def test_strips_wire_prefix_and_editor(self):
+        out = self.s("36氪获悉，某公司今日宣布完成 3 亿美元融资。编辑：李四", "标题")
+        self.assertTrue(out.startswith("某公司今日宣布"), out)
+
+    def test_strips_english_boilerplate(self):
+        out = self.s("OpenAI released a new model today with better reasoning. The post OpenAI released appeared first on Example Blog.", "t")
+        self.assertEqual(out, "OpenAI released a new model today with better reasoning.")
+        out = self.s("By Jane Doe — Nvidia announced a new GPU for data centers this week. Read more", "t")
+        self.assertNotIn("Jane Doe", out)
+        self.assertNotIn("Read more", out)
+
+    def test_protects_decimals_and_abbreviations(self):
+        self.assertEqual(ff.split_sentences("U.S. GDP grew 3.5% in Q3. Dr. Smith agreed."),
+                         ["U.S. GDP grew 3.5% in Q3.", "Dr. Smith agreed."])
+        out = self.s("The U.S. approved v2.0 of the rule, costing Inc. partners 3.5 billion dollars overall. Next.", "t")
+        self.assertIn("3.5 billion", out)
+        self.assertTrue(out.endswith("overall."), out)
+
+    def test_short_first_sentence_appends_second(self):
+        out = self.s("太强了。这家公司用三个月把推理成本降到原来的十分之一，并开源了全部代码。", "标题")
+        self.assertIn("推理成本", out)
+
+    def test_long_sentence_trimmed_at_clause_boundary(self):
+        long = ("Researchers introduced a new training method that cuts memory use by half, "
+                "while keeping accuracy on par with much larger baseline models across several benchmarks, "
+                "and the authors say the approach can be applied to both language and vision models without retraining.")
+        out = self.s(long, "t")
+        self.assertLessEqual(len(out), 221)
+        self.assertTrue(out.endswith("."))
+        self.assertNotIn("…", out)
+        self.assertNotRegex(out, r"\b(?:and|the|of|to|with)\.$")
+
+    def test_no_mid_sentence_ellipsis(self):
+        out = self.s("The company said revenue rose sharply in the quarter, driven by data center demand and …", "Title")
+        self.assertFalse(out.endswith(("…", "...")))
+        self.assertNotIn("…", out)
+
+    def test_quote_ending_not_double_punctuated(self):
+        out = self.s("In an interview, Trump said Cuba has a “beautiful coastline” but “no oil.”", "t")
+        self.assertTrue(out.endswith("oil.”"), out)
+
+    def test_read_more_inside_sentence_kept(self):
+        out = self.s("Whether you want to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy.", "t")
+        self.assertIn("read more in the new year", out)
+
+    def test_fallback_to_title_when_empty(self):
+        self.assertEqual(self.s("点击查看原文>", "Netflix 发布预览版工具"), "Netflix 发布预览版工具。")
+
+
+class TestGossipAndClickbaitFilters(unittest.TestCase):
+    def test_gossip_titles_dropped(self):
+        for t in ["苍井空复出", "AV女星近况", "某女星绯闻曝光", "明星离婚内幕", "celebrity gossip roundup"]:
+            self.assertTrue(ff.is_youtube_gossip(t), t)
+
+    def test_serious_titles_kept(self):
+        for t in ["The Physics of Drones in Ukraine", "台积电美国厂最新进展", "How NVIDIA Became a Trillion Dollar Company"]:
+            self.assertFalse(ff.is_youtube_gossip(t), t)
+
+    def test_clickbait_drop_and_downrank(self):
+        self.assertTrue(ff.is_clickbait_or_reprint("震惊！某公司倒闭"))
+        self.assertFalse(ff.is_clickbait_or_reprint("台积电公布 11 月营收"))
+        self.assertLess(ff.clickbait_penalty("这家公司竟然做到了"), 1.0)
+        self.assertEqual(ff.clickbait_penalty("台积电公布 11 月营收"), 1.0)
+
+    def test_low_density_sources_removed(self):
+        import json
+        from pathlib import Path
+        cfg = json.loads((Path(__file__).resolve().parents[1] / "sources.json").read_text(encoding="utf-8"))
+        ids = {s["id"] for s in cfg["sources"]}
+        names = {s.get("name", "") for s in cfg["sources"]}
+        self.assertNotIn("huxiu", ids)
+        self.assertNotIn("ithome", ids)
+        self.assertFalse(any("M2" in n for n in names))
+
+
 if __name__ == "__main__":
     unittest.main()

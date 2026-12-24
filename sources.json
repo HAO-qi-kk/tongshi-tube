@@ -332,17 +332,6 @@
       "enabled": true
     },
     {
-      "id": "huxiu",
-      "name": "虎嗅",
-      "category": "vc_hardtech",
-      "type": "rss",
-      "url": "https://rss.huxiu.com/",
-      "weight": 1,
-      "language": "zh",
-      "max_items": 30,
-      "enabled": true
-    },
-    {
       "id": "tmtpost",
       "name": "钛媒体",
       "category": "vc_hardtech",
@@ -660,17 +649,6 @@
       "weight": 0.9,
       "language": "en",
       "max_items": 25,
-      "enabled": true
-    },
-    {
-      "id": "ithome",
-      "name": "IT之家",
-      "category": "gadgets_mobile",
-      "type": "rss",
-      "url": "https://www.ithome.com/rss/",
-      "weight": 1,
-      "language": "zh",
-      "max_items": 40,
       "enabled": true
     },
     {
@@ -1779,20 +1757,6 @@
       "weight": 1,
       "language": "zh",
       "tagline": "网络硬件、NAS、主机与极客折腾实录",
-      "max_items": 15,
-      "enabled": true
-    },
-    {
-      "id": "yt_UC9HOOTENXN_Q2AJ7eozWBXA",
-      "name": "M2档案",
-      "category": "youtube",
-      "track": "geopolitics",
-      "type": "youtube",
-      "channel_id": "UC9HOOTENXN_Q2AJ7eozWBXA",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9HOOTENXN_Q2AJ7eozWBXA",
-      "weight": 1.1,
-      "language": "zh",
-      "tagline": "商业史、地缘经济与全球产业格局深度叙事",
       "max_items": 15,
       "enabled": true
     },

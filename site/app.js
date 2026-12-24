@@ -503,6 +503,26 @@
     }).join('');
   }
 
+  function secReadableTitle(f) {
+    var t = f.title || f.description || '';
+    // 兼容旧数据：去掉「外国发行人临时报告」等占位标签与 Items 代号
+    t = t.replace(/（Items?:[^）]*）/g, '').replace(/^(重大事项临时报告|外国发行人临时报告|季度财务报告|年度财务报告|外国发行人年报)(（修订）)?\s*(·\s*)?/, '').trim();
+    if (!t) t = (f.company || f.ticker || '') + ' ' + (f.form || '') + ' 公告';
+    if (f.company && t.indexOf(f.company) !== 0 && t.indexOf(f.ticker) !== 0) t = f.company + ' · ' + t;
+    return t;
+  }
+
+  function secEventClass(ev) {
+    if (/年报/.test(ev)) return 'annual';
+    if (/季报|业绩/.test(ev)) return 'earnings';
+    if (/营收/.test(ev)) return 'revenue';
+    if (/扩产|资本/.test(ev)) return 'capex';
+    if (/并购/.test(ev)) return 'deal';
+    if (/协议/.test(ev)) return 'deal';
+    if (/债券|债务|融资/.test(ev)) return 'finance';
+    return 'other';
+  }
+
   function renderMacro() {
     var mc = state.data && state.data.macro_calendar;
     if (!mc) {
@@ -534,7 +554,8 @@
           '<span class="sec-date">' + esc(f.filing_date) + '</span>' +
           '<span class="sec-ticker">' + esc(f.ticker) + '</span>' +
           '<span class="sec-form">' + esc(f.form) + '</span>' +
-          '<div class="sec-desc"><span class="co">' + esc(f.company) + '</span><span class="tx">' + esc(f.description || '') + '</span></div>' +
+          '<div class="sec-desc">' + (f.event_type ? '<span class="sec-event sec-event-' + esc(secEventClass(f.event_type)) + '">' + esc(f.event_type) + '</span>' : '') +
+            '<span class="tx">' + esc(secReadableTitle(f)) + '</span></div>' +
           '<a class="sec-open" href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">SEC 原文</a>' +
           '</div>';
       }).join('') : '<div class="empty">当前公司暂无已抓取的重大公告。</div>';

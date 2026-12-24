@@ -291,9 +291,15 @@ main { max-width: 1180px; margin: 0 auto; padding: 26px 28px 60px; }
 .sec-date { font-family: var(--mono); font-size: 12.5px; color: var(--text-3); }
 .sec-ticker { font-family: var(--mono); font-weight: 600; font-size: 13px; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 5px; text-align: center; }
 .sec-form { font-family: var(--mono); font-size: 12px; color: var(--text-2); border: 1px solid var(--line-strong); padding: 1px 7px; border-radius: 4px; text-align: center; }
-.sec-desc { min-width: 0; }
-.sec-desc .co { font-weight: 500; margin-right: 6px; }
-.sec-desc .tx { font-size: 13px; color: var(--text-2); }
+.sec-desc { min-width: 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.sec-event { flex: none; font-size: 11.5px; font-weight: 600; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--text-2); background: var(--bg-elev); white-space: nowrap; }
+.sec-event-annual { color: #7c3aed; border-color: rgba(124, 58, 237, .35); background: rgba(124, 58, 237, .08); }
+.sec-event-earnings { color: #047857; border-color: rgba(4, 120, 87, .35); background: rgba(4, 120, 87, .08); }
+.sec-event-revenue { color: #0e7490; border-color: rgba(14, 116, 144, .35); background: rgba(14, 116, 144, .08); }
+.sec-event-capex { color: #b45309; border-color: rgba(180, 83, 9, .35); background: rgba(180, 83, 9, .08); }
+.sec-event-deal { color: #be123c; border-color: rgba(190, 18, 60, .35); background: rgba(190, 18, 60, .08); }
+.sec-event-finance { color: #1d4ed8; border-color: rgba(29, 78, 216, .35); background: rgba(29, 78, 216, .08); }
+.sec-desc .tx { font-size: 13.5px; color: var(--text); line-height: 1.5; }
 .sec-open { font-size: 12.5px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg-elev); color: var(--text-2); text-decoration: none; white-space: nowrap; }
 .sec-open:hover { border-color: var(--accent); color: var(--accent); }
 

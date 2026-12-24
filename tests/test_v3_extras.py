@@ -152,7 +152,7 @@ class TestV3Extras(unittest.TestCase):
         )
 
         # Cache hit avoids network
-        cache = {"0001045810": {"fetched_at": self.NOW.timestamp() - 60, "filings": filings}}
+        cache = {"0001045810": {"v": 2, "fetched_at": self.NOW.timestamp() - 60, "filings": filings}}
         with mock.patch("urllib.request.urlopen", side_effect=AssertionError("should not call network")):
             got, status = be.fetch_sec_company(comp, cache, self.NOW.timestamp())
         self.assertEqual(status, "cached")
@@ -181,6 +181,48 @@ class TestV3Extras(unittest.TestCase):
             rep = (root / "data/health_report.md").read_text(encoding="utf-8")
             self.assertIn("FB Src", rep)
             self.assertIn("Err Src", rep)
+
+
+class TestSecReadableTitles(unittest.TestCase):
+    def meta(self, form, ticker="TSM", company="TSMC", items=None, **kw):
+        m = {"form": form, "ticker": ticker, "company": company, "items": items or [],
+             "filing_date": kw.get("filing_date", "2026-12-10"), "report_date": kw.get("report_date", ""),
+             "url": "https://www.sec.gov/x/primary.htm"}
+        m.update(kw)
+        return m
+
+    def test_periodic_includes_fiscal_period(self):
+        r = be.classify_periodic(self.meta("10-Q", "NVDA", "NVIDIA", report_date="2026-10-25"))
+        self.assertIn("NVIDIA", r["title"])
+        self.assertIn("10-Q", r["title"])
+        self.assertIn("2026-10-25", r["title"])
+        self.assertEqual(r["event_type"], "季报")
+
+    def test_8k_routine_governance_dropped(self):
+        r = be.classify_8k(self.meta("8-K", "NVDA", "NVIDIA", ["5.02", "9.01"]),
+                           [("primary.htm", "Item 5.02 Departure of Directors or Certain Officers. The board appointed a director.")])
+        self.assertFalse(r["keep"])
+
+    def test_8k_earnings_kept_with_chinese_label(self):
+        r = be.classify_8k(self.meta("8-K", "NVDA", "NVIDIA", ["2.02", "9.01"]),
+                           [("primary.htm", "Item 2.02 Results of Operations and Financial Condition."),
+                            ("ex991.htm", "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027. Revenue was $57.0 billion, up 62% from a year ago.")])
+        self.assertTrue(r["keep"])
+        self.assertIn("业绩", r["title"])
+        self.assertNotIn("Items:", r["title"])
+
+    def test_6k_monthly_revenue_readable(self):
+        r = be.classify_6k(self.meta("6-K"),
+                           [("primary.htm", "TSMC November 2026 Revenue Report. Consolidated revenue for November 2026 was approximately NT$343,614 million, "
+                                            "a decrease of 4.3 percent from October 2026 and an increase of 63.5 percent from November 2025.")])
+        self.assertTrue(r["keep"])
+        self.assertIn("营收", r["title"])
+        self.assertNotIn("外国发行人临时报告", r["title"])
+
+    def test_6k_routine_shareholding_dropped(self):
+        r = be.classify_6k(self.meta("6-K"),
+                           [("primary.htm", "This is to report 1) the changes in the shareholdings of TSMC board of directors, executive officers and shareholders who own more than 10% of total outstanding common shares of TSMC; 2) the changes in the pledge of TSMC common shares by TSMC board of directors.")])
+        self.assertFalse(r["keep"])
 
 
 if __name__ == "__main__":

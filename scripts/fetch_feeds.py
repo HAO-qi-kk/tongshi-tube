@@ -471,6 +471,8 @@ def score_item(it, now) -> float:
     noise = soft_ad_penalty(it.get("title", ""))
     if noise < 1.0:
         s *= noise
+    if it.get("kind") != "video":
+        s *= clickbait_penalty(it.get("title", ""))
     return round(s, 4)
 
 
@@ -481,6 +483,23 @@ _SOFT_AD_RE = re.compile(
         r"一键生成", r"神器来了", r"必看[!！]", r"赶紧收藏", r"不看后悔", r"炸裂", r"封神",
         r"\bsponsored\b", r"\bgiveaway\b", r"\bdeal alert\b",
     ]), re.I)
+
+
+# 中文转载 / 标题党模式：直接过滤（纯标题党、无信息量）或降权
+_CLICKBAIT_DROP_RE = re.compile(r"(震惊[！!]|不看后悔|速看[！!]|赶紧收藏|删前速看|出大事了)")
+_CLICKBAIT_DOWNRANK_RE = re.compile(
+    r"(本文来自微信公众号|这家公司|这家巨头|竟然|居然|吓坏|刷屏|疯了|赢麻了|杀疯了|慌了|坐不住了|"
+    r"彻底爆发|终于出手|太[狠猛]了|[？?]{1}$|[！!]{2,}|[?？]！|[！!]？)"
+)
+
+
+def is_clickbait_or_reprint(title: str) -> bool:
+    return bool(_CLICKBAIT_DROP_RE.search(title or ""))
+
+
+def clickbait_penalty(title: str) -> float:
+    """标题党 / 转载措辞降权：命中 ×0.6。"""
+    return 0.6 if _CLICKBAIT_DOWNRANK_RE.search(title or "") else 1.0
 
 
 def soft_ad_penalty(title: str) -> float:
@@ -694,7 +713,9 @@ def parse_rss_source(src, text):
                 continue
             raw = re.sub(r"^.*?Abstract:\s*", "", raw, flags=re.S)
             kind = "paper"
-        items.append(base_item(src, r["title"], r["url"], r["published"], clean_text(raw, 280), kind=kind,
+        if is_clickbait_or_reprint(r["title"]):
+            continue
+        items.append(base_item(src, r["title"], r["url"], r["published"], clean_text(raw, 1500), kind=kind,
                                thumbnail=r.get("thumbnail")))
         if len(items) >= limit:
             break
@@ -709,6 +730,8 @@ def parse_youtube_source(src, text):
     for r in recs[: int(src.get("max_items", 15))]:
         vid = r.get("video_id") or youtube_id_from_url(r["url"])
         if not vid or not r["title"]:
+            continue
+        if is_youtube_gossip(r["title"]):
             continue
         items.append(base_item(
             src, r["title"], f"https://www.youtube.com/watch?v={vid}", r["published"],
@@ -736,7 +759,7 @@ def parse_hf_daily(src, text):
             continue
         published = parse_date(p.get("publishedAt") or paper.get("submittedOnDailyAt") or paper.get("publishedAt"))
         up = paper.get("upvotes")
-        summ = clean_text(p.get("summary") or paper.get("summary"), 280)
+        summ = clean_text(p.get("summary") or paper.get("summary"), 1500)
         if isinstance(up, int):
             summ = f"▲ {up} · " + summ
         items.append(base_item(src, title, f"https://huggingface.co/papers/{pid}", published, summ, kind="paper",
@@ -1200,6 +1223,16 @@ def run(args, paths: Paths | None = None) -> dict:
             continue
         fresh.append(it)
 
+    kept_fresh = []
+    for it in fresh:
+        if it.get("kind") == "video":
+            if is_youtube_gossip(it.get("title", "")):
+                continue
+        elif is_clickbait_or_reprint(it.get("title", "")):
+            continue
+        kept_fresh.append(it)
+    fresh = kept_fresh
+
     deduped, removed = dedupe(fresh)
 
     for it in deduped:
@@ -1222,6 +1255,12 @@ def run(args, paths: Paths | None = None) -> dict:
                      workers=max(2, min(8, args.workers)), timeout=min(args.timeout, 8.0))
 
     for it in deduped:
+        kind = it.get("kind")
+        if kind != "video" and it.get("source_id") != "hn_top":
+            it["summary"] = extract_one_sentence_summary(it.get("summary", ""), it.get("title", ""),
+                                                         source_id=it.get("source_id", ""))
+        elif kind != "video" and it.get("source_id") == "hn_top":
+            it["summary"] = _finish(it.get("summary", ""), True) if it.get("summary") else ""
         it["score"] = score_item(it, now)
         it["canonical_url"] = canonical_url(it.get("url", ""))
     for it in deduped:
@@ -1381,6 +1420,317 @@ def main(argv=None):
     args = build_parser().parse_args(argv)
     run(args)
     return 0
+
+
+
+# ======================================================================
+# 一句话核心摘要（纯 Python，零 LLM）：去样板 → 切句 → 选一句完整事实句
+# ======================================================================
+_SUMMARY_BOILERPLATE_RES = [
+    # 中文
+    re.compile(r"本文来自微信公众号\s*[：:]?\s*[^，。\s]+\s*[，、\s]*"),
+    re.compile(r"原文标题\s*[：:]\s*《[^》]*》\s*"),
+    re.compile(r"(?:^|(?<=[\s，。；]))(?:作者|编辑|編譯|编译|撰文|责编|責編|校对|审校)\s*[丨|｜/：:]\s*[^，。\s]+\s*[，、\s]*"),
+    re.compile(r"(?:^|(?<=[\s，。；]))(?:作者|编辑|編譯|编译|来源|來源|出品)\s*[：:]\s*[^，。\s]+\s*[，、\s]*"),
+    re.compile(r"出品\s*[|｜/]\s*[^，。\s]+\s*"),
+    re.compile(r"题图来自[^。]*。?"),
+    re.compile(r"^(?:IT之家|36氪|36氪获悉|虎嗅|钛媒体|界面新闻|界面|财联社|快科技|机器之心|品玩|量子位|雷峰网)\s*"
+               r"(?:\d{1,2}\s*月\s*\d{1,2}\s*日)?(?:讯|消息|获悉)?\s*[，,:：\s]*"),
+    re.compile(r"^(?:IT之家援引博文介绍|IT之家注)[，,:：\s]*"),
+    re.compile(r"^(?:据)?(?:科技媒体|外媒|媒体)\s*[^，。]{0,20}?(?:发布博文|报道|称|透露)\s*[，,:：\s]*"),
+    re.compile(r"^Matrix\s*首页推荐\s*Matrix\s*是少数派的写作社区[^。]*。(?:[^。]*。)?\s*文章代表作者个人观点\s*"),
+    re.compile(r"[（(](?:新华社|央视新闻|央视|中新社|路透社|彭博社|财联社)[）)]\s*"),
+    re.compile(r"点击查看原文.*$|查看全文\s*$|阅读全文\s*$|阅读原文\s*$"),
+    # arXiv
+    re.compile(r"^arXiv:\S+\s+Announce Type:\s*\S+\s*(?:Abstract:\s*)?"),
+    re.compile(r"^Announce Type:\s*\S+\s*(?:Abstract:\s*)?"),
+    # 英文
+    re.compile(r"^By\s+[A-Z][^\n—|\-]{1,40}?(?:—|\||\s-\s)\s*"),
+    re.compile(r"The post\s+.+?\s+appeared first on\s+.+?\.?\s*$", re.S),
+    re.compile(r"(?:\s*(?:…|\.\.\.|\[…\]|\[\.\.\.\]))?\s*\b(?:Read more|Continue reading|Read the full(?: story| article)?)\b\s*(?:[\[\]›>→»]*|about .{0,80})\s*$", re.I | re.S),
+    re.compile(r"\s*(?:Article URL:|Comments URL:).*$|\s*\bContinue reading\b.*$", re.I | re.S),
+    re.compile(r"\s*\b(?:more|More)\s*(?:…|\.\.\.)\s*$"),
+    re.compile(r"^<!--.*?-->\s*", re.S),
+    re.compile(r"^-->\s*"),
+    re.compile(r"^(?:TL;DR|TLDR|摘要)\s*[:：]?\s*", re.I),
+    re.compile(r"^▲\s*\d+\s*·\s*"),
+    re.compile(r"\s*(?:Get our breaking news email|Sign up for (?:our|the|climate)|Download the Guardian)\b.*$", re.S),
+    re.compile(r"\s*•\s*Warning:.*$", re.S),
+    re.compile(r"\s*#?欢迎关注.*$|#更多精彩.*$"),
+    re.compile(r"^Matrix\s*首页推荐.*$", re.S),
+]
+
+_CAPTION_SENTENCE_RE = re.compile(
+    r"^(?:Figure|Fig\.?|Epoch|Table)\s*\d+\b|^Results from before and after\b|"
+    r"^(?:An?\s+)?(?:\w+\s+){0,3}?(?:image|banner|collage|logo|graphic|illustration|photo|photograph|"
+    r"screenshot|artwork|video)\b(?:\s+\w+){0,4}?\s+(?:showing|of|with|featuring|on|in|beside|cycling)\b|"
+    r"\b(?:logo|graphic|banner|collage) (?:on|with|of|showing)\b|^(?:Text|Abstract)\b.*\b(?:over|featuring)\b|"
+    r"^(?:Scrolling|Animated|Minimal)\b|^a video showing\b|^an? [\w\s]{0,40}\b(?:field|background|sky|landscape)\.?$",
+    re.I)
+_GOOGLE_ALT_RE = re.compile(
+    r"\b(?:graphic|banner|collage|logo|illustration|artwork)\b|\bthe text\b|^Text\s+[\"\u201c]|"
+    r"\bAt the (?:top|bottom) (?:right|left)\b|^a video showing\b|^An? \w+ in a \w+ \w+", re.I)
+_CONTINUATION_RE = re.compile(r"^(?:And|But|Or|So|Yet|Nor)\b")
+
+_META_SENTENCE_RE = re.compile(
+    r"^(?:查看全文|阅读全文|阅读原文|点击查看.*|更多精彩.*|欢迎关注.*|扫码.*|"
+    r"greetings from a world where[…. ]*|文章代表作者个人观点。?|matrix首页推荐.*)$", re.I)
+
+_ABBREV = {"u.s", "u.k", "u.n", "e.u", "inc", "dr", "mr", "mrs", "ms", "prof", "no", "vs", "etc",
+           "st", "jr", "sr", "co", "corp", "ltd", "e.g", "i.e", "approx", "dept", "govt", "sen", "rep",
+           "gen", "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec",
+           "ph.d", "a.m", "p.m", "mt", "ft"}
+
+
+def strip_summary_boilerplate(s: str) -> str:
+    s = clean_text(s)
+    for _ in range(4):
+        before = s
+        for rx in _SUMMARY_BOILERPLATE_RES:
+            s = rx.sub("", s).strip()
+        s = s.lstrip("…·|-—:：,， ").strip()
+        if s == before:
+            break
+    return s
+
+
+# 部分英文媒体（如 The Guardian）的摘要是「无句号导语 + 正文首句」直接拼接，
+# 例如 "... low public debt The pursuit of ..."：在「小写词 + 空格 + 大写开头的新句」处补切分。
+def split_guardian_standfirst(s: str) -> str:
+    """The Guardian 的 RSS 摘要是「无句末标点的导语 + 正文首句」直接拼接；取导语部分作为一句话摘要。"""
+    m = re.search(r"[.!?](?:\s|$)", s)
+    first_end = m.start() if m else len(s)
+    for mm in re.finditer(r"(?<!\w)([A-Za-z0-9]+)\s+(?=[A-Z](?:[a-z]|\s+[A-Z]))", s):
+        pos = mm.end(1)
+        if not mm.group(1)[0].islower() and not mm.group(1)[0].isdigit() and s[mm.start(1) - 1: mm.start(1)] != "-":
+            continue  # 前一个词是大写开头的专名（如 La Paz / Jimmy Lai），不是导语结尾
+        if pos >= first_end:
+            break
+        if pos < 40:
+            continue
+        if mm.group(1).lower() in _RUNON_SKIP_PREV or (mm.group(1).isdigit() and len(mm.group(1)) < 4):
+            continue
+        # 前一个词必须是小写普通词，且不能紧跟在逗号之后的列举里
+        if not (mm.group(1)[-1].islower() or mm.group(1)[-1].isdigit()):
+            continue
+        return s[:pos].strip()
+    return s
+
+
+_RUNON_SKIP_PREV = {"said", "says", "say", "told", "tell", "tells", "asked", "warns", "warned", "and", "of", "in",
+                    "at", "to", "on", "for", "with", "by", "from", "as", "until", "before", "after", "since", "while",
+                    "north", "south", "east", "west", "new", "mr", "mrs", "dr",
+                    "under", "over", "against", "amid", "into", "onto", "than", "via", "near", "between", "during"}
+_RUNON_SOURCES = {"guardian_world"}
+
+
+def split_sentences(s: str) -> list[str]:
+    """按中英文句末标点切句，保护小数、缩写、版本号。"""
+    out, buf, i, n = [], [], 0, len(s)
+    while i < n:
+        ch = s[i]
+        buf.append(ch)
+        if ch in "。！？":
+            # 连续标点（如 ？！）并入
+            while i + 1 < n and s[i + 1] in "。！？…\"”’」』）)":
+                i += 1
+                buf.append(s[i])
+            out.append("".join(buf).strip())
+            buf = []
+        elif ch in ".!?":
+            nxt = s[i + 1] if i + 1 < n else ""
+            prev = s[i - 1] if i > 0 else ""
+            end_ok = (nxt == "" or nxt.isspace() or nxt in "\"”’)")
+            if ch == ".":
+                if prev.isdigit() and nxt.isdigit():
+                    end_ok = False
+                elif nxt == ".":  # 省略号
+                    end_ok = False
+                else:
+                    m = re.search(r"([A-Za-z][A-Za-z.]*)$", "".join(buf[:-1]))
+                    word = m.group(1).lower() if m else ""
+                    if word in _ABBREV or (len(word) == 1 and word.isalpha()):
+                        end_ok = False
+                    elif nxt and not nxt.isspace() and nxt not in "\"”’)":
+                        end_ok = False  # v2.0 / No.5 之类
+            if ch == "." and not end_ok and nxt.isupper() and not prev.isdigit():
+                m2 = re.search(r"([A-Za-z][A-Za-z.]*)$", "".join(buf[:-1]))
+                w2 = m2.group(1).lower() if m2 else ""
+                if w2 and w2 not in _ABBREV and len(w2) > 1:
+                    end_ok = True
+            if end_ok:
+                while i + 1 < n and s[i + 1] in "\"”’)":
+                    i += 1
+                    buf.append(s[i])
+                out.append("".join(buf).strip())
+                buf = []
+        i += 1
+    tail = "".join(buf).strip()
+    if tail:
+        out.append(tail)
+    return [x for x in out if x]
+
+
+def _is_cjk_text(s: str) -> bool:
+    cjk = sum(1 for c in s if "\u4e00" <= c <= "\u9fff")
+    return cjk >= max(2, len(s) * 0.2)
+
+
+def _norm_cmp(s: str) -> str:
+    return re.sub(r"[\W_]+", "", (s or "").lower())
+
+
+def _finish(sent: str, cjk: bool) -> str:
+    sent = sent.strip().rstrip("…").rstrip()
+    sent = re.sub(r"\.{3,}$", "", sent).rstrip()
+    if not sent:
+        return ""
+    sent = re.sub(r"\s+([,.!?;:。，；：！？])", r"\1", sent)
+    if re.search(r"[。！？!?.][\"”’」』）)]+$", sent):
+        return sent
+    if sent[-1] in "。！？!?":
+        return sent
+    if sent[-1] in "." and not sent.endswith(".."):
+        return sent
+    sent = sent.rstrip("，,；;：:、 ")
+    return sent + ("。" if cjk else ".")
+
+
+def _trim_long(sent: str, cjk: bool) -> str:
+    limit = 110 if cjk else 220
+    if len(sent) <= limit:
+        return sent
+    head = sent[:limit]
+    best = max(head.rfind("。"), head.rfind("！"), head.rfind("？"))
+    clause = max(head.rfind("，"), head.rfind("；"), head.rfind(", "), head.rfind("; "),
+                 head.rfind(" — "), head.rfind(" – "), head.rfind("—"), head.rfind(" –"))
+    if clause >= limit * 0.45:
+        return _finish(_strip_dangling(head[:clause], cjk), cjk)
+    if not cjk:
+        sp = head.rfind(" ")
+        if sp >= limit * 0.5:
+            return _finish(_strip_dangling(head[:sp], cjk), cjk)
+    return _finish(_strip_dangling(head, cjk), cjk)
+
+
+_DANGLING_EN = {"a", "an", "the", "and", "or", "but", "of", "to", "in", "on", "by", "for", "with", "at", "from",
+                "as", "that", "which", "is", "are", "was", "were", "be", "been", "its", "their", "his", "her",
+                "this", "these", "those", "into", "than", "while", "who", "whom", "whose", "it", "has", "have",
+                "had", "will", "would", "can", "could", "such", "including", "like", "about", "over", "under",
+                "between", "through", "after", "before", "because", "if", "when", "where", "also", "not", "so"}
+
+
+def _strip_dangling(text: str, cjk: bool) -> str:
+    """去掉截断后悬在末尾的虚词 / 连接词，避免 '… and.' 这类残句。"""
+    text = text.rstrip(" ,;:—–-")
+    if cjk:
+        return text.rstrip("的了和与及或在对为把被将")
+    for _ in range(6):
+        m = re.search(r"\s+([A-Za-z']+)$", text)
+        if not m or m.group(1).lower() not in _DANGLING_EN:
+            break
+        text = text[:m.start()].rstrip(" ,;:—–-")
+    return text
+
+
+def extract_one_sentence_summary(summary: str, title: str = "", fallback_to_title: bool = True,
+                                source_id: str = "") -> str:
+    """从原始摘要中提取一句干净、完整的核心事实句；无可用摘要时回退为标题。"""
+    raw = summary or ""
+    truncated = bool(re.search(r"(?:…|\.\.\.)\s*(?:\[?\s*(?:read more|continue reading|more)\s*\]?|\+)?\s*$", raw.rstrip(), re.I)
+                     or re.search(r"\b(?:read more|continue reading)\b\s*[\]›>→»]*\s*$", raw.rstrip(), re.I)
+                     or re.search(r"\bRead more\b", raw))
+    s = strip_summary_boilerplate(raw).replace("⁠", "")
+    if re.search(r"(?:…|\.\.\.)\s*$", s):
+        truncated = True  # 去掉 “The post … appeared first on …” 后仍以省略号结尾
+    if source_id in _RUNON_SOURCES:
+        s2 = split_guardian_standfirst(s)
+        if s2 != s:
+            truncated = False  # 导语本身是完整的
+        elif not re.search(r"[.!?](?:\s|$)", s):
+            truncated = False  # 整段就是无句号导语，末尾词是完整的
+        s = s2
+    if source_id == "google_ai_blog" and _GOOGLE_ALT_RE.search(s or ""):
+        # Google AI 博客的 RSS 摘要常是配图 alt 文本，不是正文
+        return _finish(clean_text(title), _is_cjk_text(title)) if title else ""
+    cjk = _is_cjk_text(s or title)
+    title_n = _norm_cmp(title)
+    sents = split_sentences(s) if s else []
+    picked: list[str] = []
+    skip_caption_tail = False
+    for idx, sent in enumerate(sents):
+        st = sent.strip()
+        if not st or _META_SENTENCE_RE.match(st) or not re.search(r"[\w\u4e00-\u9fff]", st):
+            continue
+        if _CAPTION_SENTENCE_RE.search(st) and not _is_cjk_text(st):
+            if re.match(r"^(?:Figure|Fig\.?|Table)\s*\d+\.?$", st.strip(), re.I):
+                skip_caption_tail = True  # 「Figure 1.」之后紧跟的短图注标题也跳过
+            continue  # 图片说明 / 图注不是正文摘要
+        if skip_caption_tail:
+            skip_caption_tail = False
+            if len(st) < 60 and not re.search(r"\b(?:is|are|was|were|has|have|we|our|the)\b", st, re.I):
+                continue
+        if not picked and _CONTINUATION_RE.match(st) and idx + 1 < len(sents):
+            continue  # 承接上文的碎片句，优先取后面的完整句
+        # 末尾被截断的残句：没有句末标点且原文以省略号结束
+        is_last = idx == len(sents) - 1
+        complete = st[-1] in "。！？!?.\"”’」』）)"
+        if is_last and truncated and not complete:
+            # 原文被截断的末句：本身已足够长就在分句边界干净收尾；否则丢弃，交给前面已选句子或标题
+            st2 = st.rstrip("… .")
+            cjk2 = _is_cjk_text(st2)
+            if len(st2) >= (18 if cjk2 else 40):
+                if len(st2) > (110 if cjk2 else 220):
+                    picked.append(_trim_long(st2, cjk2))
+                else:
+                    # 截断处往往是半个词，回退到最近的分句/空格边界，但不得丢掉超过 1/4 的内容
+                    cut = max(st2.rfind("，"), st2.rfind("；"), st2.rfind(", "), st2.rfind("; "))
+                    if not cjk2:
+                        cut = max(cut, st2.rfind(" "))
+                    if cut >= len(st2) * 0.75:
+                        st2 = st2[:cut]
+                    st2 = _strip_dangling(st2, cjk2)
+                    picked.append(_finish(st2, cjk2))
+            break
+        sn = _norm_cmp(st)
+        if title_n and sn and (sn == title_n or (len(sn) > 6 and sn in title_n and len(sn) >= len(title_n) * 0.8)):
+            continue
+        picked.append(st)
+        short = (len(st) < 18) if _is_cjk_text(st) else (len(st) < 40)
+        if not short:
+            break
+        if len(picked) >= 2:
+            break
+    if not picked:
+        if fallback_to_title and title:
+            return _finish(clean_text(title), _is_cjk_text(title))
+        return ""
+    out = " ".join(picked) if not _is_cjk_text(picked[0]) else "".join(picked)
+    if truncated and (out.rstrip().endswith(("…", "..."))
+                      or not re.search(r"[。！？!?][\"”’」』）)]?$|(?<!\.)\.[\"”’)]?$", out.rstrip())):
+        out = _strip_dangling(out.rstrip(" …."), _is_cjk_text(out))
+    out = _trim_long(out, _is_cjk_text(out))
+    res = _finish(out, _is_cjk_text(out))
+    if not re.search(r"[\w\u4e00-\u9fff]", res):
+        if fallback_to_title and title:
+            return _finish(clean_text(title), _is_cjk_text(title))
+        return ""
+    return res
+
+
+# YouTube 标题娱乐 / 八卦 / 成人内容过滤（防止严肃频道偶发夹带小报内容）
+_YT_GOSSIP_RE = re.compile(
+    r"(?:AV\s*女[优優星]|AV\s*男[优優]|苍井空|蒼井空|苍老师|蒼老師|波多野结衣|三上悠亚|吉泽明步|"
+    r"女明星|男明星|女星|男星|绯闻|緋聞|出轨|出軌|离婚|離婚|婚变|婚變|恋情|戀情|劈腿|小三|"
+    r"八卦|狗仔|塌房|艳照|豔照|艳照门|豔照門|娱乐圈|娛樂圈|选秀偶像|偶像塌房|私生子|"
+    r"celebrity\s+gossip|sex\s+tape|nude\s+leak|onlyfans|porn\s*star|adult\s+film\s+(?:star|actress|actor)|"
+    r"dating\s+rumou?rs?|affair\s+rumou?rs?)",
+    re.I,
+)
+
+
+def is_youtube_gossip(title: str) -> bool:
+    return bool(_YT_GOSSIP_RE.search(title or ""))
 
 
 if __name__ == "__main__":
