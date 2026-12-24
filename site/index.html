@@ -11,9 +11,9 @@
 <script>
   /* 预先应用主题，避免闪烁 */
   (function(){try{var t=localStorage.getItem('tongshi.theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
-<\/script>
+</script>
 <!-- 数据文件：file:// 双击打开时直接读取 window.TONGSHI_DATA，无需后端 -->
-<script src="feeds-data.js"><\/script>
+<script src="feeds-data.js"></script>
 </head>
 <body>
 <header class="topbar">
@@ -32,6 +32,7 @@
     <button class="view-btn" data-view="read">已读 <span class="count" data-count="read">0</span></button>
   </nav>
   <div class="top-actions">
+    <button class="health-pill" id="healthPill" title="信源健康状态，点击查看详情" hidden><span class="hd"></span><span id="healthPillText"></span></button>
     <span class="updated" id="updatedAt" title="数据更新时间（上海时间 UTC+8）">—</span>
     <button class="icon-btn" id="btnSources" title="信源与频道管理">信源</button>
     <button class="icon-btn" id="btnTheme" title="切换深色 / 浅色主题" aria-label="切换主题">◐</button>
@@ -39,6 +40,7 @@
 </header>
 
 <main id="main">
+  <noscript><p class="loading">本页面需要启用 JavaScript 才能显示资讯。</p></noscript>
   <!-- ================= 资讯流 ================= -->
   <section class="view" id="view-news">
     <div class="section-head">
@@ -66,7 +68,7 @@
       <label class="check"><input type="checkbox" id="newsHideRead"> 隐藏已读</label>
     </div>
 
-    <div class="news-list" id="newsList"></div>
+    <div class="news-list" id="newsList"><div class="loading" id="loadingState">正在加载资讯…<div class="skeleton"></div><div class="skeleton" style="max-width:520px"></div><div class="skeleton" style="max-width:580px"></div></div></div>
     <div class="more-wrap"><button class="btn" id="newsMore" hidden>加载更多</button></div>
   </section>
 
@@ -164,6 +166,7 @@
       <button class="btn btn-lg" id="tvWatchedNext">标记已看并换台 <kbd>W</kbd></button>
       <button class="btn" id="tvFav">收藏 <kbd>F</kbd></button>
       <button class="btn" id="tvLater">稍后再看 <kbd>L</kbd></button>
+      <button class="btn" id="tvToggleWatched">已看 / 撤销已看</button>
       <label class="check"><input type="checkbox" id="tvAllSite"> 全站随机（忽略当前筛选）</label>
     </div>
     <p class="muted tv-hint">快捷键：Space / N 换台 · W 标记已看并换台 · F 收藏 · L 稍后再看 · Esc 退出</p>
@@ -178,7 +181,8 @@
       <h3>信源与频道管理</h3>
       <button class="modal-close inline" data-close aria-label="关闭">×</button>
     </div>
-    <p class="muted small">此处的停用 / 自定义仅保存在本浏览器。若要长期生效，请导出 sources.json 并替换项目根目录下的同名文件后重新运行 <code>./update_local.sh</code>。</p>
+    <p class="muted small">此处的停用 / 自定义仅保存在本浏览器。若要长期生效：<br>· 本地使用：导出 <code>sources.json</code>，替换项目根目录下的同名文件，然后运行 <code>./update_local.sh</code>。<br>· GitHub Pages：在 GitHub 仓库中直接编辑 <code>sources.json</code> 并提交，等待下一次自动更新（或手动触发更新流程）后生效。</p>
+    <div class="health-summary-box" id="healthSummaryBox" hidden></div>
     <div class="btn-row">
       <button class="btn" id="btnCopySources">复制 sources.json</button>
       <button class="btn" id="btnDownloadSources">下载 sources.json</button>
@@ -203,6 +207,6 @@
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="app.js"><\/script>
+<script src="app.js"></script>
 </body>
 </html>

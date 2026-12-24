@@ -227,7 +227,7 @@
       "category": "tech_ai",
       "type": "rss",
       "url": "https://www.qbitai.com/feed",
-      "weight": 1.1,
+      "weight": 0.85,
       "language": "zh",
       "max_items": 10,
       "enabled": true

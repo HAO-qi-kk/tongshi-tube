@@ -588,5 +588,53 @@ class TestEventClusteringAndTimeout(unittest.TestCase):
         self.assertIn("相关报道（共 2 源）：[CNBC](https://cnbc.com/fed)", md)
 
 
+
+
+class TestV2RankingAndHealth(unittest.TestCase):
+    NOW = dt.datetime(2026, 12, 24, 4, 0, tzinfo=UTC)
+
+    def test_soft_ad_penalty(self):
+        self.assertEqual(ff.soft_ad_penalty("OpenAI releases new model"), 1.0)
+        self.assertLess(ff.soft_ad_penalty("接盘你的年终汇报！WPS的这个AI狠角色"), 1.0)
+        self.assertLessEqual(ff.soft_ad_penalty("接盘你的年终汇报！替打工人扛下所有"), 0.35)
+        base = {"_sort_time": self.NOW, "_weight": 1.0, "title": "普通科技新闻标题"}
+        ad = dict(base, title="限时优惠！免费领AI会员")
+        self.assertLess(ff.score_item(ad, self.NOW), ff.score_item(base, self.NOW) * 0.6)
+
+    def test_github_trending_star_scaling(self):
+        low = {"_sort_time": self.NOW, "_weight": 1.2, "kind": "repo", "stars_today": 14, "title": "mlflow/mlflow"}
+        high = dict(low, stars_today=450, title="big/repo")
+        news = {"_sort_time": self.NOW, "_weight": 1.2, "kind": "article", "title": "Major AI release"}
+        self.assertLess(ff.score_item(low, self.NOW), ff.score_item(high, self.NOW) * 0.75)
+        self.assertLess(ff.score_item(low, self.NOW), ff.score_item(news, self.NOW))
+        self.assertIsNotNone(ff.score_item(dict(low, stars_today=None), self.NOW))
+
+    def test_strip_f_rss_and_tracking(self):
+        self.assertEqual(ff.canonical_url("https://36kr.com/newsflashes/4125792770528009?f=rss"),
+                         "https://36kr.com/newsflashes/4125792770528009")
+        self.assertEqual(ff.canonical_url("https://36kr.com/p/1?f=rss&from=timeline"), "https://36kr.com/p/1")
+        self.assertEqual(ff.canonical_url("https://a.com/x?from_source=rss&rss=1&id=2"), "https://a.com/x?id=2")
+        self.assertEqual(
+            ff.canonical_url("https://www.bbc.co.uk/news/articles/abc?at_medium=RSS&at_campaign=rss"),
+            "https://bbc.co.uk/news/articles/abc")
+
+    def test_health_summary_in_outputs(self):
+        e2e = TestEndToEndMocked("test_run_outputs_health_and_brief")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = e2e._setup_root(tmp)
+            args = ff.build_parser().parse_args(["--retries", "1", "--workers", "2"])
+            with mock.patch("urllib.request.urlopen", side_effect=e2e._fake_urlopen), \
+                    mock.patch.object(ff._noredirect_opener, "open", side_effect=e2e._fake_urlopen), \
+                    mock.patch.object(ff.time, "sleep", lambda s: None):
+                ff.run(args, ff.Paths(root))
+            data = json.loads((root / "data/feeds.json").read_text(encoding="utf-8"))
+            hs = data["health_summary"]
+            self.assertEqual(hs["total"], 3)
+            self.assertEqual(hs["error"], 1)
+            self.assertEqual(hs["problems"][0]["name"], "坏源")
+            js = (root / "site/feeds-data.js").read_text(encoding="utf-8")
+            self.assertIn('"health_summary"', js)
+
+
 if __name__ == "__main__":
     unittest.main()

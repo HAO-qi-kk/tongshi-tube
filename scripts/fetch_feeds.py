@@ -333,8 +333,9 @@ def parse_sh(s):
 # URL 规范化与去重
 # ======================================================================
 _TRACKING_PARAM_RE = re.compile(
-    r"^(utm_.*|fbclid|gclid|dclid|msclkid|yclid|igshid|mc_cid|mc_eid|ref|ref_.*|referrer|spm|source|src|from|"
-    r"cmpid|ncid|ocid|ito|smid|partner|f|_hsenc|_hsmi|mkt_tok|oly_.*|vero_.*|s|feature|si)$", re.I)
+    r"^(utm_.*|fbclid|gclid|dclid|msclkid|yclid|igshid|mc_cid|mc_eid|ref|ref_.*|referrer|spm|source|src|from|from_.*|"
+    r"cmpid|ncid|ocid|ito|smid|partner|f|rss|_rss|feed|_hsenc|_hsmi|mkt_tok|oly_.*|vero_.*|s|feature|si|share_.*|"
+    r"at_medium|at_campaign|traffic_source)$", re.I)
 
 
 def youtube_id_from_url(url):
@@ -455,7 +456,39 @@ def score_item(it, now) -> float:
             pass
     if it.get("is_short"):
         s *= 0.6
+    if it.get("kind") == "repo":
+        # GitHub Trending 没有发布时间，first_seen 会把低星仓库抬得过高：
+        # 按当日新增 star 缩放，并对「首次收录」时间推断的新鲜度做衰减
+        stars = it.get("stars_today")
+        stars = int(stars) if isinstance(stars, (int, float)) else 0
+        if stars < 50:
+            star_factor = 0.45 + 0.25 * (stars / 50.0)
+        elif stars < 200:
+            star_factor = 0.70 + 0.30 * ((stars - 50) / 150.0)
+        else:
+            star_factor = min(1.15, 1.0 + (stars - 200) / 2000.0)
+        s *= star_factor * 0.85
+    noise = soft_ad_penalty(it.get("title", ""))
+    if noise < 1.0:
+        s *= noise
     return round(s, 4)
+
+
+_SOFT_AD_RE = re.compile(
+    "|".join([
+        r"接盘你的", r"替打工人", r"扛下所有", r"告别.{0,6}苦力", r"震惊", r"限时优惠", r"限时免费", r"免费领",
+        r"免费送", r"活动报名", r"报名开启", r"重磅福利", r"福利来袭", r"速抢", r"薅羊毛", r"白嫖", r"抽奖",
+        r"一键生成", r"神器来了", r"必看[!！]", r"赶紧收藏", r"不看后悔", r"炸裂", r"封神",
+        r"\bsponsored\b", r"\bgiveaway\b", r"\bdeal alert\b",
+    ]), re.I)
+
+
+def soft_ad_penalty(title: str) -> float:
+    """标题营销 / 软文 / 标题党措辞惩罚：命中 1 个 ×0.55，命中 2 个及以上 ×0.35。"""
+    hits = len(set(m.group(0).lower() for m in _SOFT_AD_RE.finditer(title or "")))
+    if hits == 0:
+        return 1.0
+    return 0.55 if hits == 1 else 0.35
 
 
 
@@ -541,7 +574,7 @@ def cluster_events(items: list[dict], window_hours: float = 48.0) -> tuple[list[
             matched["cluster_count"] = matched.get("cluster_count", 1) + 1
             rel = matched.setdefault("related_links", [])
             if len(rel) < 4 and not any(r["source_name"] == it["source_name"] for r in rel):
-                rel.append({"source_name": it["source_name"], "title": it["title"], "url": it["url"]})
+                rel.append({"source_name": it["source_name"], "title": it["title"], "url": it.get("canonical_url") or it["url"]})
             matched["score"] = round(matched["score"] * (1.0 + min(matched["cluster_count"] - 1, 5) * 0.04), 4)
         else:
             it["cluster_count"] = 1
@@ -946,7 +979,10 @@ def enrich_durations(videos, cache, enabled=True, workers=6, timeout=8.0):
 # 输出
 # ======================================================================
 def public_item(it):
-    return {k: v for k, v in it.items() if not k.startswith("_")}
+    out = {k: v for k, v in it.items() if not k.startswith("_")}
+    if it.get("_clustered_into"):
+        out["clustered_into"] = it["_clustered_into"]
+    return out
 
 
 def md_escape(s):
@@ -1188,6 +1224,10 @@ def run(args, paths: Paths | None = None) -> dict:
     for it in deduped:
         it["score"] = score_item(it, now)
         it["canonical_url"] = canonical_url(it.get("url", ""))
+    for it in deduped:
+        cu = it.get("canonical_url")
+        if cu and it.get("kind") != "video":
+            it["url"] = cu  # 去掉 ?f=rss 等追踪参数后的干净链接
     deduped, clustered_count = cluster_events(deduped)
 
     live_ids = {it["id"] for it in deduped}
@@ -1270,6 +1310,18 @@ def run(args, paths: Paths | None = None) -> dict:
         "items": [public_item(it) for it in deduped],
         "videos": [public_item(v) for v in videos],
     }
+    data["health_summary"] = {
+        "total": len(healths),
+        "ok": sum(1 for h in healths if h["status"] == "ok"),
+        "not_modified": sum(1 for h in healths if h["status"] == "not_modified"),
+        "healthy": sum(1 for h in healths if h["status"] in ("ok", "not_modified")),
+        "cached_fallback": sum(1 for h in healths if h["status"] == "cached_fallback"),
+        "error": sum(1 for h in healths if h["status"] == "error"),
+        "problems": [{"name": h["name"], "category": h["category"], "status": h["status"],
+                      "http_status": h["http_status"], "reason": h["error"]}
+                     for h in healths if h["status"] in ("cached_fallback", "error")],
+    }
+
     health_doc = build_health(healths, now, time.monotonic() - t_start,
                               {"item_count": len(deduped), "video_count": len(videos),
                                "duplicates_removed": removed, "duration_known": dur_known})

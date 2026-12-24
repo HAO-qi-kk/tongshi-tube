@@ -1,6 +1,7 @@
-__pycache__/
 *.pyc
 *.tmp
 .DS_Store
 .verify/
+__pycache__/
+audit/
 data/cron.log

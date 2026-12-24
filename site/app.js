@@ -76,6 +76,7 @@
   // ---------------------------------------------------------------- state
   var state = {
     data: null,
+    clusterOpen: {},
     view: 'news',
     news: { window: '24', cat: 'all', q: '', source: '', sort: 'rank', hideRead: false, limit: PAGE },
     yt: { window: '48', track: 'all', q: '', channel: '', duration: 'all', hideWatched: false, hideShorts: true, limit: PAGE },
@@ -102,6 +103,10 @@
   function normalizeData(d) {
     d.items = d.items || [];
     d.videos = d.videos || d.items.filter(function (it) { return it.kind === 'video'; });
+    // videos 与 items 可能是不同对象副本：按 id 复用 items 中的对象，保证 _ts 等派生字段一致
+    var byId = {};
+    d.items.forEach(function (it) { byId[it.id] = it; });
+    d.videos = d.videos.map(function (v) { return byId[v.id] || v; });
     d.categories = d.categories || [];
     d.youtube_tracks = d.youtube_tracks || [];
     d.sources = d.sources || [];
@@ -157,6 +162,7 @@
       if (!inWindow(it, f.window)) return false;
       if (f.hideRead && state.read[it.id]) return false;
       if (!matchQ(it, f.q)) return false;
+      if (it.clustered_into && !f.q) return false;   // 从属报道折叠进主条目的「多源」展开
       return true;
     });
     if (f.sort === 'time') list.sort(function (a, b) { return (b._ts || 0) - (a._ts || 0); });
@@ -206,6 +212,47 @@
       '<button class="' + cls + (state.read[it.id] ? ' on' : '') + '" data-act="read" data-id="' + id + '" title="标记已读/已看">' + (state.read[it.id] ? '● 已读' : '○ 已读') + '</button>';
   }
 
+  function cleanDesc(text, maxLen) {
+    var t = String(text || '');
+    t = t.replace(/https?:\/\/\S+/g, '');
+    // 去掉赞助 / 会员推广等样板段
+    t = t.split(/\n+/).filter(function (line) {
+      return !/^\s*(thanks to our partners|sponsored by|subscribe|订阅|想看更多精彩|加入.{0,12}(VIP|会员)|follow us|follow me|business inquiries|联系)/i.test(line);
+    }).join(' ');
+    // 去掉句中的赞助 / 推广句
+    t = t.split(/(?<=[.!?。！？])\s+/).filter(function (sent) {
+      return !/(thanks to [^.!?]{0,60}(sponsor|partner|making this|possible)|sponsored by|brought to you by|made possible (through|by)|use code|promo code|sign up (at|for)|subscribe to|patreon|感谢.{0,20}赞助)/i.test(sent);
+    }).join(' ');
+    t = t.replace(/\bSponsors?:\s*[^.!?。！？]*?(?=\s[A-Z][a-z]+\s[a-z]|[.!?]|$)/g, '');
+    t = t.split(/(?<=[.!?。！？])\s+/).filter(function (sent) {
+      return !/(sponsored this video|sponsorship enquiries|business enquiries|get nebula|my link|% off|discount code|affiliate)/i.test(sent);
+    }).join(' ');
+    t = t.replace(/\(\d{1,2}:\d{2}(?::\d{2})?\)\s*/g, '');          // 时间轴标记
+    t = t.replace(/["“”]{2,}/g, '"');
+    if (/^["“]/.test(t) && (t.match(/["“”]/g) || []).length % 2 === 1) t = t.replace(/^["“]\s*/, '');
+    if (/["”]$/.test(t) && (t.match(/["“”]/g) || []).length % 2 === 1) t = t.replace(/\s*["”]$/, ''); // 残缺引号
+    t = t.replace(/\s+/g, ' ').trim();
+    maxLen = maxLen || 220;
+    if (t.length <= maxLen) return t;
+    var cut = t.slice(0, maxLen);
+    var m = cut.match(/^[\s\S]*[.!?。！？](?=\s|$)/);
+    if (m && m[0].length >= maxLen * 0.5) return m[0].trim();
+    var sp = cut.lastIndexOf(' ');
+    if (sp >= maxLen * 0.6) cut = cut.slice(0, sp);
+    return cut.replace(/[\s,，;；:：]+$/, '') + '…';
+  }
+
+  function clusterHtml(it) {
+    if (!((it.cluster_count || 0) > 1) || !it.related_links || !it.related_links.length) return '';
+    var n = it.cluster_count;
+    var open = !!state.clusterOpen[it.id];
+    var links = it.related_links.map(function (r) {
+      return '<li><span class="src">' + esc(r.source_name || '') + '</span><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title || r.url) + '</a></li>';
+    }).join('');
+    return '<button type="button" class="cluster-badge" data-cluster="' + esc(it.id) + '" aria-expanded="' + open + '" title="展开 / 收起其他来源报道">多源 · ' + n + ' 家报道</button>' +
+      '<ul class="cluster-links" data-cluster-list="' + esc(it.id) + '"' + (open ? '' : ' hidden') + '>' + links + '</ul>';
+  }
+
   function newsRow(it) {
     var isVideo = it.kind === 'video';
     var thumb = isVideo && it.thumbnail ? '<img class="thumb-mini" loading="lazy" src="' + esc(it.thumbnail) + '" alt="">' : '';
@@ -217,13 +264,14 @@
       (it.kind === 'paper' ? '<span class="tag">论文</span>' : '') +
       (it.kind === 'repo' ? '<span class="tag">开源项目</span>' : '') +
       (isVideo && it.duration_seconds != null ? '<span class="tag">' + esc(fmtDuration(it.duration_seconds)) + '</span>' : '') +
-      (it.also_in && it.also_in.length ? '<span>亦见于 ' + esc(it.also_in.slice(0, 3).join('、')) + '</span>' : '') +
+      (it.also_in && it.also_in.length && !((it.cluster_count || 0) > 1 && it.related_links && it.related_links.length) ? '<span>亦见于 ' + esc(it.also_in.slice(0, 3).join('、')) + '</span>' : '') +
       (it.discussion_url && it.discussion_url !== it.url ? '<a href="' + esc(it.discussion_url) + '" target="_blank" rel="noopener noreferrer">讨论</a>' : '') +
       '</div>';
     return '<article class="news-item' + (thumb ? ' has-thumb' : '') + (state.read[it.id] ? ' is-read' : '') + '" data-id="' + esc(it.id) + '">' +
       timeCell(it) + thumb +
       '<div class="news-body"><h3 class="news-title">' + titleHtml + '</h3>' + meta +
-      (it.summary ? '<p class="news-sum">' + esc(it.summary) + '</p>' : '') + '</div>' +
+      (it.summary ? '<p class="news-sum">' + esc(isVideo ? cleanDesc(it.summary, 160) : it.summary) + '</p>' : '') +
+      clusterHtml(it) + '</div>' +
       '<div class="news-actions">' + actionButtons(it) + '</div></article>';
   }
 
@@ -239,7 +287,7 @@
     });
     var html = '<button class="cat-tab' + (f.cat === 'all' ? ' active' : '') + '" data-cat="all">全部<span class="n">' + (counts.all || 0) + '</span></button>';
     state.data.categories.forEach(function (c) {
-      html += '<button class="cat-tab' + (f.cat === c.id ? ' active' : '') + '" data-cat="' + esc(c.id) + '">' + esc(c.name) + '<span class="n">' + (counts[c.id] || 0) + '</span></button>';
+      html += '<button class="cat-tab' + (f.cat === c.id ? ' active' : '') + '" data-cat="' + esc(c.id) + '">' + esc(c.short || c.name) + '<span class="n">' + (counts[c.id] || 0) + '</span></button>';
     });
     box.innerHTML = html;
   }
@@ -412,7 +460,7 @@
   function playerActionsHtml(v) {
     return '<button class="btn' + (state.fav[v.id] ? ' active' : '') + '" data-act="fav" data-id="' + esc(v.id) + '">' + (state.fav[v.id] ? '★ 已收藏' : '☆ 收藏') + '</button>' +
       '<button class="btn' + (state.later[v.id] ? ' active' : '') + '" data-act="later" data-id="' + esc(v.id) + '">' + (state.later[v.id] ? '✓ 已加入稍后' : '+ 稍后再看') + '</button>' +
-      '<button class="btn' + (state.read[v.id] ? ' active' : '') + '" data-act="read" data-id="' + esc(v.id) + '">' + (state.read[v.id] ? '● 已看' : '○ 标记已看') + '</button>' +
+      '<button class="btn' + (state.read[v.id] ? ' active' : '') + '" data-act="read" data-id="' + esc(v.id) + '">' + (state.read[v.id] ? '● 已看 · 撤销已看' : '○ 标记已看') + '</button>' +
       '<a class="btn" href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer">在 YouTube 打开</a>';
   }
   function openPlayer(id) {
@@ -422,7 +470,7 @@
     $('#playerFrame').src = embedUrl(v.video_id);
     $('#playerTitle').textContent = v.title;
     $('#playerMeta').textContent = videoMetaLine(v);
-    $('#playerDesc').textContent = v.summary || '';
+    $('#playerDesc').textContent = cleanDesc(v.summary);
     $('#playerActions').innerHTML = playerActionsHtml(v);
     $('#playerModal').hidden = false;
     document.body.style.overflow = 'hidden';
@@ -462,13 +510,15 @@
     $('#tvFrame').src = embedUrl(v.video_id);
     $('#tvTitle').textContent = v.title;
     $('#tvMeta').textContent = videoMetaLine(v);
-    $('#tvDesc').textContent = v.summary || '';
+    $('#tvDesc').textContent = cleanDesc(v.summary);
     updateTvButtons();
   }
   function updateTvButtons() {
     var v = state.tv.current;
     $('#tvFav').classList.toggle('active', !!(v && state.fav[v.id]));
     $('#tvLater').classList.toggle('active', !!(v && state.later[v.id]));
+    var tw = $('#tvToggleWatched');
+    if (tw) { var w = !!(v && state.read[v.id]); tw.textContent = w ? '✓ 已看 · 撤销已看' : '○ 标记已看'; tw.classList.toggle('active', w); }
   }
   function tvNext() {
     var pool = tvPool();
@@ -496,6 +546,44 @@
   function customAsSources() {
     return state.custom.map(function (c) { return c; });
   }
+  function statusBadge(s) {
+    var st = s.status || (s.ok === false ? 'error' : 'ok');
+    if (st === 'cached_fallback') return '<span class="st-badge cached" title="' + esc(s.error || '') + '">缓存</span>';
+    if (st === 'error') return '<span class="st-badge error" title="' + esc(s.error || '') + '">异常</span>';
+    return '<span class="st-badge">正常</span>';
+  }
+  function healthCounts(d) {
+    var hs = d.health_summary;
+    if (hs) return hs;
+    var c = { total: 0, ok: 0, not_modified: 0, healthy: 0, cached_fallback: 0, error: 0, problems: [] };
+    (d.sources || []).forEach(function (s) {
+      c.total++;
+      var st = s.status || (s.ok === false ? 'error' : 'ok');
+      if (st === 'ok' || st === 'not_modified') { c[st]++; c.healthy++; }
+      else if (st === 'cached_fallback' || st === 'error') { c[st]++; c.problems.push({ name: s.name, category: s.category, status: st, reason: s.error }); }
+    });
+    return c;
+  }
+  function renderHealth() {
+    var pill = $('#healthPill');
+    if (!pill || !state.data) return;
+    var c = healthCounts(state.data);
+    if (!c.total) return;
+    var txt = c.healthy + '/' + c.total + ' 源正常' + (c.cached_fallback ? ' · ' + c.cached_fallback + ' 缓存兜底' : '') + (c.error ? ' · ' + c.error + ' 异常' : '');
+    $('#healthPillText').textContent = txt;
+    pill.classList.toggle('bad', c.error > 0 && c.healthy / c.total < 0.8);
+    pill.classList.toggle('warn', !(c.error > 0 && c.healthy / c.total < 0.8) && (c.cached_fallback > 0 || c.error > 0));
+    pill.hidden = false;
+    var box = $('#healthSummaryBox');
+    if (box) {
+      var probs = (c.problems || []).map(function (x) {
+        return esc(x.name) + '（' + (x.status === 'cached_fallback' ? '缓存' : '异常') + (x.reason ? '：' + esc(x.reason) : '') + '）';
+      });
+      box.innerHTML = '<b>信源健康：</b>' + esc(txt) + (probs.length ? '<br><span class="muted">' + probs.join('；') + '</span>' : '');
+      box.hidden = false;
+    }
+  }
+
   function renderSources() {
     var d = state.data;
     var html = '';
@@ -508,8 +596,10 @@
         var off = !!state.muted[s.id];
         var bad = s.ok === false;
         var desc = (s.track ? trackName(s.track) + ' · ' : '') + (s.tagline || s.url || '');
+        if (bad && s.error) desc = (s.status === 'cached_fallback' ? '使用缓存：' : '异常：') + s.error + ' · ' + desc;
         html += '<div class="src-row' + (off ? ' off' : '') + '"><span class="dot' + (bad ? ' bad' : '') + '" title="' + esc(bad ? '上次抓取异常：' + (s.error || '') : '上次抓取正常') + '"></span>' +
           '<div class="src-info"><div class="n">' + esc(s.name) + '</div><div class="d">' + esc(desc) + '</div></div>' +
+          statusBadge(s) +
           '<button class="btn btn-sm" data-mute="' + esc(s.id) + '">' + (off ? '启用' : '停用') + '</button></div>';
       });
       customs.forEach(function (s) {
@@ -649,7 +739,8 @@
       var b = e.target.closest('.view-btn'); if (b) setView(b.dataset.view);
     });
     $('#btnTheme').addEventListener('click', toggleTheme);
-    $('#btnSources').addEventListener('click', function () { renderSources(); fillAddCat(); $('#sourceDrawer').hidden = false; });
+    $('#btnSources').addEventListener('click', function () { renderSources(); renderHealth(); fillAddCat(); $('#sourceDrawer').hidden = false; });
+    if ($('#healthPill')) $('#healthPill').addEventListener('click', function () { renderSources(); renderHealth(); fillAddCat(); $('#sourceDrawer').hidden = false; });
 
     document.addEventListener('click', function (e) {
       if (e.target.closest('[data-close]')) { closeOverlays(); return; }
@@ -657,6 +748,16 @@
       if (play) { e.preventDefault(); openPlayer(play.dataset.play); return; }
       var open = e.target.closest('[data-open]');
       if (open) { markRead(open.dataset.open, true); setTimeout(rerender, 300); return; }
+      var cb = e.target.closest('[data-cluster]');
+      if (cb) {
+        e.preventDefault();
+        var cid = cb.dataset.cluster;
+        state.clusterOpen[cid] = !state.clusterOpen[cid];
+        cb.setAttribute('aria-expanded', String(!!state.clusterOpen[cid]));
+        var ul = document.querySelector('[data-cluster-list="' + cid + '"]');
+        if (ul) ul.hidden = !state.clusterOpen[cid];
+        return;
+      }
       var act = e.target.closest('[data-act]');
       if (act) {
         e.preventDefault();
@@ -716,6 +817,10 @@
     // TV controls
     $('#tvNext').addEventListener('click', tvNext);
     $('#tvWatchedNext').addEventListener('click', function () { if (state.tv.current) markRead(state.tv.current.id, true); tvNext(); });
+    if ($('#tvToggleWatched')) $('#tvToggleWatched').addEventListener('click', function () {
+      var v = state.tv.current; if (!v) return;
+      markRead(v.id, !state.read[v.id]); updateTvButtons();
+    });
     $('#tvFav').addEventListener('click', function () { if (state.tv.current) { toggleStore('fav', state.tv.current.id); updateTvButtons(); } });
     $('#tvLater').addEventListener('click', function () { if (state.tv.current) { toggleStore('later', state.tv.current.id); updateTvButtons(); } });
     $('#tvAllSite').addEventListener('change', function () { tvNext(); });
@@ -794,6 +899,7 @@
       $('#footerStats').textContent = '信源 ' + (st.source_ok != null ? st.source_ok + '/' + st.source_count : '') + ' · 条目 ' + (st.item_count || d.items.length) + ' · 视频 ' + (st.video_count || d.videos.length);
       bindEvents();
       syncControls();
+      renderHealth();
       updateCounts();
       var h = (location.hash || '').replace('#', '');
       setView(h === 'youtube' || h in LIB ? h : 'news');
