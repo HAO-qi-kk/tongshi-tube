@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-24 13:45（上海时间 UTC+8）
-- 数据更新：2026-12-24 13:45（上海时间 UTC+8）
+- 生成时间：2026-12-24 13:59（上海时间 UTC+8）
+- 数据更新：2026-12-24 13:59（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 172 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 3 位 · 1000 分 · 140 条讨论
+   - 摘要：HN 热榜第 3 位 · 1007 分 · 140 条讨论
    - 链接：https://eieio.games/shellvetica ｜ 讨论：https://news.ycombinator.com/item?id=51025885
 2. **A sonnet for another machine**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 10:13
-   - 摘要：HN 热榜第 1 位 · 270 分 · 267 条讨论
+   - 摘要：HN 热榜第 1 位 · 285 分 · 281 条讨论
    - 链接：https://openai.com/index/surprising-agent-behavior-in-eim1 ｜ 讨论：https://news.ycombinator.com/item?id=51032133
 3. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57 首次收录
@@ -50,14 +50,14 @@
    - 摘要：36氪获悉，腾讯混元发布并开源全新flash模型Hy4.1 flash。
    - 链接：https://36kr.com/newsflashes/4125741043339781
    - 相关报道（共 2 源）：[IT之家](https://ithome.com/1/046/799.htm)
-5. **Congress Is Sleepwalking Into War With China**
+5. **机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一**
+   - 来源：36氪 ｜ 时间：2026-12-24 13:53
+   - 摘要：36氪获悉，根据TrendForce集邦咨询最新存储器产业研究，三大DRAM原厂持续推进HBM产能扩张、产品代际转换，然而因不同供货商的客户组成、合约定价策略各异，将牵动2027年HBM营收市占变化。
+   - 链接：https://36kr.com/newsflashes/4125812486394633
+6. **Congress Is Sleepwalking Into War With China**
    - 来源：SemiAnalysis ｜ 时间：2026-12-23 22:03
    - 摘要：The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More
    - 链接：https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war
-6. **丁磊卸任网易有道关联公司董事长**
-   - 来源：36氪 ｜ 时间：2026-12-24 13:41
-   - 摘要：36氪获悉，天眼查App显示，近日，网易有道信息技术（北京）有限公司发生工商变更，丁磊卸任董事长，由周枫接任。
-   - 链接：https://36kr.com/newsflashes/4125801039073797
 
 ## 国际政治与地缘局势（6 条 / 24h 内共 158 条）
 
@@ -89,7 +89,7 @@
    - 摘要：The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
    - 链接：https://bbc.co.uk/news/articles/cmn44v8jndqvo
 
-## 二级市场与美股宏观（6 条 / 24h 内共 90 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 91 条）
 
 1. **Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill**
    - 来源：WSJ Markets ｜ 时间：2026-12-24 13:29
@@ -122,14 +122,14 @@
    - 来源：GSMArena ｜ 时间：2026-12-24 13:40
    - 摘要：A tipster recently shared an official-looking render of an upcoming Moto G smartphone, which is now said to be called the Moto G88.
    - 链接：https://gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php
-2. **2028 款纯电宝马 M3 旅行车原型路测图曝光：宽体姿态，预估 838 马力**
-   - 来源：IT之家 ｜ 时间：2026-12-24 13:24
-   - 摘要：IT之家 12 月 24 日消息，汽车媒体 autoevolution 昨日（12 月 23 日）发布博文，分享了一组在宝马慕尼黑工厂附近抓拍的路测图， 展示了正在测试的 2028 款纯电动 M3 Touring 旅行车（内部代号 ZA1）原型。
-   - 链接：https://ithome.com/1/046/804.htm
-3. **鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人**
-   - 来源：IT之家 ｜ 时间：2026-12-24 13:16
-   - 摘要：IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。
-   - 链接：https://ithome.com/1/046/803.htm
+2. **2441 个仓库被下架：Take-Two 打压民间《GTA6》游戏 PC 移植，开发者火速转移阵地继续更新**
+   - 来源：IT之家 ｜ 时间：2026-12-24 13:36
+   - 摘要：IT之家 12 月 24 日消息，科技媒体 TechPowerUp 今天（12 月 24 日）发布博文，报道称 Rockstar 母公司 Take-Two 于 12 月 22 日再发 DMCA 通知， 点名热门《侠盗猎车手 VI》（GTA 6）非官方 PC 移植版 Vodka 及另外 8…
+   - 链接：https://ithome.com/1/046/808.htm
+3. **影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395**
+   - 来源：IT之家 ｜ 时间：2026-12-24 13:34
+   - 摘要：IT之家 12 月 24 日消息，影驰 (GALAX) 今日正式发布 3 款 AI 智能体主机。
+   - 链接：https://ithome.com/1/046/807.htm
 4. **Huawei Mate 90 Pro Max with active cooling fan said to launch soon**
    - 来源：GSMArena ｜ 时间：2026-12-24 12:37
    - 摘要：Huawei unveiled the Mate 80 Pro Max Wind Edition with an active cooling fan back in March this year.
