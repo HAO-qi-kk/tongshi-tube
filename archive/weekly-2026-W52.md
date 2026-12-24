@@ -1,19 +1,19 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-24 14:18（上海时间 UTC+8）
+- 更新时间：2026-12-24 14:55（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 318 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 316 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 3 位 · 1011 分 · 140 条讨论
+   - 摘要：HN 热榜第 1 位 · 1033 分 · 144 条讨论
    - 链接：https://eieio.games/shellvetica
-2. **A sonnet for another machine**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 10:13
-   - 摘要：HN 热榜第 1 位 · 308 分 · 306 条讨论
-   - 链接：https://openai.com/index/surprising-agent-behavior-in-eim1
+2. **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 14:01
+   - 摘要：HN 热榜第 2 位 · 22 分 · 1 条讨论
+   - 链接：https://fermionresearch.com/research/neutrino-2
 3. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57
    - 摘要：Rust · 649 stars today　π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
@@ -33,11 +33,11 @@
 
 ## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 205 条）
 
-1. **腾讯混元发布并开源Hy4.1 flash** 【多源 · 2 家报道】
+1. **腾讯混元发布并开源Hy4.1 flash** 【多源 · 3 家报道】
    - 来源：36氪 ｜ 时间：2026-12-24 12:53
    - 摘要：36氪获悉，腾讯混元发布并开源全新flash模型Hy4.1 flash。Hy4.1 flash进一步扩大了后训练规模，在日常工作、前端、电脑操作（Computer Use）上较Hy4 flash进步显著，尤其适用于高频生产力任务。在性能大幅提升的同时，Hy4.1 flash的API价格与Hy4 flash相同，输入为每百万Tokens 0.5元，输出为每百万Tokens 2元，命中缓存每百万Tokens 0.02元。
    - 链接：https://36kr.com/newsflashes/4125741043339781
-   - 关联报道：[IT之家](https://ithome.com/1/046/799.htm)
+   - 关联报道：[IT之家](https://ithome.com/1/046/799.htm)；[开源中国 OSChina](https://oschina.net/news/504513/hunyuan-hy-4-1-flash)
 2. **Palo Alto Networks to Buy Cybersecurity Startup Terra Security** 【多源 · 2 家报道】
    - 来源：The Information ｜ 时间：2026-12-24 07:15
    - 摘要：Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses.
@@ -62,23 +62,23 @@
    - 摘要：As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal appeared first on EE Times .
    - 链接：https://eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 245 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 244 条）
 
 1. **SpaceX says it slowed Starlink in Ukraine over unauthorised drone use** 【多源 · 6 家报道】
    - 来源：The Guardian World ｜ 时间：2026-12-24 13:02
    - 摘要：At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.
    - 链接：https://theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use
    - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cxyvv777r1rdo)；[The Information](https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine)；[CNBC Top News](https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html)；[The Verge](https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)
-2. **U.S. Extends Trade Truce With China to July** 【多源 · 4 家报道】
+2. **US and China agree 6-month extension to trade truce** 【多源 · 5 家报道】
+   - 来源：Financial Times · World ｜ 时间：2026-12-24 13:28
+   - 摘要：Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July
+   - 链接：https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1
+   - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o)；[NPR World](https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce)；[Al Jazeera](https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says)；[Investing.com News](https://investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603)
+3. **U.S. Extends Trade Truce With China to July** 【多源 · 4 家报道】
    - 来源：WSJ World News ｜ 时间：2026-12-24 07:23
    - 摘要：The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.
    - 链接：https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)；[MarketWatch Top Stories](https://marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories)；[France 24](https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july)
-3. **US and China agree 6-month extension to trade truce** 【多源 · 3 家报道】
-   - 来源：Financial Times · World ｜ 时间：2026-12-24 13:28
-   - 摘要：Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July
-   - 链接：https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1
-   - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o)；[Al Jazeera](https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says)
 4. **Trump signs $1.4 trillion farm bill into law** 【多源 · 3 家报道】
    - 来源：Al Jazeera ｜ 时间：2026-12-24 11:43
    - 摘要：US President Donald Trump signed a nearly $1.4 trillion farm bill into law.
@@ -95,7 +95,7 @@
    - 链接：https://bbc.co.uk/news/articles/c9m228j70d4go
    - 关联报道：[Al Jazeera](https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 137 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 136 条）
 
 1. **Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-23 21:50
@@ -111,10 +111,10 @@
    - 摘要：Clint Eastwood, who portrayed characters such as Dirty Harry and "The Man with No Name" before becoming an Oscar-winning director, has died at the age of 96.
    - 链接：https://cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html
    - 关联报道：[France 24](https://france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96)
-4. **The controversial Rosebank oil field in Britain highlights a global energy tension**
-   - 来源：CNBC Top News ｜ 时间：2026-12-24 14:07
-   - 摘要：Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.
-   - 链接：https://cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html
+4. **From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026**
+   - 来源：CNBC Top News ｜ 时间：2026-12-24 14:41
+   - 摘要：South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.
+   - 链接：https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html
 5. **Personal Income and Outlays, November 2026**
    - 来源：美国经济分析局 BEA（GDP/PCE） ｜ 时间：2026-12-23 21:30
    - 摘要：Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA).
@@ -151,10 +151,10 @@
    - 摘要：Now it’s time to see how many of those preorders turn into real orders.
    - 链接：https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck)
-6. **Lemokey 推出 LM7 HE 磁光微动鼠标：43g 碳纤机身，首发价 599 元**
-   - 来源：IT之家 ｜ 时间：2026-12-24 13:51
-   - 摘要：IT之家 12 月 24 日消息，渴创系外设品牌 Lemokey 本月 22 日发售了 LM7 HE 鼠标。这一型号 搭载 MagOptic 磁-光双模按键微动 ，机身为碳纤维复合材料，质量仅 43g，首发价 599 元。 IT之家了解到，Lemokey LM7 HE 采用 对称式右手模具 ，高背收腰，设有手指导引槽。其搭载 Nordic nRF54LM20 主控、原相 PAW3955 光学传感器，内置 350mAh 电池，支持 8kHz 回报率、20000fps 帧率。
-   - 链接：https://ithome.com/1/046/811.htm
+6. **Huawei nova 17 View design revealed ahead of January 5 debut**
+   - 来源：GSMArena ｜ 时间：2026-12-24 14:40
+   - 摘要：Following a recent leak that hinted at the launch date for Huawei's nova 17 lineup, the company has now officially confirmed the date. Huawei has also revealed that the series will include the widescreen nova 17 View, offering a first look at its design and color options.
+   - 链接：https://gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 49 条）
 
