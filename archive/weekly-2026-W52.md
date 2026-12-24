@@ -1,27 +1,27 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-24 16:42（上海时间 UTC+8）
+- 更新时间：2026-12-24 17:39（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 318 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 319 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 2 位 · 1097 分 · 148 条讨论。
+   - 摘要：HN 热榜第 2 位 · 1109 分 · 151 条讨论。
    - 链接：https://eieio.games/shellvetica
 2. **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 14:01
-   - 摘要：HN 热榜第 1 位 · 209 分 · 53 条讨论。
+   - 摘要：HN 热榜第 1 位 · 276 分 · 106 条讨论。
    - 链接：https://fermionresearch.com/research/neutrino-2
-3. **AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-24 17:00
-   - 摘要：AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路。
-   - 链接：https://infoq.cn/article/YAUuIQdtXST0KjXFB0Y7
-4. **「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-24 16:00
-   - 摘要：「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华。
-   - 链接：https://infoq.cn/article/Vl5qzju3IdoC4xpRuKpG
+3. **AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-24 18:00
+   - 摘要：AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动。
+   - 链接：https://infoq.cn/article/DfofolV2FLrIJRLGOqW8
+4. **DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-24 18:00
+   - 摘要：DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围。
+   - 链接：https://infoq.cn/article/34C1LOR6xj1MOfB5b7Zo
 5. **ruvnet/RuView**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 11:57
    - 摘要：Rust · 649 stars today π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
@@ -43,87 +43,89 @@
    - 摘要：A week after meeting with lawmakers in Washington, D.C., OpenAI CEO Sam Altman on Wednesday laid out his proposal for a new federal agency designed to regulate AI.
    - 链接：https://theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government)
-3. **香港金管局要求节假日期间银行配备充足人手，以应对网络安全风险**
-   - 来源：36氪 ｜ 时间：2026-12-24 16:37
-   - 摘要：香港金管局近日发布指引，要求各银行董事会及管理层确保节假日期间配备充足人手，以应对日益严峻的AI带来的网络风险，及假日期间可能涌现的针对性诈骗活动。
-   - 链接：https://36kr.com/newsflashes/4125951166501384
-4. **兆易创新：实控人朱一明完成增持计划，累计增持金额约10.11亿元**
-   - 来源：36氪 ｜ 时间：2026-12-24 16:36
-   - 摘要：兆易创新公告，公司控股股东、实际控制人朱一明于2026年12月14日至12月24日期间，通过集中竞价交易方式累计增持公司股份456.48万股，占公司总股本的0.65%，累计增持金额约10.11亿元。
-   - 链接：https://36kr.com/newsflashes/4125972644762372
-5. **ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner**
-   - 来源：ServeTheHome ｜ 时间：2026-12-24 12:16
-   - 摘要：We take a look at the ASRock Rack VENICED16-2L+ motherboard.
-   - 链接：https://servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner
-6. **Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal**
-   - 来源：EE Times ｜ 时间：2026-12-24 07:00
-   - 摘要：As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products.
-   - 链接：https://eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal
+3. **AI平权时代结束了** 【多源 · 2 家报道】
+   - 来源：钛媒体 ｜ 时间：2026-12-24 17:23
+   - 摘要：跑马圈地四年，硅谷AI巨头开始收网。
+   - 链接：https://tmtpost.com/8251806.html
+   - 关联报道：[爱范儿](https://ifanr.com/1704005)
+4. **Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia**
+   - 来源：EE Times ｜ 时间：2026-12-24 17:00
+   - 摘要：Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories.
+   - 链接：https://eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia
+5. **PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand**
+   - 来源：Data Center Dynamics ｜ 时间：2026-12-24 17:23
+   - 摘要：139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July.
+   - 链接：https://datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand
+6. **上交所：进一步推动公募基金加大对REITs的配置力度，推动将REITs纳入沪深港通**
+   - 来源：36氪 ｜ 时间：2026-12-24 17:29
+   - 摘要：上交所发布关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知，支持运营稳健、治理有效、信息披露质量较高的已上市REITs通过购入资产、扩募、合并等方式做优做强。
+   - 链接：https://36kr.com/newsflashes/4126024733840135
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 244 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 242 条）
 
 1. **SpaceX says it slowed Starlink in Ukraine over unauthorised drone use** 【多源 · 7 家报道】
    - 来源：The Guardian World ｜ 时间：2026-12-24 13:02
    - 摘要：At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service.
    - 链接：https://theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use
    - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cxyvv777r1rdo)；[The Information](https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine)；[CNBC Top News](https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html)；[The Verge](https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)
-2. **US and China agree 6-month extension to trade truce** 【多源 · 3 家报道】
+2. **Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment** 【多源 · 3 家报道】
+   - 来源：BBC World ｜ 时间：2026-12-24 16:44
+   - 摘要：Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
+   - 链接：https://bbc.co.uk/news/articles/c9m228j70d4go
+   - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia)；[Al Jazeera](https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes)
+3. **No immediate plan for further military action in Iran, says Trump after Eisenkot meeting** 【多源 · 4 家报道】
+   - 来源：BBC World ｜ 时间：2026-12-23 23:26
+   - 摘要：In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+   - 链接：https://bbc.co.uk/news/articles/cj3vvk1e9wd4o
+   - 关联报道：[Investing.com News](https://investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601)；[The Guardian World](https://theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago)；[NPR World](https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot)
+4. **US and China agree 6-month extension to trade truce** 【多源 · 3 家报道】
    - 来源：Financial Times · World ｜ 时间：2026-12-24 13:28
    - 摘要：Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July.
    - 链接：https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1
    - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o)；[France 24](https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july)
-3. **Trump signs $1.4 trillion farm bill into law** 【多源 · 3 家报道】
+5. **Trump signs $1.4 trillion farm bill into law** 【多源 · 3 家报道】
    - 来源：Al Jazeera ｜ 时间：2026-12-24 11:43
    - 摘要：US President Donald Trump signed a nearly $1.4 trillion farm bill into law.
    - 链接：https://aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/23/trump-farm-bill.html)；[MarketWatch Top Stories](https://marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories)
-4. **No immediate plan for further military action in Iran, says Trump after Eisenkot meeting** 【多源 · 3 家报道】
-   - 来源：BBC World ｜ 时间：2026-12-23 23:26
-   - 摘要：In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-   - 链接：https://bbc.co.uk/news/articles/cj3vvk1e9wd4o
-   - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago)；[NPR World](https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot)
-5. **Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment** 【多源 · 2 家报道】
-   - 来源：BBC World ｜ 时间：2026-12-24 15:48
-   - 摘要：Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
-   - 链接：https://bbc.co.uk/news/articles/c9m228j70d4go
-   - 关联报道：[Al Jazeera](https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes)
 6. **Russia Attacks Ukraine Ahead of Christmas Truce** 【多源 · 2 家报道】
-   - 来源：NYT World ｜ 时间：2026-12-24 02:59
+   - 来源：NYT World ｜ 时间：2026-12-24 16:58
    - 摘要：The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.
    - 链接：https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
    - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 138 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 136 条）
 
 1. **U.S. and China extend trade truce by six months as tensions mount over chip-export bill** 【多源 · 5 家报道】
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-24 16:03
    - 摘要：China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.
    - 链接：https://marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
    - 关联报道：[WSJ World News](https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce)；[CNBC Top News](https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)；[Al Jazeera](https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says)
-2. **Imperial Brands board ‘minded’ to back £30bn takeover bid** 【多源 · 3 家报道】
+2. **Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal** 【多源 · 2 家报道】
+   - 来源：WSJ Markets ｜ 时间：2026-12-24 15:32
+   - 摘要：The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover deadline to Jan. 15.
+   - 链接：https://wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main
+   - 关联报道：[Investing.com News](https://investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719)
+3. **Imperial Brands board ‘minded’ to back £30bn takeover bid** 【多源 · 2 家报道】
    - 来源：Financial Times ｜ 时间：2026-12-24 15:17
    - 摘要：Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco.
    - 链接：https://ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1
-   - 关联报道：[The Guardian World](https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse)；[Investing.com News](https://investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5103700)
-3. **Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets** 【多源 · 2 家报道】
+   - 关联报道：[The Guardian World](https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse)
+4. **Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-23 21:50
    - 摘要：Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.
    - 链接：https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews)
-4. **Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung**
+5. **Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung**
    - 来源：欧洲央行 ECB 新闻稿 ｜ 时间：2026-12-24 15:00
    - 摘要：Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung.
    - 链接：https://ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
-5. **European Stock Indexes Rise as Stoxx 600 Extends Winning Streak**
-   - 来源：WSJ Markets ｜ 时间：2026-12-24 16:34
-   - 摘要：European stock indexes rose a open in holiday-shortened trading, extending a winning run for the continent as banking and tech stocks gain.
-   - 链接：https://wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main
 6. **Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates**
-   - 来源：CNBC Top News ｜ 时间：2026-12-24 16:24
+   - 来源：CNBC Top News ｜ 时间：2026-12-24 16:48
    - 摘要：Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.
    - 链接：https://cnbc.com/2026/12/23/stock-market-today-live-updates.html
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 231 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 230 条）
 
 1. **Tesla delivers first steering-wheel-less Cybercab to private buyer** 【多源 · 2 家报道】
    - 来源：The Verge ｜ 时间：2026-12-24 05:15
@@ -150,10 +152,10 @@
    - 摘要：Now it’s time to see how many of those preorders turn into real orders.
    - 链接：https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck)
-6. **Samsung Galaxy S23 FE finally gets One UI 9 beta**
-   - 来源：GSMArena ｜ 时间：2026-12-24 16:22
-   - 摘要：Samsung rolled out the stable One UI 9 update for the Galaxy S23 series in October, but it wasn't clear when it would release the update for the Galaxy S23 FE, since it wasn't even part of the beta program.
-   - 链接：https://gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php
+6. **Oppo Find N7 could pack a bigger battery than earlier leaks suggested**
+   - 来源：GSMArena ｜ 时间：2026-12-24 17:25
+   - 摘要：Oppo's upcoming book-style foldable, the Find N7, is rumored to feature a wider aspect ratio, similar to the iPhone Duo, Galaxy Z Fold8, and Huawei Pura X Max.
+   - 链接：https://gsmarena.com/oppo_find_n7_could_pack_a_bigger_battery_than_earlier_leaks_suggested-news-76048.php
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 47 条）
 
