@@ -1,0 +1,38 @@
+name: 更新通事资讯站数据
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"    # 每 3 小时（UTC）
+    - cron: "45 23 * * *"    # 每天 07:45 上海时间（UTC+8），晨报前自动刷新
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 运行单元测试
+        run: python3 -m unittest discover -s tests -v
+      - name: 抓取并更新数据（纯标准库，无需 pip install）
+        run: python3 scripts/fetch_feeds.py
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feeds.json data/health.json data/http_cache.json data/duration_cache.json data/first_seen_cache.json data/morning_brief_candidates.md site/feeds-data.js
+          if git diff --cached --quiet; then
+            echo "数据无变化"
+          else
+            git commit -m "chore: 更新资讯数据 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') (UTC+8)"
+            git push
+          fi

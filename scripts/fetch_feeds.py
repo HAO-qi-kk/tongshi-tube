@@ -1,0 +1,1335 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+通事资讯站 · 多源抓取与更新脚本
+================================
+
+纯 Python 3 标准库实现（零第三方依赖，不调用任何 AI/LLM 接口）。
+
+特性
+----
+* 并发抓取 sources.json 中所有启用信源；每个信源独立超时，瞬时错误（网络异常 / 5xx / 429）
+  按指数退避 + 随机抖动重试；任何单个信源失败、403 或返回畸形 XML/JSON 都不会中断整体运行。
+* 兼容 RSS 2.0 / RDF / Atom 1.0 / YouTube Atom（yt:videoId、media:group、media:statistics）、
+  Hacker News Firebase API、Hugging Face Daily Papers API、GitHub Trending 页面。
+* 礼貌请求头（自定义 UA、Accept、Accept-Encoding: gzip）+ 条件请求（ETag / Last-Modified）。
+  验证信息与上次解析结果保存在 data/http_cache.json：HTTP 304 时直接复用缓存条目；
+  抓取失败时回退到近期缓存条目（在 health.json 中标记为 cached_fallback）。
+* URL 规范化（去除 utm_* / fbclid / gclid / ref / spm / source 等追踪参数）、
+  规范化链接 + 标题相似度双重去重、来源权重 × 时间衰减的加权排序。
+* YouTube 视频时长补全并缓存于 data/duration_cache.json。
+* 所有时间统一输出为 Asia/Shanghai（UTC+8）。
+
+产出
+----
+    data/feeds.json                   完整结构化数据
+    site/feeds-data.js                window.TONGSHI_DATA = {...}（支持 file:// 双击离线打开）
+    data/morning_brief_candidates.md  过去 N 小时（默认 24）高权重候选，供每日晨报直接读取
+    data/health.json                  各信源健康状态（状态、HTTP 码、错误原因、耗时、条目数）
+    data/http_cache.json              ETag / Last-Modified 与上次解析条目缓存
+    data/duration_cache.json          YouTube 时长缓存
+
+用法
+----
+    python3 scripts/fetch_feeds.py
+    python3 scripts/fetch_feeds.py --category youtube --category tech_ai
+    python3 scripts/fetch_feeds.py --hours 48 --skip-durations
+    python3 scripts/fetch_feeds.py --no-cache --dry-run
+"""
+from __future__ import annotations
+
+import argparse
+import concurrent.futures as cf
+import datetime as dt
+import email.utils
+import gzip
+import hashlib
+import html
+import json
+import math
+import os
+import random
+import re
+import sys
+import threading
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+__version__ = "2.0.0"
+
+ROOT = Path(__file__).resolve().parent.parent
+SH = ZoneInfo("Asia/Shanghai")
+UTC = dt.timezone.utc
+
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+# 少数站点（如 Stratechery）会对浏览器 UA 返回 403，遇到 403 时改用朴素 UA 再试一次
+FALLBACK_UA = "tongshi-tube/1.0 (rss reader; python-urllib)"
+BASE_HEADERS = {
+    "User-Agent": UA,
+    "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, "
+              "application/json;q=0.9, text/html;q=0.8, */*;q=0.7",
+    "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8",
+    "Accept-Encoding": "gzip",
+}
+
+MAX_AGE_DAYS = 30            # 超过 30 天的旧条目不收录
+FALLBACK_MAX_AGE_DAYS = 7    # 失败回退只使用 7 天内的缓存
+SHORTS_THRESHOLD = 65        # 短于 65 秒视为 Shorts
+YT_FEED_RETRIES = 4          # YouTube RSS 间歇性 503：少量快速重试，仍失败则回退缓存（下次运行再试）
+YT_BACKOFF = 0.35            # YouTube 重试基础间隔（秒）
+YT_MAX_DELAY = 0.8           # YouTube 重试最大间隔（秒）
+MAX_DELAY = 2.5              # 其他信源重试最大间隔（秒）
+
+_print_lock = threading.Lock()
+
+
+def log(*a):
+    with _print_lock:
+        print(*a, flush=True)
+
+
+class Paths:
+    """输出路径集合，便于测试时指向临时目录。"""
+
+    def __init__(self, root: Path):
+        self.root = Path(root)
+        self.sources = self.root / "sources.json"
+        self.data = self.root / "data"
+        self.site = self.root / "site"
+        self.feeds_json = self.data / "feeds.json"
+        self.feeds_js = self.site / "feeds-data.js"
+        self.brief_md = self.data / "morning_brief_candidates.md"
+        self.health = self.data / "health.json"
+        self.http_cache = self.data / "http_cache.json"
+        self.duration_cache = self.data / "duration_cache.json"
+        self.first_seen = self.data / "first_seen_cache.json"
+
+
+# ======================================================================
+# HTTP 层：超时、指数退避重试、条件请求、gzip
+# ======================================================================
+class FetchError(Exception):
+    def __init__(self, message, status=None):
+        super().__init__(message)
+        self.status = status
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+_noredirect_opener = urllib.request.build_opener(_NoRedirect)
+
+
+def _decode_body(raw: bytes, headers) -> str:
+    enc = (headers.get("Content-Encoding") or "").lower() if headers else ""
+    if "gzip" in enc or raw[:2] == b"\x1f\x8b":
+        try:
+            raw = gzip.decompress(raw)
+        except OSError:
+            pass
+    charset = None
+    try:
+        charset = headers.get_content_charset()
+    except Exception:
+        charset = None
+    if not charset:
+        m = re.search(rb'encoding=["\']([\w-]+)["\']', raw[:200])
+        charset = m.group(1).decode("ascii", "ignore") if m else "utf-8"
+    try:
+        return raw.decode(charset, errors="replace")
+    except LookupError:
+        return raw.decode("utf-8", errors="replace")
+
+
+def _retry_after_seconds(headers):
+    if not headers:
+        return None
+    ra = headers.get("Retry-After")
+    if not ra:
+        return None
+    try:
+        return max(0.0, min(float(ra), 30.0))
+    except ValueError:
+        d = parse_date(ra)
+        if d:
+            return max(0.0, min((d - dt.datetime.now(UTC)).total_seconds(), 30.0))
+    return None
+
+
+def http_get(url, timeout=15.0, retries=3, backoff=0.6, etag=None, last_modified=None,
+             conditional=True, follow_redirects=True, sleep=time.sleep, max_delay=MAX_DELAY, ua=None):
+    """GET 请求。
+
+    返回 dict：status, text, headers, attempts, not_modified。
+    - 304：not_modified=True
+    - 瞬时错误（网络异常、超时、429、5xx）按指数退避 + 抖动重试
+    - 403 时换用备用 UA 再试一次；404/410 等永久错误不重试
+    失败抛出 FetchError（带最后一次 HTTP 状态码）。
+    """
+    headers = dict(BASE_HEADERS)
+    if ua:
+        headers["User-Agent"] = ua
+    if conditional:
+        if etag:
+            headers["If-None-Match"] = etag
+        if last_modified:
+            headers["If-Modified-Since"] = last_modified
+    opener = urllib.request.urlopen if follow_redirects else _noredirect_opener.open
+    last_err, last_status = None, None
+    attempts = 0
+    used_fallback_ua = False
+    attempt = 0
+    while attempt < retries:
+        attempts += 1
+        wait = None
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with opener(req, timeout=timeout) as resp:
+                raw = resp.read()
+                return {"status": resp.status, "text": _decode_body(raw, resp.headers), "headers": resp.headers,
+                        "attempts": attempts, "not_modified": False}
+        except urllib.error.HTTPError as e:
+            code = e.code
+            last_status = code
+            if code == 304:
+                return {"status": 304, "text": "", "headers": e.headers, "attempts": attempts, "not_modified": True}
+            if not follow_redirects and code in (301, 302, 303, 307, 308):
+                return {"status": code, "text": "", "headers": e.headers, "attempts": attempts,
+                        "not_modified": False, "location": e.headers.get("Location") if e.headers else None}
+            last_err = f"HTTP {code}"
+            if code == 403 and not used_fallback_ua:
+                used_fallback_ua = True
+                headers["User-Agent"] = FALLBACK_UA
+                continue  # 立即用备用 UA 重试，不计入退避
+            if code == 429 or 500 <= code < 600:
+                wait = _retry_after_seconds(e.headers)
+            else:
+                break  # 永久性错误
+        except Exception as e:  # URLError、timeout、ConnectionReset 等
+            reason = getattr(e, "reason", e)
+            last_err = f"{type(e).__name__}: {reason}"[:160]
+            last_status = None
+        attempt += 1
+        if attempt < retries:
+            delay = wait if wait is not None else min(backoff * (2 ** (attempt - 1)), max_delay)
+            sleep(delay + random.uniform(0, backoff * 0.5))
+    raise FetchError(last_err or "unknown error", last_status)
+
+
+# ======================================================================
+# 文本清洗
+# ======================================================================
+_BLOCK_BREAK_RE = re.compile(r"(?i)<br\s*/?>|</p\s*>|</h\d\s*>|</li\s*>|</div\s*>|</blockquote\s*>")
+_SCRIPT_RE = re.compile(r"(?is)<(script|style|noscript)\b.*?</\1\s*>")
+_TAG_RE = re.compile(r"<[^>]+>")
+_WS_RE = re.compile(r"\s+")
+
+
+def clean_text(s, limit=None) -> str:
+    """反转义 HTML 实体、去除标签、合并空白，并可按句末/词边界优雅截断。"""
+    if not s:
+        return ""
+    if not isinstance(s, str):
+        s = str(s)
+    s = html.unescape(s)
+    if "<" in s and ">" in s:  # 双重转义的 HTML（如 &lt;p&gt;）
+        s = html.unescape(s)
+    s = _SCRIPT_RE.sub(" ", s)
+    s = _BLOCK_BREAK_RE.sub(" ", s)
+    s = _TAG_RE.sub(" ", s)
+    s = s.replace("\xa0", " ").replace("\u200b", "")
+    s = _WS_RE.sub(" ", s).strip()
+    if limit and len(s) > limit:
+        s = truncate(s, limit)
+    return s
+
+
+def truncate(s: str, limit: int) -> str:
+    cut = s[:limit]
+    best = max(cut.rfind("。"), cut.rfind("！"), cut.rfind("？"), cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    if best >= limit * 0.5:
+        return cut[: best + 1].strip()
+    sp = cut.rfind(" ")
+    if sp >= limit * 0.6:
+        cut = cut[:sp]
+    return cut.rstrip(" ,，;；:：、-") + "…"
+
+
+def first_sentence(s, limit=140) -> str:
+    s = clean_text(s)
+    if not s:
+        return ""
+    m = re.search(r"(.+?[。！？!?])|.+?\.(?:\s|$)", s)
+    if m and not m.group(1):
+        m = None
+        sent_en = re.match(r"(.+?\.)(?:\s|$)", s)
+    else:
+        sent_en = None
+    sent = m.group(1) if m else (sent_en.group(1) if sent_en else s)
+    return clean_text(sent, limit)
+
+
+# ======================================================================
+# 时间处理（统一 Asia/Shanghai）
+# ======================================================================
+def parse_date(s):
+    """解析 RFC 822 / RFC 1123 / ISO 8601 / 常见自定义日期，返回 UTC datetime；失败返回 None。"""
+    if not s:
+        return None
+    if isinstance(s, dt.datetime):
+        return (s if s.tzinfo else s.replace(tzinfo=UTC)).astimezone(UTC)
+    s = str(s).strip()
+    s = re.sub(r"<!\[CDATA\[|\]\]>", "", s).strip()
+    try:
+        d = email.utils.parsedate_to_datetime(s)
+        if d is not None:
+            if d.tzinfo is None:
+                d = d.replace(tzinfo=UTC)
+            return d.astimezone(UTC)
+    except (TypeError, ValueError, IndexError, OverflowError):
+        pass
+    iso = s.replace("Z", "+00:00").replace("z", "+00:00")
+    iso = re.sub(r"\s+", " ", iso)
+    iso = re.sub(r"\s*([+-]\d{2}):?(\d{2})$", r"\1:\2", iso)
+    iso = re.sub(r"^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}(:\d{2})?)", r"\1T\2", iso)
+    try:
+        d = dt.datetime.fromisoformat(iso)
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=UTC)
+        return d.astimezone(UTC)
+    except ValueError:
+        pass
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d", "%d %b %Y %H:%M:%S", "%Y/%m/%d %H:%M:%S"):
+        try:
+            return dt.datetime.strptime(s, fmt).replace(tzinfo=UTC)
+        except ValueError:
+            continue
+    return None
+
+
+def iso_utc(d):
+    return d.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ") if d else None
+
+
+def sh_str(d, fmt="%Y-%m-%d %H:%M"):
+    return d.astimezone(SH).strftime(fmt) if d else None
+
+
+def parse_sh(s):
+    try:
+        return dt.datetime.strptime(s, "%Y-%m-%d %H:%M").replace(tzinfo=SH).astimezone(UTC)
+    except (TypeError, ValueError):
+        return None
+
+
+# ======================================================================
+# URL 规范化与去重
+# ======================================================================
+_TRACKING_PARAM_RE = re.compile(
+    r"^(utm_.*|fbclid|gclid|dclid|msclkid|yclid|igshid|mc_cid|mc_eid|ref|ref_.*|referrer|spm|source|src|from|"
+    r"cmpid|ncid|ocid|ito|smid|partner|f|_hsenc|_hsmi|mkt_tok|oly_.*|vero_.*|s|feature|si)$", re.I)
+
+
+def youtube_id_from_url(url):
+    m = re.search(r"(?:v=|youtu\.be/|/shorts/|/embed/|/live/|/v/)([\w-]{11})", url or "")
+    return m.group(1) if m else None
+
+
+def canonical_url(url: str) -> str:
+    """规范化 URL：https、去掉 www.、去掉追踪参数与 fragment、去掉末尾斜杠；YouTube 统一为 watch?v=ID。"""
+    if not url:
+        return ""
+    url = html.unescape(url.strip())
+    try:
+        p = urllib.parse.urlsplit(url)
+    except ValueError:
+        return url
+    host = (p.hostname or "").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    if host in ("youtube.com", "m.youtube.com", "youtu.be", "youtube-nocookie.com"):
+        vid = youtube_id_from_url(url)
+        if vid:
+            return "https://www.youtube.com/watch?v=" + vid
+    if p.port and p.port not in (80, 443):
+        host = f"{host}:{p.port}"
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True) if not _TRACKING_PARAM_RE.match(k)]
+    q.sort()
+    path = re.sub(r"/{2,}", "/", p.path or "/")
+    if len(path) > 1:
+        path = path.rstrip("/")
+    return urllib.parse.urlunsplit(("https", host, path, urllib.parse.urlencode(q), ""))
+
+
+def norm_title(t: str) -> str:
+    t = html.unescape(t or "").lower()
+    t = re.sub(r"\s+[-|–—]\s+[^-|–—]{2,30}$", "", t)  # 去掉 " - 来源名" 后缀
+    return re.sub(r"[\W_]+", "", t)
+
+
+def title_tokens(t: str):
+    t = html.unescape(t or "").lower()
+    toks = set(re.findall(r"[a-z0-9]+", t))
+    cjk = re.findall(r"[\u4e00-\u9fff]", t)
+    toks.update(a + b for a, b in zip(cjk, cjk[1:]))
+    return toks
+
+
+def similar_titles(a: str, b: str, threshold: float = 0.85) -> bool:
+    na, nb = norm_title(a), norm_title(b)
+    if not na or not nb:
+        return False
+    if na == nb:
+        return True
+    if min(len(na), len(nb)) < 12:
+        return False
+    ta, tb = title_tokens(a), title_tokens(b)
+    if not ta or not tb:
+        return False
+    return len(ta & tb) / len(ta | tb) >= threshold
+
+
+def item_id(url, title) -> str:
+    return hashlib.sha1((canonical_url(url) or title or "").encode("utf-8")).hexdigest()[:16]
+
+
+def dedupe(items):
+    """按规范化 URL + 规范化标题 / 标题相似度去重。权重高者优先保留，其余来源记入 also_in。"""
+    kept, by_url, by_title = [], {}, {}
+    by_cat = {}
+    removed = 0
+    epoch = dt.datetime.min.replace(tzinfo=UTC)
+    order = sorted(items, key=lambda x: (-x.get("_weight", 1.0), -(x.get("_published") or epoch).timestamp()))
+    for it in order:
+        cu = canonical_url(it.get("url", ""))
+        nt = norm_title(it.get("title", ""))
+        cat = it.get("category")
+        dup = None
+        if cu and cu in by_url:
+            dup = by_url[cu]
+        elif nt and (cat, nt) in by_title:
+            dup = by_title[(cat, nt)]
+        else:
+            for k in by_cat.get(cat, []):
+                if similar_titles(k["title"], it["title"]):
+                    dup = k
+                    break
+        if dup is not None:
+            removed += 1
+            others = dup.setdefault("also_in", [])
+            if it.get("source_name") != dup.get("source_name") and it.get("source_name") not in others:
+                others.append(it.get("source_name"))
+            if dup.get("_published") is None and it.get("_published") is not None:
+                dup["_published"] = it["_published"]
+            if cu:
+                by_url.setdefault(cu, dup)
+            continue
+        kept.append(it)
+        by_cat.setdefault(cat, []).append(it)
+        if cu:
+            by_url[cu] = it
+        if nt:
+            by_title[(cat, nt)] = it
+    return kept, removed
+
+
+def score_item(it, now) -> float:
+    """来源权重 × 时间衰减（半衰期约 25 小时）× 热度加成。"""
+    pub = it.get("_sort_time")
+    age_h = max(0.0, (now - pub).total_seconds() / 3600.0) if pub else 24.0
+    recency = math.exp(-age_h / 36.0)
+    s = float(it.get("_weight", 1.0)) * (0.25 + 0.75 * recency)
+    if it.get("points"):
+        s *= 1.0 + min(int(it["points"]), 1000) / 2000.0
+    if it.get("upvotes"):
+        try:
+            s *= 1.0 + min(int(it["upvotes"]), 300) / 600.0
+        except (TypeError, ValueError):
+            pass
+    if it.get("is_short"):
+        s *= 0.6
+    return round(s, 4)
+
+
+
+# ======================================================================
+# 跨信源事件聚类（纯 Python 关键词/实体重叠，零 LLM）
+# ======================================================================
+_EN_STOP = frozenset({
+    "the", "and", "for", "with", "that", "this", "from", "are", "was", "were", "will", "has", "have", "had",
+    "its", "not", "but", "can", "may", "new", "how", "why", "what", "when", "who", "over", "into", "about",
+    "after", "before", "more", "most", "out", "off", "all", "one", "two", "now", "says", "said", "report",
+    "news", "update", "updates", "top", "best", "first", "last", "next", "year", "years", "day", "days",
+    "week", "month", "make", "makes", "made", "get", "gets", "set", "sets", "big", "high", "low", "back",
+    "could", "would", "should", "just", "than", "their", "they", "them", "been", "being", "also", "very",
+    "via", "under", "amid", "as", "on", "in", "of", "to", "at", "by", "up", "is", "be", "or", "an", "no",
+})
+_ZH_STOP = frozenset({
+    "我们", "你们", "他们", "什么", "怎么", "为什么", "如何", "可以", "已经", "正在", "即将", "正式",
+    "发布", "宣布", "推出", "曝光", "消息", "报道", "最新", "今日", "今年", "明年", "全球", "中国",
+    "美国", "公司", "市场", "行业", "技术", "产品", "升级", "更新", "开始", "完成", "实现", "突破",
+})
+_EN_TOKEN_RE = re.compile(r"[a-z0-9][a-z0-9.+-]{1,}")
+_ZH_RUN_RE = re.compile(r"[一-鿿]{2,}")
+
+
+def event_tokens(title: str) -> set[str]:
+    """提取用于跨信源事件聚类的关键词与实体集合（中英文兼容）。"""
+    t = html.unescape(title or "")
+    t = re.sub(r"\s+[-|–—]\s+[^-|–—]{2,30}$", "", t)
+    toks: set[str] = set()
+    for w in _EN_TOKEN_RE.findall(t.lower()):
+        if len(w) >= 3 and w not in _EN_STOP and not w.isdigit():
+            toks.add(w)
+        elif w in ("ai", "ml", "uk", "us", "eu", "q1", "q2", "q3", "q4", "5g", "6g", "m4", "m5", "r1", "v3", "v4"):
+            toks.add(w)
+    for run in _ZH_RUN_RE.findall(t):
+        for i in range(len(run) - 1):
+            bg = run[i:i + 2]
+            if bg not in _ZH_STOP:
+                toks.add(bg)
+    return toks
+
+
+def cluster_events(items: list[dict], window_hours: float = 48.0) -> tuple[list[dict], int]:
+    """对不同信源报道的同一重大事件进行轻量聚类。
+
+    规则：
+    - 仅合并不同 source_id、发布时间相差 <= window_hours、且标题关键词重叠度高的非视频条目；
+    - 保留得分最高的条目作为主条目（cluster leader），在其上挂载 cluster_count 和 related_links（最多 4 条），
+      并给予轻微的多源印证权重加成；
+    - 被折叠的从属条目在 items 中仍保留（标记 _clustered_into），但在晨报候选中不再重复占坑。
+    返回 (items, merged_count)。
+    """
+    candidates = [it for it in items if it.get("kind") != "video"]
+    candidates.sort(key=lambda x: (-x.get("score", 0.0), -(x.get("_sort_time").timestamp() if x.get("_sort_time") else 0.0)))
+    leaders: list[tuple[dict, set[str]]] = []
+    merged = 0
+    for it in candidates:
+        toks = event_tokens(it.get("title", ""))
+        if len(toks) < 3:
+            it["cluster_count"] = 1
+            continue
+        t_it = it.get("_sort_time")
+        matched = None
+        best_sim = 0.0
+        for ldr, ltoks in leaders:
+            if ldr.get("source_id") == it.get("source_id"):
+                continue
+            t_ldr = ldr.get("_sort_time")
+            if t_it and t_ldr and abs((t_it - t_ldr).total_seconds()) > window_hours * 3600:
+                continue
+            inter = toks & ltoks
+            if len(inter) < 3:
+                continue
+            overlap = len(inter) / min(len(toks), len(ltoks))
+            jaccard = len(inter) / len(toks | ltoks)
+            if (overlap >= 0.55 and len(inter) >= 3) or jaccard >= 0.42:
+                if overlap > best_sim:
+                    best_sim = overlap
+                    matched = ldr
+        if matched is not None:
+            merged += 1
+            it["_clustered_into"] = matched["id"]
+            matched["cluster_count"] = matched.get("cluster_count", 1) + 1
+            rel = matched.setdefault("related_links", [])
+            if len(rel) < 4 and not any(r["source_name"] == it["source_name"] for r in rel):
+                rel.append({"source_name": it["source_name"], "title": it["title"], "url": it["url"]})
+            matched["score"] = round(matched["score"] * (1.0 + min(matched["cluster_count"] - 1, 5) * 0.04), 4)
+        else:
+            it["cluster_count"] = 1
+            leaders.append((it, toks))
+    return items, merged
+
+
+# ======================================================================
+# 解析器
+# ======================================================================
+def _local(tag) -> str:
+    return tag.rsplit("}", 1)[-1] if isinstance(tag, str) and "}" in tag else str(tag)
+
+
+def _child_text(el, *names) -> str:
+    for c in el:
+        if _local(c.tag) in names:
+            txt = "".join(c.itertext()).strip()
+            if txt:
+                return txt
+    return ""
+
+
+def parse_xml_feed(text: str):
+    """解析 RSS 2.0 / RDF / Atom 1.0 / YouTube Atom，返回原始条目 dict 列表。畸形 XML 抛出异常。"""
+    text = (text or "").lstrip("\ufeff \r\n\t")
+    text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+    root = ET.fromstring(text.encode("utf-8"))
+    entries = [e for e in root.iter() if _local(e.tag) in ("item", "entry")]
+    out = []
+    for e in entries:
+        title = clean_text(_child_text(e, "title"), 300)
+        link = ""
+        for c in e:
+            if _local(c.tag) == "link":
+                href = c.get("href")
+                rel = c.get("rel", "alternate")
+                if href and rel == "alternate":
+                    link = href.strip()
+                    break
+                if (c.text or "").strip() and not href:
+                    link = c.text.strip()
+                    break
+        if not link:
+            guid = _child_text(e, "guid", "id")
+            if guid.startswith("http"):
+                link = guid
+        desc = _child_text(e, "description", "summary")
+        content = _child_text(e, "encoded", "content")
+        if not desc:  # YouTube Atom：media:group/media:description
+            for c in e.iter():
+                if _local(c.tag) == "description" and c is not e:
+                    desc = "".join(c.itertext()).strip()
+                    if desc:
+                        break
+        if not desc:
+            desc = content
+        date = parse_date(_child_text(e, "pubDate", "published", "date", "updated", "created"))
+        rec = {"title": title, "url": html.unescape(link), "summary_raw": desc, "published": date}
+        for c in e.iter():
+            ln = _local(c.tag)
+            if ln == "videoId" and c.text:
+                rec["video_id"] = c.text.strip()
+            elif ln == "channelId" and c.text and "channel_id" not in rec:
+                rec["channel_id"] = c.text.strip()
+            elif ln == "statistics" and c.get("views"):
+                try:
+                    rec["views"] = int(c.get("views"))
+                except ValueError:
+                    pass
+            elif ln == "thumbnail" and c.get("url") and "thumbnail" not in rec:
+                rec["thumbnail"] = c.get("url")
+        if "thumbnail" not in rec:
+            m = re.search(r"<img[^>]+src=[\"']([^\"']+)", desc or content or "")
+            if m:
+                rec["thumbnail"] = html.unescape(m.group(1))
+        out.append(rec)
+    return out
+
+
+def base_item(src, title, url, published, summary="", **extra):
+    it = {
+        "id": item_id(url, title),
+        "title": title,
+        "url": url,
+        "source_id": src["id"],
+        "source_name": src["name"],
+        "category": src["category"],
+        "track": src.get("track"),
+        "language": src.get("language", "en"),
+        "kind": "article",
+        "summary": summary,
+        "published_utc": iso_utc(published),
+        "published_shanghai": sh_str(published),
+        "_published": published,
+        "_weight": float(src.get("weight", 1.0)),
+    }
+    it.update(extra)
+    if it.get("track") is None:
+        it.pop("track")
+    return it
+
+
+def parse_rss_source(src, text):
+    recs = parse_xml_feed(text)
+    if not recs:
+        raise ValueError("feed 中没有条目")
+    limit = int(src.get("max_items", 30))
+    items = []
+    for r in recs:
+        if not r["title"] or not r["url"]:
+            continue
+        raw = r.get("summary_raw", "")
+        kind = "article"
+        if src.get("arxiv_new_only"):
+            if "Announce Type:" in raw and not re.search(r"Announce Type:\s*(new|cross)", raw):
+                continue
+            raw = re.sub(r"^.*?Abstract:\s*", "", raw, flags=re.S)
+            kind = "paper"
+        items.append(base_item(src, r["title"], r["url"], r["published"], clean_text(raw, 280), kind=kind,
+                               thumbnail=r.get("thumbnail")))
+        if len(items) >= limit:
+            break
+    return items
+
+
+def parse_youtube_source(src, text):
+    if "<feed" not in text[:3000]:
+        raise ValueError("返回内容不是 YouTube Atom feed")
+    recs = parse_xml_feed(text)
+    items = []
+    for r in recs[: int(src.get("max_items", 15))]:
+        vid = r.get("video_id") or youtube_id_from_url(r["url"])
+        if not vid or not r["title"]:
+            continue
+        items.append(base_item(
+            src, r["title"], f"https://www.youtube.com/watch?v={vid}", r["published"],
+            clean_text(r.get("summary_raw", ""), 320), kind="video", video_id=vid,
+            channel_id=src.get("channel_id"),
+            thumbnail=r.get("thumbnail") or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+            views=r.get("views"), duration_seconds=None, is_short="/shorts/" in (r["url"] or "")))
+    if not items:
+        raise ValueError("频道 feed 中没有视频")
+    return items
+
+
+def parse_hf_daily(src, text):
+    data = json.loads(text)
+    if not isinstance(data, list):
+        raise ValueError("HF Daily Papers 返回格式异常")
+    items = []
+    for p in data[: int(src.get("max_items", 40))]:
+        if not isinstance(p, dict):
+            continue
+        paper = p.get("paper") or {}
+        pid = paper.get("id")
+        title = clean_text(p.get("title") or paper.get("title"), 300)
+        if not pid or not title:
+            continue
+        published = parse_date(p.get("publishedAt") or paper.get("submittedOnDailyAt") or paper.get("publishedAt"))
+        up = paper.get("upvotes")
+        summ = clean_text(p.get("summary") or paper.get("summary"), 280)
+        if isinstance(up, int):
+            summ = f"▲ {up} · " + summ
+        items.append(base_item(src, title, f"https://huggingface.co/papers/{pid}", published, summ, kind="paper",
+                               upvotes=up, thumbnail=p.get("thumbnail")))
+    if not items:
+        raise ValueError("HF Daily Papers 未返回论文")
+    return items
+
+
+def parse_github_trending(src, text):
+    arts = re.findall(r'<article class="Box-row">(.*?)</article>', text, re.S)
+    items = []
+    for rank, a in enumerate(arts[: int(src.get("max_items", 25))]):
+        m = re.search(r'<h2[^>]*>\s*<a[^>]*href="/([^"/]+/[^"/]+)"', a, re.S)
+        if not m:
+            continue
+        repo = m.group(1)
+        dm = re.search(r'<p class="col-9[^"]*"[^>]*>(.*?)</p>', a, re.S)
+        desc = clean_text(dm.group(1), 280) if dm else ""
+        lang = re.search(r'itemprop="programmingLanguage">([^<]+)<', a)
+        stars = re.search(r'href="/' + re.escape(repo) + r'/stargazers"[^>]*>\s*([\d,]+)', a, re.S)
+        today = re.search(r'([\d,]+)\s+stars\s+(today|this week|this month)', a)
+        meta = []
+        if lang:
+            meta.append(clean_text(lang.group(1)))
+        if stars:
+            meta.append(f"{stars.group(1)} stars")
+        if today:
+            meta.append(f"{today.group(1)} stars {today.group(2)}")
+        summary = (" · ".join(meta) + ("　" if meta and desc else "") + desc).strip()
+        it = base_item(src, repo, "https://github.com/" + repo, None, summary, kind="repo",
+                       stars_today=int(today.group(1).replace(",", "")) if today else None, trending_rank=rank + 1)
+        it["_weight"] *= 1.0 + max(0, 10 - rank) / 40.0
+        items.append(it)
+    if not items:
+        raise ValueError("GitHub Trending 页面结构变化，未能解析")
+    return items
+
+
+def parse_hn_ids(text, limit):
+    ids = json.loads(text)
+    if not isinstance(ids, list):
+        raise ValueError("HN topstories 返回格式异常")
+    return ids[:limit]
+
+
+def hn_story_to_item(src, rank, s):
+    if not isinstance(s, dict) or s.get("type") != "story" or s.get("dead") or s.get("deleted") or not s.get("title"):
+        return None
+    discuss = f"https://news.ycombinator.com/item?id={s['id']}"
+    url = s.get("url") or discuss
+    published = dt.datetime.fromtimestamp(s.get("time", 0), UTC)
+    pts, cm = int(s.get("score", 0) or 0), int(s.get("descendants", 0) or 0)
+    it = base_item(src, clean_text(s["title"], 300), url, published,
+                   f"HN 热榜第 {rank + 1} 位 · {pts} 分 · {cm} 条讨论",
+                   points=pts, comments=cm, discussion_url=discuss, hn_rank=rank + 1)
+    it["_weight"] *= 1.0 + max(0, 20 - rank) / 50.0
+    return it
+
+
+# ======================================================================
+# 单信源抓取（故障隔离）
+# ======================================================================
+def _cache_entry_items(entry):
+    """从缓存条目恢复内部字段。"""
+    out = []
+    for p in (entry or {}).get("items", []):
+        q = dict(p)
+        q["_published"] = parse_date(q.get("published_utc")) if q.get("published_utc") else None
+        out.append(q)
+    return out
+
+
+def _serialize_for_cache(items):
+    return [{k: v for k, v in it.items() if not k.startswith("_")} for it in items]
+
+
+def fetch_source(src, cache_entry=None, *, timeout=15.0, retries=3, use_cache=True, workers=8, now=None):
+    """抓取单个信源，永不抛出异常。返回 (items, health, new_cache_entry)。"""
+    now = now or dt.datetime.now(UTC)
+    t0 = time.monotonic()
+    typ = src.get("type", "rss")
+    health = {"id": src["id"], "name": src["name"], "category": src["category"], "type": typ,
+              "status": "error", "http_status": None, "error": None, "latency_ms": None,
+              "item_count": 0, "attempts": 0, "from_cache": False}
+    new_entry = cache_entry
+    retries_eff = max(retries, YT_FEED_RETRIES) if typ == "youtube" else retries
+    timeout_eff = min(timeout, float(src["timeout"])) if src.get("timeout") else timeout
+    etag = (cache_entry or {}).get("etag") if use_cache else None
+    last_mod = (cache_entry or {}).get("last_modified") if use_cache else None
+    try:
+        resp = http_get(src["url"], timeout=timeout_eff, retries=retries_eff, etag=etag, last_modified=last_mod,
+                        conditional=use_cache,
+                        **({"backoff": YT_BACKOFF, "max_delay": YT_MAX_DELAY} if typ == "youtube" else {}))
+        health["http_status"] = resp["status"]
+        health["attempts"] = resp["attempts"]
+        if resp["not_modified"]:
+            items = _cache_entry_items(cache_entry)
+            if not items:
+                raise FetchError("HTTP 304 但本地无缓存条目", 304)
+            for it in items:
+                it["_weight"] = float(src.get("weight", 1.0))
+            health.update(status="not_modified", item_count=len(items), from_cache=True)
+            return items, health, cache_entry
+
+        text = resp["text"]
+        if typ == "rss":
+            items = parse_rss_source(src, text)
+        elif typ == "youtube":
+            items = parse_youtube_source(src, text)
+        elif typ == "hf_daily_papers":
+            items = parse_hf_daily(src, text)
+        elif typ == "github_trending":
+            items = parse_github_trending(src, text)
+        elif typ == "hn_api":
+            ids = parse_hn_ids(text, int(src.get("max_items", 40)))
+
+            def one(pair):
+                rank, sid = pair
+                try:
+                    r = http_get(f"https://hacker-news.firebaseio.com/v0/item/{sid}.json", timeout=min(timeout, 10),
+                                 retries=2, conditional=False)
+                    return rank, json.loads(r["text"])
+                except Exception:
+                    return rank, None
+
+            with cf.ThreadPoolExecutor(max(2, min(8, workers))) as ex:
+                stories = list(ex.map(one, enumerate(ids)))
+            items = [x for x in (hn_story_to_item(src, rk, s) for rk, s in stories) if x]
+            if not items:
+                raise ValueError("HN 未返回任何故事")
+        else:
+            raise ValueError(f"未知信源类型 {typ}")
+
+        hdrs = resp["headers"]
+        new_entry = {
+            "url": src["url"],
+            "etag": hdrs.get("ETag") if hdrs else None,
+            "last_modified": hdrs.get("Last-Modified") if hdrs else None,
+            "fetched_at_utc": iso_utc(now),
+            "items": _serialize_for_cache(items),
+        }
+        health.update(status="ok", item_count=len(items))
+        return items, health, new_entry
+    except Exception as e:  # 故障隔离：任何异常都只影响本信源
+        if isinstance(e, FetchError) and e.status is not None:
+            health["http_status"] = e.status
+        health["error"] = (f"{type(e).__name__}: {e}" if not isinstance(e, FetchError) else str(e))[:200]
+        items = []
+        fetched_at = parse_date((cache_entry or {}).get("fetched_at_utc"))
+        if cache_entry and fetched_at and (now - fetched_at).days < FALLBACK_MAX_AGE_DAYS:
+            items = _cache_entry_items(cache_entry)
+            for it in items:
+                it["_weight"] = float(src.get("weight", 1.0))
+        if items:
+            health.update(status="cached_fallback", item_count=len(items), from_cache=True)
+        else:
+            health.update(status="error", item_count=0)
+        return items, health, cache_entry
+    finally:
+        health["latency_ms"] = int((time.monotonic() - t0) * 1000)
+
+
+# ======================================================================
+# YouTube 时长补全
+# ======================================================================
+LEN_RE = re.compile(r'"lengthSeconds":"(\d+)"')
+CANON_RE = re.compile(r'<link rel="canonical" href="([^"]+)"')
+SHORTS_RE = re.compile(r'"isShortsEligible":true')
+
+
+DURATION_FALLBACK_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+
+# 本轮运行中，浏览器 UA 访问 watch 页是否已被重定向到反爬验证页（一旦发现，后续直接走备用入口）
+_watch_blocked = threading.Event()
+
+
+def _extract_duration(text):
+    if not text or "google.com/sorry" in text[:3000] or '"status":"LOGIN_REQUIRED"' in text:
+        return None
+    m = LEN_RE.search(text)
+    if not m:
+        return None
+    secs = int(m.group(1))
+    canon = CANON_RE.search(text)
+    short = secs < SHORTS_THRESHOLD or bool(canon and "/shorts/" in canon.group(1))
+    return secs, short
+
+
+def fetch_duration(vid, timeout=8.0):
+    """返回 (vid, seconds, is_short)；失败返回 (vid, None, None)。
+
+    1. 首选 watch 页 https://www.youtube.com/watch?v=<id> 中的 "lengthSeconds"；
+    2. 若 watch 页被重定向到反爬验证页，改读 https://www.youtube.com/live/<id>（同一份公开页面数据）；
+    3. 若该页面对浏览器 UA 返回 LOGIN_REQUIRED，则用公开爬虫 UA 再读一次同一页面。
+    canonical 指向 /shorts/ 或时长 < 65 秒视为 Shorts。
+    """
+    attempts = []
+    if not _watch_blocked.is_set():
+        attempts.append((f"https://www.youtube.com/watch?v={vid}", None))
+    attempts.append((f"https://www.youtube.com/live/{vid}", None))
+    attempts.append((f"https://www.youtube.com/live/{vid}", DURATION_FALLBACK_UA))
+    for url, ua in attempts:
+        try:
+            resp = http_get(url, timeout=timeout, retries=1, conditional=False, follow_redirects=False, ua=ua)
+        except Exception:
+            continue
+        if resp["status"] != 200:
+            if "watch?v=" in url and resp["status"] in (301, 302, 303, 307, 308):
+                _watch_blocked.set()
+            continue
+        got = _extract_duration(resp["text"])
+        if got:
+            return vid, got[0], got[1]
+    return vid, None, None
+
+
+def enrich_durations(videos, cache, enabled=True, workers=6, timeout=8.0):
+    ids = sorted({v["video_id"] for v in videos})
+    todo = [v for v in ids if v not in cache]
+    fetched = 0
+    if enabled and todo:
+        log(f"· 补全 YouTube 时长：{len(todo)} 个新视频待查询（缓存命中 {len(ids) - len(todo)}）")
+        with cf.ThreadPoolExecutor(max(1, workers)) as ex:
+            for vid, secs, short in ex.map(lambda v: fetch_duration(v, timeout), todo):
+                if secs is not None:
+                    cache[vid] = {"duration_seconds": secs, "is_short": bool(short)}
+                    fetched += 1
+    for v in videos:
+        c = cache.get(v["video_id"])
+        if c:
+            v["duration_seconds"] = c.get("duration_seconds")
+            v["is_short"] = bool(v.get("is_short")) or bool(c.get("is_short"))
+        if v.get("duration_seconds") is not None and v["duration_seconds"] < SHORTS_THRESHOLD:
+            v["is_short"] = True
+    return fetched, len(todo)
+
+
+# ======================================================================
+# 输出
+# ======================================================================
+def public_item(it):
+    return {k: v for k, v in it.items() if not k.startswith("_")}
+
+
+def md_escape(s):
+    return (s or "").replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+
+
+def build_morning_brief(data, items, now, hours=24, per_category=6) -> tuple[str, int]:
+    track_names = {t["id"]: t["name"] for t in data.get("youtube_tracks", [])}
+    cutoff = now - dt.timedelta(hours=hours)
+    lines = ["# 通事晨报候选 · 过去 %s 小时高权重条目" % (int(hours) if float(hours).is_integer() else hours), ""]
+    lines.append(f"- 生成时间：{sh_str(now)}（上海时间 UTC+8）")
+    lines.append(f"- 数据更新：{data['updated_at_shanghai']}（上海时间 UTC+8）")
+    lines.append(f"- 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–{per_category} 条，同一来源最多 2 条；"
+                 "已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。")
+    lines.append("")
+    total = 0
+    for c in data["categories"]:
+        pool = []
+        for it in items:
+            if it["category"] != c["id"] or it.get("is_short") or it.get("_clustered_into"):
+                continue
+            t = it.get("_sort_time")
+            if t is None or t < cutoff or t > now + dt.timedelta(hours=2):
+                continue
+            pool.append(it)
+        pool.sort(key=lambda x: -x["score"])
+        picked, per_src = [], {}
+        for it in pool:
+            if per_src.get(it["source_id"], 0) >= 2:
+                continue
+            picked.append(it)
+            per_src[it["source_id"]] = per_src.get(it["source_id"], 0) + 1
+            if len(picked) >= per_category:
+                break
+        lines.append(f"## {c['name']}（{len(picked)} 条 / {int(hours) if float(hours).is_integer() else hours}h 内共 {len(pool)} 条）")
+        lines.append("")
+        if not picked:
+            lines.append(f"_过去 {int(hours) if float(hours).is_integer() else hours} 小时暂无新条目。_")
+            lines.append("")
+            continue
+        for i, it in enumerate(picked, 1):
+            if it.get("published_shanghai"):
+                when = it["published_shanghai"]
+            else:
+                when = f"{it.get('first_seen_shanghai', '')} 首次收录".strip()
+            track = f" · {track_names.get(it['track'], it['track'])}" if it.get("track") else ""
+            title = it["title"]
+            if it.get("kind") == "video" and it.get("duration_seconds"):
+                d = int(it["duration_seconds"])
+                title += f"（{d // 3600}:{d % 3600 // 60:02d}:{d % 60:02d}）" if d >= 3600 else f"（{d // 60}:{d % 60:02d}）"
+            lines.append(f"{i}. **{md_escape(title)}**")
+            lines.append(f"   - 来源：{it['source_name']}{track} ｜ 时间：{when}")
+            summ = first_sentence(it.get("summary", ""), 150)
+            if summ and norm_title(summ) != norm_title(it["title"]):
+                lines.append(f"   - 摘要：{summ}")
+            link = it["url"]
+            if it.get("discussion_url") and it["discussion_url"] != link:
+                link += f" ｜ 讨论：{it['discussion_url']}"
+            lines.append(f"   - 链接：{link}")
+            rel = it.get("related_links") or []
+            if rel:
+                rel_str = " · ".join(f"[{md_escape(r['source_name'])}]({r['url']})" for r in rel[:4])
+                lines.append(f"   - 相关报道（共 {it.get('cluster_count', len(rel) + 1)} 源）：{rel_str}")
+            total += 1
+        lines.append("")
+    lines.append(f"---\n候选合计：{total} 条。")
+    return "\n".join(lines) + "\n", total
+
+
+def atomic_write(path: Path, text: str):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def load_json(path: Path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def build_health(healths, now, elapsed, extra=None):
+    counts = {"ok": 0, "not_modified": 0, "cached_fallback": 0, "error": 0}
+    for h in healths:
+        counts[h["status"]] = counts.get(h["status"], 0) + 1
+    by_cat = {}
+    for h in healths:
+        c = by_cat.setdefault(h["category"], {"total": 0, "ok": 0, "not_modified": 0, "cached_fallback": 0, "error": 0})
+        c["total"] += 1
+        c[h["status"]] = c.get(h["status"], 0) + 1
+    healthy = counts["ok"] + counts["not_modified"]
+    summary = {
+        "source_count": len(healths),
+        **counts,
+        "healthy": healthy,
+        "success_rate": round(healthy / len(healths), 4) if healths else 0,
+        "avg_latency_ms": int(sum(h["latency_ms"] or 0 for h in healths) / len(healths)) if healths else 0,
+        "elapsed_seconds": round(elapsed, 1),
+        "by_category": by_cat,
+        "problem_sources": [{"id": h["id"], "name": h["name"], "status": h["status"],
+                             "http_status": h["http_status"], "error": h["error"]}
+                            for h in healths if h["status"] in ("cached_fallback", "error")],
+    }
+    if extra:
+        summary.update(extra)
+    return {
+        "generated_at_utc": iso_utc(now),
+        "generated_at_shanghai": sh_str(now),
+        "timezone": "Asia/Shanghai (UTC+8)",
+        "summary": summary,
+        "sources": sorted(healths, key=lambda h: (h["category"], h["name"].lower())),
+    }
+
+
+# ======================================================================
+# 主流程
+# ======================================================================
+def run(args, paths: Paths | None = None) -> dict:
+    paths = paths or Paths(ROOT)
+    t_start = time.monotonic()
+    now = dt.datetime.now(UTC)
+    cfg = json.loads(paths.sources.read_text(encoding="utf-8"))
+    sources = [s for s in cfg["sources"] if s.get("enabled", True)]
+    cats_filter = set(args.category or [])
+    if cats_filter:
+        unknown = cats_filter - {c["id"] for c in cfg["categories"]}
+        if unknown:
+            raise SystemExit(f"未知分类：{', '.join(sorted(unknown))}")
+        sources = [s for s in sources if s["category"] in cats_filter]
+    paths.data.mkdir(parents=True, exist_ok=True)
+    paths.site.mkdir(parents=True, exist_ok=True)
+
+    http_cache = {} if args.no_cache else load_json(paths.http_cache, {})
+    if not isinstance(http_cache, dict):
+        http_cache = {}
+    prev = load_json(paths.feeds_json, {})
+    prev_items = prev.get("items", []) if isinstance(prev, dict) else []
+    first_seen = load_json(paths.first_seen, {})
+    duration_cache = load_json(paths.duration_cache, {})
+
+    log(f"通事资讯站 · 开始更新 {sh_str(now)}（上海时间），共 {len(sources)} 个启用信源"
+        + (f"（仅分类：{', '.join(sorted(cats_filter))}）" if cats_filter else ""))
+
+    results = {}
+
+    def do(src):
+        return src, fetch_source(src, http_cache.get(src["id"]), timeout=args.timeout, retries=args.retries,
+                                 use_cache=not args.no_cache, workers=args.workers, now=now)
+
+    others = [s for s in sources if s.get("type") != "youtube"]
+    yts = [s for s in sources if s.get("type") == "youtube"]
+
+    def fetch_youtube_all():
+        # YouTube RSS 间歇性 503：错峰微抖动并发 + 短间隔快速重试；仍失败则回退到 http_cache / 上次数据
+        def do_yt(pair):
+            idx, src = pair
+            if idx > 0:
+                time.sleep(random.uniform(0.08, 0.25))
+            return do(src)
+        with cf.ThreadPoolExecutor(max(1, min(8, args.workers))) as ex:
+            for src, res in ex.map(do_yt, enumerate(yts)):
+                results[src["id"]] = res
+
+    # 新闻类信源与 YouTube 频道并行抓取，缩短整体耗时
+    with cf.ThreadPoolExecutor(2) as outer:
+        yt_future = outer.submit(fetch_youtube_all) if yts else None
+        with cf.ThreadPoolExecutor(max(1, args.workers)) as ex:
+            for src, res in ex.map(do, others):
+                results[src["id"]] = res
+        if yt_future:
+            yt_future.result()
+
+    all_items, healths = [], []
+    for src in sources:
+        items, health, entry = results[src["id"]]
+        if entry is not None:
+            http_cache[src["id"]] = entry
+        # 兼容旧数据：没有 http 缓存时，失败则沿用上次 feeds.json 中该源的条目
+        if health["status"] == "error" and prev_items:
+            kept = []
+            for p in prev_items:
+                if p.get("source_id") != src["id"]:
+                    continue
+                pu = parse_date(p.get("published_utc")) if p.get("published_utc") else None
+                if pu is None or (now - pu).days <= MAX_AGE_DAYS:
+                    q = dict(p)
+                    q["_published"] = pu
+                    q["_weight"] = float(src.get("weight", 1.0))
+                    kept.append(q)
+            if kept:
+                items = kept
+                health.update(status="cached_fallback", item_count=len(kept), from_cache=True)
+        healths.append(health)
+        if health["status"] in ("error", "cached_fallback"):
+            log(f"  ✗ {src['name']}: {health['error']}（{health['status']}，{health['item_count']} 条）")
+        all_items.extend(items)
+
+    # --category 局部更新时保留其他分类的旧条目
+    if cats_filter:
+        for p in prev_items:
+            if p.get("category") in cats_filter:
+                continue
+            q = dict(p)
+            q["_published"] = parse_date(p.get("published_utc")) if p.get("published_utc") else None
+            src_w = next((s.get("weight", 1.0) for s in cfg["sources"] if s["id"] == p.get("source_id")), 1.0)
+            q["_weight"] = float(src_w)
+            all_items.append(q)
+
+    fresh = []
+    for it in all_items:
+        p = it.get("_published")
+        if p is not None and ((now - p).days > MAX_AGE_DAYS or p > now + dt.timedelta(days=2)):
+            continue
+        fresh.append(it)
+
+    deduped, removed = dedupe(fresh)
+
+    for it in deduped:
+        fs = first_seen.get(it["id"]) or it.get("first_seen_shanghai")
+        if not fs:
+            fs = sh_str(now)
+        first_seen[it["id"]] = fs
+        it["first_seen_shanghai"] = fs
+        if it.get("_published") is None:
+            it["_sort_time"] = parse_sh(fs) or now
+            it["published_utc"] = None
+            it["published_shanghai"] = None
+        else:
+            it["_sort_time"] = it["_published"]
+            it["published_utc"] = iso_utc(it["_published"])
+            it["published_shanghai"] = sh_str(it["_published"])
+
+    videos = [it for it in deduped if it.get("kind") == "video"]
+    enrich_durations(videos, duration_cache, enabled=not args.skip_durations,
+                     workers=max(2, min(8, args.workers)), timeout=min(args.timeout, 8.0))
+
+    for it in deduped:
+        it["score"] = score_item(it, now)
+        it["canonical_url"] = canonical_url(it.get("url", ""))
+    deduped, clustered_count = cluster_events(deduped)
+
+    live_ids = {it["id"] for it in deduped}
+    first_seen = {k: v for k, v in first_seen.items() if k in live_ids}
+
+    deduped.sort(key=lambda x: x["_sort_time"], reverse=True)
+    videos.sort(key=lambda x: x["_sort_time"], reverse=True)
+
+    def within(it, hours):
+        return it.get("_sort_time") is not None and (now - it["_sort_time"]).total_seconds() <= hours * 3600
+
+    status_by_id = {h["id"]: h for h in healths}
+    prev_status = {s["id"]: s for s in (prev.get("sources", []) if isinstance(prev, dict) else [])}
+    src_status = []
+    for s in cfg["sources"]:
+        if not s.get("enabled", True):
+            continue
+        st = {"id": s["id"], "name": s["name"], "category": s["category"], "type": s.get("type", "rss"),
+              "url": s["url"], "weight": s.get("weight", 1.0), "language": s.get("language", "en")}
+        if s.get("track"):
+            st.update(track=s["track"], channel_id=s.get("channel_id"), tagline=s.get("tagline", ""))
+        h = status_by_id.get(s["id"])
+        if h:
+            st.update(ok=h["status"] in ("ok", "not_modified"), status=h["status"], item_count=h["item_count"],
+                      error=h["error"])
+        elif s["id"] in prev_status:  # 局部更新中未抓取的分类，沿用上次状态
+            ps = prev_status[s["id"]]
+            st.update(ok=ps.get("ok", True), status=ps.get("status", "ok"), item_count=ps.get("item_count", 0),
+                      error=ps.get("error"))
+        else:
+            st.update(ok=True, status="skipped", item_count=0, error=None)
+        src_status.append(st)
+
+    cat_stats = []
+    for c in cfg["categories"]:
+        ci = [it for it in deduped if it["category"] == c["id"]]
+        cs = [s for s in src_status if s["category"] == c["id"]]
+        cat_stats.append({**c, "source_count": len(cs), "source_ok": sum(1 for s in cs if s.get("ok")),
+                          "item_count": len(ci), "items_24h": sum(1 for it in ci if within(it, 24)),
+                          "items_48h": sum(1 for it in ci if within(it, 48))})
+
+    enabled_sources = [s for s in cfg["sources"] if s.get("enabled", True)]
+    dur_known = sum(1 for v in videos if v.get("duration_seconds") is not None)
+    hcount = lambda st: sum(1 for h in healths if h["status"] == st)  # noqa: E731
+    failed = [{"id": h["id"], "name": h["name"], "category": h["category"], "status": h["status"],
+               "http_status": h["http_status"], "error": h["error"], "item_count": h["item_count"]}
+              for h in healths if h["status"] in ("error", "cached_fallback")]
+    stats = {
+        "source_count": len(enabled_sources),
+        "source_fetched": len(healths),
+        "source_ok": hcount("ok") + hcount("not_modified"),
+        "source_not_modified": hcount("not_modified"),
+        "source_cached_fallback": hcount("cached_fallback"),
+        "source_failed": hcount("error") + hcount("cached_fallback"),
+        "news_source_count": sum(1 for s in enabled_sources if s.get("type") != "youtube"),
+        "youtube_channel_count": sum(1 for s in enabled_sources if s.get("type") == "youtube"),
+        "item_count": len(deduped),
+        "video_count": len(videos),
+        "items_24h": sum(1 for it in deduped if within(it, 24)),
+        "items_48h": sum(1 for it in deduped if within(it, 48)),
+        "videos_48h": sum(1 for v in videos if within(v, 48)),
+        "duplicates_removed": removed,
+        "events_clustered": clustered_count,
+        "duration_known": dur_known,
+        "duration_coverage": round(dur_known / len(videos), 4) if videos else 0,
+        "shorts_count": sum(1 for v in videos if v.get("is_short")),
+        "elapsed_seconds": round(time.monotonic() - t_start, 1),
+    }
+
+    data = {
+        "site": cfg.get("site", {}),
+        "updated_at_utc": iso_utc(now),
+        "updated_at_shanghai": sh_str(now),
+        "timezone": "Asia/Shanghai (UTC+8)",
+        "stats": stats,
+        "categories": cat_stats,
+        "youtube_tracks": cfg.get("youtube_tracks", []),
+        "sources": src_status,
+        "failed_sources": failed,
+        "items": [public_item(it) for it in deduped],
+        "videos": [public_item(v) for v in videos],
+    }
+    health_doc = build_health(healths, now, time.monotonic() - t_start,
+                              {"item_count": len(deduped), "video_count": len(videos),
+                               "duplicates_removed": removed, "duration_known": dur_known})
+    brief_md, brief_total = build_morning_brief(data, deduped, now, hours=args.hours)
+
+    if not args.dry_run:
+        atomic_write(paths.feeds_json, json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+        js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        atomic_write(paths.feeds_js, "// 由 scripts/fetch_feeds.py 自动生成，请勿手工编辑\nwindow.TONGSHI_DATA = " + js + ";\n")
+        atomic_write(paths.brief_md, brief_md)
+        atomic_write(paths.health, json.dumps(health_doc, ensure_ascii=False, indent=1) + "\n")
+        if not args.no_cache:
+            atomic_write(paths.http_cache, json.dumps(http_cache, ensure_ascii=False, separators=(",", ":")) + "\n")
+        atomic_write(paths.duration_cache, json.dumps(duration_cache, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
+        atomic_write(paths.first_seen, json.dumps(first_seen, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
+
+    log("")
+    log("=" * 66)
+    log(f"更新完成：{data['updated_at_shanghai']}（上海时间 UTC+8）  用时 {stats['elapsed_seconds']}s"
+        + ("  [dry-run：未写入文件]" if args.dry_run else ""))
+    log(f"信源：健康 {stats['source_ok']}/{len(healths)}（其中 304 复用缓存 {stats['source_not_modified']}），"
+        f"失败回退缓存 {stats['source_cached_fallback']}，彻底失败 {hcount('error')}")
+    for c in cat_stats:
+        log(f"  - {c['name']}: 信源 {c['source_ok']}/{c['source_count']}，条目 {c['item_count']}，"
+            f"24h {c['items_24h']}，48h {c['items_48h']}")
+    log(f"条目总数 {stats['item_count']}（去重移除 {removed}，跨源聚类 {clustered_count}），其中 24h {stats['items_24h']}，48h {stats['items_48h']}")
+    log(f"YouTube 视频 {stats['video_count']}，48h 内 {stats['videos_48h']}，时长覆盖 {dur_known}/{len(videos)}"
+        f"（{stats['duration_coverage'] * 100:.1f}%），Shorts {stats['shorts_count']}")
+    log(f"晨报候选 {brief_total} 条（{args.hours}h 窗口）")
+    if not args.dry_run:
+        log("输出：data/feeds.json，site/feeds-data.js，data/morning_brief_candidates.md，data/health.json")
+    if failed:
+        log("异常信源：")
+        for f in failed:
+            log(f"  - {f['name']} [{f['category']}] {f['status']}: {f['error']}")
+    log("=" * 66)
+    return {"data": data, "health": health_doc, "brief": brief_md, "brief_total": brief_total}
+
+
+def build_parser():
+    ap = argparse.ArgumentParser(description="通事资讯站 · 多源数据更新（纯 Python 标准库）")
+    ap.add_argument("--category", action="append", metavar="ID",
+                    help="只更新指定分类（可重复），如 tech_ai / vc_hardtech / geopolitics / markets_macro / gadgets_mobile / youtube")
+    ap.add_argument("--hours", type=float, default=24, help="晨报候选时间窗口（小时），默认 24")
+    ap.add_argument("--no-cache", action="store_true", help="不发送条件请求，也不写入 http_cache.json")
+    ap.add_argument("--skip-durations", "--no-duration", dest="skip_durations", action="store_true",
+                    help="跳过 YouTube 时长补全（快速运行）")
+    ap.add_argument("--timeout", type=float, default=10.0, help="单次请求超时（秒），默认 10")
+    ap.add_argument("--retries", type=int, default=3, help="单个请求最大尝试次数，默认 3（YouTube 频道至少 8 次快速重试）")
+    ap.add_argument("--workers", type=int, default=12, help="并发线程数，默认 12")
+    ap.add_argument("--dry-run", action="store_true", help="抓取并打印摘要，但不写入任何文件")
+    ap.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
+    return ap
+
+
+def main(argv=None):
+    args = build_parser().parse_args(argv)
+    run(args)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
