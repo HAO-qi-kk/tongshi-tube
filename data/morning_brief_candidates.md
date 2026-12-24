@@ -1,10 +1,10 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-24 17:47（上海时间 UTC+8）
-- 数据更新：2026-12-24 17:47（上海时间 UTC+8）
+- 生成时间：2026-12-24 17:48（上海时间 UTC+8）
+- 数据更新：2026-12-24 17:48（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 168 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 169 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
@@ -12,7 +12,7 @@
    - 链接：https://eieio.games/shellvetica ｜ 讨论：https://news.ycombinator.com/item?id=51025885
 2. **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 14:01
-   - 摘要：HN 热榜第 1 位 · 285 分 · 106 条讨论。
+   - 摘要：HN 热榜第 1 位 · 287 分 · 106 条讨论。
    - 链接：https://fermionresearch.com/research/neutrino-2 ｜ 讨论：https://news.ycombinator.com/item?id=51033885
 3. **2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-24 19:28
@@ -39,14 +39,14 @@
    - 来源：Data Center Dynamics ｜ 时间：2026-12-24 17:23
    - 摘要：139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July.
    - 链接：https://datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand
-3. **腾讯控股获南向资金净买入3.94亿港元**
+3. **绿通科技：控股股东提议5000万至8000万元回购股份**
+   - 来源：36氪 ｜ 时间：2026-12-24 17:47
+   - 摘要：绿通科技公告，公司收到控股股东、实际控制人、董事长张志江提议，拟使用首次公开发行股票取得的部分超募资金，以集中竞价交易方式回购公司A股股份，回购资金总额不低于5000万元且不超过8000万元。
+   - 链接：https://36kr.com/newsflashes/4126020500968200
+4. **腾讯控股获南向资金净买入3.94亿港元**
    - 来源：36氪 ｜ 时间：2026-12-24 17:46
    - 摘要：南向资金净买入6.64亿港元，腾讯控股、汇丰控股、MINIMAX-W净买入额位列前三，分别获净买入3.94亿港元、3.73亿港元、2.35亿港元。
    - 链接：https://36kr.com/newsflashes/4126041806770695
-4. **宁德时代：控股股东向上海交大教育基金会捐赠150万股完成过户**
-   - 来源：36氪 ｜ 时间：2026-12-24 17:46
-   - 摘要：宁德时代公告，公司控股股东厦门瑞庭向上海交通大学教育发展基金会无偿捐赠150万股A股股份的过户手续已全部办理完毕。
-   - 链接：https://36kr.com/newsflashes/4126041072980745
 5. **Mouser Highlights RF Design Resources for Next-Generation Connected Systems**
    - 来源：EE News Europe ｜ 时间：2026-12-24 17:00
    - 摘要：As wireless connectivity becomes part of more electronic products, engineers must consider the performance of the entire RF signal path.

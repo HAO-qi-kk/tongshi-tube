@@ -12,7 +12,7 @@
    - 链接：https://eieio.games/shellvetica
 2. **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 14:01
-   - 摘要：HN 热榜第 1 位 · 285 分 · 106 条讨论。
+   - 摘要：HN 热榜第 1 位 · 287 分 · 106 条讨论。
    - 链接：https://fermionresearch.com/research/neutrino-2
 3. **AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-24 18:00
@@ -56,10 +56,10 @@
    - 来源：Data Center Dynamics ｜ 时间：2026-12-24 17:23
    - 摘要：139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July.
    - 链接：https://datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand
-6. **腾讯控股获南向资金净买入3.94亿港元**
-   - 来源：36氪 ｜ 时间：2026-12-24 17:46
-   - 摘要：南向资金净买入6.64亿港元，腾讯控股、汇丰控股、MINIMAX-W净买入额位列前三，分别获净买入3.94亿港元、3.73亿港元、2.35亿港元。
-   - 链接：https://36kr.com/newsflashes/4126041806770695
+6. **绿通科技：控股股东提议5000万至8000万元回购股份**
+   - 来源：36氪 ｜ 时间：2026-12-24 17:47
+   - 摘要：绿通科技公告，公司收到控股股东、实际控制人、董事长张志江提议，拟使用首次公开发行股票取得的部分超募资金，以集中竞价交易方式回购公司A股股份，回购资金总额不低于5000万元且不超过8000万元。
+   - 链接：https://36kr.com/newsflashes/4126020500968200
 
 ## 国际政治与地缘局势（精选 6 条 / 近 7 天共 244 条）
 
