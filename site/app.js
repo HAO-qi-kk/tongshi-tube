@@ -81,7 +81,9 @@
     news: { window: '24', cat: 'all', q: '', source: '', sort: 'rank', hideRead: false, limit: PAGE },
     yt: { window: '48', track: 'all', q: '', channel: '', duration: 'all', hideWatched: false, hideShorts: true, limit: PAGE },
     papers: { topic: 'all', q: '' },
-    macro: { sub: 'all', ticker: 'all' },
+    macro: { sub: 'cninfo', ticker: 'all' },
+    cninfo: { event: 'all', q: '' },
+    dir: { board: 'all', sector: 'all', layer: 'all', q: '', atlasOnly: false, limit: 60 },
     fav: load(LS.fav, {}),
     read: load(LS.read, {}),
     later: load(LS.later, {}),
@@ -524,31 +526,29 @@
   }
 
   function renderMacro() {
-    var mc = state.data && state.data.macro_calendar;
-    if (!mc) {
-      $('#macroContent').innerHTML = '<div class="empty">暂无宏观与 SEC 公告数据，请先运行 ./update_local.sh。</div>';
-      return;
-    }
+    var mc = (state.data && state.data.macro_calendar) || {};
     var mf = state.macro;
-    $('#macroMeta').textContent = 'SEC EDGAR 官方公告 ' + (mc.sec_filings ? mc.sec_filings.length : 0) + ' 条（' + (mc.sec_ok_count || 0) + '/' + (mc.sec_total_count || 0) + ' 家公司）· 央行与宏观官方发布 ' + (mc.macro_releases ? mc.macro_releases.length : 0) + ' 条';
+    if (mf.sub === 'all') mf.sub = 'cninfo';
+    var cn = mc.cninfo_filings || { items: [] };
+    var dir = window.TONGSHI_CHINA_HARDTECH;
+    $('#macroMeta').textContent = '巨潮资讯 A 股龙头公告 ' + ((cn.items || []).length) + ' 条（' + (cn.ok_count || 0) + '/' + (cn.company_count || 0) + ' 家）' +
+      ' · SEC EDGAR 公告 ' + ((mc.sec_filings || []).length) + ' 条（' + (mc.sec_ok_count || 0) + '/' + (mc.sec_total_count || 0) + ' 家）' +
+      ' · 中国硬科技公司库 ' + (dir && dir.r ? dir.r.length : 0) + ' 家' +
+      ' · 官方宏观 ' + ((mc.macro_releases || []).length) + ' 条';
     $$('#macroSub button').forEach(function (b) { b.classList.toggle('active', b.dataset.sub === mf.sub); });
 
-    var showTickers = mf.sub !== 'macro';
     var tbox = $('#macroTickers');
-    tbox.hidden = !showTickers;
-    if (showTickers) {
-      var thtml = '<button class="cat-tab' + (mf.ticker === 'all' ? ' active' : '') + '" data-ticker="all">全部公司<span class="n">' + (mc.sec_filings ? mc.sec_filings.length : 0) + '</span></button>';
+    tbox.hidden = mf.sub !== 'sec';
+    $('#cninfoFilters').hidden = mf.sub !== 'cninfo';
+    $('#dirFilters').hidden = mf.sub !== 'china';
+
+    if (mf.sub === 'sec') {
+      var thtml = '<button class="cat-tab' + (mf.ticker === 'all' ? ' active' : '') + '" data-ticker="all">全部公司<span class="n">' + ((mc.sec_filings || []).length) + '</span></button>';
       (mc.companies || []).forEach(function (c) {
-        thtml += '<button class="cat-tab' + (mf.ticker === c.ticker ? ' active' : '') + '" data-ticker="' + esc(c.ticker) + '" title="' + esc(c.name) + '">' + esc(c.ticker) + '<span class="n">' + (c.count || 0) + '</span></button>';
+        thtml += '<button class="cat-tab' + (mf.ticker === c.ticker ? ' active' : '') + '" data-ticker="' + esc(c.ticker) + '" title="' + esc(c.name + (c.sector ? ' · ' + c.sector : '')) + '">' + esc(c.ticker) + '<span class="n">' + (c.count || 0) + '</span></button>';
       });
       tbox.innerHTML = thtml;
-    }
-
-    var blocks = [];
-    if (mf.sub === 'all' || mf.sub === 'sec') {
-      var filings = (mc.sec_filings || []).filter(function (f) {
-        return mf.ticker === 'all' || f.ticker === mf.ticker;
-      });
+      var filings = (mc.sec_filings || []).filter(function (f) { return mf.ticker === 'all' || f.ticker === mf.ticker; });
       var rows = filings.length ? filings.map(function (f) {
         return '<div class="sec-row">' +
           '<span class="sec-date">' + esc(f.filing_date) + '</span>' +
@@ -559,23 +559,152 @@
           '<a class="sec-open" href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">SEC 原文</a>' +
           '</div>';
       }).join('') : '<div class="empty">当前公司暂无已抓取的重大公告。</div>';
-      blocks.push('<div class="macro-block"><h3><span>重点公司 SEC EDGAR 官方公告</span><span class="muted">8-K / 10-Q / 10-K / 20-F / 6-K</span></h3>' + rows + '</div>');
+      $('#macroContent').innerHTML = '<div class="macro-grid"><div class="macro-block"><h3><span>美股硬科技 SEC EDGAR 官方公告（35 家产业链龙头）</span><span class="muted">8-K / 10-Q / 10-K / 20-F / 6-K · 每家保留最新 ' + 4 + ' 条实质公告</span></h3>' + rows + '</div></div>';
+      return;
     }
 
-    if (mf.sub === 'all' || mf.sub === 'macro') {
-      var rels = mc.macro_releases || [];
-      var mrows = rels.length ? rels.map(function (m) {
-        return '<article class="news-item" data-id="' + esc(m.id) + '">' +
-          '<div class="news-time"><span class="abs">' + esc((m.published_shanghai || '').slice(5) || '官方发布') + '</span></div>' +
-          '<div class="news-body"><h3 class="news-title"><a href="' + esc(m.url) + '" target="_blank" rel="noopener noreferrer">' + esc(m.title) + '</a></h3>' +
-          '<div class="news-meta"><span class="src-name">' + esc(m.source_name) + '</span><span class="tag">官方发布</span></div>' +
-          (m.summary ? '<p class="news-sum">' + esc(m.summary) + '</p>' : '') +
-          '</div><div class="news-actions">' + actionButtons(m) + '</div></article>';
-      }).join('') : '<div class="empty">暂无官方宏观发布条目。</div>';
-      blocks.push('<div class="macro-block"><h3><span>央行与宏观官方发布时间线</span><span class="muted">BLS · BEA · Fed · ECB · SEC · BIS</span></h3><div class="news-list">' + mrows + '</div></div>');
+    if (mf.sub === 'cninfo') {
+      renderCninfo(cn);
+      return;
     }
 
-    $('#macroContent').innerHTML = '<div class="macro-grid">' + blocks.join('') + '</div>';
+    if (mf.sub === 'china') {
+      renderDirectory();
+      return;
+    }
+
+    var rels = mc.macro_releases || [];
+    var mrows = rels.length ? rels.map(function (m) {
+      return '<article class="news-item" data-id="' + esc(m.id) + '">' +
+        '<div class="news-time"><span class="abs">' + esc((m.published_shanghai || '').slice(5) || '官方发布') + '</span></div>' +
+        '<div class="news-body"><h3 class="news-title"><a href="' + esc(m.url) + '" target="_blank" rel="noopener noreferrer">' + esc(m.title) + '</a></h3>' +
+        '<div class="news-meta"><span class="src-name">' + esc(m.source_name) + '</span><span class="tag">官方发布</span></div>' +
+        (m.summary ? '<p class="news-sum">' + esc(m.summary) + '</p>' : '') +
+        '</div><div class="news-actions">' + actionButtons(m) + '</div></article>';
+    }).join('') : '<div class="empty">暂无官方宏观发布条目。</div>';
+    $('#macroContent').innerHTML = '<div class="macro-grid"><div class="macro-block"><h3><span>央行与宏观官方发布时间线</span><span class="muted">BLS · BEA · Fed · ECB · SEC · BIS</span></h3><div class="news-list">' + mrows + '</div></div></div>';
+  }
+
+  function cninfoEventClass(ev) {
+    if (/年报|半年报/.test(ev)) return 'annual';
+    if (/季报|业绩/.test(ev)) return 'earnings';
+    if (/合同/.test(ev)) return 'revenue';
+    if (/扩产|投资/.test(ev)) return 'capex';
+    if (/并购/.test(ev)) return 'deal';
+    if (/定增|回购|分红/.test(ev)) return 'finance';
+    return 'other';
+  }
+
+  function renderCninfo(cn) {
+    var cf = state.cninfo;
+    var all = cn.items || [];
+    var counts = {};
+    all.forEach(function (f) { counts[f.event_type] = (counts[f.event_type] || 0) + 1; });
+    var order = ['年报', '半年报', '季报', '业绩快报/预告', '重大合同', '扩产/投资', '并购重组', '回购', '定增融资', '研发进展', '分红'];
+    var evs = order.filter(function (e) { return counts[e]; }).concat(Object.keys(counts).filter(function (e) { return order.indexOf(e) === -1; }));
+    if (cf.event !== 'all' && !counts[cf.event]) cf.event = 'all';
+    $('#cninfoEvents').innerHTML = '<span class="pill-label">事件</span><button class="pill' + (cf.event === 'all' ? ' active' : '') + '" data-cev="all">全部<span class="n">' + all.length + '</span></button>' +
+      evs.map(function (e) { return '<button class="pill' + (cf.event === e ? ' active' : '') + '" data-cev="' + esc(e) + '">' + esc(e) + '<span class="n">' + counts[e] + '</span></button>'; }).join('');
+    var q = (cf.q || '').toLowerCase();
+    var list = all.filter(function (f) {
+      if (cf.event !== 'all' && f.event_type !== cf.event) return false;
+      if (!q) return true;
+      return (f.name + ' ' + f.code + ' ' + f.title + ' ' + f.event_type).toLowerCase().indexOf(q) !== -1;
+    });
+    var rows = list.length ? list.map(function (f) {
+      return '<div class="sec-row cninfo-row">' +
+        '<span class="sec-date">' + esc(f.date) + '</span>' +
+        '<span class="sec-ticker" title="' + esc(f.name) + '">' + esc(f.code) + '</span>' +
+        '<span class="cninfo-name"><a href="' + esc(f.stock_url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.name) + '</a></span>' +
+        '<div class="sec-desc"><span class="sec-event sec-event-' + esc(cninfoEventClass(f.event_type)) + '">' + esc(f.event_type) + '</span>' +
+          '<span class="tx"><a href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.title) + '</a></span></div>' +
+        '<a class="sec-open" href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">巨潮 PDF</a>' +
+        '</div>';
+    }).join('') : '<div class="empty">没有符合条件的巨潮公告。</div>';
+    $('#macroContent').innerHTML = '<div class="macro-grid"><div class="macro-block"><h3><span>A 股硬科技龙头 · 巨潮资讯官方公告</span><span class="muted">已过滤例行/程序性公告 · 点击直达官方 PDF</span></h3>' + rows + '</div></div>';
+  }
+
+  var DIR_PAGE = 60;
+  function dirRows() {
+    var D = window.TONGSHI_CHINA_HARDTECH;
+    if (!D || !D.r) return null;
+    if (!state.dirCache) {
+      state.dirCache = D.r.map(function (r) {
+        var o = {
+          code: r[0], orgId: r[1], name: r[2], board: r[3], sector: r[4],
+          industry: r[5] >= 0 ? D.i[r[5]] : '', subseg: r[6] >= 0 ? D.g[r[6]] : '',
+          layer: r[7], atlas: r[8] >= 0 ? D.a[r[8]] : ''
+        };
+        o.hay = [o.code, o.name, D.b[o.board], D.s[o.sector], o.industry.replace(/-/g, ' '), o.subseg, D.l[o.layer], o.atlas].join(' ').toLowerCase();
+        return o;
+      });
+    }
+    return state.dirCache;
+  }
+
+  function pillGroup(label, items, current, attr, counts, total) {
+    return '<span class="pill-label">' + label + '</span><button class="pill' + (current === 'all' ? ' active' : '') + '" data-' + attr + '="all">全部<span class="n">' + total + '</span></button>' +
+      items.map(function (it, idx) {
+        return '<button class="pill' + (String(current) === String(idx) ? ' active' : '') + '" data-' + attr + '="' + idx + '">' + esc(it) + '<span class="n">' + (counts[idx] || 0) + '</span></button>';
+      }).join('');
+  }
+
+  function renderDirectory() {
+    var D = window.TONGSHI_CHINA_HARDTECH;
+    var rows = dirRows();
+    if (!rows) {
+      $('#macroContent').innerHTML = '<div class="empty">中国硬科技公司库数据尚未生成，请先运行 ./update_local.sh。</div>';
+      return;
+    }
+    var f = state.dir;
+    var q = (f.q || '').toLowerCase();
+    var terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    function base(r) { // 搜索 + 图谱开关
+      if (f.atlasOnly && !r.atlas) return false;
+      for (var i = 0; i < terms.length; i++) if (r.hay.indexOf(terms[i]) === -1) return false;
+      return true;
+    }
+    var pool = rows.filter(base);
+    // 各维度计数：在其它维度已筛选的范围内统计
+    function pass(r, skip) {
+      if (skip !== 'board' && f.board !== 'all' && String(r.board) !== String(f.board)) return false;
+      if (skip !== 'sector' && f.sector !== 'all' && String(r.sector) !== String(f.sector)) return false;
+      if (skip !== 'layer' && f.layer !== 'all' && String(r.layer) !== String(f.layer)) return false;
+      return true;
+    }
+    var bc = [], sc = [], lc = [];
+    pool.forEach(function (r) {
+      if (pass(r, 'board')) bc[r.board] = (bc[r.board] || 0) + 1;
+      if (pass(r, 'sector')) sc[r.sector] = (sc[r.sector] || 0) + 1;
+      if (pass(r, 'layer')) lc[r.layer] = (lc[r.layer] || 0) + 1;
+    });
+    $('#dirBoards').innerHTML = pillGroup('板块', D.b, f.board, 'dboard', bc, pool.filter(function (r) { return pass(r, 'board'); }).length);
+    $('#dirSectors').innerHTML = pillGroup('赛道', D.s, f.sector, 'dsector', sc, pool.filter(function (r) { return pass(r, 'sector'); }).length);
+    $('#dirLayers').innerHTML = pillGroup('产业链环节', D.l, f.layer, 'dlayer', lc, pool.filter(function (r) { return pass(r, 'layer'); }).length);
+
+    var list = pool.filter(function (r) { return pass(r, ''); });
+    var atlasN = list.filter(function (r) { return !!r.atlas; }).length;
+    $('#dirCount').textContent = '共收录 ' + rows.length + ' 家 · 当前筛选 ' + list.length + ' 家（其中产业链图谱核心标的 ' + atlasN + ' 家）· 数据更新 ' + (D.u || '') + '（上海时间）';
+    var shown = list.slice(0, f.limit);
+    var html = shown.map(function (r) {
+      var url = 'http://www.cninfo.com.cn/new/disclosure/stock?stockCode=' + encodeURIComponent(r.code) + '&orgId=' + encodeURIComponent(r.orgId);
+      return '<div class="dir-row">' +
+        '<span class="dir-code">' + esc(r.code) + '</span>' +
+        '<span class="dir-name">' + esc(r.name) + '</span>' +
+        '<span class="dir-badges">' +
+          '<span class="badge badge-board">' + esc(D.b[r.board]) + '</span>' +
+          '<span class="badge badge-sector">' + esc(D.s[r.sector]) + '</span>' +
+          '<span class="badge badge-layer badge-layer-' + esc(r.layer) + '">' + esc(D.l[r.layer]) + '</span>' +
+          (r.subseg ? '<span class="badge badge-sub">' + esc(r.subseg) + '</span>' : '') +
+          (r.atlas ? '<span class="badge badge-atlas" title="' + esc(r.atlas) + '">产业链图谱收录</span>' : '') +
+        '</span>' +
+        '<span class="dir-ind" title="' + esc(r.industry) + '">' + esc(r.industry.replace(/-/g, ' · ')) + '</span>' +
+        '<a class="sec-open" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">巨潮主页</a>' +
+        '</div>';
+    }).join('');
+    if (!list.length) html = '<div class="empty">没有符合条件的公司，换个关键词试试。</div>';
+    if (list.length > shown.length) html += '<div class="dir-more"><button class="btn" id="dirMore">加载更多（已显示 ' + shown.length + ' / ' + list.length + '）</button></div>';
+    $('#macroContent').innerHTML = '<div class="dir-list">' + html + '</div>';
   }
 
   // ---------------------------------------------------------------- views
@@ -973,6 +1102,29 @@
     $('#macroTickers').addEventListener('click', function (e) {
       var b = e.target.closest('[data-ticker]'); if (!b) return;
       state.macro.ticker = b.dataset.ticker; renderMacro();
+    });
+    $('#cninfoEvents').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-cev]'); if (!b) return;
+      state.cninfo.event = b.dataset.cev; renderMacro();
+    });
+    $('#cninfoSearch').addEventListener('input', debounce(function (e) { state.cninfo.q = e.target.value.trim(); renderMacro(); }, 120));
+    $('#dirBoards').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-dboard]'); if (!b) return;
+      state.dir.board = b.dataset.dboard; state.dir.limit = DIR_PAGE; renderDirectory();
+    });
+    $('#dirSectors').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-dsector]'); if (!b) return;
+      state.dir.sector = b.dataset.dsector; state.dir.limit = DIR_PAGE; renderDirectory();
+    });
+    $('#dirLayers').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-dlayer]'); if (!b) return;
+      state.dir.layer = b.dataset.dlayer; state.dir.limit = DIR_PAGE; renderDirectory();
+    });
+    $('#dirSearch').addEventListener('input', debounce(function (e) { state.dir.q = e.target.value.trim(); state.dir.limit = DIR_PAGE; renderDirectory(); }, 120));
+    $('#dirAtlasOnly').addEventListener('change', function (e) { state.dir.atlasOnly = e.target.checked; state.dir.limit = DIR_PAGE; renderDirectory(); });
+    $('#macroContent').addEventListener('click', function (e) {
+      var b = e.target.closest('#dirMore'); if (!b) return;
+      state.dir.limit += DIR_PAGE; renderDirectory();
     });
     $('#newsSearch').addEventListener('input', debounce(function (e) { state.news.q = e.target.value.trim(); state.news.limit = PAGE; renderNews(); }, 150));
     $('#newsSource').addEventListener('change', function (e) { state.news.source = e.target.value; state.news.limit = PAGE; renderNews(); });

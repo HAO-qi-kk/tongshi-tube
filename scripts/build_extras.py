@@ -55,16 +55,47 @@ _ARXIV_ID_RE = re.compile(
 )
 
 DEFAULT_SEC_COMPANIES = [
-    {"ticker": "NVDA", "name": "NVIDIA", "cik": "0001045810"},
-    {"ticker": "AAPL", "name": "Apple", "cik": "0000320193"},
-    {"ticker": "MSFT", "name": "Microsoft", "cik": "0000789019"},
-    {"ticker": "AMD", "name": "AMD", "cik": "0000002488"},
-    {"ticker": "AVGO", "name": "Broadcom", "cik": "0001730168"},
-    {"ticker": "META", "name": "Meta Platforms", "cik": "0001326801"},
-    {"ticker": "GOOGL", "name": "Alphabet", "cik": "0001652044"},
-    {"ticker": "TSM", "name": "TSMC", "cik": "0001046179"},
-    {"ticker": "ASML", "name": "ASML", "cik": "0000937966"},
+    # 既有 9 家
+    {"ticker": "NVDA", "name": "NVIDIA", "cik": "0001045810", "sector": "AI 芯片与平台"},
+    {"ticker": "AAPL", "name": "Apple", "cik": "0000320193", "sector": "消费电子与平台"},
+    {"ticker": "MSFT", "name": "Microsoft", "cik": "0000789019", "sector": "云与软件"},
+    {"ticker": "AMD", "name": "AMD", "cik": "0000002488", "sector": "AI 芯片与平台"},
+    {"ticker": "AVGO", "name": "Broadcom", "cik": "0001730168", "sector": "AI 芯片与平台"},
+    {"ticker": "META", "name": "Meta Platforms", "cik": "0001326801", "sector": "云与软件"},
+    {"ticker": "GOOGL", "name": "Alphabet", "cik": "0001652044", "sector": "云与软件"},
+    {"ticker": "TSM", "name": "TSMC", "cik": "0001046179", "sector": "晶圆代工"},
+    {"ticker": "ASML", "name": "ASML", "cik": "0000937966", "sector": "半导体设备与 EDA"},
+    # 半导体设备与 EDA
+    {"ticker": "AMAT", "name": "Applied Materials", "cik": "0000006951", "sector": "半导体设备与 EDA"},
+    {"ticker": "LRCX", "name": "Lam Research", "cik": "0000707549", "sector": "半导体设备与 EDA"},
+    {"ticker": "KLAC", "name": "KLA", "cik": "0000319201", "sector": "半导体设备与 EDA"},
+    {"ticker": "SNPS", "name": "Synopsys", "cik": "0000883241", "sector": "半导体设备与 EDA"},
+    {"ticker": "CDNS", "name": "Cadence", "cik": "0000813672", "sector": "半导体设备与 EDA"},
+    # 存储 / 逻辑 / 模拟 / 功率半导体
+    {"ticker": "MU", "name": "Micron", "cik": "0000723125", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "MRVL", "name": "Marvell", "cik": "0001835632", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "ARM", "name": "Arm Holdings", "cik": "0001973239", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "INTC", "name": "Intel", "cik": "0000050863", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "QCOM", "name": "Qualcomm", "cik": "0000804328", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "TXN", "name": "Texas Instruments", "cik": "0000097476", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "ADI", "name": "Analog Devices", "cik": "0000006281", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "ON", "name": "onsemi", "cik": "0001097864", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "WOLF", "name": "Wolfspeed", "cik": "0000895419", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "NXPI", "name": "NXP Semiconductors", "cik": "0001413447", "sector": "存储/逻辑/模拟/功率半导体"},
+    {"ticker": "MCHP", "name": "Microchip", "cik": "0000827054", "sector": "存储/逻辑/模拟/功率半导体"},
+    # 数据中心散热 / 光互联 / 服务器 / 云 / 机器人
+    {"ticker": "VRT", "name": "Vertiv", "cik": "0001674101", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "ANET", "name": "Arista Networks", "cik": "0001596532", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "COHR", "name": "Coherent", "cik": "0000820318", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "LITE", "name": "Lumentum", "cik": "0001633978", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "SMCI", "name": "Supermicro", "cik": "0001375365", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "DELL", "name": "Dell Technologies", "cik": "0001571996", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "AMZN", "name": "Amazon", "cik": "0001018724", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "ORCL", "name": "Oracle", "cik": "0001341439", "sector": "数据中心/光互联/服务器/云"},
+    {"ticker": "TSLA", "name": "Tesla", "cik": "0001318605", "sector": "电动车/机器人/能源"},
+    {"ticker": "PLTR", "name": "Palantir", "cik": "0001321655", "sector": "云与软件"},
 ]
+SEC_KEEP_PER_COMPANY = 4
 
 SEC_FORM_LABELS = {
     "8-K": "重大事项临时报告",
@@ -490,6 +521,16 @@ def build_macro_calendar(data: dict, cfg: dict, sec_cache_path: Path, now_utc: d
             if not res.get("keep", True):
                 routine_dropped += 1
                 continue
+            res = dict(res)
+            try:
+                refined = refine_sec_result(res, fl, subjects, no_network=no_network, timeout=timeout)
+            except Exception:  # noqa: BLE001
+                refined = res
+            if refined is not None and not refined.get("keep", True):
+                routine_dropped += 1
+                continue
+            res = dict(refined or res)
+            res["title"] = polish_sec_title(res["title"], fl)
             fl["description"] = res["title"]
             fl["title"] = res["title"]
             fl["event_type"] = res.get("event_type", "")
@@ -499,11 +540,14 @@ def build_macro_calendar(data: dict, cfg: dict, sec_cache_path: Path, now_utc: d
         if status in ("ok", "cached") or status.startswith("fallback:"):
             if filings:
                 sec_ok += 1
+        readable.sort(key=lambda x: x.get("filing_date", ""), reverse=True)
+        readable = readable[:SEC_KEEP_PER_COMPANY]
         all_filings.extend(readable)
         company_stats.append({
             "ticker": comp["ticker"],
             "name": comp["name"],
             "cik": comp["cik"],
+            "sector": comp.get("sector", ""),
             "count": len(readable),
             "status": status,
         })
@@ -566,6 +610,13 @@ def run(root: Path = ROOT, no_sec_network: bool = False, sec_timeout: float = 10
     atomic_write(sec_cache_path, json.dumps(sec_cache, ensure_ascii=False, indent=1) + "\n")
     data["macro_calendar"] = macro_doc
 
+    # 中国硬科技公司库 + 巨潮资讯官方公告（失败不影响整体流程）
+    try:
+        import build_china_hardtech
+        build_china_hardtech.run(root, data, no_network=no_sec_network)
+    except Exception as e:  # noqa: BLE001
+        print(f"[中国硬科技] 构建失败 {type(e).__name__}: {e}，保留已有数据")
+
     atomic_write(feeds_path, json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     atomic_write(
@@ -610,7 +661,7 @@ SEC_ITEM_ZH = {
 }
 SEC_ROUTINE_8K_ITEMS = {"5.02", "5.03", "5.07", "5.08", "3.03"}
 SEC_SUBJECT_CACHE_KEY = "_subjects"
-SEC_SUBJECT_PARSER_VERSION = 2
+SEC_SUBJECT_PARSER_VERSION = 3
 SEC_REQUEST_DELAY = 0.15
 
 _MONTHS_EN = {m: i for i, m in enumerate(
@@ -792,6 +843,18 @@ def classify_6k(filing: dict, docs: list[tuple[str, str]]) -> dict:
     all_text = " ".join(" ".join(_lines(t)) for _, t in docs)
     names = (" ".join(n for n, _ in docs) + " " + primary_name).lower()
     headline = _sixk_headline(body)
+    if re.match(r"(?i)^(?:name:|/s/|signature|by:)", headline or ""):
+        ex_titles = []
+        for n, t in docs:
+            if n == primary_name:
+                continue
+            cand = extract_exhibit_headline(t)
+            if cand:
+                ex_titles.append(cand)
+        if ex_titles:
+            headline = ex_titles[0]
+        else:
+            return {"keep": False, "title": f"{company} 例行签名页备案", "event_type": "例行申报", "headline": headline}
 
     # 封面只有「附件清单」的 6-K（如 TSMC 季报、法说会）：以附件描述与附件正文判断事由
     if re.match(r"(?i)^exhibits?\b", headline or "") or re.match(r"(?i)^exhibits?\b", body_text[:20]):
@@ -950,10 +1013,38 @@ _EXHIBIT_NOISE_RE = re.compile(
     r"^(?:EX-?\d.*|exhibit\s*\d.*|document|\d{1,3}|news release|press release|for immediate release.*|contacts?:?.*|"
     r"investor contacts?.*|media contacts?.*|.*\.(?:htm|html|jpg|png))$|(?-i:^[a-z0-9_\-]{6,40}$)", re.I)
 
+_CONTACT_LINE_RE = re.compile(
+    r"(?i)(investor relations|media relations|media contact|press contact|corporate communications|@|\(\d{3}\)\s*\d{3}[-. ]\d{4}|"
+    r"\b\d\.\d{3}\.\d{3}\.\d{4}\b|^contacts?\b)")
+_PERSON_LINE_RE = re.compile(r"^[A-Z][a-z]+(?: [A-Z]\.)?(?: [A-Z][a-zA-Z'’-]+){0,2}(?:,? (?:CFA|PhD|CPA))?$")
+_ROLE_LINE_RE = re.compile(r"(?i)^(?:senior |vice president,? |vp,? |director|global |head of )?(?:director|president|officer)?[, ]*.*(?:investor relations|communications|public relations|external communications)$")
+
+
+def _skip_contact_block(lines: list[str]) -> list[str]:
+    """跳过新闻稿开头的联系人区块（Contacts / 人名 / 邮箱 / 电话），返回其后的正文行。"""
+    out = list(lines)
+    i = 0
+    in_block = False
+    while i < len(out) and i < 20:
+        ln = out[i]
+        if _CONTACT_LINE_RE.search(ln):
+            in_block = True
+            i += 1
+            continue
+        if in_block and (_PERSON_LINE_RE.match(ln) or _ROLE_LINE_RE.match(ln) or len(ln) < 4 or re.match(r"(?i)^(?:telephone|tel|phone)", ln)):
+            i += 1
+            continue
+        if not in_block and _PERSON_LINE_RE.match(ln) and i + 1 < len(out) and _CONTACT_LINE_RE.search(out[i + 1]):
+            in_block = True
+            i += 1
+            continue
+        break
+    return out[i:] if in_block else out
+
 
 def extract_exhibit_headline(text: str) -> str:
     """从 Exhibit 99.x 新闻稿开头提取标题行（可能跨两行）。"""
-    lines = _lines(text)[:25]
+    lines = _skip_contact_block(_lines(text)[:30])[:25]
     start = None
     for i, ln in enumerate(lines):
         if _EXHIBIT_NOISE_RE.match(ln) or len(ln) < 8:
@@ -1230,6 +1321,38 @@ def classify_8k(filing: dict, docs: list[tuple[str, str]]) -> dict:
             "event_type": labels.split("、")[0], "headline": head}
 
 
+def _usd_to_yi(num: str, unit_word: str) -> str:
+    try:
+        v = float(num.replace(",", "").rstrip("."))
+    except ValueError:
+        return num
+    yi = v * 10 if unit_word.lower() == "billion" else v / 100
+    return (f"{yi:.1f}".rstrip("0").rstrip("."))
+
+
+def polish_sec_title(title: str, filing: dict) -> str:
+    """去掉标题里残留的联系人/签名信息、Item 代号，并把混入的例行治理标签从事件标签中剔除。"""
+    t = title or ""
+    t = re.sub(r"\s*·\s*(?:Investor Relations(?: Contact)?|Media Relations|Contacts?|Media Contact)\s*:?.*$", "", t, flags=re.I)
+    t = re.sub(r"\s*·\s*Name:.*$", "", t, flags=re.I)
+    t = re.sub(r"\s*·\s*[A-Z][a-z]+ [A-Z][a-zA-Z'’-]+(?:,? (?:CFA|PhD|CPA))?\s*$", "", t)
+    t = re.sub(r"\s*\d?\s*Item\s+\d\.\d\d\.?", "", t)
+    t = re.sub(r"\s*·\s*Q\d\s+\d{4}\s+Update\s*\d?\s*(?:Exhibit 99\.\d)?\s*$", "", t)
+    # 事件标签里混有股东投票/高管变动等例行项时，去掉例行项
+    m = re.match(r"^(.+?)\s+(股东投票|高管/董事变动|章程变更|股东提名董事)(?:、[^·]+)?(\s*·.*)?$", t)
+    if m and "、" in t.split(" · ")[0]:
+        labels = t.split(" · ")[0]
+        comp_part = m.group(1)
+        rest = t[len(labels):]
+        kept = [x for x in labels[len(comp_part):].strip().split("、") if x not in ("股东投票", "高管/董事变动", "章程变更", "股东提名董事")]
+        if kept:
+            t = comp_part + " " + "、".join(kept) + rest
+    if re.search(r"Submission of Matters to a Vote", t, re.I):
+        comp = filing.get("company") or t.split(" ")[0]
+        t = f"{comp} 年度股东大会投票结果及其他事项公告"
+    return t.strip(" ·")
+
+
 def classify_periodic(filing: dict) -> dict:
     company = filing.get("company") or filing.get("ticker")
     form = filing.get("form", "")
@@ -1247,12 +1370,102 @@ def classify_periodic(filing: dict) -> dict:
     return {"keep": True, "title": title, "event_type": et, "headline": ""}
 
 
+REFINE_CACHE_VERSION = 1
+
+
+def _filing_text_for_refine(filing: dict, subjects: dict, no_network: bool, timeout: float) -> str:
+    acc = filing.get("accession_number") or filing.get("id")
+    key = "txt:" + str(acc)
+    ent = subjects.get(key)
+    if isinstance(ent, dict) and ent.get("t") is not None:
+        return ent["t"]
+    if no_network:
+        return ""
+    try:
+        docs = sec_filing_documents(filing, timeout=timeout)
+    except Exception:  # noqa: BLE001
+        return ""
+    txt = " ".join(" ".join(_lines(t)) for _, t in docs)
+    txt = re.sub(r"\s+", " ", txt)[:6000]
+    subjects[key] = {"t": txt}
+    time.sleep(SEC_REQUEST_DELAY)
+    return txt
+
+
+def refine_sec_result(res: dict, filing: dict, subjects: dict, no_network: bool = False, timeout: float = 12.0) -> dict:
+    """对标题仍然笼统的 8-K/6-K 做内容级细化：回购授权、收购、投资者日、终止交易谈判、股权激励等。"""
+    if not res or not res.get("keep", True):
+        return res
+    form = filing.get("form", "")
+    if form.replace("/A", "") in ("10-Q", "10-K", "20-F"):
+        return res
+    title = res.get("title", "")
+    company = filing.get("company") or filing.get("ticker")
+    items = set(filing.get("items") or [])
+    vague = bool(re.search(r"(重要公告|监管披露|股东投票|高管/董事变动|其他事项)(?:、[^·]+)?\s*(?:·|$)", title)) or         "Submission of Matters" in title or "Departure of Directors" in title         or "股东大会投票结果" in title or bool(re.fullmatch(r".+ (?:监管披露|重要公告)(?:、(?:监管披露|重要公告))?(?:（修订）)?", title.strip()))
+    if not vague and "5.02" not in items:
+        return res
+    txt = _filing_text_for_refine(filing, subjects, no_network, timeout)
+    if not txt:
+        return res
+    low = txt.lower()
+    out = dict(res)
+    m_buy = re.search(r"(?:repurchase|buyback)[^.]{0,200}?\$([\d.,]+)\s*(billion|million)", txt, re.I)
+    if "5.02" in items and re.search(r"incentive awards?|performance stock units|compensatory", low) and not re.search(r"resign|retire|appoint", low[:0] or ""):
+        if not re.search(r"acquisition|merger|results", low[:3000]):
+            out.update(keep=False, event_type="例行事项")
+            return out
+    if re.search(r"terminated discussions regarding a potential business combination", low):
+        out.update(title=f"{company} 宣布终止与 SpaceX 潜在业务合并的谈判" if "spacex" in low else f"{company} 宣布终止潜在业务合并谈判",
+                   event_type="并购/资产处置")
+        return out
+    m_acq = re.search(r"(?:will acquire|to acquire|agreement to acquire|definitive agreement under which the company will acquire)\s+([A-Z][\w.&'’-]*(?:\s+[A-Z][\w.&'’-]*){0,3})", txt)
+    if m_acq:
+        tgt = re.sub(r"[,.]$", "", m_acq.group(1)).strip()
+        out.update(title=f"{company} 宣布收购 {tgt}", event_type="并购/资产处置")
+        return out
+    m_asr = re.search(r"accelerated share repurchase agreement[^.]{0,160}?\$([\d.,]+)\s*(billion|million)", txt, re.I)
+    if m_asr:
+        out.update(title=f"{company} 签订加速股票回购协议（约 {_usd_to_yi(m_asr.group(1), m_asr.group(2))} 亿美元）", event_type="回购")
+        return out
+    m_off = re.search(r"(?:upsized? and pricing of|pricing of|proposed)\s+\$([\d.,]+)\s*(billion|million)\s+(?:common stock|underwritten public)?\s*offering", txt, re.I)         or re.search(r"\$([\d.,]+)\s*(billion|million)\s+(?:underwritten )?public offering of (?:its )?common stock", txt, re.I)
+    if m_off and "offering" in low:
+        verb = "完成定价" if re.search(r"pricing of|priced", low) else "宣布"
+        out.update(title=f"{company} {verb}普通股增发（约 {_usd_to_yi(m_off.group(1), m_off.group(2))} 亿美元）", event_type="增发融资")
+        return out
+    if m_buy and re.search(r"repurchase (?:program|authorization)|share repurchase", low):
+        amt = _usd_to_yi(m_buy.group(1), m_buy.group(2))
+        unit = "亿"
+        extra = "，并宣布季度股息" if "dividend" in low else ""
+        out.update(title=f"{company} 董事会批准股票回购授权（最高约 {amt} {unit}美元）{extra}", event_type="回购")
+        return out
+    if re.search(r"replenish(?:ment)? of [^.]{0,60}repurchase program", low):
+        out.update(title=f"{company} 董事会批准补充股票回购计划额度", event_type="回购")
+        return out
+    m_day = re.search(r"investor day[^.]{0,80}", txt, re.I)
+    if m_day:
+        yr = re.search(r"investor day (20\d\d)", txt, re.I)
+        out.update(title=f"{company} 举办 {yr.group(1) + ' ' if yr else ''}投资者日".replace("  ", " "), event_type="重要公告")
+        return out
+    if "5.07" in items and "dividend" in low and "repurchase" in low:
+        out.update(title=f"{company} 年度股东大会投票结果；董事会批准股票回购与季度股息", event_type="回购")
+        return out
+    if "Departure of Directors" in title:
+        out.update(keep=False, event_type="例行事项")
+        return out
+    if "5.07" in items and re.search(r"employee stock purchase plan|equity incentive plan|say-on-pay|advisory vote", low) \
+            and not re.search(r"repurchase|acquisition|merger", low):
+        out.update(keep=False, event_type="例行事项")
+    return out
+
+
 def describe_filing(filing: dict, subjects: dict, no_network: bool = False, timeout: float = 12.0) -> dict | None:
     """返回可读化结果；例行公告返回 keep=False。结果按 accessionNumber 缓存在 subjects 中。"""
     acc = filing.get("accession_number") or filing.get("id")
     form = filing.get("form", "")
     if form.replace("/A", "") in ("10-Q", "10-K", "20-F"):
         return classify_periodic(filing)
+
     cached = subjects.get(acc)
     if cached and cached.get("v") == SEC_SUBJECT_PARSER_VERSION and (cached.get("fetched") or no_network):
         return cached

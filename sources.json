@@ -2047,47 +2047,212 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "cik": "0001045810"
+      "cik": "0001045810",
+      "sector": "AI 芯片与平台"
     },
     {
       "ticker": "AAPL",
       "name": "Apple",
-      "cik": "0000320193"
+      "cik": "0000320193",
+      "sector": "消费电子与平台"
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
-      "cik": "0000789019"
+      "cik": "0000789019",
+      "sector": "云与软件"
     },
     {
       "ticker": "AMD",
       "name": "AMD",
-      "cik": "0000002488"
+      "cik": "0000002488",
+      "sector": "AI 芯片与平台"
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "cik": "0001730168"
+      "cik": "0001730168",
+      "sector": "AI 芯片与平台"
     },
     {
       "ticker": "META",
       "name": "Meta Platforms",
-      "cik": "0001326801"
+      "cik": "0001326801",
+      "sector": "云与软件"
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
-      "cik": "0001652044"
+      "cik": "0001652044",
+      "sector": "云与软件"
     },
     {
       "ticker": "TSM",
       "name": "TSMC",
-      "cik": "0001046179"
+      "cik": "0001046179",
+      "sector": "晶圆代工"
     },
     {
       "ticker": "ASML",
       "name": "ASML",
-      "cik": "0000937966"
+      "cik": "0000937966",
+      "sector": "半导体设备与 EDA"
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "cik": "0000006951",
+      "sector": "半导体设备与 EDA"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "cik": "0000707549",
+      "sector": "半导体设备与 EDA"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "cik": "0000319201",
+      "sector": "半导体设备与 EDA"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "cik": "0000883241",
+      "sector": "半导体设备与 EDA"
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence",
+      "cik": "0000813672",
+      "sector": "半导体设备与 EDA"
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "cik": "0000723125",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell",
+      "cik": "0001835632",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "cik": "0001973239",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "cik": "0000050863",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "cik": "0000804328",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments",
+      "cik": "0000097476",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "cik": "0000006281",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "ON",
+      "name": "onsemi",
+      "cik": "0001097864",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "WOLF",
+      "name": "Wolfspeed",
+      "cik": "0000895419",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors",
+      "cik": "0001413447",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "MCHP",
+      "name": "Microchip",
+      "cik": "0000827054",
+      "sector": "存储/逻辑/模拟/功率半导体"
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "cik": "0001674101",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks",
+      "cik": "0001596532",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent",
+      "cik": "0000820318",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "cik": "0001633978",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Supermicro",
+      "cik": "0001375365",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies",
+      "cik": "0001571996",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "cik": "0001018724",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "cik": "0001341439",
+      "sector": "数据中心/光互联/服务器/云"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "cik": "0001318605",
+      "sector": "电动车/机器人/能源"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "cik": "0001321655",
+      "sector": "云与软件"
     }
   ]
 }

@@ -225,5 +225,99 @@ class TestSecReadableTitles(unittest.TestCase):
         self.assertFalse(r["keep"])
 
 
+
+class TestChinaHardtech(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import build_china_hardtech as bch
+        cls.bch = bch
+        cls.doc = json.loads((ROOT / "data" / "china_hardtech.json").read_text(encoding="utf-8"))
+        cls.rows = cls.doc["companies"]
+
+    def test_directory_scale_and_boards(self):
+        self.assertGreaterEqual(len(self.rows), 1500)
+        boards = {r["board"] for r in self.rows}
+        self.assertTrue({"star", "chinext", "main", "bse", "hk"} <= boards)
+        star = [r for r in self.rows if r["board"] == "star"]
+        self.assertGreaterEqual(len(star), 550)
+        codes = [r["code"] for r in self.rows]
+        self.assertEqual(len(codes), len(set(codes)), "duplicate codes")
+        for r in self.rows:
+            self.assertTrue(r["orgId"] and r["name"])
+            self.assertFalse(self.bch.is_delisted(r["name"]), r["name"])
+
+    def test_chain_layer_and_subsegment(self):
+        for r in self.rows:
+            self.assertIn(r["layer"], ("up", "mid", "down"), r["name"])
+            self.assertTrue(r["subseg"], r["name"])
+        layers = {r["layer"] for r in self.rows}
+        self.assertEqual(layers, {"up", "mid", "down"})
+
+    def test_atlas_layer_follows_node_keywords(self):
+        atlas_path = self.bch.ATLAS_KEYWORDS_PATH
+        if not atlas_path.exists():
+            self.skipTest("atlas not present")
+        doc = json.loads(atlas_path.read_text(encoding="utf-8"))
+        node_layer = {n["name"]: n["layer"] for n in doc["nodes"]}
+        zh = {"upstream": "up", "midstream": "mid", "downstream": "down"}
+        checked = 0
+        for r in self.rows:
+            if r.get("atlas") and r["atlas"] in node_layer:
+                self.assertEqual(r["layer"], zh[node_layer[r["atlas"]]], r["name"])
+                self.assertEqual(r["subseg"], self.bch.subseg_from_node(r["atlas"]), r["name"])
+                checked += 1
+        self.assertGreater(checked, 100)
+
+    def test_compact_js_dictionaries(self):
+        js = (ROOT / "site" / "china-hardtech-data.js").read_text(encoding="utf-8")
+        self.assertLess(len(js.encode("utf-8")), 400 * 1024)
+        doc = json.loads(js.split("window.TONGSHI_CHINA_HARDTECH = ", 1)[1].rstrip().rstrip(";"))
+        self.assertEqual(doc["l"], ["上游", "中游", "下游"])
+        self.assertEqual(len(doc["r"]), len(self.rows))
+        for row in doc["r"]:
+            self.assertEqual(len(row), 9)
+            self.assertIn(row[7], (0, 1, 2))
+            self.assertGreaterEqual(row[6], 0)
+
+    def test_cninfo_title_classification(self):
+        c = self.bch.classify_cninfo_title
+        self.assertEqual(c("2026年半年度报告"), "半年报")
+        self.assertEqual(c("2026年第三季度报告"), "季报")
+        self.assertEqual(c("2025年年度报告"), "年报")
+        self.assertIsNone(c("2025年年度报告摘要"))
+        self.assertIsNone(c("关于回购股份事项前十大股东持股情况的公告"))
+        self.assertIsNone(c("某某律师事务所关于公司2026年第一次临时股东大会的法律意见书"))
+        self.assertIn(c("关于投资建设年产2000吨固态电解质项目的公告"), ("扩产/投资",))
+        self.assertIsNotNone(c("关于回购公司股份方案的公告"))
+
+    def test_cninfo_filings_links(self):
+        feeds = json.loads((ROOT / "data" / "feeds.json").read_text(encoding="utf-8"))
+        items = feeds["macro_calendar"]["cninfo_filings"]["items"]
+        self.assertGreater(len(items), 50)
+        for it in items:
+            self.assertTrue(it["url"].startswith("https://static.cninfo.com.cn/"))
+            self.assertIn("orgId=", it["stock_url"])
+            self.assertTrue(it["event_type"])
+
+
+class TestSec35(unittest.TestCase):
+    def test_35_companies_with_verified_cik(self):
+        cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+        comps = cfg.get("sec_companies") or be.DEFAULT_SEC_COMPANIES
+        self.assertEqual(len(comps), 35)
+        self.assertEqual(len({c["ticker"] for c in comps}), 35)
+        for t in ["NVDA", "AMAT", "MU", "VRT", "COHR", "TSLA", "PLTR", "ORCL", "DELL", "SMCI"]:
+            self.assertIn(t, {c["ticker"] for c in comps})
+        feeds = json.loads((ROOT / "data" / "feeds.json").read_text(encoding="utf-8"))
+        sec = feeds["macro_calendar"]["sec_filings"]
+        self.assertLessEqual(len(sec), 140)
+        self.assertEqual(len({f["ticker"] for f in sec}), 35)
+        for f in sec:
+            blob = (f.get("readable_title") or f.get("title") or "")
+            self.assertNotIn("外国发行人临时报告", blob)
+            self.assertNotRegex(blob, r"Items?:\s*\d")
+
+
+
 if __name__ == "__main__":
     unittest.main()

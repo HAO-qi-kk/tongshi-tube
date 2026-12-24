@@ -1,8 +1,8 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-24 17:39",
- "total_items_7d": 1215,
+ "updated_at_shanghai": "2026-12-24 17:48",
+ "total_items_7d": 1219,
  "total_selected": 36,
  "categories": [
   {
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 1109 分 · 151 条讨论。",
+     "summary": "HN 热榜第 2 位 · 1113 分 · 151 条讨论。",
      "published_shanghai": "2026-12-24 01:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9517
+     "weekly_score": 1.9466
     },
     {
      "id": "a768abdb72be747b",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 276 分 · 106 条讨论。",
+     "summary": "HN 热榜第 1 位 · 285 分 · 106 条讨论。",
      "published_shanghai": "2026-12-24 14:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9225
+     "weekly_score": 1.9245
     },
     {
      "id": "399673b91b3c15bb",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-24 11:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0441
+     "weekly_score": 1.0411
     },
     {
      "id": "5f850bcb52e1f03e",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-24 11:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0441
+     "weekly_score": 1.0411
     }
    ]
   },
@@ -114,7 +114,7 @@
        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
       }
      ],
-     "weekly_score": 1.4691
+     "weekly_score": 1.4651
     },
     {
      "id": "caf7789527257960",
@@ -133,7 +133,7 @@
        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
       }
      ],
-     "weekly_score": 1.4414
+     "weekly_score": 1.4375
     },
     {
      "id": "0033b6ae3418c217",
@@ -152,7 +152,7 @@
        "url": "https://ifanr.com/1704005"
       }
      ],
-     "weekly_score": 1.3498
+     "weekly_score": 1.3457
     },
     {
      "id": "998f01f370056433",
@@ -165,7 +165,7 @@
      "published_shanghai": "2026-12-24 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2825
+     "weekly_score": 1.2786
     },
     {
      "id": "46860d3402b75e0f",
@@ -178,20 +178,20 @@
      "published_shanghai": "2026-12-24 17:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1933
+     "weekly_score": 1.1897
     },
     {
-     "id": "0398c81b4342d1a4",
-     "title": "上交所：进一步推动公募基金加大对REITs的配置力度，推动将REITs纳入沪深港通",
-     "url": "https://36kr.com/newsflashes/4126024733840135",
+     "id": "4ced0f6fb9c252b1",
+     "title": "腾讯控股获南向资金净买入3.94亿港元",
+     "url": "https://36kr.com/newsflashes/4126041806770695",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "上交所发布关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知，支持运营稳健、治理有效、信息披露质量较高的已上市REITs通过购入资产、扩募、合并等方式做优做强。",
-     "published_shanghai": "2026-12-24 17:29",
+     "summary": "南向资金净买入6.64亿港元，腾讯控股、汇丰控股、MINIMAX-W净买入额位列前三，分别获净买入3.94亿港元、3.73亿港元、2.35亿港元。",
+     "published_shanghai": "2026-12-24 17:46",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0963
+     "weekly_score": 1.0996
     }
    ]
   },
@@ -199,7 +199,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 242,
+   "count_7d": 244,
    "items": [
     {
      "id": "48ac0c27b38429a2",
@@ -233,7 +233,7 @@
        "url": "https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
       }
      ],
-     "weekly_score": 6.8361
+     "weekly_score": 6.8156
     },
     {
      "id": "f42d00fb0ed7d2ea",
@@ -257,36 +257,7 @@
        "url": "https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
       }
      ],
-     "weekly_score": 2.5126
-    },
-    {
-     "id": "e5d2efbe4fd1e0ac",
-     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "url": "https://bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-     "published_shanghai": "2026-12-23 23:26",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "Oil falls as Trump rules out immediate Iran action",
-       "url": "https://investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
-      },
-      {
-       "source_name": "The Guardian World",
-       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-       "url": "https://theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-       "url": "https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-      }
-     ],
-     "weekly_score": 2.4912
+     "weekly_score": 2.5051
     },
     {
      "id": "3fb7a33dc3acb320",
@@ -310,7 +281,7 @@
        "url": "https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
       }
      ],
-     "weekly_score": 2.3503
+     "weekly_score": 2.3435
     },
     {
      "id": "2bf672559e23b003",
@@ -334,7 +305,31 @@
        "url": "https://marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
       }
      ],
-     "weekly_score": 1.8911
+     "weekly_score": 1.8856
+    },
+    {
+     "id": "e5d2efbe4fd1e0ac",
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "url": "https://bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+     "published_shanghai": "2026-12-23 23:26",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+       "url": "https://theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+       "url": "https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+      }
+     ],
+     "weekly_score": 1.7936
     },
     {
      "id": "0a24eea8250f5a52",
@@ -353,7 +348,7 @@
        "url": "https://theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
       }
      ],
-     "weekly_score": 1.6355
+     "weekly_score": 1.6307
     }
    ]
   },
@@ -361,7 +356,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 136,
+   "count_7d": 138,
    "items": [
     {
      "id": "49cfd46b6bcef16d",
@@ -395,26 +390,7 @@
        "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
       }
      ],
-     "weekly_score": 4.3478
-    },
-    {
-     "id": "85e9d7fdee465874",
-     "title": "Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal",
-     "url": "https://wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover deadline to Jan. 15.",
-     "published_shanghai": "2026-12-24 15:32",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
-       "url": "https://investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719"
-      }
-     ],
-     "weekly_score": 1.7319
+     "weekly_score": 4.3347
     },
     {
      "id": "7b3579965442a582",
@@ -433,7 +409,7 @@
        "url": "https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
       }
      ],
-     "weekly_score": 1.7233
+     "weekly_score": 1.7183
     },
     {
      "id": "70dd3af94d736ca1",
@@ -452,7 +428,7 @@
        "url": "https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2351
+     "weekly_score": 1.2319
     },
     {
      "id": "f054ad28ba345603",
@@ -465,7 +441,20 @@
      "published_shanghai": "2026-12-24 15:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2307
+     "weekly_score": 1.2271
+    },
+    {
+     "id": "85e9d7fdee465874",
+     "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+     "url": "https://wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Shares rose after the U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made.",
+     "published_shanghai": "2026-12-24 17:44",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1984
     },
     {
      "id": "509f97d055f19980",
@@ -475,10 +464,10 @@
      "category": "markets_macro",
      "kind": "article",
      "summary": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
-     "published_shanghai": "2026-12-24 16:48",
+     "published_shanghai": "2026-12-24 17:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0807
+     "weekly_score": 1.0992
     }
    ]
   },
@@ -505,7 +494,7 @@
        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
       }
      ],
-     "weekly_score": 1.2966
+     "weekly_score": 1.293
     },
     {
      "id": "4ccb4f90f9527e98",
@@ -524,7 +513,7 @@
        "url": "https://androidauthority.com/roku-home-screen-promoting-fox-3749859"
       }
      ],
-     "weekly_score": 1.2055
+     "weekly_score": 1.2023
     },
     {
      "id": "7952386916922788",
@@ -543,7 +532,7 @@
        "url": "https://macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau"
       }
      ],
-     "weekly_score": 1.2018
+     "weekly_score": 1.1984
     },
     {
      "id": "7c184602a29b17a0",
@@ -562,7 +551,7 @@
        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
       }
      ],
-     "weekly_score": 1.1716
+     "weekly_score": 1.1686
     },
     {
      "id": "024d4da340e884c2",
@@ -581,7 +570,7 @@
        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck"
       }
      ],
-     "weekly_score": 1.1494
+     "weekly_score": 1.1465
     },
     {
      "id": "6e2907df17463840",
@@ -594,7 +583,7 @@
      "published_shanghai": "2026-12-24 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9951
+     "weekly_score": 0.9921
     }
    ]
   },
@@ -615,7 +604,7 @@
      "published_shanghai": "2026-12-24 09:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8465
+     "weekly_score": 0.8441
     },
     {
      "id": "945a467d31730711",
@@ -628,7 +617,7 @@
      "published_shanghai": "2026-12-23 23:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7047
+     "weekly_score": 0.7029
     },
     {
      "id": "82f92deff3689c95",
@@ -641,7 +630,7 @@
      "published_shanghai": "2026-12-23 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7028
+     "weekly_score": 0.701
     },
     {
      "id": "ed92bac9d46cfa50",
@@ -654,7 +643,7 @@
      "published_shanghai": "2026-12-23 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.691
+     "weekly_score": 0.6894
     },
     {
      "id": "208739b0e703af19",
@@ -667,7 +656,7 @@
      "published_shanghai": "2026-12-23 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5684
+     "weekly_score": 0.5672
     },
     {
      "id": "b09ae64594384dff",
@@ -680,7 +669,7 @@
      "published_shanghai": "2026-12-23 04:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5681
+     "weekly_score": 0.5669
     }
    ]
   }

@@ -25,6 +25,17 @@ ok(!/feed\.xml|application\/rss\+xml|rss-btn/.test(html), 'no feed.xml / RSS sub
 
 ok(!fs.existsSync(path.join(site, 'feed.xml')), 'site/feed.xml removed');
 
+const cctx = { window: {} };
+vm.createContext(cctx);
+vm.runInContext(fs.readFileSync(path.join(site, 'china-hardtech-data.js'), 'utf8'), cctx);
+const CH = cctx.window.TONGSHI_CHINA_HARDTECH;
+ok(CH && Array.isArray(CH.r) && CH.r.length >= 1500, 'china-hardtech-data.js exposes directory (' + (CH && CH.r && CH.r.length) + ' companies)');
+ok(CH && CH.r.filter(r => r[3] === 0).length >= 550, 'directory includes all live STAR Market companies (' + (CH && CH.r.filter(r => r[3] === 0).length) + ')');
+ok(fs.statSync(path.join(site, 'china-hardtech-data.js')).size < 400 * 1024, 'china-hardtech-data.js compact (<400KB: ' + Math.round(fs.statSync(path.join(site, 'china-hardtech-data.js')).size / 1024) + 'KB)');
+ok(D && D.macro_calendar && D.macro_calendar.cninfo_filings && D.macro_calendar.cninfo_filings.items.length > 0, 'cninfo_filings present (' + (D && D.macro_calendar && D.macro_calendar.cninfo_filings && D.macro_calendar.cninfo_filings.items.length) + ')');
+ok(D && D.macro_calendar && D.macro_calendar.sec_total_count === 35, 'SEC tracks 35 companies (' + (D && D.macro_calendar && D.macro_calendar.sec_total_count) + ')');
+ok(/china-hardtech-data.js/.test(html), 'index.html loads china-hardtech-data.js');
+
 // 2. Headless Chrome CDP checks
 const port = 9335;
 const chrome = spawn('google-chrome', [
@@ -48,13 +59,13 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   ws.onmessage = ev => {
     const m = JSON.parse(ev.data);
     if (m.id && pending[m.id]) { pending[m.id](m); delete pending[m.id]; }
-    if (m.method === 'Runtime.exceptionThrown') errors.push((m.params.exceptionDetails.exception && m.params.exceptionDetails.exception.description) || m.params.exceptionDetails.text);
+    if (m.method === 'Runtime.exceptionThrown') errors.push(JSON.stringify(m.params.exceptionDetails).slice(0,500));
     if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') errors.push('console.error ' + JSON.stringify(m.params.args));
   };
   const send = (method, params) => new Promise(r => { const i = ++id; pending[i] = r; ws.send(JSON.stringify({ id: i, method, params })); });
   const ev = async expr => {
     const r = await send('Runtime.evaluate', { expression: expr, returnByValue: true, awaitPromise: true });
-    if (r.result.exceptionDetails) errors.push(r.result.exceptionDetails.text);
+    if (r.result.exceptionDetails) errors.push(r.result.exceptionDetails.text + ' ' + ((r.result.exceptionDetails.exception||{}).description||'').slice(0,300) + ' EXPR:' + expr.slice(0,120));
     return r.result.result && r.result.result.value;
   };
 
@@ -100,21 +111,82 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   ok(await ev("document.getElementById('paperList').innerHTML.length > 0"), '[Desktop] paper search works');
   await ev("(function(){var i=document.getElementById('paperSearch'); i.value=''; i.dispatchEvent(new Event('input')); document.querySelector('#paperTopics [data-ptopic=\"all\"]').click();})()");
 
-  // Tab: 宏观与公告
+  // Tab: 宏观与公告（4 个子页签）
   await ev("document.querySelector('[data-view=\"macro\"]').click()");
   await sleep(300);
-  const secAll = await ev("document.querySelectorAll('#macroContent .sec-row').length");
-  const macAll = await ev("document.querySelectorAll('#macroContent .news-item').length");
-  ok(secAll > 0 && macAll > 0, '[Desktop] 宏观与公告 renders SEC (' + secAll + ') + Macro (' + macAll + ')');
-  await ev("document.querySelector('#macroTickers [data-ticker=\"NVDA\"]').click()");
+  ok((await ev("document.querySelectorAll('#macroSub button').length")) === 4, '[Desktop] 宏观与公告 has 4 sub-tabs');
+  const cnRows = await ev("document.querySelectorAll('#macroContent .cninfo-row').length");
+  ok(cnRows > 0, '[Desktop] A 股公告（巨潮）renders CNINFO filings (' + cnRows + ')');
+  const cnPdf = await ev("Array.from(document.querySelectorAll('#macroContent .cninfo-row .sec-open')).every(a => a.href.indexOf('https://static.cninfo.com.cn/') === 0 && /\.pdf$/i.test(a.href))");
+  ok(cnPdf, '[Desktop] CNINFO rows link directly to official 巨潮 PDF');
+  await ev("document.querySelector('#cninfoEvents [data-cev=\"季报\"]').click()");
   await sleep(150);
-  const nvdaCount = await ev("document.querySelectorAll('#macroContent .sec-row').length");
-  ok(nvdaCount > 0 && nvdaCount < secAll, '[Desktop] ticker filter NVDA works (' + nvdaCount + ' filings)');
+  const qRows = await ev("document.querySelectorAll('#macroContent .cninfo-row').length");
+  const qOk = await ev("Array.from(document.querySelectorAll('#macroContent .cninfo-row .sec-event')).every(e => e.textContent === '季报')");
+  ok(qRows > 0 && qRows < cnRows && qOk, '[Desktop] CNINFO event filter 季报 works (' + qRows + ')');
+  await ev("document.querySelector('#cninfoEvents [data-cev=\"all\"]').click()");
+  await ev("(function(){var i=document.getElementById('cninfoSearch'); i.value='中微'; i.dispatchEvent(new Event('input'));})()");
+  await sleep(250);
+  const cnSearch = await ev("document.querySelectorAll('#macroContent .cninfo-row').length");
+  ok(cnSearch > 0 && cnSearch < cnRows, '[Desktop] CNINFO company search works (' + cnSearch + ')');
+  await ev("(function(){var i=document.getElementById('cninfoSearch'); i.value=''; i.dispatchEvent(new Event('input'));})()");
+  await sleep(200);
+
+  await ev("document.querySelector('#macroSub [data-sub=\"sec\"]').click()");
+  await sleep(200);
+  const secAll = await ev("document.querySelectorAll('#macroContent .sec-row:not(.cninfo-row)').length");
+  const tickerBtns = await ev("document.querySelectorAll('#macroTickers [data-ticker]').length");
+  ok(secAll > 0 && tickerBtns === 36, '[Desktop] 美股 SEC renders filings (' + secAll + ') with 35 ticker filters');
+  const secGeneric = await ev("Array.from(document.querySelectorAll('#macroContent .sec-desc .tx')).filter(e => /外国发行人临时报告|Items?:/.test(e.textContent)).length");
+  ok(secGeneric === 0, '[Desktop] SEC titles have no generic 外国发行人临时报告 / Items codes');
+  await ev("document.querySelector('#macroTickers [data-ticker=\"MU\"]').click()");
+  await sleep(150);
+  const muCount = await ev("document.querySelectorAll('#macroContent .sec-row').length");
+  ok(muCount > 0 && muCount < secAll, '[Desktop] ticker filter MU (newly added) works (' + muCount + ' filings)');
+  await ev("document.querySelector('#macroTickers [data-ticker=\"all\"]').click()");
+  ok(await ev("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), '[Desktop 1280x800] zero horizontal overflow (SEC)');
+
+  await ev("document.querySelector('#macroSub [data-sub=\"china\"]').click()");
+  await sleep(250);
+  const dirFirst = await ev("document.querySelectorAll('#macroContent .dir-row').length");
+  ok(dirFirst === 60, '[Desktop] 中国硬科技公司库 renders first page of 60 (' + dirFirst + ')');
+  const dirTotal = await ev("(window.TONGSHI_CHINA_HARDTECH.r.length)");
+  ok(/共收录\s*\d+\s*家/.test(await ev("document.getElementById('dirCount').textContent")) && dirTotal >= 1500, '[Desktop] directory shows total count (' + dirTotal + ')');
+  ok((await ev("document.querySelectorAll('#dirLayers [data-dlayer]').length")) === 4, '[Desktop] 产业链环节 filter has 全部/上游/中游/下游');
+  ok((await ev("document.querySelectorAll('#macroContent .dir-row .badge-sub').length")) > 0 && (await ev("document.querySelectorAll('#macroContent .dir-row .badge-layer').length")) === dirFirst, '[Desktop] rows show chainLayer + subSegment badges');
+  await ev("document.getElementById('dirMore').click()");
+  await sleep(150);
+  ok((await ev("document.querySelectorAll('#macroContent .dir-row').length")) === 120, '[Desktop] 加载更多 loads next 60');
+  await ev("document.querySelector('#dirBoards [data-dboard=\"0\"]').click()");
+  await sleep(150);
+  const starOk = await ev("Array.from(document.querySelectorAll('#macroContent .dir-row .badge-board')).every(e => e.textContent === '科创板')");
+  ok(starOk && (await ev("document.querySelectorAll('#macroContent .dir-row').length")) > 0, '[Desktop] board filter 科创板 works');
+  await ev("document.querySelector('#dirBoards [data-dboard=\"all\"]').click()");
+  await ev("document.querySelector('#dirLayers [data-dlayer=\"0\"]').click()");
+  await sleep(150);
+  ok(await ev("Array.from(document.querySelectorAll('#macroContent .dir-row .badge-layer')).every(e => e.textContent === '上游')"), '[Desktop] chain layer filter 上游 works');
+  await ev("document.querySelector('#dirLayers [data-dlayer=\"all\"]').click()");
+  await ev("(function(){var c=document.getElementById('dirAtlasOnly'); c.checked=true; c.dispatchEvent(new Event('change'));})()");
+  await sleep(150);
+  const atlasRows = await ev("document.querySelectorAll('#macroContent .dir-row').length");
+  ok(atlasRows > 0 && (await ev("Array.from(document.querySelectorAll('#macroContent .dir-row')).every(r => !!r.querySelector('.badge-atlas'))")), '[Desktop] 仅看产业链图谱核心标的 toggle works (' + atlasRows + ' shown)');
+  await ev("(function(){var c=document.getElementById('dirAtlasOnly'); c.checked=false; c.dispatchEvent(new Event('change'));})()");
+  await ev("(function(){var i=document.getElementById('dirSearch'); i.value='688981'; i.dispatchEvent(new Event('input'));})()");
+  await sleep(250);
+  ok((await ev("document.querySelectorAll('#macroContent .dir-row').length")) >= 1 && (await ev("document.querySelector('#macroContent .dir-row .dir-name').textContent")) === '中芯国际', '[Desktop] directory search by stock code finds 中芯国际');
+  await ev("(function(){var i=document.getElementById('dirSearch'); i.value='减速器'; i.dispatchEvent(new Event('input'));})()");
+  await sleep(250);
+  const redRows = await ev("document.querySelectorAll('#macroContent .dir-row').length");
+  ok(redRows > 0, '[Desktop] directory search by technology/node keyword 减速器 works (' + redRows + ')');
+  const dirLinks = await ev("Array.from(document.querySelectorAll('#macroContent .dir-row .sec-open')).every(a => a.href.indexOf('http://www.cninfo.com.cn/new/disclosure/stock?stockCode=') === 0 && a.href.indexOf('&orgId=') > 0)");
+  ok(dirLinks, '[Desktop] directory rows link to CNINFO official disclosure page');
+  await ev("(function(){var i=document.getElementById('dirSearch'); i.value=''; i.dispatchEvent(new Event('input'));})()");
+  await sleep(200);
+  ok(await ev("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), '[Desktop 1280x800] zero horizontal overflow (directory)');
+
   await ev("document.querySelector('#macroSub [data-sub=\"macro\"]').click()");
   await sleep(150);
-  ok((await ev("document.querySelectorAll('#macroContent .sec-row').length")) === 0 && (await ev("document.querySelectorAll('#macroContent .news-item').length")) > 0, '[Desktop] macro-only sub-filter works');
-  await ev("document.querySelector('#macroSub [data-sub=\"all\"]').click()");
-  await ev("document.querySelector('#macroTickers [data-ticker=\"all\"]').click()");
+  ok((await ev("document.querySelectorAll('#macroContent .sec-row').length")) === 0 && (await ev("document.querySelectorAll('#macroContent .news-item').length")) > 0, '[Desktop] 官方宏观数据 sub-tab works');
   ok(await ev("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), '[Desktop 1280x800] zero horizontal overflow (macro)');
 
   // Tab: YouTube 影院 + TV mode + Light/Dark theme

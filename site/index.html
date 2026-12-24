@@ -14,6 +14,7 @@
 </script>
 <!-- 数据文件：file:// 双击打开时直接读取 window.TONGSHI_DATA，无需后端 -->
 <script src="feeds-data.js"></script>
+<script src="china-hardtech-data.js"></script>
 </head>
 <body>
 <header class="topbar">
@@ -147,16 +148,33 @@
   <section class="view" id="view-macro" hidden>
     <div class="section-head">
       <div>
-        <h2>宏观发布与重点公司 SEC 公告</h2>
+        <h2>宏观发布与重点公司公告</h2>
         <p class="muted" id="macroMeta"></p>
       </div>
-      <div class="seg" id="macroSub" role="tablist" aria-label="公告分类">
-        <button data-sub="all" class="active">全部</button>
-        <button data-sub="sec">重点公司 SEC 公告</button>
-        <button data-sub="macro">央行与宏观数据</button>
+      <div class="seg seg-wrap" id="macroSub" role="tablist" aria-label="公告分类">
+        <button data-sub="cninfo" class="active">A 股公告（巨潮）</button>
+        <button data-sub="sec">美股 SEC（35 家）</button>
+        <button data-sub="china">中国硬科技公司库</button>
+        <button data-sub="macro">官方宏观数据</button>
       </div>
     </div>
     <div class="cat-tabs" id="macroTickers" role="tablist" aria-label="公司代码筛选"></div>
+    <div id="cninfoFilters" hidden>
+      <div class="filters dir-filters">
+        <label class="search"><input type="search" id="cninfoSearch" placeholder="搜索公司 / 代码 / 公告标题…" autocomplete="off"></label>
+      </div>
+      <div class="pill-row" id="cninfoEvents" role="tablist" aria-label="公告事件类型"></div>
+    </div>
+    <div id="dirFilters" hidden>
+      <div class="filters dir-filters">
+        <label class="search"><input type="search" id="dirSearch" placeholder="搜索公司名 / 股票代码 / 行业 / 细分环节 / 技术节点…" autocomplete="off"></label>
+        <label class="toggle"><input type="checkbox" id="dirAtlasOnly"> 仅看产业链图谱核心标的</label>
+      </div>
+      <div class="pill-row" id="dirBoards" aria-label="板块筛选"></div>
+      <div class="pill-row" id="dirSectors" aria-label="赛道筛选"></div>
+      <div class="pill-row" id="dirLayers" aria-label="产业链环节筛选"></div>
+      <p class="muted small" id="dirCount"></p>
+    </div>
     <div id="macroContent"></div>
   </section>
 

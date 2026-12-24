@@ -1,18 +1,18 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-24 17:39（上海时间 UTC+8）
+- 更新时间：2026-12-24 17:48（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
 ## 前沿科技与学术开源（精选 6 条 / 近 7 天共 319 条）
 
 1. **Shellvetica**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 01:13
-   - 摘要：HN 热榜第 2 位 · 1109 分 · 151 条讨论。
+   - 摘要：HN 热榜第 2 位 · 1113 分 · 151 条讨论。
    - 链接：https://eieio.games/shellvetica
 2. **Neutrino-2: Frontier 26B Reasoning in 4.8 GB**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 14:01
-   - 摘要：HN 热榜第 1 位 · 276 分 · 106 条讨论。
+   - 摘要：HN 热榜第 1 位 · 285 分 · 106 条讨论。
    - 链接：https://fermionresearch.com/research/neutrino-2
 3. **AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-24 18:00
@@ -56,12 +56,12 @@
    - 来源：Data Center Dynamics ｜ 时间：2026-12-24 17:23
    - 摘要：139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July.
    - 链接：https://datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand
-6. **上交所：进一步推动公募基金加大对REITs的配置力度，推动将REITs纳入沪深港通**
-   - 来源：36氪 ｜ 时间：2026-12-24 17:29
-   - 摘要：上交所发布关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知，支持运营稳健、治理有效、信息披露质量较高的已上市REITs通过购入资产、扩募、合并等方式做优做强。
-   - 链接：https://36kr.com/newsflashes/4126024733840135
+6. **腾讯控股获南向资金净买入3.94亿港元**
+   - 来源：36氪 ｜ 时间：2026-12-24 17:46
+   - 摘要：南向资金净买入6.64亿港元，腾讯控股、汇丰控股、MINIMAX-W净买入额位列前三，分别获净买入3.94亿港元、3.73亿港元、2.35亿港元。
+   - 链接：https://36kr.com/newsflashes/4126041806770695
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 242 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 244 条）
 
 1. **SpaceX says it slowed Starlink in Ukraine over unauthorised drone use** 【多源 · 7 家报道】
    - 来源：The Guardian World ｜ 时间：2026-12-24 13:02
@@ -73,55 +73,54 @@
    - 摘要：Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
    - 链接：https://bbc.co.uk/news/articles/c9m228j70d4go
    - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia)；[Al Jazeera](https://aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes)
-3. **No immediate plan for further military action in Iran, says Trump after Eisenkot meeting** 【多源 · 4 家报道】
-   - 来源：BBC World ｜ 时间：2026-12-23 23:26
-   - 摘要：In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-   - 链接：https://bbc.co.uk/news/articles/cj3vvk1e9wd4o
-   - 关联报道：[Investing.com News](https://investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601)；[The Guardian World](https://theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago)；[NPR World](https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot)
-4. **US and China agree 6-month extension to trade truce** 【多源 · 3 家报道】
+3. **US and China agree 6-month extension to trade truce** 【多源 · 3 家报道】
    - 来源：Financial Times · World ｜ 时间：2026-12-24 13:28
    - 摘要：Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July.
    - 链接：https://ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1
    - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o)；[France 24](https://france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july)
-5. **Trump signs $1.4 trillion farm bill into law** 【多源 · 3 家报道】
+4. **Trump signs $1.4 trillion farm bill into law** 【多源 · 3 家报道】
    - 来源：Al Jazeera ｜ 时间：2026-12-24 11:43
    - 摘要：US President Donald Trump signed a nearly $1.4 trillion farm bill into law.
    - 链接：https://aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/23/trump-farm-bill.html)；[MarketWatch Top Stories](https://marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories)
+5. **No immediate plan for further military action in Iran, says Trump after Eisenkot meeting** 【多源 · 3 家报道】
+   - 来源：BBC World ｜ 时间：2026-12-23 23:26
+   - 摘要：In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+   - 链接：https://bbc.co.uk/news/articles/cj3vvk1e9wd4o
+   - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago)；[NPR World](https://npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot)
 6. **Russia Attacks Ukraine Ahead of Christmas Truce** 【多源 · 2 家报道】
    - 来源：NYT World ｜ 时间：2026-12-24 16:58
    - 摘要：The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.
    - 链接：https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html
    - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 136 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 138 条）
 
 1. **U.S. and China extend trade truce by six months as tensions mount over chip-export bill** 【多源 · 5 家报道】
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-24 16:03
    - 摘要：China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.
    - 链接：https://marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories
    - 关联报道：[WSJ World News](https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce)；[CNBC Top News](https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)；[Al Jazeera](https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says)
-2. **Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal** 【多源 · 2 家报道】
-   - 来源：WSJ Markets ｜ 时间：2026-12-24 15:32
-   - 摘要：The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover deadline to Jan. 15.
-   - 链接：https://wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main
-   - 关联报道：[Investing.com News](https://investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719)
-3. **Imperial Brands board ‘minded’ to back £30bn takeover bid** 【多源 · 2 家报道】
+2. **Imperial Brands board ‘minded’ to back £30bn takeover bid** 【多源 · 2 家报道】
    - 来源：Financial Times ｜ 时间：2026-12-24 15:17
    - 摘要：Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco.
    - 链接：https://ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1
    - 关联报道：[The Guardian World](https://theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse)
-4. **Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets** 【多源 · 2 家报道】
+3. **Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-23 21:50
    - 摘要：Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.
    - 链接：https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_worldnews)
-5. **Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung**
+4. **Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung**
    - 来源：欧洲央行 ECB 新闻稿 ｜ 时间：2026-12-24 15:00
    - 摘要：Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung.
    - 链接：https://ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
+5. **Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears**
+   - 来源：WSJ Markets ｜ 时间：2026-12-24 17:44
+   - 摘要：Shares rose after the U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made.
+   - 链接：https://wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main
 6. **Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates**
-   - 来源：CNBC Top News ｜ 时间：2026-12-24 16:48
+   - 来源：CNBC Top News ｜ 时间：2026-12-24 17:45
    - 摘要：Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.
    - 链接：https://cnbc.com/2026/12/23/stock-market-today-live-updates.html
 
