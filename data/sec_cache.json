@@ -3,8 +3,8 @@
   "v": 2,
   "ticker": "NVDA",
   "name": "NVIDIA",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_NVDA_000104581026000101",
@@ -224,8 +224,8 @@
   "v": 2,
   "ticker": "AAPL",
   "name": "Apple",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_AAPL_000114036126042798",
@@ -441,8 +441,8 @@
   "v": 2,
   "ticker": "MSFT",
   "name": "Microsoft",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_MSFT_000119312526492053",
@@ -659,8 +659,8 @@
   "v": 2,
   "ticker": "AMD",
   "name": "AMD",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_AMD_000000248826000223",
@@ -887,8 +887,8 @@
   "v": 2,
   "ticker": "AVGO",
   "name": "Broadcom",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_AVGO_000173016826000094",
@@ -1106,8 +1106,8 @@
   "v": 2,
   "ticker": "META",
   "name": "Meta Platforms",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_META_000162828026077948",
@@ -1330,8 +1330,8 @@
   "v": 2,
   "ticker": "GOOGL",
   "name": "Alphabet",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_GOOGL_000119312526475973",
@@ -1558,8 +1558,8 @@
   "v": 2,
   "ticker": "TSM",
   "name": "TSMC",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_TSM_000104617926000884",
@@ -1749,8 +1749,8 @@
   "v": 2,
   "ticker": "ASML",
   "name": "ASML",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_ASML_000162828026065813",
@@ -5034,8 +5034,8 @@
   "v": 2,
   "ticker": "AMAT",
   "name": "Applied Materials",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_AMAT_000162828026078645",
@@ -5253,8 +5253,8 @@
   "v": 2,
   "ticker": "LRCX",
   "name": "Lam Research",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_LRCX_000070754926000057",
@@ -5474,8 +5474,8 @@
   "v": 2,
   "ticker": "KLAC",
   "name": "KLA",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_KLAC_000119312526501779",
@@ -5695,8 +5695,8 @@
   "v": 2,
   "ticker": "SNPS",
   "name": "Synopsys",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_SNPS_000088324126000027",
@@ -5917,8 +5917,8 @@
   "v": 2,
   "ticker": "CDNS",
   "name": "Cadence",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_CDNS_000081367226000121",
@@ -6134,8 +6134,8 @@
   "v": 2,
   "ticker": "MU",
   "name": "Micron",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_MU_000072312526000044",
@@ -6356,8 +6356,8 @@
   "v": 2,
   "ticker": "MRVL",
   "name": "Marvell",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_MRVL_000162828026078397",
@@ -6587,8 +6587,8 @@
   "v": 2,
   "ticker": "ARM",
   "name": "Arm Holdings",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_ARM_000197323926000161",
@@ -6778,8 +6778,8 @@
   "v": 2,
   "ticker": "INTC",
   "name": "Intel",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_INTC_000005086326000191",
@@ -7003,8 +7003,8 @@
   "v": 2,
   "ticker": "QCOM",
   "name": "Qualcomm",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_QCOM_000080432826000138",
@@ -7222,8 +7222,8 @@
   "v": 2,
   "ticker": "TXN",
   "name": "Texas Instruments",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_TXN_000119312526453606",
@@ -7440,8 +7440,8 @@
   "v": 2,
   "ticker": "ADI",
   "name": "Analog Devices",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_ADI_000000628126000089",
@@ -7663,8 +7663,8 @@
   "v": 2,
   "ticker": "ON",
   "name": "onsemi",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_ON_000114036126047209",
@@ -7895,8 +7895,8 @@
   "v": 2,
   "ticker": "WOLF",
   "name": "Wolfspeed",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_WOLF_000119312526500457",
@@ -8123,8 +8123,8 @@
   "v": 2,
   "ticker": "NXPI",
   "name": "NXP Semiconductors",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_NXPI_000141344726000066",
@@ -8349,8 +8349,8 @@
   "v": 2,
   "ticker": "MCHP",
   "name": "Microchip",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_MCHP_000082705426000062",
@@ -8569,8 +8569,8 @@
   "v": 2,
   "ticker": "VRT",
   "name": "Vertiv",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_VRT_000162828026073564",
@@ -8799,8 +8799,8 @@
   "v": 2,
   "ticker": "ANET",
   "name": "Arista Networks",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_ANET_000159653226000254",
@@ -9015,8 +9015,8 @@
   "v": 2,
   "ticker": "COHR",
   "name": "Coherent",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_COHR_000119312526489658",
@@ -9237,8 +9237,8 @@
   "v": 2,
   "ticker": "LITE",
   "name": "Lumentum",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_LITE_000162828026075535",
@@ -9458,8 +9458,8 @@
   "v": 2,
   "ticker": "SMCI",
   "name": "Supermicro",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_SMCI_000137536526000027",
@@ -9686,8 +9686,8 @@
   "v": 2,
   "ticker": "DELL",
   "name": "Dell Technologies",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_DELL_000157199626000054",
@@ -9915,8 +9915,8 @@
   "v": 2,
   "ticker": "AMZN",
   "name": "Amazon",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_AMZN_000110465926134848",
@@ -10138,8 +10138,8 @@
   "v": 2,
   "ticker": "ORCL",
   "name": "Oracle",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_ORCL_000119312526497485",
@@ -10364,8 +10364,8 @@
   "v": 2,
   "ticker": "TSLA",
   "name": "Tesla",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_TSLA_000162828026077532",
@@ -10582,8 +10582,8 @@
   "v": 2,
   "ticker": "PLTR",
   "name": "Palantir",
-  "fetched_at": 1798126541.246201,
-  "fetched_at_shanghai": "2026-12-24 23:35",
+  "fetched_at": 1798157631.408663,
+  "fetched_at_shanghai": "2026-12-25 08:13",
   "filings": [
    {
     "id": "sec_PLTR_000132165526000048",

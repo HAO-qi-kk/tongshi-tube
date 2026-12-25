@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 05:25",
- "total_items_7d": 1183,
+ "updated_at_shanghai": "2026-12-25 08:13",
+ "total_items_7d": 1169,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 306,
+   "count_7d": 301,
    "items": [
     {
      "id": "0512a3b8980f351b",
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 7 位 · 527 分 · 939 条讨论。",
+     "summary": "HN 热榜第 8 位 · 635 分 · 993 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
      "cluster_count": 8,
      "related_links": [
@@ -43,20 +43,20 @@
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
       }
      ],
-     "weekly_score": 14.0875
+     "weekly_score": 13.7079
     },
     {
-     "id": "b37816112f406033",
-     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-     "url": "https://github.com/openai/codex/issues/70477",
+     "id": "60887c54ab01606a",
+     "title": "Backdoor in upstream anacron since Dec 2025",
+     "url": "https://openwall.com/lists/oss-security/2026/12/24/12",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 153 分 · 42 条讨论。",
-     "published_shanghai": "2026-12-25 04:02",
+     "summary": "HN 热榜第 3 位 · 238 分 · 46 条讨论。",
+     "published_shanghai": "2026-12-25 03:48",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8767
+     "weekly_score": 1.8067
     },
     {
      "id": "8ce43c5a1e76e11b",
@@ -65,11 +65,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 550 stars today Skills, prompts, and scripts used to build and reproduce Gemini model demos.",
+     "summary": "JavaScript · 560 stars today Skills, prompts, and scripts used to build and reproduce Gemini model demos.",
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2028
+     "weekly_score": 1.1395
     },
     {
      "id": "3d47c2339fb414b9",
@@ -82,7 +82,7 @@
      "published_shanghai": "2026-12-24 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1184
+     "weekly_score": 1.0589
     },
     {
      "id": "4747a804fd458486",
@@ -91,11 +91,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 3,015 stars today Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex).",
+     "summary": "TypeScript · 3,035 stars today Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex).",
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1046
+     "weekly_score": 1.0465
     },
     {
      "id": "6130764af44928e6",
@@ -108,7 +108,7 @@
      "published_shanghai": "2026-12-25 03:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0503
+     "weekly_score": 0.9921
     }
    ]
   },
@@ -127,7 +127,7 @@
      "kind": "article",
      "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
      "published_shanghai": "2026-12-24 06:55",
-     "cluster_count": 7,
+     "cluster_count": 6,
      "related_links": [
       {
        "source_name": "France 24",
@@ -150,7 +150,31 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 5.3394
+     "weekly_score": 4.2432
+    },
+    {
+     "id": "e2463a720f263325",
+     "title": "荷兰法院下令Meta停售智能眼镜并禁用当地视频训练AI",
+     "url": "https://36kr.com/newsflashes/4126829968382727",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "当地时间12月24日，荷兰阿姆斯特丹地方法院作出临时裁定，勒令Meta Platforms立即停止在荷兰销售其智能眼镜，并禁止该公司处理荷兰居民的影像记录或将其用于人工智能（AI）模型训练。",
+     "published_shanghai": "2026-12-25 07:08",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "德国之声中文",
+       "title": "荷兰法院下令停售Meta智能眼镜",
+       "url": "https://dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf"
+      },
+      {
+       "source_name": "Solidot",
+       "title": "荷兰禁售 Meta 智能眼镜",
+       "url": "https://solidot.org/story?sid=86250"
+      }
+     ],
+     "weekly_score": 2.2952
     },
     {
      "id": "a7d02f5167710796",
@@ -174,7 +198,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 2.0721
+     "weekly_score": 1.9648
     },
     {
      "id": "4b03962b19e2c6ba",
@@ -193,7 +217,7 @@
        "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
       }
      ],
-     "weekly_score": 1.3948
+     "weekly_score": 1.3211
     },
     {
      "id": "6bab177159c0d3c2",
@@ -212,7 +236,7 @@
        "url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton"
       }
      ],
-     "weekly_score": 1.3411
+     "weekly_score": 1.2689
     },
     {
      "id": "d4eb075c8dd2b0f3",
@@ -231,20 +255,7 @@
        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
       }
      ],
-     "weekly_score": 1.1858
-    },
-    {
-     "id": "0bb7defdf0dfa0d6",
-     "title": "Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB",
-     "url": "https://servethehome.com/running-qwen4-35b-a3b-and-meta-glimmer-1-5-on-the-apple-imac-m6-24gb",
-     "source_name": "ServeTheHome",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "We took Qwen4-35B-A3B and Meta Glimmer 1.5 for a spin on an Apple iMac M6 24GB model to see how they will run.",
-     "published_shanghai": "2026-12-25 02:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1185
+     "weekly_score": 1.1307
     }
    ]
   },
@@ -252,8 +263,32 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 237,
+   "count_7d": 233,
    "items": [
+    {
+     "id": "6ac979655f57632f",
+     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+     "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+     "source_name": "WSJ World News",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding.",
+     "published_shanghai": "2026-12-25 06:26",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "WSJ Markets",
+       "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+       "url": "https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main"
+      },
+      {
+       "source_name": "Investing.com News",
+       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+      }
+     ],
+     "weekly_score": 3.1335
+    },
     {
      "id": "eccd9dd3d7e419bf",
      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -281,7 +316,7 @@
        "url": "https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
       }
      ],
-     "weekly_score": 3.1455
+     "weekly_score": 2.976
     },
     {
      "id": "40b1605deea31c76",
@@ -305,83 +340,64 @@
        "url": "https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
       }
      ],
-     "weekly_score": 2.8517
+     "weekly_score": 2.6987
     },
     {
-     "id": "10f2d991ed2228b7",
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o",
+     "id": "b6db52272ba62e22",
+     "title": "Trump set to impose export controls on AI chips to China",
+     "url": "https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.",
+     "published_shanghai": "2026-12-25 06:09",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+       "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+      }
+     ],
+     "weekly_score": 1.7339
+    },
+    {
+     "id": "c469ef9defcad51a",
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "url": "https://bbc.co.uk/news/articles/cmd77n2q87qno",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-     "published_shanghai": "2026-12-25 03:30",
+     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+     "published_shanghai": "2026-12-25 04:56",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Financial Times · World",
-       "title": "Democrats say they will oppose any US military action in Cuba",
-       "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
+       "source_name": "France 24",
+       "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+       "url": "https://france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
       }
      ],
-     "weekly_score": 1.7394
+     "weekly_score": 1.691
     },
     {
-     "id": "31131e8ad8b92366",
-     "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
-     "url": "https://ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "f817a58acb95f73a",
+     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+     "url": "https://aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information.",
-     "published_shanghai": "2026-12-25 02:13",
+     "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
+     "published_shanghai": "2026-12-25 07:37",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Investing.com News",
-       "title": "KPMG global bosses approve bailout of Australian business, FT reports",
-       "url": "https://investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025"
+       "source_name": "France 24",
+       "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+       "url": "https://france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
       }
      ],
-     "weekly_score": 1.6945
-    },
-    {
-     "id": "bd59254fe06dc111",
-     "title": "Russia and Ukraine largely observe holiday ceasefire",
-     "url": "https://ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump.",
-     "published_shanghai": "2026-12-24 22:02",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NPR World",
-       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-       "url": "https://npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
-      }
-     ],
-     "weekly_score": 1.5582
-    },
-    {
-     "id": "9dd5b47fce3a913c",
-     "title": "荷兰法院下令停售Meta智能眼镜",
-     "url": "https://dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf",
-     "source_name": "德国之声中文",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "荷兰一家法院裁定，Meta旗下配备摄像头的智能眼镜可能导致大规模、系统性侵犯个人隐私，下令立即停止在荷兰销售这款产品。",
-     "published_shanghai": "2026-12-24 21:52",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Solidot",
-       "title": "荷兰禁售 Meta 智能眼镜",
-       "url": "https://solidot.org/story?sid=86250"
-      }
-     ],
-     "weekly_score": 1.1646
+     "weekly_score": 1.489
     }
    ]
   },
@@ -389,7 +405,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 131,
+   "count_7d": 127,
    "items": [
     {
      "id": "a088c55560c87d28",
@@ -423,7 +439,7 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 4.3515
+     "weekly_score": 4.1168
     },
     {
      "id": "293ce24a82134958",
@@ -442,26 +458,33 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6472
+     "weekly_score": 1.5576
     },
     {
-     "id": "4da20a9603ddac33",
-     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
-     "url": "https://cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+     "id": "2993399d1fbfaa63",
+     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "url": "https://cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Oil eased on Thursday after President Trump ruled out immediate military action against Iran, reducing concerns over further disruptions to Middle East supply.",
-     "published_shanghai": "2026-12-25 02:38",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-       "url": "https://investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
-      }
-     ],
-     "weekly_score": 1.5666
+     "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+     "published_shanghai": "2026-12-25 07:09",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0758
+    },
+    {
+     "id": "7fb5e17de1562415",
+     "title": "Business is booming in the year-round Christmas town",
+     "url": "https://cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan.",
+     "published_shanghai": "2026-12-25 06:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0633
     },
     {
      "id": "4ca7df2a85fe9f1b",
@@ -474,7 +497,7 @@
      "published_shanghai": "2026-12-25 05:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0916
+     "weekly_score": 1.0303
     },
     {
      "id": "954f7c8f947fa854",
@@ -487,20 +510,7 @@
      "published_shanghai": "2026-12-25 00:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0841
-    },
-    {
-     "id": "b4510fabf9805586",
-     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "published_shanghai": "2026-12-25 04:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0681
+     "weekly_score": 1.0252
     }
    ]
   },
@@ -527,7 +537,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
       }
      ],
-     "weekly_score": 1.3041
+     "weekly_score": 1.2318
     },
     {
      "id": "3bebf0ce1bdd7b81",
@@ -546,7 +556,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
       }
      ],
-     "weekly_score": 1.2688
+     "weekly_score": 1.1989
     },
     {
      "id": "a55dbce2da981bcf",
@@ -565,7 +575,7 @@
        "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
       }
      ],
-     "weekly_score": 1.2122
+     "weekly_score": 1.1494
     },
     {
      "id": "399d076bc00f40be",
@@ -584,7 +594,7 @@
        "url": "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9"
       }
      ],
-     "weekly_score": 1.0808
+     "weekly_score": 1.0222
     },
     {
      "id": "af49446a88be609d",
@@ -603,20 +613,20 @@
        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
       }
      ],
-     "weekly_score": 1.0507
+     "weekly_score": 1.003
     },
     {
-     "id": "ec902d212964e33e",
-     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-     "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
-     "source_name": "Ars Technica",
+     "id": "d14cec02a60fb776",
+     "title": "C-Portify: USB-B Replacement That Fits",
+     "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits",
+     "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs.",
-     "published_shanghai": "2026-12-25 02:44",
+     "summary": "We probably all have a handful of devices sitting around with that old USB-B port on them.",
+     "published_shanghai": "2026-12-25 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0409
+     "weekly_score": 0.9953
     }
    ]
   },
@@ -624,7 +634,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 49,
+   "count_7d": 48,
    "items": [
     {
      "id": "88ea5b94b66b2f0c",
@@ -637,7 +647,20 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.178
+     "weekly_score": 1.1121
+    },
+    {
+     "id": "9598ae9388cd7b90",
+     "title": "Micron's Next Big Memory Scam: Robot RAM \"Demand\"",
+     "url": "https://www.youtube.com/watch?v=U6nmgTvAfgg",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY Micron's post-consumer memory sales now look to a new type of consumer: Robots, in addition to their focus on \"AI agents.\" There's a limit to what people can afford, so instead, they'll sell RAM to be used in robots to then be sold to companies, further…",
+     "published_shanghai": "2026-12-25 06:13",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0554
     },
     {
      "id": "3bee911751320700",
@@ -650,7 +673,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0446
+     "weekly_score": 0.9868
     },
     {
      "id": "7cafc27a0f72c435",
@@ -663,7 +686,7 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9654
+     "weekly_score": 0.9136
     },
     {
      "id": "fd9862cc91e32270",
@@ -676,7 +699,7 @@
      "published_shanghai": "2026-12-25 03:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9585
+     "weekly_score": 0.9054
     },
     {
      "id": "4298c4d9df334204",
@@ -689,20 +712,7 @@
      "published_shanghai": "2026-12-25 01:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9273
-    },
-    {
-     "id": "a85d5a8c3a417fa9",
-     "title": "充電寶大洗牌，小米贏了？",
-     "url": "https://www.youtube.com/watch?v=5FLvphKj-Bw",
-     "source_name": "差评硬件部",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "歡迎來到【差評硬件部】！ 我們專注于科技數碼産品的開箱與深度體驗，帶妳壹探最新的科技産品背後究竟有何技術與創新。 我們的團隊由資深行業專家組成，憑借深厚的行業背景，爲妳提供最專業的技術解讀、知識科普以及行業趨勢分析。無論是手機、電腦、智能家居，還是各類數碼硬件，我們讓複雜的技術變得更通俗易懂。",
-     "published_shanghai": "2026-12-24 19:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8928
+     "weekly_score": 0.8765
     }
    ]
   }
