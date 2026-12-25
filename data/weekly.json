@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 17:36",
- "total_items_7d": 1153,
+ "updated_at_shanghai": "2026-12-25 20:29",
+ "total_items_7d": 1158,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 296,
+   "count_7d": 293,
    "items": [
     {
      "id": "0512a3b8980f351b",
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 12 位 · 839 分 · 1081 条讨论。",
+     "summary": "HN 热榜第 10 位 · 887 分 · 1095 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
      "cluster_count": 7,
      "related_links": [
@@ -43,7 +43,7 @@
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
       }
      ],
-     "weekly_score": 9.7347
+     "weekly_score": 9.7481
     },
     {
      "id": "30ad5ba73d850a0d",
@@ -52,63 +52,63 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 532 分 · 169 条讨论。",
+     "summary": "HN 热榜第 3 位 · 834 分 · 278 条讨论。",
      "published_shanghai": "2026-12-25 13:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.091
+     "weekly_score": 2.1768
     },
     {
-     "id": "8ce43c5a1e76e11b",
-     "title": "google-gemini/demolab",
-     "url": "https://github.com/google-gemini/demolab",
+     "id": "97c28dfefe84e078",
+     "title": "ccch1mneyyy/dsh-Go",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 560 stars today Skills, prompts, and scripts used to build and reproduce Gemini model demos.",
-     "published_shanghai": "2026-12-24 20:36",
+     "summary": "Dart · 2,386 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9606
+     "weekly_score": 1.4659
     },
     {
-     "id": "3d47c2339fb414b9",
-     "title": "Humanoid Robots Take a Step Back From Legs",
-     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-     "source_name": "IEEE Spectrum",
+     "id": "2f12dfd6c148e0ac",
+     "title": "Gamer92000/echo-dot-assist",
+     "url": "https://github.com/Gamer92000/echo-dot-assist",
+     "source_name": "GitHub Trending",
      "category": "tech_ai",
-     "kind": "article",
-     "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
-     "published_shanghai": "2026-12-24 22:00",
+     "kind": "repo",
+     "summary": "C · 308 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
+     "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8906
+     "weekly_score": 1.1823
     },
     {
-     "id": "07e6c0ead045a3fc",
-     "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
-     "url": "https://oschina.net/news/504556",
-     "source_name": "开源中国 OSChina",
+     "id": "488bf0f18981c096",
+     "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
+     "url": "https://infoq.cn/article/wJWQwf2hpa4oftfEF7Pd",
+     "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。",
-     "published_shanghai": "2026-12-25 17:01",
+     "summary": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到。",
+     "published_shanghai": "2026-12-25 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8893
+     "weekly_score": 1.0887
     },
     {
-     "id": "3a947db587bff1c5",
-     "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
-     "url": "https://oschina.net/news/504555",
-     "source_name": "开源中国 OSChina",
+     "id": "7891252e53789ae8",
+     "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+     "url": "https://infoq.cn/article/qZhIygPwtDjKYIWiKkV8",
+     "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行。",
-     "published_shanghai": "2026-12-25 16:43",
+     "summary": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人。",
+     "published_shanghai": "2026-12-25 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8839
+     "weekly_score": 1.0887
     }
    ]
   },
@@ -127,30 +127,25 @@
      "kind": "article",
      "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
      "published_shanghai": "2026-12-24 06:55",
-     "cluster_count": 6,
+     "cluster_count": 4,
      "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-       "url": "https://france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
-      },
       {
        "source_name": "CNBC Top News",
        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
        "url": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
       },
       {
-       "source_name": "The Verge",
-       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-       "url": "https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
-      },
-      {
        "source_name": "Ars Technica",
        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
+      },
+      {
+       "source_name": "Engadget",
+       "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+       "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 3.6618
+     "weekly_score": 1.8241
     },
     {
      "id": "a7d02f5167710796",
@@ -174,7 +169,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.6612
+     "weekly_score": 1.5823
     },
     {
      "id": "f3a03f899bd16902",
@@ -193,52 +188,46 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.6385
+     "weekly_score": 1.5441
     },
     {
-     "id": "4b03962b19e2c6ba",
-     "title": "Sivers lands $5.8M InP laser order for AI data centers",
-     "url": "https://eenewseurope.com/en/sivers-lands-5-8m-inp-laser-order-for-ai-data-centers",
+     "id": "1338d5d83a44f3ad",
+     "title": "雷军直播回应新品计划：目前没有造火箭的计划",
+     "url": "https://36kr.com/newsflashes/4127616135994115",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但10年之内不会造摩托车，目前也没有造火箭的计划。",
+     "published_shanghai": "2026-12-25 20:28",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0995
+    },
+    {
+     "id": "b7f24c0d7f13efff",
+     "title": "电广传媒：参股公司羲禾科技在科创板上市",
+     "url": "https://36kr.com/newsflashes/4127598865062403",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "电广传媒公告，公司参股公司羲禾科技(688815)当日在上海证券交易所科创板上市。",
+     "published_shanghai": "2026-12-25 20:27",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.099
+    },
+    {
+     "id": "4da8c63117c7a91f",
+     "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
+     "url": "https://eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2",
      "source_name": "EE News Europe",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Swedish photonics and semiconductor specialist Sivers Semiconductors has received an initial $5.8 million purchase order from global electronic components distributor WT Microelectronics for its indium phosphide (InP).",
-     "published_shanghai": "2026-12-24 20:49",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Semiconductor Digest",
-       "title": "Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics",
-       "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
-      }
-     ],
-     "weekly_score": 1.1133
-    },
-    {
-     "id": "49a526cf928fd549",
-     "title": "阿里发布HappyShrimp 2.0音乐模型",
-     "url": "https://36kr.com/newsflashes/4127444805655040",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（中文名：快乐虾米）正式发布2.0版本。",
-     "published_shanghai": "2026-12-25 17:33",
+     "summary": "How much do you really know about what happens inside a microcontroller when your code runs?",
+     "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0992
-    },
-    {
-     "id": "a6922042dc848562",
-     "title": "央行：储值账户运营Ⅱ类机构应当按日报送预付卡交易信息，主动甄别套现、洗钱等可疑交易",
-     "url": "https://36kr.com/newsflashes/4127441651423753",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "央行发布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》。",
-     "published_shanghai": "2026-12-25 17:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0979
+     "weekly_score": 1.0668
     }
    ]
   },
@@ -246,33 +235,47 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 231,
+   "count_7d": 237,
    "items": [
     {
+     "id": "10f2d991ed2228b7",
+     "title": "Why talk of US military action against Cuba is growing",
+     "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+     "published_shanghai": "2026-12-25 03:30",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Trump refuses to rule out military action against Cuba",
+       "url": "https://france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba"
+      },
+      {
+       "source_name": "Financial Times · World",
+       "title": "Democrats say they will oppose any US military action in Cuba",
+       "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
+      }
+     ],
+     "weekly_score": 2.5469
+    },
+    {
      "id": "56a31dcccce6c303",
-     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
      "url": "https://bbc.co.uk/news/articles/c6eww2r589vzo",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-     "published_shanghai": "2026-12-25 17:02",
-     "cluster_count": 6,
+     "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+     "published_shanghai": "2026-12-25 20:09",
+     "cluster_count": 3,
      "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "A Ukrainian soldier prays for peace on Christmas",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce"
-      },
       {
        "source_name": "NYT World",
        "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
        "url": "https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Pope Leo prays for peace as world celebrates Christmas",
-       "url": "https://france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
       },
       {
        "source_name": "WSJ World News",
@@ -280,7 +283,7 @@
        "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 6.7509
+     "weekly_score": 2.5435
     },
     {
      "id": "80c53cbb957171bc",
@@ -304,7 +307,31 @@
        "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
       }
      ],
-     "weekly_score": 2.3093
+     "weekly_score": 2.1763
+    },
+    {
+     "id": "d84fe25baacb019f",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "source_name": "NPR World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+     "published_shanghai": "2026-12-25 18:56",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+       "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
+      },
+      {
+       "source_name": "Investing.com News",
+       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+      }
+     ],
+     "weekly_score": 2.0666
     },
     {
      "id": "b6db52272ba62e22",
@@ -315,87 +342,34 @@
      "kind": "article",
      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.",
      "published_shanghai": "2026-12-25 06:09",
-     "cluster_count": 3,
+     "cluster_count": 2,
      "related_links": [
       {
        "source_name": "The Guardian World",
        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
        "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-      },
-      {
-       "source_name": "Investing.com News",
-       "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
-       "url": "https://investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
       }
      ],
-     "weekly_score": 2.0377
+     "weekly_score": 1.3639
     },
     {
-     "id": "9aeb5d686de251f2",
-     "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-     "url": "https://aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents",
+     "id": "433a779374f89607",
+     "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+     "url": "https://aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
      "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
-     "published_shanghai": "2026-12-25 12:58",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "MarketWatch Top Stories",
-       "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-       "url": "https://marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
-      },
-      {
-       "source_name": "CNBC Top News",
-       "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-       "url": "https://cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html"
-      }
-     ],
-     "weekly_score": 1.9412
-    },
-    {
-     "id": "10f2d991ed2228b7",
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-     "published_shanghai": "2026-12-25 03:30",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
-       "url": "https://france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
-      },
-      {
-       "source_name": "Financial Times · World",
-       "title": "Democrats say they will oppose any US military action in Cuba",
-       "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
-      }
-     ],
-     "weekly_score": 1.9388
-    },
-    {
-     "id": "2bd693f391a8ee1b",
-     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-     "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-     "published_shanghai": "2026-12-25 16:54",
+     "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+     "published_shanghai": "2026-12-25 14:55",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "Trump Will Reluctantly Sign Chip-Export Bill",
-       "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
+       "source_name": "BBC World",
+       "title": "Peru landslide death toll jumps as rescue efforts continue",
+       "url": "https://bbc.co.uk/news/articles/c84gg2pgvzgzo"
       }
      ],
-     "weekly_score": 1.4865
+     "weekly_score": 1.3457
     }
    ]
   },
@@ -403,7 +377,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 124,
+   "count_7d": 126,
    "items": [
     {
      "id": "a088c55560c87d28",
@@ -414,7 +388,7 @@
      "kind": "article",
      "summary": "U.S. stocks rose in a shortened Christmas Eve trading session after the U.S. and China agreed to extend their trade truce into the summer.",
      "published_shanghai": "2026-12-24 23:34",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "BBC World",
@@ -422,17 +396,12 @@
        "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o"
       },
       {
-       "source_name": "NPR World",
-       "title": "U.S. and China agree to extend their trade truce for 6 months",
-       "url": "https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-      },
-      {
        "source_name": "CNBC Top News",
        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 2.4988
+     "weekly_score": 1.714
     },
     {
      "id": "293ce24a82134958",
@@ -451,7 +420,52 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.3043
+     "weekly_score": 1.2386
+    },
+    {
+     "id": "5b086b1ccbe45b3d",
+     "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+     "url": "https://investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+     "source_name": "Investing.com News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Russia and Ukraine swap accusations over Christmas ceasefire.",
+     "published_shanghai": "2026-12-25 19:18",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+      }
+     ],
+     "weekly_score": 1.177
+    },
+    {
+     "id": "b4510fabf9805586",
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "published_shanghai": "2026-12-25 19:30",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0775
+    },
+    {
+     "id": "ddf79bd2d93f4527",
+     "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+     "url": "https://marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary.",
+     "published_shanghai": "2026-12-25 18:05",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0466
     },
     {
      "id": "b38ac4605e86f65a",
@@ -464,46 +478,7 @@
      "published_shanghai": "2026-12-25 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0921
-    },
-    {
-     "id": "9d830bd3b0cde5cc",
-     "title": "‘Technologies come and go’: inside Oxford’s great library",
-     "url": "https://ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community.",
-     "published_shanghai": "2026-12-25 13:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.092
-    },
-    {
-     "id": "e6c48b6d25f3522e",
-     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-     "url": "https://cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.",
-     "published_shanghai": "2026-12-25 13:49",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.018
-    },
-    {
-     "id": "a2390794b26781c6",
-     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-     "url": "https://cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite.",
-     "published_shanghai": "2026-12-25 13:23",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0089
+     "weekly_score": 1.031
     }
    ]
   },
@@ -513,6 +488,32 @@
    "short": "数码手机",
    "count_7d": 220,
    "items": [
+    {
+     "id": "ddbaaa2beeb14136",
+     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+     "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "This holiday season, give the gift of repairability.",
+     "published_shanghai": "2026-12-25 19:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0666
+    },
+    {
+     "id": "4585d165de532c9e",
+     "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+     "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago?",
+     "published_shanghai": "2026-12-25 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.99
+    },
     {
      "id": "4c7a7193ff87db80",
      "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
@@ -530,7 +531,33 @@
        "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
       }
      ],
-     "weekly_score": 1.027
+     "weekly_score": 0.974
+    },
+    {
+     "id": "76b6ef4e92e62a37",
+     "title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
+     "url": "https://gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Oppo has launched the Reno17 F in Indonesia, succeeding the Reno16 F that arrived globally in July.",
+     "published_shanghai": "2026-12-25 19:11",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9732
+    },
+    {
+     "id": "14f3992ca7822ca9",
+     "title": "本周看什么 | 最近值得一看的 10 部作品",
+     "url": "https://sspai.com/post/121577",
+     "source_name": "少数派",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[。",
+     "published_shanghai": "2026-12-25 18:03",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.951
     },
     {
      "id": "3bebf0ce1bdd7b81",
@@ -549,65 +576,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
       }
      ],
-     "weekly_score": 1.0018
-    },
-    {
-     "id": "a69cc75e3b0fe9bb",
-     "title": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
-     "url": "https://gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very different scales.",
-     "published_shanghai": "2026-12-25 17:11",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9913
-    },
-    {
-     "id": "c0a01b34f92266d9",
-     "title": "Experimental Demonstration of Electron–Photon Entanglement",
-     "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels.",
-     "published_shanghai": "2026-12-25 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9876
-    },
-    {
-     "id": "a55dbce2da981bcf",
-     "title": "Nothing Phone (4c) to launch next week, design teased",
-     "url": "https://gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Earlier this week, a leak suggested that Nothing was preparing to launch a new phone before the end of the year.",
-     "published_shanghai": "2026-12-24 18:30",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
-       "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
-      }
-     ],
-     "weekly_score": 0.9724
-    },
-    {
-     "id": "393505fdf846b833",
-     "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
-     "url": "https://sspai.com/post/121353",
-     "source_name": "少数派",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。",
-     "published_shanghai": "2026-12-25 15:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9477
+     "weekly_score": 0.9506
     }
    ]
   },
@@ -617,6 +586,19 @@
    "short": "YouTube",
    "count_7d": 47,
    "items": [
+    {
+     "id": "110e937399303ef5",
+     "title": "用了几十年的密码，要被 AI 破解了？",
+     "url": "https://www.youtube.com/watch?v=zKrl_YpcT1g",
+     "source_name": "林亦LYi",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "12 月初，美国各机构前后脚发布联合声明，催促全行业升级密码系统。随后的三天，比特币暴跌 30%、网上谣言四起。咱们这次就来聊聊，密码到底从哪儿来？",
+     "published_shanghai": "2026-12-25 19:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0666
+    },
     {
      "id": "7f47817b848d1c6a",
      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
@@ -628,7 +610,7 @@
      "published_shanghai": "2026-12-25 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0865
+     "weekly_score": 1.0238
     },
     {
      "id": "88ea5b94b66b2f0c",
@@ -641,7 +623,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9259
+     "weekly_score": 0.8776
     },
     {
      "id": "9598ae9388cd7b90",
@@ -654,7 +636,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8765
+     "weekly_score": 0.8301
     },
     {
      "id": "3bee911751320700",
@@ -667,7 +649,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8236
+     "weekly_score": 0.7813
     },
     {
      "id": "7cafc27a0f72c435",
@@ -680,20 +662,7 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7672
-    },
-    {
-     "id": "fd9862cc91e32270",
-     "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-     "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
-     "source_name": "Latent Space",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today? His answer depends a lot on whether the diff touches billing. A developer in London built a code reviewer on top of Greptile’s API before the founders did.",
-     "published_shanghai": "2026-12-25 03:22",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7551
+     "weekly_score": 0.7292
     }
    ]
   }
