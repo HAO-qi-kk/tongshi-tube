@@ -1,7 +1,7 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 08:13",
+ "updated_at_shanghai": "2026-12-25 08:30",
  "total_items_7d": 1169,
  "total_selected": 36,
  "categories": [
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 8 位 · 635 分 · 993 条讨论。",
+     "summary": "HN 热榜第 6 位 · 645 分 · 999 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
      "cluster_count": 8,
      "related_links": [
@@ -43,7 +43,7 @@
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
       }
      ],
-     "weekly_score": 13.7079
+     "weekly_score": 14.1238
     },
     {
      "id": "60887c54ab01606a",
@@ -52,11 +52,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 238 分 · 46 条讨论。",
+     "summary": "HN 热榜第 3 位 · 253 分 · 50 条讨论。",
      "published_shanghai": "2026-12-25 03:48",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8067
+     "weekly_score": 1.8089
     },
     {
      "id": "8ce43c5a1e76e11b",
@@ -69,7 +69,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1395
+     "weekly_score": 1.1336
     },
     {
      "id": "3d47c2339fb414b9",
@@ -82,7 +82,7 @@
      "published_shanghai": "2026-12-24 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0589
+     "weekly_score": 1.0534
     },
     {
      "id": "4747a804fd458486",
@@ -95,7 +95,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0465
+     "weekly_score": 1.0411
     },
     {
      "id": "6130764af44928e6",
@@ -108,7 +108,7 @@
      "published_shanghai": "2026-12-25 03:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9921
+     "weekly_score": 0.9867
     }
    ]
   },
@@ -150,31 +150,7 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 4.2432
-    },
-    {
-     "id": "e2463a720f263325",
-     "title": "荷兰法院下令Meta停售智能眼镜并禁用当地视频训练AI",
-     "url": "https://36kr.com/newsflashes/4126829968382727",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "当地时间12月24日，荷兰阿姆斯特丹地方法院作出临时裁定，勒令Meta Platforms立即停止在荷兰销售其智能眼镜，并禁止该公司处理荷兰居民的影像记录或将其用于人工智能（AI）模型训练。",
-     "published_shanghai": "2026-12-25 07:08",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "德国之声中文",
-       "title": "荷兰法院下令停售Meta智能眼镜",
-       "url": "https://dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf"
-      },
-      {
-       "source_name": "Solidot",
-       "title": "荷兰禁售 Meta 智能眼镜",
-       "url": "https://solidot.org/story?sid=86250"
-      }
-     ],
-     "weekly_score": 2.2952
+     "weekly_score": 4.225
     },
     {
      "id": "a7d02f5167710796",
@@ -198,7 +174,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.9648
+     "weekly_score": 1.9547
     },
     {
      "id": "4b03962b19e2c6ba",
@@ -217,7 +193,7 @@
        "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
       }
      ],
-     "weekly_score": 1.3211
+     "weekly_score": 1.3144
     },
     {
      "id": "6bab177159c0d3c2",
@@ -236,7 +212,7 @@
        "url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton"
       }
      ],
-     "weekly_score": 1.2689
+     "weekly_score": 1.2621
     },
     {
      "id": "d4eb075c8dd2b0f3",
@@ -255,7 +231,20 @@
        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
       }
      ],
-     "weekly_score": 1.1307
+     "weekly_score": 1.1256
+    },
+    {
+     "id": "40fc80820f2531c7",
+     "title": "中信证券：2027年建议关注白电龙头中期成长性及盈利修复弹性",
+     "url": "https://36kr.com/newsflashes/4126907857296129",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "中信证券指出，本轮家电国补有效带动存量更新需求释放，但与上一轮家电普及周期不同，政策更多影响需求释放节奏。",
+     "published_shanghai": "2026-12-25 08:27",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0992
     }
    ]
   },
@@ -263,7 +252,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 233,
+   "count_7d": 234,
    "items": [
     {
      "id": "6ac979655f57632f",
@@ -287,7 +276,7 @@
        "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
       }
      ],
-     "weekly_score": 3.1335
+     "weekly_score": 3.1161
     },
     {
      "id": "eccd9dd3d7e419bf",
@@ -316,7 +305,7 @@
        "url": "https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
       }
      ],
-     "weekly_score": 2.976
+     "weekly_score": 2.9603
     },
     {
      "id": "40b1605deea31c76",
@@ -340,7 +329,7 @@
        "url": "https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
       }
      ],
-     "weekly_score": 2.6987
+     "weekly_score": 2.6846
     },
     {
      "id": "b6db52272ba62e22",
@@ -359,7 +348,7 @@
        "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
       }
      ],
-     "weekly_score": 1.7339
+     "weekly_score": 1.7242
     },
     {
      "id": "c469ef9defcad51a",
@@ -378,7 +367,7 @@
        "url": "https://france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
       }
      ],
-     "weekly_score": 1.691
+     "weekly_score": 1.6816
     },
     {
      "id": "f817a58acb95f73a",
@@ -397,7 +386,7 @@
        "url": "https://france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
       }
      ],
-     "weekly_score": 1.489
+     "weekly_score": 1.4806
     }
    ]
   },
@@ -405,7 +394,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 127,
+   "count_7d": 126,
    "items": [
     {
      "id": "a088c55560c87d28",
@@ -439,7 +428,7 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 4.1168
+     "weekly_score": 4.095
     },
     {
      "id": "293ce24a82134958",
@@ -458,7 +447,7 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5576
+     "weekly_score": 1.5493
     },
     {
      "id": "2993399d1fbfaa63",
@@ -468,10 +457,10 @@
      "category": "markets_macro",
      "kind": "article",
      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-     "published_shanghai": "2026-12-25 07:09",
+     "published_shanghai": "2026-12-25 08:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0758
+     "weekly_score": 1.0971
     },
     {
      "id": "7fb5e17de1562415",
@@ -484,7 +473,7 @@
      "published_shanghai": "2026-12-25 06:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0633
+     "weekly_score": 1.0574
     },
     {
      "id": "4ca7df2a85fe9f1b",
@@ -497,7 +486,7 @@
      "published_shanghai": "2026-12-25 05:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0303
+     "weekly_score": 1.0246
     },
     {
      "id": "954f7c8f947fa854",
@@ -510,7 +499,7 @@
      "published_shanghai": "2026-12-25 00:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0252
+     "weekly_score": 1.0198
     }
    ]
   },
@@ -537,7 +526,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
       }
      ],
-     "weekly_score": 1.2318
+     "weekly_score": 1.225
     },
     {
      "id": "3bebf0ce1bdd7b81",
@@ -556,7 +545,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
       }
      ],
-     "weekly_score": 1.1989
+     "weekly_score": 1.1925
     },
     {
      "id": "a55dbce2da981bcf",
@@ -575,7 +564,7 @@
        "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
       }
      ],
-     "weekly_score": 1.1494
+     "weekly_score": 1.1436
     },
     {
      "id": "399d076bc00f40be",
@@ -594,7 +583,7 @@
        "url": "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9"
       }
      ],
-     "weekly_score": 1.0222
+     "weekly_score": 1.0169
     },
     {
      "id": "af49446a88be609d",
@@ -613,7 +602,7 @@
        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
       }
      ],
-     "weekly_score": 1.003
+     "weekly_score": 0.9986
     },
     {
      "id": "d14cec02a60fb776",
@@ -626,7 +615,7 @@
      "published_shanghai": "2026-12-25 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9953
+     "weekly_score": 0.9897
     }
    ]
   },
@@ -647,7 +636,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1121
+     "weekly_score": 1.106
     },
     {
      "id": "9598ae9388cd7b90",
@@ -660,7 +649,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0554
+     "weekly_score": 1.0496
     },
     {
      "id": "3bee911751320700",
@@ -673,7 +662,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9868
+     "weekly_score": 0.9815
     },
     {
      "id": "7cafc27a0f72c435",
@@ -686,7 +675,7 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9136
+     "weekly_score": 0.9088
     },
     {
      "id": "fd9862cc91e32270",
@@ -699,7 +688,7 @@
      "published_shanghai": "2026-12-25 03:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9054
+     "weekly_score": 0.9004
     },
     {
      "id": "4298c4d9df334204",
@@ -712,7 +701,7 @@
      "published_shanghai": "2026-12-25 01:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8765
+     "weekly_score": 0.8718
     }
    ]
   }

@@ -1,19 +1,19 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-25 08:13（上海时间 UTC+8）
-- 数据更新：2026-12-25 08:13（上海时间 UTC+8）
+- 生成时间：2026-12-25 08:29（上海时间 UTC+8）
+- 数据更新：2026-12-25 08:29（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 176 条）
 
 1. **Dutch court orders Meta to halt sales of smart glasses in the Netherlands**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 19:23
-   - 摘要：HN 热榜第 8 位 · 635 分 · 993 条讨论。
+   - 摘要：HN 热榜第 6 位 · 645 分 · 999 条讨论。
    - 链接：https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24 ｜ 讨论：https://news.ycombinator.com/item?id=51036098
    - 相关报道（共 8 源）：[BBC World](https://bbc.co.uk/news/articles/cqdrrd642v36o) · [CNBC Top News](https://cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html) · [The Guardian World](https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns) · [The Verge](https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
 2. **Backdoor in upstream anacron since Dec 2025**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-25 03:48
-   - 摘要：HN 热榜第 3 位 · 238 分 · 46 条讨论。
+   - 摘要：HN 热榜第 3 位 · 253 分 · 50 条讨论。
    - 链接：https://openwall.com/lists/oss-security/2026/12/24/12 ｜ 讨论：https://news.ycombinator.com/item?id=51041924
 3. **google-gemini/demolab**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 20:36 首次收录
@@ -33,15 +33,14 @@
 
 ## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 100 条）
 
-1. **荷兰法院下令Meta停售智能眼镜并禁用当地视频训练AI**
-   - 来源：36氪 ｜ 时间：2026-12-25 07:08
-   - 摘要：当地时间12月24日，荷兰阿姆斯特丹地方法院作出临时裁定，勒令Meta Platforms立即停止在荷兰销售其智能眼镜，并禁止该公司处理荷兰居民的影像记录或将其用于人工智能（AI）模型训练。
-   - 链接：https://36kr.com/newsflashes/4126829968382727
-   - 相关报道（共 3 源）：[德国之声中文](https://dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf) · [Solidot](https://solidot.org/story?sid=86250)
-2. **曝台积电产能利用率升至97%，2/3/5nm制程节点几乎没有余量**
-   - 来源：36氪 ｜ 时间：2026-12-25 08:09
-   - 摘要：台积电先进制程产能持续面临供应压力。
-   - 链接：https://36kr.com/newsflashes/4126890096089860
+1. **中信证券：2027年建议关注白电龙头中期成长性及盈利修复弹性**
+   - 来源：36氪 ｜ 时间：2026-12-25 08:27
+   - 摘要：中信证券指出，本轮家电国补有效带动存量更新需求释放，但与上一轮家电普及周期不同，政策更多影响需求释放节奏。
+   - 链接：https://36kr.com/newsflashes/4126907857296129
+2. **招聘信息显示OpenAI筹建“人工智能转型学院”**
+   - 来源：36氪 ｜ 时间：2026-12-25 08:27
+   - 摘要：根据本周发布的一则招聘启事，OpenAI正在筹建一所“人工智能转型学院”。
+   - 链接：https://36kr.com/newsflashes/4126907238324743
 3. **Pentagon Says It Will Hire Companies to Hack Foreign Adversaries**
    - 来源：The Information ｜ 时间：2026-12-25 03:06
    - 摘要：The Defense Department said Thursday that it will seek the help of private firms to conduct cyberattacks on foreign hacking groups that have been…
@@ -60,7 +59,7 @@
    - 链接：https://datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report
    - 相关报道（共 3 源）：[WSJ World News](https://wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews) · [Engadget](https://engadget.com/2356265/singapore-plans-charges-against-megaspeed)
 
-## 国际政治与地缘局势（6 条 / 24h 内共 134 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 135 条）
 
 1. **Trump Will Reluctantly Sign Chip-Export Bill**
    - 来源：WSJ World News ｜ 时间：2026-12-25 06:26
@@ -91,7 +90,7 @@
    - 摘要：Damaging winds, dangerous surf conditions and abnormally high tides dampen festivities in Australia’s south-east, including.
    - 链接：https://theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather
 
-## 二级市场与美股宏观（6 条 / 24h 内共 80 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 79 条）
 
 1. **Stocks Rise After U.S., China Extend Trade Truce**
    - 来源：WSJ Markets ｜ 时间：2026-12-24 23:34
@@ -99,7 +98,7 @@
    - 链接：https://wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main
    - 相关报道（共 5 源）：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o) · [WSJ World News](https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews) · [NPR World](https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce) · [CNBC Top News](https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)
 2. **UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says**
-   - 来源：CNBC Top News ｜ 时间：2026-12-25 07:09
+   - 来源：CNBC Top News ｜ 时间：2026-12-25 08:22
    - 摘要：The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S.
    - 链接：https://cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
 3. **Opinion \| A Blue Wave, French Riots, Yen and a Year to Remember**
