@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 08:30",
- "total_items_7d": 1169,
+ "updated_at_shanghai": "2026-12-25 11:38",
+ "total_items_7d": 1168,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 301,
+   "count_7d": 302,
    "items": [
     {
      "id": "0512a3b8980f351b",
@@ -18,9 +18,9 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 6 位 · 645 分 · 999 条讨论。",
+     "summary": "HN 热榜第 9 位 · 708 分 · 1034 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
-     "cluster_count": 8,
+     "cluster_count": 7,
      "related_links": [
       {
        "source_name": "BBC World",
@@ -43,20 +43,20 @@
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
       }
      ],
-     "weekly_score": 14.1238
+     "weekly_score": 10.8453
     },
     {
-     "id": "60887c54ab01606a",
-     "title": "Backdoor in upstream anacron since Dec 2025",
-     "url": "https://openwall.com/lists/oss-security/2026/12/24/12",
+     "id": "9385db998b2e6429",
+     "title": "Tell HN: Merry Christmas",
+     "url": "https://news.ycombinator.com/item?id=51039205",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 253 分 · 50 条讨论。",
-     "published_shanghai": "2026-12-25 03:48",
+     "summary": "HN 热榜第 8 位 · 983 分 · 320 条讨论。",
+     "published_shanghai": "2026-12-24 23:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8089
+     "weekly_score": 1.9361
     },
     {
      "id": "8ce43c5a1e76e11b",
@@ -69,7 +69,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1336
+     "weekly_score": 1.069
     },
     {
      "id": "3d47c2339fb414b9",
@@ -82,7 +82,7 @@
      "published_shanghai": "2026-12-24 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0534
+     "weekly_score": 0.9926
     },
     {
      "id": "4747a804fd458486",
@@ -95,7 +95,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0411
+     "weekly_score": 0.9817
     },
     {
      "id": "6130764af44928e6",
@@ -108,7 +108,7 @@
      "published_shanghai": "2026-12-25 03:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9867
+     "weekly_score": 0.9274
     }
    ]
   },
@@ -116,7 +116,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 240,
+   "count_7d": 239,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -150,7 +150,7 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 4.225
+     "weekly_score": 4.0147
     },
     {
      "id": "a7d02f5167710796",
@@ -174,7 +174,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.9547
+     "weekly_score": 1.8451
     },
     {
      "id": "4b03962b19e2c6ba",
@@ -193,7 +193,7 @@
        "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
       }
      ],
-     "weekly_score": 1.3144
+     "weekly_score": 1.2393
     },
     {
      "id": "6bab177159c0d3c2",
@@ -212,39 +212,33 @@
        "url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton"
       }
      ],
-     "weekly_score": 1.2621
+     "weekly_score": 1.1881
     },
     {
-     "id": "d4eb075c8dd2b0f3",
-     "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
-     "url": "https://theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses.",
-     "published_shanghai": "2026-12-24 07:15",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "TechCrunch",
-       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
-      }
-     ],
-     "weekly_score": 1.1256
-    },
-    {
-     "id": "40fc80820f2531c7",
-     "title": "中信证券：2027年建议关注白电龙头中期成长性及盈利修复弹性",
-     "url": "https://36kr.com/newsflashes/4126907857296129",
+     "id": "5cd73bd9c30ade9e",
+     "title": "A股三大指数午间休盘集体下跌，大金融板块走强",
+     "url": "https://36kr.com/newsflashes/4127089293974019",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "中信证券指出，本轮家电国补有效带动存量更新需求释放，但与上一轮家电普及周期不同，政策更多影响需求释放节奏。",
-     "published_shanghai": "2026-12-25 08:27",
+     "summary": "A股三大指数午间休盘集体下跌，沪指跌0.42%，深成指跌1.14%，创业板指跌1.52%；教育、传媒、通信设备板块下挫，龙版传媒跌超9%，杰普特跌超8%，科德教育跌超7%；大金融、港口板块走强，盐田港涨超4%。",
+     "published_shanghai": "2026-12-25 11:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0992
+     "weekly_score": 1.0978
+    },
+    {
+     "id": "72d0b49e27670e63",
+     "title": "三井住友金融集团计划向Yes Bank注资至多4000亿印度卢比",
+     "url": "https://36kr.com/newsflashes/4127078444358405",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "（新浪财经）。",
+     "published_shanghai": "2026-12-25 11:21",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0936
     }
    ]
   },
@@ -252,32 +246,8 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 234,
+   "count_7d": 235,
    "items": [
-    {
-     "id": "6ac979655f57632f",
-     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
-     "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
-     "source_name": "WSJ World News",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding.",
-     "published_shanghai": "2026-12-25 06:26",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "WSJ Markets",
-       "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
-       "url": "https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main"
-      },
-      {
-       "source_name": "Investing.com News",
-       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
-      }
-     ],
-     "weekly_score": 3.1161
-    },
     {
      "id": "eccd9dd3d7e419bf",
      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -305,7 +275,7 @@
        "url": "https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
       }
      ],
-     "weekly_score": 2.9603
+     "weekly_score": 2.7871
     },
     {
      "id": "40b1605deea31c76",
@@ -329,7 +299,31 @@
        "url": "https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
       }
      ],
-     "weekly_score": 2.6846
+     "weekly_score": 2.5286
+    },
+    {
+     "id": "6ac979655f57632f",
+     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+     "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+     "source_name": "WSJ World News",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding.",
+     "published_shanghai": "2026-12-25 06:26",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "WSJ Markets",
+       "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+       "url": "https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main"
+      },
+      {
+       "source_name": "Investing.com News",
+       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+      }
+     ],
+     "weekly_score": 2.1107
     },
     {
      "id": "b6db52272ba62e22",
@@ -348,7 +342,7 @@
        "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
       }
      ],
-     "weekly_score": 1.7242
+     "weekly_score": 1.6181
     },
     {
      "id": "c469ef9defcad51a",
@@ -367,26 +361,26 @@
        "url": "https://france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
       }
      ],
-     "weekly_score": 1.6816
+     "weekly_score": 1.579
     },
     {
-     "id": "f817a58acb95f73a",
-     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-     "url": "https://aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
-     "source_name": "Al Jazeera",
+     "id": "31131e8ad8b92366",
+     "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+     "url": "https://ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-     "published_shanghai": "2026-12-25 07:37",
+     "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information.",
+     "published_shanghai": "2026-12-25 02:13",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-       "url": "https://france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
+       "source_name": "Investing.com News",
+       "title": "KPMG global bosses approve bailout of Australian business, FT reports",
+       "url": "https://investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025"
       }
      ],
-     "weekly_score": 1.4806
+     "weekly_score": 1.4976
     }
    ]
   },
@@ -394,7 +388,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 126,
+   "count_7d": 124,
    "items": [
     {
      "id": "a088c55560c87d28",
@@ -405,17 +399,12 @@
      "kind": "article",
      "summary": "U.S. stocks rose in a shortened Christmas Eve trading session after the U.S. and China agreed to extend their trade truce into the summer.",
      "published_shanghai": "2026-12-24 23:34",
-     "cluster_count": 5,
+     "cluster_count": 4,
      "related_links": [
       {
        "source_name": "BBC World",
        "title": "US and China agree to extend trade truce by six months",
        "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "U.S. Extends Trade Truce With China to July",
-       "url": "https://wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews"
       },
       {
        "source_name": "NPR World",
@@ -428,7 +417,7 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 4.095
+     "weekly_score": 2.7895
     },
     {
      "id": "293ce24a82134958",
@@ -447,7 +436,20 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5493
+     "weekly_score": 1.4578
+    },
+    {
+     "id": "9c4cc7416f80f374",
+     "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+     "url": "https://cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Copper hit a one-year low in mid-December.",
+     "published_shanghai": "2026-12-25 10:26",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0729
     },
     {
      "id": "2993399d1fbfaa63",
@@ -460,20 +462,7 @@
      "published_shanghai": "2026-12-25 08:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0971
-    },
-    {
-     "id": "7fb5e17de1562415",
-     "title": "Business is booming in the year-round Christmas town",
-     "url": "https://cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan.",
-     "published_shanghai": "2026-12-25 06:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0574
+     "weekly_score": 1.0285
     },
     {
      "id": "4ca7df2a85fe9f1b",
@@ -486,7 +475,7 @@
      "published_shanghai": "2026-12-25 05:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0246
+     "weekly_score": 0.9621
     },
     {
      "id": "954f7c8f947fa854",
@@ -499,7 +488,7 @@
      "published_shanghai": "2026-12-25 00:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0198
+     "weekly_score": 0.9597
     }
    ]
   },
@@ -526,7 +515,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
       }
      ],
-     "weekly_score": 1.225
+     "weekly_score": 1.151
     },
     {
      "id": "3bebf0ce1bdd7b81",
@@ -545,7 +534,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
       }
      ],
-     "weekly_score": 1.1925
+     "weekly_score": 1.1213
     },
     {
      "id": "a55dbce2da981bcf",
@@ -564,58 +553,46 @@
        "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
       }
      ],
-     "weekly_score": 1.1436
+     "weekly_score": 1.0797
     },
     {
-     "id": "399d076bc00f40be",
-     "title": "Best Buy Offers Same-Day Pickup on Last-Minute Apple Deals",
-     "url": "https://macrumors.com/2026/12/24/best-buy-last-minute-apple-deals",
-     "source_name": "MacRumors",
+     "id": "f816866dcf881905",
+     "title": "Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks",
+     "url": "https://gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
+     "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "It's Christmas Eve, and getting a gift delivered in time for tomorrow is not possible at many retailers.",
-     "published_shanghai": "2026-12-25 00:02",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more",
-       "url": "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9"
-      }
-     ],
-     "weekly_score": 1.0169
+     "summary": "OnePlus and Realme are seemingly sharing more and more hardware these days, and a fresh leak suggests the OnePlus 16R and the Realme 17 Ultra will be near-twins.",
+     "published_shanghai": "2026-12-25 11:31",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9975
     },
     {
-     "id": "af49446a88be609d",
-     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-     "url": "https://theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer.",
-     "published_shanghai": "2026-12-24 05:15",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "TechCrunch",
-       "title": "Tesla delivers its first Cybercab to a private customer",
-       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
-      }
-     ],
-     "weekly_score": 0.9986
-    },
-    {
-     "id": "d14cec02a60fb776",
-     "title": "C-Portify: USB-B Replacement That Fits",
-     "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits",
+     "id": "797bd189c506a154",
+     "title": "Extracting Time From Broadcast TV",
+     "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "We probably all have a handful of devices sitting around with that old USB-B port on them.",
-     "published_shanghai": "2026-12-25 08:00",
+     "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard.",
+     "published_shanghai": "2026-12-25 11:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9897
+     "weekly_score": 0.987
+    },
+    {
+     "id": "7471bb5c41893569",
+     "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+     "url": "https://sspai.com/post/119962",
+     "source_name": "少数派",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。",
+     "published_shanghai": "2026-12-25 10:24",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.975
     }
    ]
   },
@@ -636,7 +613,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.106
+     "weekly_score": 1.0388
     },
     {
      "id": "9598ae9388cd7b90",
@@ -649,7 +626,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0496
+     "weekly_score": 0.9849
     },
     {
      "id": "3bee911751320700",
@@ -662,7 +639,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9815
+     "weekly_score": 0.9226
     },
     {
      "id": "7cafc27a0f72c435",
@@ -675,7 +652,7 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9088
+     "weekly_score": 0.8559
     },
     {
      "id": "fd9862cc91e32270",
@@ -688,7 +665,7 @@
      "published_shanghai": "2026-12-25 03:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9004
+     "weekly_score": 0.8462
     },
     {
      "id": "4298c4d9df334204",
@@ -701,7 +678,7 @@
      "published_shanghai": "2026-12-25 01:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8718
+     "weekly_score": 0.8199
     }
    ]
   }
