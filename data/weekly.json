@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 11:38",
- "total_items_7d": 1168,
+ "updated_at_shanghai": "2026-12-25 14:45",
+ "total_items_7d": 1162,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 302,
+   "count_7d": 301,
    "items": [
     {
      "id": "0512a3b8980f351b",
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 9 位 · 708 分 · 1034 条讨论。",
+     "summary": "HN 热榜第 10 位 · 770 分 · 1060 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
      "cluster_count": 7,
      "related_links": [
@@ -43,20 +43,20 @@
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
       }
      ],
-     "weekly_score": 10.8453
+     "weekly_score": 10.322
     },
     {
-     "id": "9385db998b2e6429",
-     "title": "Tell HN: Merry Christmas",
-     "url": "https://news.ycombinator.com/item?id=51039205",
+     "id": "30ad5ba73d850a0d",
+     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+     "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 8 位 · 983 分 · 320 条讨论。",
-     "published_shanghai": "2026-12-24 23:58",
+     "summary": "HN 热榜第 3 位 · 134 分 · 33 条讨论。",
+     "published_shanghai": "2026-12-25 13:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9361
+     "weekly_score": 1.8413
     },
     {
      "id": "8ce43c5a1e76e11b",
@@ -69,7 +69,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.069
+     "weekly_score": 1.0102
     },
     {
      "id": "3d47c2339fb414b9",
@@ -82,7 +82,7 @@
      "published_shanghai": "2026-12-24 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9926
+     "weekly_score": 0.9373
     },
     {
      "id": "4747a804fd458486",
@@ -95,7 +95,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9817
+     "weekly_score": 0.9278
     },
     {
      "id": "6130764af44928e6",
@@ -108,7 +108,7 @@
      "published_shanghai": "2026-12-25 03:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9274
+     "weekly_score": 0.8734
     }
    ]
   },
@@ -116,7 +116,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 239,
+   "count_7d": 236,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -150,7 +150,7 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 4.0147
+     "weekly_score": 3.8236
     },
     {
      "id": "a7d02f5167710796",
@@ -174,7 +174,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.8451
+     "weekly_score": 1.7453
     },
     {
      "id": "4b03962b19e2c6ba",
@@ -193,7 +193,7 @@
        "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
       }
      ],
-     "weekly_score": 1.2393
+     "weekly_score": 1.1712
     },
     {
      "id": "6bab177159c0d3c2",
@@ -212,33 +212,33 @@
        "url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton"
       }
      ],
-     "weekly_score": 1.1881
+     "weekly_score": 1.121
     },
     {
-     "id": "5cd73bd9c30ade9e",
-     "title": "A股三大指数午间休盘集体下跌，大金融板块走强",
-     "url": "https://36kr.com/newsflashes/4127089293974019",
+     "id": "e783cc5a759ed4d1",
+     "title": "冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人",
+     "url": "https://36kr.com/newsflashes/4127274922367492",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "A股三大指数午间休盘集体下跌，沪指跌0.42%，深成指跌1.14%，创业板指跌1.52%；教育、传媒、通信设备板块下挫，龙版传媒跌超9%，杰普特跌超8%，科德教育跌超7%；大金融、港口板块走强，盐田港涨超4%。",
-     "published_shanghai": "2026-12-25 11:32",
+     "summary": "从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责人，将100%全职投入机器人业务，负责机器人整体硬件体系的建设和量产落地。",
+     "published_shanghai": "2026-12-25 14:41",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0978
+     "weekly_score": 1.0986
     },
     {
-     "id": "72d0b49e27670e63",
-     "title": "三井住友金融集团计划向Yes Bank注资至多4000亿印度卢比",
-     "url": "https://36kr.com/newsflashes/4127078444358405",
+     "id": "f8123e521c173108",
+     "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
+     "url": "https://36kr.com/p/4121576025231369",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "（新浪财经）。",
-     "published_shanghai": "2026-12-25 11:21",
+     "summary": "引言｜4.0夯爆了，普通人一句话也能成片？",
+     "published_shanghai": "2026-12-25 14:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0936
+     "weekly_score": 1.0944
     }
    ]
   },
@@ -246,8 +246,61 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 235,
+   "count_7d": 233,
    "items": [
+    {
+     "id": "56a31dcccce6c303",
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "url": "https://bbc.co.uk/news/articles/c6eww2r589vzo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+     "published_shanghai": "2026-12-25 13:56",
+     "cluster_count": 5,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "A Ukrainian soldier prays for peace on Christmas",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+       "url": "https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Ukraine, Russia Begin Fragile Christmas Truce",
+       "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 4.8224
+    },
+    {
+     "id": "b6db52272ba62e22",
+     "title": "Trump set to impose export controls on AI chips to China",
+     "url": "https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.",
+     "published_shanghai": "2026-12-25 06:09",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "Investing.com News",
+       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+      },
+      {
+       "source_name": "The Guardian World",
+       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+       "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+      }
+     ],
+     "weekly_score": 2.9831
+    },
     {
      "id": "eccd9dd3d7e419bf",
      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -275,112 +328,69 @@
        "url": "https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
       }
      ],
-     "weekly_score": 2.7871
+     "weekly_score": 2.6299
     },
     {
-     "id": "40b1605deea31c76",
-     "title": "Ukraine, Russia Begin Fragile Christmas Truce",
-     "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews",
-     "source_name": "WSJ World News",
+     "id": "9aeb5d686de251f2",
+     "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+     "url": "https://aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The two-day pause comes after a day of heavy Russian bombardment of Ukrainian cities.",
-     "published_shanghai": "2026-12-24 22:58",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-       "url": "https://france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
-      },
-      {
-       "source_name": "NYT World",
-       "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-       "url": "https://nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
-      }
-     ],
-     "weekly_score": 2.5286
-    },
-    {
-     "id": "6ac979655f57632f",
-     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
-     "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
-     "source_name": "WSJ World News",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding.",
-     "published_shanghai": "2026-12-25 06:26",
+     "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+     "published_shanghai": "2026-12-25 12:58",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "WSJ Markets",
-       "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
-       "url": "https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main"
+       "source_name": "MarketWatch Top Stories",
+       "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+       "url": "https://marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
       },
       {
-       "source_name": "Investing.com News",
-       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+       "source_name": "CNBC Top News",
+       "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+       "url": "https://cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html"
       }
      ],
-     "weekly_score": 2.1107
+     "weekly_score": 2.0575
     },
     {
-     "id": "b6db52272ba62e22",
-     "title": "Trump set to impose export controls on AI chips to China",
-     "url": "https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "80c53cbb957171bc",
+     "title": "Photos: Christmas Celebrations Around the World",
+     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.",
-     "published_shanghai": "2026-12-25 06:09",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-       "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-      }
-     ],
-     "weekly_score": 1.6181
-    },
-    {
-     "id": "c469ef9defcad51a",
-     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-     "url": "https://bbc.co.uk/news/articles/cmd77n2q87qno",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-     "published_shanghai": "2026-12-25 04:56",
+     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+     "published_shanghai": "2026-12-25 14:04",
      "cluster_count": 2,
      "related_links": [
       {
        "source_name": "France 24",
-       "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-       "url": "https://france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
       }
      ],
-     "weekly_score": 1.579
+     "weekly_score": 1.6359
     },
     {
-     "id": "31131e8ad8b92366",
-     "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
-     "url": "https://ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "16fd3cc43e3aea3f",
+     "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+     "url": "https://aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information.",
-     "published_shanghai": "2026-12-25 02:13",
+     "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+     "published_shanghai": "2026-12-25 12:52",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Investing.com News",
-       "title": "KPMG global bosses approve bailout of Australian business, FT reports",
-       "url": "https://investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025"
+       "source_name": "WSJ World News",
+       "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+       "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4976
+     "weekly_score": 1.4509
     }
    ]
   },
@@ -417,7 +427,7 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 2.7895
+     "weekly_score": 2.6322
     },
     {
      "id": "293ce24a82134958",
@@ -436,59 +446,59 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4578
+     "weekly_score": 1.3746
     },
     {
-     "id": "9c4cc7416f80f374",
-     "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-     "url": "https://cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Copper hit a one-year low in mid-December.",
-     "published_shanghai": "2026-12-25 10:26",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0729
-    },
-    {
-     "id": "2993399d1fbfaa63",
-     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-     "url": "https://cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-     "published_shanghai": "2026-12-25 08:22",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0285
-    },
-    {
-     "id": "4ca7df2a85fe9f1b",
-     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-     "url": "https://marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-     "published_shanghai": "2026-12-25 05:03",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9621
-    },
-    {
-     "id": "954f7c8f947fa854",
-     "title": "Former BP boss lined up as chair of trading house Mercuria",
-     "url": "https://ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+     "id": "b38ac4605e86f65a",
+     "title": "Wine investors toast gains after three years in the red",
+     "url": "https://ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025.",
-     "published_shanghai": "2026-12-25 00:27",
+     "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy.",
+     "published_shanghai": "2026-12-25 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9597
+     "weekly_score": 1.1575
+    },
+    {
+     "id": "8c59de69d4bd8f18",
+     "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
+     "url": "https://ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand.",
+     "published_shanghai": "2026-12-25 13:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1575
+    },
+    {
+     "id": "e6c48b6d25f3522e",
+     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+     "url": "https://cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.",
+     "published_shanghai": "2026-12-25 13:49",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0793
+    },
+    {
+     "id": "a2390794b26781c6",
+     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+     "url": "https://cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite.",
+     "published_shanghai": "2026-12-25 13:23",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0695
     }
    ]
   },
@@ -515,7 +525,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
       }
      ],
-     "weekly_score": 1.151
+     "weekly_score": 1.084
     },
     {
      "id": "3bebf0ce1bdd7b81",
@@ -534,7 +544,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
       }
      ],
-     "weekly_score": 1.1213
+     "weekly_score": 1.0565
     },
     {
      "id": "a55dbce2da981bcf",
@@ -553,20 +563,33 @@
        "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
       }
      ],
-     "weekly_score": 1.0797
+     "weekly_score": 1.0215
     },
     {
-     "id": "f816866dcf881905",
-     "title": "Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks",
-     "url": "https://gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
+     "id": "17a27551f308e601",
+     "title": "Merry Christmas!",
+     "url": "https://gsmarena.com/merry_christmas-news-76056.php",
      "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "OnePlus and Realme are seemingly sharing more and more hardware these days, and a fresh leak suggests the OnePlus 16R and the Realme 17 Ultra will be near-twins.",
-     "published_shanghai": "2026-12-25 11:31",
+     "summary": "Christmas is here, and it's time to put the spec sheets aside.",
+     "published_shanghai": "2026-12-25 14:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9975
+     "weekly_score": 0.985
+    },
+    {
+     "id": "f80019fa47d4f5c6",
+     "title": "Clamshell iBook G3 Gets Display Upgrade",
+     "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability.",
+     "published_shanghai": "2026-12-25 14:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9846
     },
     {
      "id": "797bd189c506a154",
@@ -579,20 +602,7 @@
      "published_shanghai": "2026-12-25 11:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.987
-    },
-    {
-     "id": "7471bb5c41893569",
-     "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-     "url": "https://sspai.com/post/119962",
-     "source_name": "少数派",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。",
-     "published_shanghai": "2026-12-25 10:24",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.975
+     "weekly_score": 0.926
     }
    ]
   },
@@ -613,7 +623,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0388
+     "weekly_score": 0.9776
     },
     {
      "id": "9598ae9388cd7b90",
@@ -626,7 +636,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9849
+     "weekly_score": 0.9262
     },
     {
      "id": "3bee911751320700",
@@ -639,7 +649,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9226
+     "weekly_score": 0.869
     },
     {
      "id": "7cafc27a0f72c435",
@@ -652,7 +662,7 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8559
+     "weekly_score": 0.8078
     },
     {
      "id": "fd9862cc91e32270",
@@ -665,7 +675,7 @@
      "published_shanghai": "2026-12-25 03:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8462
+     "weekly_score": 0.7968
     },
     {
      "id": "4298c4d9df334204",
@@ -678,7 +688,7 @@
      "published_shanghai": "2026-12-25 01:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8199
+     "weekly_score": 0.7727
     }
    ]
   }

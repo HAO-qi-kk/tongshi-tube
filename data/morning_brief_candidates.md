@@ -1,46 +1,47 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-25 11:38（上海时间 UTC+8）
-- 数据更新：2026-12-25 11:38（上海时间 UTC+8）
+- 生成时间：2026-12-25 14:44（上海时间 UTC+8）
+- 数据更新：2026-12-25 14:44（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 170 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 151 条）
 
 1. **Dutch court orders Meta to halt sales of smart glasses in the Netherlands**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 19:23
-   - 摘要：HN 热榜第 9 位 · 708 分 · 1034 条讨论。
+   - 摘要：HN 热榜第 10 位 · 770 分 · 1060 条讨论。
    - 链接：https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24 ｜ 讨论：https://news.ycombinator.com/item?id=51036098
    - 相关报道（共 7 源）：[BBC World](https://bbc.co.uk/news/articles/cqdrrd642v36o) · [CNBC Top News](https://cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html) · [The Guardian World](https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns) · [The Verge](https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
-2. **Tell HN: Merry Christmas**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-24 23:58
-   - 摘要：HN 热榜第 8 位 · 983 分 · 320 条讨论。
-   - 链接：https://news.ycombinator.com/item?id=51039205
-3. **google-gemini/demolab**
+2. **Opus had silently removed full protein sequences from our mutation SFT data**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-25 13:34
+   - 摘要：HN 热榜第 3 位 · 134 分 · 33 条讨论。
+   - 链接：https://twitter.com/wufang40615703/status/2136311263143874671 ｜ 讨论：https://news.ycombinator.com/item?id=51046440
+3. **产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-25 16:00
+   - 摘要：产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？
+   - 链接：https://infoq.cn/article/PmFtzLILdKooX0x5FYUf
+4. **google-gemini/demolab**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 20:36 首次收录
    - 摘要：JavaScript · 560 stars today Skills, prompts, and scripts used to build and reproduce Gemini model demos.
    - 链接：https://github.com/google-gemini/demolab
-4. **Humanoid Robots Take a Step Back From Legs**
+5. **Humanoid Robots Take a Step Back From Legs**
    - 来源：IEEE Spectrum ｜ 时间：2026-12-24 22:00
    - 摘要：The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans…
    - 链接：https://spectrum.ieee.org/wheeled-humanoid-robot
-5. **stablyai/orca**
+6. **stablyai/orca**
    - 来源：GitHub Trending ｜ 时间：2026-12-24 20:36 首次收录
    - 摘要：TypeScript · 3,035 stars today Orca lets you run a fleet of bots with your own subscription (e.g.
    - 链接：https://github.com/stablyai/orca
-6. **MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-25 03:10
-   - 链接：https://infoq.cn/article/pivjDEOI7Md80TJMqav0
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 95 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 83 条）
 
-1. **A股三大指数午间休盘集体下跌，大金融板块走强**
-   - 来源：36氪 ｜ 时间：2026-12-25 11:32
-   - 摘要：A股三大指数午间休盘集体下跌，沪指跌0.42%，深成指跌1.14%，创业板指跌1.52%；教育、传媒、通信设备板块下挫，龙版传媒跌超9%，杰普特跌超8%，科德教育跌超7%；大金融、港口板块走强，盐田港涨超4%。
-   - 链接：https://36kr.com/newsflashes/4127089293974019
-2. **三井住友金融集团计划向Yes Bank注资至多4000亿印度卢比**
-   - 来源：36氪 ｜ 时间：2026-12-25 11:21
-   - 摘要：（新浪财经）。
-   - 链接：https://36kr.com/newsflashes/4127078444358405
+1. **冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人**
+   - 来源：36氪 ｜ 时间：2026-12-25 14:41
+   - 摘要：从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责人，将100%全职投入机器人业务，负责机器人整体硬件体系的建设和量产落地。
+   - 链接：https://36kr.com/newsflashes/4127274922367492
+2. **可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测**
+   - 来源：36氪 ｜ 时间：2026-12-25 14:29
+   - 摘要：引言｜4.0夯爆了，普通人一句话也能成片？
+   - 链接：https://36kr.com/p/4121576025231369
 3. **Pentagon Says It Will Hire Companies to Hack Foreign Adversaries**
    - 来源：The Information ｜ 时间：2026-12-25 03:06
    - 摘要：The Defense Department said Thursday that it will seek the help of private firms to conduct cyberattacks on foreign hacking groups that have been…
@@ -59,91 +60,92 @@
    - 链接：https://datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report
    - 相关报道（共 3 源）：[WSJ World News](https://wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews) · [Engadget](https://engadget.com/2356265/singapore-plans-charges-against-megaspeed)
 
-## 国际政治与地缘局势（6 条 / 24h 内共 132 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 125 条）
 
-1. **At least 19 people killed in suicide bombing at Pakistan funeral**
+1. **Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds**
+   - 来源：BBC World ｜ 时间：2026-12-25 13:56
+   - 摘要：The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
+   - 链接：https://bbc.co.uk/news/articles/c6eww2r589vzo
+   - 相关报道（共 5 源）：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce) · [NYT World](https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html) · [WSJ World News](https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews)
+2. **Trump set to impose export controls on AI chips to China**
+   - 来源：Financial Times · World ｜ 时间：2026-12-25 06:09
+   - 摘要：President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.
+   - 链接：https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1
+   - 相关报道（共 4 源）：[Investing.com News](https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996) · [The Guardian World](https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips)
+3. **‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks**
+   - 来源：Financial Times · World ｜ 时间：2026-12-25 13:00
+   - 摘要：Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold.
+   - 链接：https://ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1
+4. **Photos: Christmas Celebrations Around the World**
+   - 来源：NYT World ｜ 时间：2026-12-25 14:04
+   - 摘要：The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.
+   - 链接：https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
+   - 相关报道（共 2 源）：[France 24](https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas)
+5. **At least 19 people killed in suicide bombing at Pakistan funeral**
    - 来源：BBC World ｜ 时间：2026-12-24 23:31
    - 摘要：Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
    - 链接：https://bbc.co.uk/news/articles/c3j44v14x8wzo
    - 相关报道（共 4 源）：[NYT World](https://nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html) · [NPR World](https://npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan) · [France 24](https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan)
-2. **Christmas Eve storm bring flight chaos and flood warnings to US**
-   - 来源：BBC World ｜ 时间：2026-12-25 09:21
-   - 摘要：Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
-   - 链接：https://bbc.co.uk/news/articles/c6n88g99jy72o
-3. **Trump set to impose export controls on AI chips to China**
-   - 来源：Financial Times · World ｜ 时间：2026-12-25 06:09
-   - 摘要：President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.
-   - 链接：https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1
-   - 相关报道（共 2 源）：[The Guardian World](https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips)
-4. **Trump Will Reluctantly Sign Chip-Export Bill**
-   - 来源：WSJ World News ｜ 时间：2026-12-25 06:26
-   - 摘要：Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding.
-   - 链接：https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews
-   - 相关报道（共 3 源）：[WSJ Markets](https://wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main) · [Investing.com News](https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996)
-5. **‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia**
-   - 来源：The Guardian World ｜ 时间：2026-12-25 11:28
-   - 摘要：Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger.
-   - 链接：https://theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather
-6. **The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots**
-   - 来源：WSJ World News ｜ 时间：2026-12-25 11:00
-   - 摘要：An arrest and an extradition advanced the long, slow battle against a network whose alleged mastermind remains out of reach.
-   - 链接：https://wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b?mod=rss_worldnews
+6. **Alarm at US building new Jerusalem embassy on Palestinian land**
+   - 来源：The Guardian World ｜ 时间：2026-12-25 14:00
+   - 摘要：Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied.
+   - 链接：https://theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land
 
-## 二级市场与美股宏观（6 条 / 24h 内共 78 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 76 条）
 
-1. **Stocks Rise After U.S., China Extend Trade Truce**
+1. **Wine investors toast gains after three years in the red**
+   - 来源：Financial Times ｜ 时间：2026-12-25 13:00
+   - 摘要：Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy.
+   - 链接：https://ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1
+2. **Suite spot: how 5-star hotels are bucking luxury downturn**
+   - 来源：Financial Times ｜ 时间：2026-12-25 13:00
+   - 摘要：Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand.
+   - 链接：https://ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1
+3. **Stocks Rise After U.S., China Extend Trade Truce**
    - 来源：WSJ Markets ｜ 时间：2026-12-24 23:34
    - 摘要：U.S.
    - 链接：https://wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main
    - 相关报道（共 4 源）：[BBC World](https://bbc.co.uk/news/articles/cwr55m6j35r9o) · [NPR World](https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce) · [CNBC Top News](https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)
-2. **Copper faces a $332 billion mining investment gap even as prices slide**
-   - 来源：CNBC Top News ｜ 时间：2026-12-25 10:26
-   - 摘要：Copper hit a one-year low in mid-December.
-   - 链接：https://cnbc.com/2026/12/25/copper-prices-supply-mining.html
-3. **UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says**
-   - 来源：CNBC Top News ｜ 时间：2026-12-25 08:22
-   - 摘要：The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S.
-   - 链接：https://cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html
-4. **Opinion \| A Blue Wave, French Riots, Yen and a Year to Remember**
+4. **Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties**
+   - 来源：CNBC Top News ｜ 时间：2026-12-25 13:49
+   - 摘要：The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.
+   - 链接：https://cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html
+5. **China stocks head for worst week in two months as tighter US chip curbs hit sentiment**
+   - 来源：CNBC Top News ｜ 时间：2026-12-25 13:23
+   - 摘要：Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S.
+   - 链接：https://cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html
+6. **Opinion \| A Blue Wave, French Riots, Yen and a Year to Remember**
    - 来源：WSJ Markets ｜ 时间：2026-12-25 00:50
    - 摘要：A recap on my 2026 predictions, where I missed and where I was right on the money.
    - 链接：https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main
    - 相关报道（共 2 源）：[WSJ World News](https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews)
-5. **An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-25 05:03
-   - 摘要：OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea…
-   - 链接：https://marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories
-6. **Former BP boss lined up as chair of trading house Mercuria**
-   - 来源：Financial Times ｜ 时间：2026-12-25 00:27
-   - 摘要：Murray Auchincloss was replaced as CEO of oil major in December 2025.
-   - 链接：https://ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1
 
-## 数码与手机圈（6 条 / 24h 内共 117 条）
+## 数码与手机圈（6 条 / 24h 内共 113 条）
 
-1. **Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks**
+1. **Merry Christmas!**
+   - 来源：GSMArena ｜ 时间：2026-12-25 14:01
+   - 摘要：Christmas is here, and it's time to put the spec sheets aside.
+   - 链接：https://gsmarena.com/merry_christmas-news-76056.php
+2. **Clamshell iBook G3 Gets Display Upgrade**
+   - 来源：Hackaday ｜ 时间：2026-12-25 14:00
+   - 摘要：Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability.
+   - 链接：https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade
+3. **Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks**
    - 来源：GSMArena ｜ 时间：2026-12-25 11:31
    - 摘要：OnePlus and Realme are seemingly sharing more and more hardware these days, and a fresh leak suggests the OnePlus 16R and the Realme 17 Ultra will be…
    - 链接：https://gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php
-2. **Extracting Time From Broadcast TV**
+4. **Extracting Time From Broadcast TV**
    - 来源：Hackaday ｜ 时间：2026-12-25 11:00
    - 摘要：Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a…
    - 链接：https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv
-3. **怀旧手记 \| WorkPad 与 Handspring：此 Palm 非彼 Palm**
+5. **怀旧手记 \| WorkPad 与 Handspring：此 Palm 非彼 Palm**
    - 来源：少数派 ｜ 时间：2026-12-25 10:24
    - 摘要：这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。
    - 链接：https://sspai.com/post/119962
-4. **Your WhatsApp messages are getting protection against a future threat**
-   - 来源：GSMArena ｜ 时间：2026-12-25 09:21
-   - 摘要：WhatsApp has protected your messages with end-to-end encryption by default for years, meaning only the people in a conversation can read them.
-   - 链接：https://gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php
-5. **派早报：腾讯混元发布 Hy4.1 flash 模型等**
-   - 来源：少数派 ｜ 时间：2026-12-25 08:49
-   - 摘要：智谱开源 GLM-5.4 AI 模型。
-   - 链接：https://sspai.com/post/121513
-6. **C-Portify: USB-B Replacement That Fits**
-   - 来源：Hackaday ｜ 时间：2026-12-25 08:00
-   - 摘要：We probably all have a handful of devices sitting around with that old USB-B port on them.
-   - 链接：https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits
+6. **中国智能硬件出海，过去要说服消费者，现在还要说服 AI**
+   - 来源：爱范儿 ｜ 时间：2026-12-25 14:03
+   - 摘要：中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。
+   - 链接：https://ifanr.com/1704530
 
 ## 精选 YouTube 硬核频道（6 条 / 24h 内共 10 条）
 
