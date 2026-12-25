@@ -1,62 +1,41 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 23:30",
- "total_items_7d": 1142,
+ "updated_at_shanghai": "2026-12-26 02:29",
+ "total_items_7d": 1138,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 292,
+   "count_7d": 288,
    "items": [
     {
-     "id": "0512a3b8980f351b",
-     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-     "url": "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+     "id": "c61199643eed1223",
+     "title": "Found a backdoor on my NixOS laptop",
+     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 19 位 · 933 分 · 1117 条讨论。",
-     "published_shanghai": "2026-12-24 19:23",
-     "cluster_count": 6,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "Sale of Meta smart glasses banned in Netherlands",
-       "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o"
-      },
-      {
-       "source_name": "CNBC Top News",
-       "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-       "url": "https://cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
-      },
-      {
-       "source_name": "The Verge",
-       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-       "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-       "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns"
-      }
-     ],
-     "weekly_score": 6.696
-    },
-    {
-     "id": "30ad5ba73d850a0d",
-     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-     "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 9 位 · 1122 分 · 346 条讨论。",
-     "published_shanghai": "2026-12-25 13:34",
+     "summary": "HN 热榜第 1 位 · 337 分 · 210 条讨论。",
+     "published_shanghai": "2026-12-25 22:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9807
+     "weekly_score": 1.979
+    },
+    {
+     "id": "ff7027e9247ba78d",
+     "title": "The Grug Brained Developer (2022)",
+     "url": "https://grugbrain.dev/",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 3 位 · 421 分 · 142 条讨论。",
+     "published_shanghai": "2026-12-25 21:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.9364
     },
     {
      "id": "97c28dfefe84e078",
@@ -69,7 +48,33 @@
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3775
+     "weekly_score": 1.2974
+    },
+    {
+     "id": "55906b466b1cc676",
+     "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+     "url": "https://infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化。",
+     "published_shanghai": "2026-12-26 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.089
+    },
+    {
+     "id": "b05f73bc79e0fe06",
+     "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+     "url": "https://infoq.cn/article/HGN4r3hop7GytlRAr4lv",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订。",
+     "published_shanghai": "2026-12-26 01:24",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0758
     },
     {
      "id": "2f12dfd6c148e0ac",
@@ -82,33 +87,7 @@
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1031
-    },
-    {
-     "id": "684dba2bf7e805c8",
-     "title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
-     "url": "https://infoq.cn/article/ajBMz1T3rioIG2FgqMZv",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）。",
-     "published_shanghai": "2026-12-26 00:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1
-    },
-    {
-     "id": "751596ffb895bc75",
-     "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
-     "url": "https://infoq.cn/article/B9FTVPXcJbuBuEb82d2Z",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践。",
-     "published_shanghai": "2026-12-25 23:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1
+     "weekly_score": 1.039
     }
    ]
   },
@@ -116,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 232,
+   "count_7d": 228,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -145,7 +124,7 @@
        "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 1.7486
+     "weekly_score": 1.6803
     },
     {
      "id": "a7d02f5167710796",
@@ -169,7 +148,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.5065
+     "weekly_score": 1.4381
     },
     {
      "id": "f3a03f899bd16902",
@@ -188,7 +167,7 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.4532
+     "weekly_score": 1.371
     },
     {
      "id": "f9409ffcca627a05",
@@ -201,7 +180,7 @@
      "published_shanghai": "2026-12-25 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1873
+     "weekly_score": 1.117
     },
     {
      "id": "34fa2cc2c2ba2630",
@@ -214,7 +193,7 @@
      "published_shanghai": "2026-12-25 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1394
+     "weekly_score": 1.0728
     },
     {
      "id": "1be82295a106d8c7",
@@ -227,7 +206,7 @@
      "published_shanghai": "2026-12-25 21:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0529
+     "weekly_score": 0.9913
     }
    ]
   },
@@ -235,31 +214,55 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 235,
+   "count_7d": 239,
    "items": [
     {
-     "id": "56a31dcccce6c303",
-     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-     "url": "https://bbc.co.uk/news/articles/c6eww2r589vzo",
+     "id": "426dac0989b60c8c",
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://bbc.co.uk/news/articles/crp331wp7gnlo",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-     "published_shanghai": "2026-12-25 21:03",
+     "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+     "published_shanghai": "2026-12-26 00:09",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "NYT World",
-       "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-       "url": "https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+       "source_name": "Al Jazeera",
+       "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+       "url": "https://aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
       },
       {
-       "source_name": "WSJ World News",
-       "title": "Ukraine, Russia Begin Fragile Christmas Truce",
-       "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
+       "source_name": "NPR World",
+       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+       "url": "https://npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
       }
      ],
-     "weekly_score": 2.4345
+     "weekly_score": 2.4402
+    },
+    {
+     "id": "1615a8339f280634",
+     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+     "url": "https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President Alexander Stubb said this did not seem to be a deliberate attack.",
+     "published_shanghai": "2026-12-26 01:47",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+       "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Finland says it likely shot down an armed Russian cruise missile",
+       "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      }
+     ],
+     "weekly_score": 2.3138
     },
     {
      "id": "10f2d991ed2228b7",
@@ -283,31 +286,7 @@
        "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 2.4135
-    },
-    {
-     "id": "80c53cbb957171bc",
-     "title": "Photos: Christmas Celebrations Around the World",
-     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-     "published_shanghai": "2026-12-25 23:09",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass"
-      },
-      {
-       "source_name": "France 24",
-       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
-      }
-     ],
-     "weekly_score": 2.3307
+     "weekly_score": 2.2922
     },
     {
      "id": "d84fe25baacb019f",
@@ -331,26 +310,26 @@
        "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
       }
      ],
-     "weekly_score": 1.9435
+     "weekly_score": 1.8316
     },
     {
-     "id": "fec362c959bf1c03",
-     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-     "url": "https://aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
-     "source_name": "Al Jazeera",
+     "id": "80c53cbb957171bc",
+     "title": "Photos: Christmas Celebrations Around the World",
+     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-     "published_shanghai": "2026-12-25 22:29",
+     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+     "published_shanghai": "2026-12-25 23:09",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "NPR World",
-       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-       "url": "https://npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+       "source_name": "France 24",
+       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
       }
      ],
-     "weekly_score": 1.4765
+     "weekly_score": 1.5493
     },
     {
      "id": "951285b6e35aa4b6",
@@ -369,7 +348,7 @@
        "url": "https://france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
       }
      ],
-     "weekly_score": 1.4433
+     "weekly_score": 1.3588
     }
    ]
   },
@@ -377,7 +356,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 124,
+   "count_7d": 123,
    "items": [
     {
      "id": "a088c55560c87d28",
@@ -401,7 +380,20 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 1.6279
+     "weekly_score": 1.5494
+    },
+    {
+     "id": "371f988618538c0f",
+     "title": "Net Interest 2026 Year in Review",
+     "url": "https://netinterest.co/p/net-interest-2026-year-in-review",
+     "source_name": "Net Interest",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Happy Christmas to All My Readers.",
+     "published_shanghai": "2026-12-25 23:57",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2342
     },
     {
      "id": "58a7e8ffc2e7a6b9",
@@ -414,7 +406,7 @@
      "published_shanghai": "2026-12-25 23:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1951
+     "weekly_score": 1.1242
     },
     {
      "id": "76d6305bbffe251d",
@@ -427,26 +419,7 @@
      "published_shanghai": "2026-12-25 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1631
-    },
-    {
-     "id": "5b086b1ccbe45b3d",
-     "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
-     "url": "https://investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
-     "source_name": "Investing.com News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Russia and Ukraine swap accusations over Christmas ceasefire.",
-     "published_shanghai": "2026-12-25 19:18",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NPR World",
-       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-       "url": "https://npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-      }
-     ],
-     "weekly_score": 1.1066
+     "weekly_score": 1.0947
     },
     {
      "id": "a02f8a8914064ae0",
@@ -459,7 +432,7 @@
      "published_shanghai": "2026-12-25 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0233
+     "weekly_score": 0.964
     },
     {
      "id": "b4510fabf9805586",
@@ -472,7 +445,7 @@
      "published_shanghai": "2026-12-25 19:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.013
+     "weekly_score": 0.9545
     }
    ]
   },
@@ -480,7 +453,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 218,
+   "count_7d": 219,
    "items": [
     {
      "id": "fc71d43182ec3da9",
@@ -499,7 +472,20 @@
        "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
       }
      ],
-     "weekly_score": 1.492
+     "weekly_score": 1.4036
+    },
+    {
+     "id": "d264526a7a834b68",
+     "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
+     "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going.",
+     "published_shanghai": "2026-12-26 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9901
     },
     {
      "id": "55db88c86261f187",
@@ -512,7 +498,20 @@
      "published_shanghai": "2026-12-25 21:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0512
+     "weekly_score": 0.9897
+    },
+    {
+     "id": "da420828a4d044e9",
+     "title": "vivo teases a new Pro Max phone, could belong to the Y600 series",
+     "url": "https://gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "vivo unveiled the Y600 Pro in April this year with a 10,200mAh battery, followed by the standard Y600, which packs a 10,000mAh cell.",
+     "published_shanghai": "2026-12-26 00:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.95
     },
     {
      "id": "ddbaaa2beeb14136",
@@ -525,7 +524,7 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.003
+     "weekly_score": 0.9453
     },
     {
      "id": "b58c69e2c025d0fc",
@@ -538,33 +537,7 @@
      "published_shanghai": "2026-12-25 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9897
-    },
-    {
-     "id": "973e2d12e7ecedf5",
-     "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
-     "url": "https://gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone.",
-     "published_shanghai": "2026-12-25 22:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9695
-    },
-    {
-     "id": "4585d165de532c9e",
-     "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
-     "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago?",
-     "published_shanghai": "2026-12-25 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9306
+     "weekly_score": 0.9311
     }
    ]
   },
@@ -574,6 +547,19 @@
    "short": "YouTube",
    "count_7d": 41,
    "items": [
+    {
+     "id": "4781e91ec51d8e25",
+     "title": "Why Xi Jinping keeps purging China’s generals",
+     "url": "https://www.youtube.com/watch?v=JSLF-tfypsc",
+     "source_name": "CaspianReport",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Head to https://betterhelp.com/caspianreport with our paid partner, BetterHelp. For BetterHelp members in the U.S., therapy may cost less with insurance options available through select health plans. Many BetterHelp members pay $15 or less. Some pay $0.",
+     "published_shanghai": "2026-12-25 23:56",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0436
+    },
     {
      "id": "110e937399303ef5",
      "title": "用了几十年的密码，要被 AI 破解了？",
@@ -585,7 +571,7 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.003
+     "weekly_score": 0.9453
     },
     {
      "id": "7f47817b848d1c6a",
@@ -598,7 +584,7 @@
      "published_shanghai": "2026-12-25 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9636
+     "weekly_score": 0.9091
     },
     {
      "id": "88ea5b94b66b2f0c",
@@ -611,7 +597,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8312
+     "weekly_score": 0.7891
     },
     {
      "id": "9598ae9388cd7b90",
@@ -624,7 +610,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7854
+     "weekly_score": 0.745
     },
     {
      "id": "3bee911751320700",
@@ -637,20 +623,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7406
-    },
-    {
-     "id": "7cafc27a0f72c435",
-     "title": "AI in 2027: faster than anyone expects | The Economist",
-     "url": "https://www.youtube.com/watch?v=NcjogL087yU",
-     "source_name": "The Economist",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "How dangerous is artificial intelligence becoming, and how fast? Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 The Economist’s Zanny Minton Beddoes, Alex Hern, Charlotte Howard and Robert Guest look at AI risks, the progress of the past year, American voters’ demand for safeguards and Elon Musk’s…",
-     "published_shanghai": "2026-12-24 23:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6927
+     "weekly_score": 0.7037
     }
    ]
   }
