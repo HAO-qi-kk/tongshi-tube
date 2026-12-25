@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 20:29",
- "total_items_7d": 1158,
+ "updated_at_shanghai": "2026-12-25 23:30",
+ "total_items_7d": 1142,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 293,
+   "count_7d": 292,
    "items": [
     {
      "id": "0512a3b8980f351b",
@@ -18,9 +18,9 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 10 位 · 887 分 · 1095 条讨论。",
+     "summary": "HN 热榜第 19 位 · 933 分 · 1117 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
-     "cluster_count": 7,
+     "cluster_count": 6,
      "related_links": [
       {
        "source_name": "BBC World",
@@ -33,17 +33,17 @@
        "url": "https://cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
       },
       {
-       "source_name": "The Guardian World",
-       "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-       "url": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
-      },
-      {
        "source_name": "The Verge",
        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      },
+      {
+       "source_name": "Engadget",
+       "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+       "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns"
       }
      ],
-     "weekly_score": 9.7481
+     "weekly_score": 6.696
     },
     {
      "id": "30ad5ba73d850a0d",
@@ -52,11 +52,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 834 分 · 278 条讨论。",
+     "summary": "HN 热榜第 9 位 · 1122 分 · 346 条讨论。",
      "published_shanghai": "2026-12-25 13:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1768
+     "weekly_score": 1.9807
     },
     {
      "id": "97c28dfefe84e078",
@@ -69,7 +69,7 @@
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.4659
+     "weekly_score": 1.3775
     },
     {
      "id": "2f12dfd6c148e0ac",
@@ -78,37 +78,37 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "C · 308 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
+     "summary": "C · 293 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1823
+     "weekly_score": 1.1031
     },
     {
-     "id": "488bf0f18981c096",
-     "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
-     "url": "https://infoq.cn/article/wJWQwf2hpa4oftfEF7Pd",
+     "id": "684dba2bf7e805c8",
+     "title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
+     "url": "https://infoq.cn/article/ajBMz1T3rioIG2FgqMZv",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到。",
-     "published_shanghai": "2026-12-25 20:00",
+     "summary": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）。",
+     "published_shanghai": "2026-12-26 00:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0887
+     "weekly_score": 1.1
     },
     {
-     "id": "7891252e53789ae8",
-     "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
-     "url": "https://infoq.cn/article/qZhIygPwtDjKYIWiKkV8",
+     "id": "751596ffb895bc75",
+     "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+     "url": "https://infoq.cn/article/B9FTVPXcJbuBuEb82d2Z",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人。",
-     "published_shanghai": "2026-12-25 20:00",
+     "summary": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践。",
+     "published_shanghai": "2026-12-25 23:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0887
+     "weekly_score": 1.1
     }
    ]
   },
@@ -116,7 +116,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 235,
+   "count_7d": 232,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -145,7 +145,7 @@
        "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 1.8241
+     "weekly_score": 1.7486
     },
     {
      "id": "a7d02f5167710796",
@@ -169,7 +169,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.5823
+     "weekly_score": 1.5065
     },
     {
      "id": "f3a03f899bd16902",
@@ -188,46 +188,46 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.5441
+     "weekly_score": 1.4532
     },
     {
-     "id": "1338d5d83a44f3ad",
-     "title": "雷军直播回应新品计划：目前没有造火箭的计划",
-     "url": "https://36kr.com/newsflashes/4127616135994115",
-     "source_name": "36氪",
+     "id": "f9409ffcca627a05",
+     "title": "Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights",
+     "url": "https://powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights",
+     "source_name": "Power Electronics News (SiC/GaN)",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但10年之内不会造摩托车，目前也没有造火箭的计划。",
-     "published_shanghai": "2026-12-25 20:28",
+     "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers.",
+     "published_shanghai": "2026-12-25 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0995
+     "weekly_score": 1.1873
     },
     {
-     "id": "b7f24c0d7f13efff",
-     "title": "电广传媒：参股公司羲禾科技在科创板上市",
-     "url": "https://36kr.com/newsflashes/4127598865062403",
-     "source_name": "36氪",
+     "id": "34fa2cc2c2ba2630",
+     "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
+     "url": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
+     "source_name": "Power Electronics News (SiC/GaN)",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "电广传媒公告，公司参股公司羲禾科技(688815)当日在上海证券交易所科创板上市。",
-     "published_shanghai": "2026-12-25 20:27",
+     "summary": "Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.",
+     "published_shanghai": "2026-12-25 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.099
+     "weekly_score": 1.1394
     },
     {
-     "id": "4da8c63117c7a91f",
-     "title": "RISC-V Assembly Programming with the Raspberry Pi Pico 2",
-     "url": "https://eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2",
-     "source_name": "EE News Europe",
+     "id": "1be82295a106d8c7",
+     "title": "Weekly Dose of Optimism #225",
+     "url": "https://notboring.co/p/weekly-dose-of-optimism-225",
+     "source_name": "Not Boring",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "How much do you really know about what happens inside a microcontroller when your code runs?",
-     "published_shanghai": "2026-12-25 19:00",
+     "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses.",
+     "published_shanghai": "2026-12-25 21:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0668
+     "weekly_score": 1.0529
     }
    ]
   },
@@ -235,8 +235,32 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 237,
+   "count_7d": 235,
    "items": [
+    {
+     "id": "56a31dcccce6c303",
+     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+     "url": "https://bbc.co.uk/news/articles/c6eww2r589vzo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+     "published_shanghai": "2026-12-25 21:03",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+       "url": "https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Ukraine, Russia Begin Fragile Christmas Truce",
+       "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 2.4345
+    },
     {
      "id": "10f2d991ed2228b7",
      "title": "Why talk of US military action against Cuba is growing",
@@ -259,31 +283,7 @@
        "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 2.5469
-    },
-    {
-     "id": "56a31dcccce6c303",
-     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-     "url": "https://bbc.co.uk/news/articles/c6eww2r589vzo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-     "published_shanghai": "2026-12-25 20:09",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-       "url": "https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Ukraine, Russia Begin Fragile Christmas Truce",
-       "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 2.5435
+     "weekly_score": 2.4135
     },
     {
      "id": "80c53cbb957171bc",
@@ -293,7 +293,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-     "published_shanghai": "2026-12-25 16:48",
+     "published_shanghai": "2026-12-25 23:09",
      "cluster_count": 3,
      "related_links": [
       {
@@ -307,7 +307,7 @@
        "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
       }
      ],
-     "weekly_score": 2.1763
+     "weekly_score": 2.3307
     },
     {
      "id": "d84fe25baacb019f",
@@ -331,45 +331,45 @@
        "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
       }
      ],
-     "weekly_score": 2.0666
+     "weekly_score": 1.9435
     },
     {
-     "id": "b6db52272ba62e22",
-     "title": "Trump set to impose export controls on AI chips to China",
-     "url": "https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.",
-     "published_shanghai": "2026-12-25 06:09",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-       "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-      }
-     ],
-     "weekly_score": 1.3639
-    },
-    {
-     "id": "433a779374f89607",
-     "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-     "url": "https://aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+     "id": "fec362c959bf1c03",
+     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+     "url": "https://aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
      "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-     "published_shanghai": "2026-12-25 14:55",
+     "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+     "published_shanghai": "2026-12-25 22:29",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "BBC World",
-       "title": "Peru landslide death toll jumps as rescue efforts continue",
-       "url": "https://bbc.co.uk/news/articles/c84gg2pgvzgzo"
+       "source_name": "NPR World",
+       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+       "url": "https://npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
       }
      ],
-     "weekly_score": 1.3457
+     "weekly_score": 1.4765
+    },
+    {
+     "id": "951285b6e35aa4b6",
+     "title": "Russia says ceasefire holding as both sides report thousands of violations",
+     "url": "https://aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+     "published_shanghai": "2026-12-25 21:23",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+       "url": "https://france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+      }
+     ],
+     "weekly_score": 1.4433
     }
    ]
   },
@@ -377,7 +377,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 126,
+   "count_7d": 124,
    "items": [
     {
      "id": "a088c55560c87d28",
@@ -401,26 +401,33 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 1.714
+     "weekly_score": 1.6279
     },
     {
-     "id": "293ce24a82134958",
-     "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
-     "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
+     "id": "58a7e8ffc2e7a6b9",
+     "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+     "url": "https://wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
-     "published_shanghai": "2026-12-25 00:50",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
-       "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.2386
+     "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
+     "published_shanghai": "2026-12-25 23:19",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1951
+    },
+    {
+     "id": "76d6305bbffe251d",
+     "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+     "url": "https://ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher.",
+     "published_shanghai": "2026-12-25 22:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1631
     },
     {
      "id": "5b086b1ccbe45b3d",
@@ -439,7 +446,20 @@
        "url": "https://npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
       }
      ],
-     "weekly_score": 1.177
+     "weekly_score": 1.1066
+    },
+    {
+     "id": "a02f8a8914064ae0",
+     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+     "url": "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+     "published_shanghai": "2026-12-25 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0233
     },
     {
      "id": "b4510fabf9805586",
@@ -452,33 +472,7 @@
      "published_shanghai": "2026-12-25 19:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0775
-    },
-    {
-     "id": "ddf79bd2d93f4527",
-     "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-     "url": "https://marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary.",
-     "published_shanghai": "2026-12-25 18:05",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0466
-    },
-    {
-     "id": "b38ac4605e86f65a",
-     "title": "Wine investors toast gains after three years in the red",
-     "url": "https://ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy.",
-     "published_shanghai": "2026-12-25 13:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.031
+     "weekly_score": 1.013
     }
    ]
   },
@@ -486,8 +480,40 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 220,
+   "count_7d": 218,
    "items": [
+    {
+     "id": "fc71d43182ec3da9",
+     "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass",
+     "url": "https://gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Back in November, a tipster shared a video of what was claimed to be the quad-curved front glass of Apple's rumored iPhone 20 Pro lineup.",
+     "published_shanghai": "2026-12-25 23:00",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Mac",
+       "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+       "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
+      }
+     ],
+     "weekly_score": 1.492
+    },
+    {
+     "id": "55db88c86261f187",
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+     "published_shanghai": "2026-12-25 21:19",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0512
+    },
     {
      "id": "ddbaaa2beeb14136",
      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -499,7 +525,33 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0666
+     "weekly_score": 1.003
+    },
+    {
+     "id": "b58c69e2c025d0fc",
+     "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
+     "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "A hand holding a tiny custom Game Boy game system comparing the size of the original model.",
+     "published_shanghai": "2026-12-25 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9897
+    },
+    {
+     "id": "973e2d12e7ecedf5",
+     "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
+     "url": "https://gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone.",
+     "published_shanghai": "2026-12-25 22:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9695
     },
     {
      "id": "4585d165de532c9e",
@@ -512,71 +564,7 @@
      "published_shanghai": "2026-12-25 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.99
-    },
-    {
-     "id": "4c7a7193ff87db80",
-     "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
-     "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot",
-     "source_name": "9to5Mac",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows.",
-     "published_shanghai": "2026-12-25 03:29",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
-       "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
-      }
-     ],
-     "weekly_score": 0.974
-    },
-    {
-     "id": "76b6ef4e92e62a37",
-     "title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
-     "url": "https://gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Oppo has launched the Reno17 F in Indonesia, succeeding the Reno16 F that arrived globally in July.",
-     "published_shanghai": "2026-12-25 19:11",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9732
-    },
-    {
-     "id": "14f3992ca7822ca9",
-     "title": "本周看什么 | 最近值得一看的 10 部作品",
-     "url": "https://sspai.com/post/121577",
-     "source_name": "少数派",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[。",
-     "published_shanghai": "2026-12-25 18:03",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.951
-    },
-    {
-     "id": "3bebf0ce1bdd7b81",
-     "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
-     "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in",
-     "source_name": "9to5Mac",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg.",
-     "published_shanghai": "2026-12-25 02:08",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
-       "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
-      }
-     ],
-     "weekly_score": 0.9506
+     "weekly_score": 0.9306
     }
    ]
   },
@@ -584,7 +572,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 47,
+   "count_7d": 41,
    "items": [
     {
      "id": "110e937399303ef5",
@@ -597,7 +585,7 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0666
+     "weekly_score": 1.003
     },
     {
      "id": "7f47817b848d1c6a",
@@ -610,7 +598,7 @@
      "published_shanghai": "2026-12-25 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0238
+     "weekly_score": 0.9636
     },
     {
      "id": "88ea5b94b66b2f0c",
@@ -623,7 +611,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8776
+     "weekly_score": 0.8312
     },
     {
      "id": "9598ae9388cd7b90",
@@ -636,7 +624,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8301
+     "weekly_score": 0.7854
     },
     {
      "id": "3bee911751320700",
@@ -649,7 +637,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7813
+     "weekly_score": 0.7406
     },
     {
      "id": "7cafc27a0f72c435",
@@ -662,7 +650,7 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7292
+     "weekly_score": 0.6927
     }
    ]
   }

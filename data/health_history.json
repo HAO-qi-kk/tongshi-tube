@@ -210,6 +210,16 @@
     "http_status": 304,
     "item_count": 25,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "9to5Google",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 25,
+    "error": null
    }
   ],
   "9to5mac": [
@@ -416,6 +426,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "9to5Mac",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 25,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "9to5Mac",
     "category": "gadgets_mobile",
     "status": "ok",
@@ -634,6 +654,16 @@
     "http_status": 200,
     "item_count": 25,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Android Authority",
+    "category": "gadgets_mobile",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 25,
+    "error": null
    }
   ],
   "ars_technica": [
@@ -846,6 +876,16 @@
     "http_status": 200,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Ars Technica",
+    "category": "gadgets_mobile",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 20,
+    "error": null
    }
   ],
   "engadget": [
@@ -1052,6 +1092,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Engadget",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Engadget",
     "category": "gadgets_mobile",
     "status": "ok",
@@ -1270,6 +1320,16 @@
     "http_status": 200,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "GSMArena",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
    }
   ],
   "hackaday": [
@@ -1476,6 +1536,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Hackaday",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 7,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Hackaday",
     "category": "gadgets_mobile",
     "status": "ok",
@@ -1726,6 +1796,16 @@
     "http_status": 200,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "MacRumors",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
    }
   ],
   "the_verge": [
@@ -1932,6 +2012,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "The Verge",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "The Verge",
     "category": "gadgets_mobile",
     "status": "ok",
@@ -2150,6 +2240,16 @@
     "http_status": 200,
     "item_count": 25,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Tom's Hardware",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 25,
+    "error": null
    }
   ],
   "xda": [
@@ -2356,6 +2456,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "XDA Developers",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "XDA Developers",
     "category": "gadgets_mobile",
     "status": "ok",
@@ -2574,6 +2684,16 @@
     "http_status": 200,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "少数派",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
    }
   ],
   "ifanr": [
@@ -2780,6 +2900,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "爱范儿",
+    "category": "gadgets_mobile",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "爱范儿",
     "category": "gadgets_mobile",
     "status": "ok",
@@ -2998,6 +3128,16 @@
     "http_status": 200,
     "item_count": 25,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Al Jazeera",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 25,
+    "error": null
    }
   ],
   "bbc_world": [
@@ -3204,6 +3344,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "BBC World",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 26,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "BBC World",
     "category": "geopolitics",
     "status": "ok",
@@ -3422,6 +3572,16 @@
     "http_status": 200,
     "item_count": 25,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Financial Times · World",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 25,
+    "error": null
    }
   ],
   "foreign_affairs": [
@@ -3628,6 +3788,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Foreign Affairs",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Foreign Affairs",
     "category": "geopolitics",
     "status": "ok",
@@ -3846,6 +4016,16 @@
     "http_status": 200,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Foreign Policy",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
    }
   ],
   "france24": [
@@ -4052,6 +4232,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "France 24",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 24,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "France 24",
     "category": "geopolitics",
     "status": "ok",
@@ -4270,6 +4460,16 @@
     "http_status": 200,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "NPR World",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
    }
   ],
   "nyt_world": [
@@ -4476,6 +4676,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "NYT World",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "NYT World",
     "category": "geopolitics",
     "status": "ok",
@@ -4694,6 +4904,16 @@
     "http_status": 304,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "The Economist · International",
+    "category": "geopolitics",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 20,
+    "error": null
    }
   ],
   "guardian_world": [
@@ -4900,6 +5120,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "The Guardian World",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "The Guardian World",
     "category": "geopolitics",
     "status": "ok",
@@ -5118,6 +5348,16 @@
     "http_status": 200,
     "item_count": 30,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "WSJ World News",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
    }
   ],
   "dw_chinese": [
@@ -5324,6 +5564,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "德国之声中文",
+    "category": "geopolitics",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "德国之声中文",
     "category": "geopolitics",
     "status": "ok",
@@ -5542,6 +5792,16 @@
     "http_status": 200,
     "item_count": 30,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "CNBC Economy",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
    }
   ],
   "cnbc_top": [
@@ -5748,6 +6008,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "CNBC Top News",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "CNBC Top News",
     "category": "markets_macro",
     "status": "ok",
@@ -5966,6 +6236,16 @@
     "http_status": 200,
     "item_count": 8,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Financial Times",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 8,
+    "error": null
    }
   ],
   "investing_news": [
@@ -6172,6 +6452,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Investing.com News",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Investing.com News",
     "category": "markets_macro",
     "status": "ok",
@@ -6390,6 +6680,16 @@
     "http_status": 200,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "MarketWatch Top Stories",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
    }
   ],
   "net_interest": [
@@ -6596,6 +6896,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Net Interest",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Net Interest",
     "category": "markets_macro",
     "status": "ok",
@@ -6814,6 +7124,16 @@
     "http_status": 200,
     "item_count": 30,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Seeking Alpha",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
    }
   ],
   "wsj_markets": [
@@ -7020,6 +7340,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "WSJ Markets",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "WSJ Markets",
     "category": "markets_macro",
     "status": "ok",
@@ -7238,6 +7568,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "国际清算银行 BIS 央行讲话",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "ecb_press": [
@@ -7444,6 +7784,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "欧洲央行 ECB 新闻稿",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "欧洲央行 ECB 新闻稿",
     "category": "markets_macro",
     "status": "ok",
@@ -7662,6 +8012,16 @@
     "http_status": 304,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "纽约联储 Liberty Street Economics",
+    "category": "markets_macro",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
    }
   ],
   "bls_cpi": [
@@ -7868,6 +8228,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "美国劳工统计局 BLS · CPI",
+    "category": "markets_macro",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 12,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "美国劳工统计局 BLS · CPI",
     "category": "markets_macro",
     "status": "not_modified",
@@ -8086,6 +8456,16 @@
     "http_status": 304,
     "item_count": 12,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "美国劳工统计局 BLS · 非农就业",
+    "category": "markets_macro",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 12,
+    "error": null
    }
   ],
   "bea_releases": [
@@ -8292,6 +8672,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "美国经济分析局 BEA（GDP/PCE）",
+    "category": "markets_macro",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "美国经济分析局 BEA（GDP/PCE）",
     "category": "markets_macro",
     "status": "not_modified",
@@ -8510,6 +8900,16 @@
     "http_status": 200,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "美国证监会 SEC 新闻稿",
+    "category": "markets_macro",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
    }
   ],
   "fed_speeches": [
@@ -8716,6 +9116,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "美联储官员讲话",
+    "category": "markets_macro",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "美联储官员讲话",
     "category": "markets_macro",
     "status": "not_modified",
@@ -8934,6 +9344,16 @@
     "http_status": 304,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "美联储新闻稿",
+    "category": "markets_macro",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 20,
+    "error": null
    }
   ],
   "ahead_of_ai": [
@@ -9140,6 +9560,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Ahead of AI (Sebastian Raschka)",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Ahead of AI (Sebastian Raschka)",
     "category": "tech_ai",
     "status": "ok",
@@ -9358,6 +9788,16 @@
     "http_status": 304,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Anthropic News",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
    }
   ],
   "anthropic_research": [
@@ -9564,6 +10004,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Anthropic Research",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Anthropic Research",
     "category": "tech_ai",
     "status": "not_modified",
@@ -9782,6 +10232,16 @@
     "http_status": 304,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Apple Machine Learning Research",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
    }
   ],
   "arxiv_cs_ai": [
@@ -9988,6 +10448,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "arXiv cs.AI",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 30,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "arXiv cs.AI",
     "category": "tech_ai",
     "status": "not_modified",
@@ -10206,6 +10676,16 @@
     "http_status": 304,
     "item_count": 14,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "arXiv cs.AR",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 14,
+    "error": null
    }
   ],
   "arxiv_cs_lg": [
@@ -10412,6 +10892,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "arXiv cs.LG",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 30,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "arXiv cs.LG",
     "category": "tech_ai",
     "status": "not_modified",
@@ -10630,6 +11120,16 @@
     "http_status": 200,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "BAIR Blog",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
    }
   ],
   "cloudflare_blog": [
@@ -10836,6 +11336,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Cloudflare Blog",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Cloudflare Blog",
     "category": "tech_ai",
     "status": "ok",
@@ -11054,6 +11564,16 @@
     "http_status": 200,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "GitHub Blog",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
    }
   ],
   "github_trending": [
@@ -11260,6 +11780,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "GitHub Trending",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 14,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "GitHub Trending",
     "category": "tech_ai",
     "status": "ok",
@@ -11478,6 +12008,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Google AI Blog",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "deepmind_blog": [
@@ -11684,6 +12224,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Google DeepMind Blog",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Google DeepMind Blog",
     "category": "tech_ai",
     "status": "ok",
@@ -11902,6 +12452,16 @@
     "http_status": 200,
     "item_count": 39,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Hacker News 热榜",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 39,
+    "error": null
    }
   ],
   "hf_blog": [
@@ -12108,6 +12668,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Hugging Face Blog",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Hugging Face Blog",
     "category": "tech_ai",
     "status": "not_modified",
@@ -12326,6 +12896,16 @@
     "http_status": 200,
     "item_count": 40,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Hugging Face Daily Papers",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 40,
+    "error": null
    }
   ],
   "ieee_spectrum": [
@@ -12532,6 +13112,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "IEEE Spectrum",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "IEEE Spectrum",
     "category": "tech_ai",
     "status": "not_modified",
@@ -12750,6 +13340,16 @@
     "http_status": 403,
     "item_count": 15,
     "error": "HTTP 403"
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Import AI (Jack Clark)",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "infoq_cn": [
@@ -12956,6 +13556,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "InfoQ 中文",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "InfoQ 中文",
     "category": "tech_ai",
     "status": "ok",
@@ -13174,6 +13784,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Interconnects (Nathan Lambert)",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "meta_ai_eng": [
@@ -13380,6 +14000,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Meta Engineering · AI",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 9,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Meta Engineering · AI",
     "category": "tech_ai",
     "status": "not_modified",
@@ -13598,6 +14228,16 @@
     "http_status": 304,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Microsoft Research",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
    }
   ],
   "mit_ai_news": [
@@ -13804,6 +14444,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "MIT News · AI",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "MIT News · AI",
     "category": "tech_ai",
     "status": "ok",
@@ -14022,6 +14672,16 @@
     "http_status": 304,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "NVIDIA Blog",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
    }
   ],
   "one_useful_thing": [
@@ -14228,6 +14888,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "One Useful Thing (Ethan Mollick)",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "One Useful Thing (Ethan Mollick)",
     "category": "tech_ai",
     "status": "ok",
@@ -14446,6 +15116,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "OpenAI News",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "pytorch_blog": [
@@ -14652,6 +15332,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "PyTorch Blog",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "PyTorch Blog",
     "category": "tech_ai",
     "status": "ok",
@@ -14870,6 +15560,16 @@
     "http_status": 200,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Solidot",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
    }
   ],
   "pragmatic_engineer": [
@@ -15076,6 +15776,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "The Pragmatic Engineer",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "The Pragmatic Engineer",
     "category": "tech_ai",
     "status": "ok",
@@ -15294,6 +16004,16 @@
     "http_status": 200,
     "item_count": 20,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "开源中国 OSChina",
+    "category": "tech_ai",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 20,
+    "error": null
    }
   ],
   "qbitai": [
@@ -15500,6 +16220,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "量子位",
+    "category": "tech_ai",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "量子位",
     "category": "tech_ai",
     "status": "not_modified",
@@ -15718,6 +16448,16 @@
     "http_status": 200,
     "item_count": 30,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "36氪",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 30,
+    "error": null
    }
   ],
   "a16z_news": [
@@ -15924,6 +16664,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "a16z News",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "a16z News",
     "category": "vc_hardtech",
     "status": "ok",
@@ -16142,6 +16892,16 @@
     "http_status": 200,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "AMD Press Releases",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
    }
   ],
   "arm_newsroom": [
@@ -16348,6 +17108,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Arm Newsroom",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 6,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Arm Newsroom",
     "category": "vc_hardtech",
     "status": "not_modified",
@@ -16566,6 +17336,16 @@
     "http_status": 403,
     "item_count": 15,
     "error": "HTTP 403"
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "ChinAI Newsletter",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "chipstrat": [
@@ -16772,6 +17552,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Chipstrat",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Chipstrat",
     "category": "vc_hardtech",
     "status": "ok",
@@ -16990,6 +17780,16 @@
     "http_status": 304,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Crunchbase News",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
    }
   ],
   "eenews_europe": [
@@ -17202,6 +18002,16 @@
     "http_status": 200,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "EE News Europe",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
    }
   ],
   "eetimes": [
@@ -17408,6 +18218,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "EE Times",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "EE Times",
     "category": "vc_hardtech",
     "status": "not_modified",
@@ -17626,6 +18446,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Newcomer",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "not_boring": [
@@ -17832,6 +18662,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Not Boring",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Not Boring",
     "category": "vc_hardtech",
     "status": "ok",
@@ -18050,6 +18890,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Pandaily",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "semianalysis": [
@@ -18256,6 +19106,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "SemiAnalysis",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "SemiAnalysis",
     "category": "vc_hardtech",
     "status": "ok",
@@ -18474,6 +19334,16 @@
     "http_status": 304,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Semiconductor Engineering",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
    }
   ],
   "servethehome": [
@@ -18680,6 +19550,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "ServeTheHome",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 6,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "ServeTheHome",
     "category": "vc_hardtech",
     "status": "not_modified",
@@ -18898,6 +19778,16 @@
     "http_status": 304,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Stratechery",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
    }
   ],
   "techcrunch": [
@@ -19104,6 +19994,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "TechCrunch",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "TechCrunch",
     "category": "vc_hardtech",
     "status": "not_modified",
@@ -19322,6 +20222,16 @@
     "http_status": 304,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "TechCrunch Venture",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
    }
   ],
   "the_information": [
@@ -19528,6 +20438,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "The Information",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "The Information",
     "category": "vc_hardtech",
     "status": "not_modified",
@@ -19778,6 +20698,16 @@
     "http_status": 200,
     "item_count": 17,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "钛媒体",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 17,
+    "error": null
    }
   ],
   "leiphone": [
@@ -19984,6 +20914,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "雷峰网",
+    "category": "vc_hardtech",
+    "status": "cached_fallback",
+    "http_status": 502,
+    "item_count": 20,
+    "error": "HTTP 502"
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "雷峰网",
     "category": "vc_hardtech",
     "status": "cached_fallback",
@@ -20202,6 +21142,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "3Blue1Brown",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UC9cn0TuPq4dnbTY-CBsm8XA": [
@@ -20408,6 +21358,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "a16z",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "a16z",
     "category": "youtube",
     "status": "ok",
@@ -20626,6 +21586,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Acquired",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCNJ1Ymd5yFuUPtn21xtRbbw": [
@@ -20832,6 +21802,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "AI Explained",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "AI Explained",
     "category": "youtube",
     "status": "ok",
@@ -21050,6 +22030,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "All-In Podcast",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCORX3Cl7ByidjEgzSCgv9Yw": [
@@ -21256,6 +22246,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Anastasi In Tech",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Anastasi In Tech",
     "category": "youtube",
     "status": "ok",
@@ -21474,6 +22474,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Asianometry",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCS0N5baNlQWJCUrhCEo8WlA": [
@@ -21680,6 +22690,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Ben Eater",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Ben Eater",
     "category": "youtube",
     "status": "ok",
@@ -21898,6 +22918,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Ben Felix",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCdp4_l1vPmpN-gDbUwhaRUQ": [
@@ -22104,6 +23134,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Branch Education",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Branch Education",
     "category": "youtube",
     "status": "ok",
@@ -22322,6 +23362,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "CaspianReport",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCXl4i9dYBrFOabk0xGmbkRA": [
@@ -22528,6 +23578,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Dwarkesh Patel",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Dwarkesh Patel",
     "category": "youtube",
     "status": "ok",
@@ -22746,6 +23806,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Economics Help",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UC2DjFE7Xf11URZqWBigcVOQ": [
@@ -22952,6 +24022,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "EEVblog",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "EEVblog",
     "category": "youtube",
     "status": "ok",
@@ -23170,6 +24250,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Every Frame a Painting",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UChIs72whgZI9w6d6FhwGGHA": [
@@ -23376,6 +24466,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Gamers Nexus",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Gamers Nexus",
     "category": "youtube",
     "status": "ok",
@@ -23594,6 +24694,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "GreatScott!",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCmMwHbw2j8LfvTKVh3O7Vdw": [
@@ -23800,6 +24910,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "High Yield",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "High Yield",
     "category": "youtube",
     "status": "ok",
@@ -24018,6 +25138,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Jeff Geerling",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCWFKCr40YwOZQx8FHU_ZqqQ": [
@@ -24224,6 +25354,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "JerryRigEverything",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "JerryRigEverything",
     "category": "youtube",
     "status": "ok",
@@ -24442,6 +25582,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Johnny Harris",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCsXVk37bltHxD1rDPwtNM8Q": [
@@ -24654,6 +25804,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Kurzgesagt – In a Nutshell",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCxBcwypKK-W3GHd_RZ9FZrQ": [
@@ -24860,6 +26020,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Latent Space",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Latent Space",
     "category": "youtube",
     "status": "ok",
@@ -25110,6 +26280,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Machine Learning Street Talk",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCJkMlOu7faDgqh4PfzbpLdg": [
@@ -25316,6 +26496,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Nerdwriter1",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Nerdwriter1",
     "category": "youtube",
     "status": "ok",
@@ -25534,6 +26724,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Patrick (H) Willems",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCASM0cgfkJxQ1ICmRilfHLw": [
@@ -25740,6 +26940,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Patrick Boyle",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Patrick Boyle",
     "category": "youtube",
     "status": "ok",
@@ -25958,6 +27168,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Perun",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCR1IuLEqb6UEA_zQ81kwXfg": [
@@ -26164,6 +27384,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Real Engineering",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Real Engineering",
     "category": "youtube",
     "status": "ok",
@@ -26382,6 +27612,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "SemiAnalysis",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UC0p5jTq6Xx_DosDFxVXnWaQ": [
@@ -26588,6 +27828,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "The Economist",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "The Economist",
     "category": "youtube",
     "status": "ok",
@@ -26806,6 +28056,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "The Plain Bagel",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCUyvQV2JsICeLZP4c_h40kA": [
@@ -27012,6 +28272,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Thomas Flight",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Thomas Flight",
     "category": "youtube",
     "status": "ok",
@@ -27230,6 +28500,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Two Minute Papers",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCLXo7UDZvByw2ixzpQCufnA": [
@@ -27436,6 +28716,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Vox",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Vox",
     "category": "youtube",
     "status": "ok",
@@ -27654,6 +28944,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Wendover Productions",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCcefcZRL2oaA_uBNeo5UOWg": [
@@ -27860,6 +29160,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Y Combinator",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Y Combinator",
     "category": "youtube",
     "status": "ok",
@@ -28078,6 +29388,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Yannic Kilcher",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCilwQlk62k1z7aUEZPOB6yw": [
@@ -28284,6 +29604,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "小Lin说",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "小Lin说",
     "category": "youtube",
     "status": "ok",
@@ -28502,6 +29832,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "差评硬件部",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UC2cRwTuSWxxEtrRnT4lrlQA": [
@@ -28708,6 +30048,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "影视飓风 Mediastorm",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "影视飓风 Mediastorm",
     "category": "youtube",
     "status": "ok",
@@ -28926,6 +30276,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "曲博科技教室",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCeUJO1H3TEXu2syfAAPjYKQ": [
@@ -29132,6 +30492,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "极客湾 Geekerwan",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "极客湾 Geekerwan",
     "category": "youtube",
     "status": "ok",
@@ -29350,6 +30720,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "林亦LYi",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCQtwvRQWnT5Buh9hpvNNryQ": [
@@ -29556,6 +30936,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "柴知道",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "柴知道",
     "category": "youtube",
     "status": "ok",
@@ -29774,6 +31164,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "电丸科技AK",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UCrXHVBS1cJg7MY9krqtCSAg": [
@@ -29980,6 +31380,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "电影最TOP",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "电影最TOP",
     "category": "youtube",
     "status": "ok",
@@ -30198,6 +31608,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "笔吧评测室",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "yt_UC5mVFJf71Ax6TJZcbmTnilw": [
@@ -30410,6 +31830,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "老石谈芯",
+    "category": "youtube",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "battery_power_online": [
@@ -30536,6 +31966,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Battery Power Online",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 7,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Battery Power Online",
     "category": "vc_hardtech",
     "status": "not_modified",
@@ -30674,6 +32114,16 @@
     "http_status": 304,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Charged EVs (Battery Tech)",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 10,
+    "error": null
    }
   ],
   "datacenterdynamics": [
@@ -30800,6 +32250,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Data Center Dynamics",
+    "category": "vc_hardtech",
+    "status": "not_modified",
+    "http_status": 304,
+    "item_count": 20,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Data Center Dynamics",
     "category": "vc_hardtech",
     "status": "not_modified",
@@ -30938,6 +32398,16 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Data Center Knowledge",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ],
   "fibre_systems": [
@@ -31064,6 +32534,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Fibre Systems (Optical Networking)",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Fibre Systems (Optical Networking)",
     "category": "vc_hardtech",
     "status": "ok",
@@ -31202,6 +32682,16 @@
     "http_status": 304,
     "item_count": 10,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "Power Electronics News (SiC/GaN)",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 10,
+    "error": null
    }
   ],
   "semiconductor_digest": [
@@ -31328,6 +32818,16 @@
    {
     "at_utc": "2026-12-25T12:29:39Z",
     "at_shanghai": "2026-12-25 20:29",
+    "name": "Semiconductor Digest",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
     "name": "Semiconductor Digest",
     "category": "vc_hardtech",
     "status": "ok",
@@ -31466,10 +32966,20 @@
     "http_status": 200,
     "item_count": 15,
     "error": null
+   },
+   {
+    "at_utc": "2026-12-25T15:30:40Z",
+    "at_shanghai": "2026-12-25 23:30",
+    "name": "The Next Platform",
+    "category": "vc_hardtech",
+    "status": "ok",
+    "http_status": 200,
+    "item_count": 15,
+    "error": null
    }
   ]
  },
- "runs": 21,
- "last_updated_utc": "2026-12-25T12:29:39Z",
- "last_updated_shanghai": "2026-12-25 20:29"
+ "runs": 22,
+ "last_updated_utc": "2026-12-25T15:30:40Z",
+ "last_updated_shanghai": "2026-12-25 23:30"
 }

@@ -1,146 +1,147 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-25 20:29（上海时间 UTC+8）
-- 数据更新：2026-12-25 20:29（上海时间 UTC+8）
+- 生成时间：2026-12-25 23:30（上海时间 UTC+8）
+- 数据更新：2026-12-25 23:30（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 143 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 151 条）
 
 1. **Opus had silently removed full protein sequences from our mutation SFT data**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-25 13:34
-   - 摘要：HN 热榜第 3 位 · 834 分 · 278 条讨论。
+   - 摘要：HN 热榜第 9 位 · 1122 分 · 346 条讨论。
    - 链接：https://twitter.com/wufang40615703/status/2136311263143874671 ｜ 讨论：https://news.ycombinator.com/item?id=51046440
-2. **Object shot down by Finland "highly likely" a Russian cruise missile**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-25 19:44
-   - 摘要：HN 热榜第 2 位 · 98 分 · 42 条讨论。
-   - 链接：https://yle.fi/a/74-20264001 ｜ 讨论：https://news.ycombinator.com/item?id=51048515
+2. **The Grug Brained Developer**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-25 21:35
+   - 摘要：HN 热榜第 1 位 · 229 分 · 63 条讨论。
+   - 链接：https://grugbrain.dev/ ｜ 讨论：https://news.ycombinator.com/item?id=51049398
 3. **ccch1mneyyy/dsh-Go**
    - 来源：GitHub Trending ｜ 时间：2026-12-25 20:29 首次收录
    - 摘要：Dart · 2,386 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
    - 链接：https://github.com/ccch1mneyyy/dsh-Go
 4. **Gamer92000/echo-dot-assist**
    - 来源：GitHub Trending ｜ 时间：2026-12-25 20:29 首次收录
-   - 摘要：C · 308 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.
+   - 摘要：C · 293 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.
    - 链接：https://github.com/Gamer92000/echo-dot-assist
-5. **数据迁移的隐性成本与应对之道 ｜ 技术实践**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-25 22:04
-   - 链接：https://infoq.cn/article/v7SBEBlVfJW8Uol6BaBt
-6. **FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-25 22:00
-   - 链接：https://infoq.cn/article/6Mzl1WVZZyjtRujYVJNS
+5. **AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-26 01:24
+   - 链接：https://infoq.cn/article/HGN4r3hop7GytlRAr4lv
+6. **效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-26 01:00
+   - 链接：https://infoq.cn/article/uErhTgt26mbueQtsplB9
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 77 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 69 条）
 
-1. **雷军直播回应新品计划：目前没有造火箭的计划**
-   - 来源：36氪 ｜ 时间：2026-12-25 20:28
-   - 摘要：在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但10年之内不会造摩托车，目前也没有造火箭的计划。
-   - 链接：https://36kr.com/newsflashes/4127616135994115
-2. **电广传媒：参股公司羲禾科技在科创板上市**
-   - 来源：36氪 ｜ 时间：2026-12-25 20:27
-   - 摘要：电广传媒公告，公司参股公司羲禾科技(688815)当日在上海证券交易所科创板上市。
-   - 链接：https://36kr.com/newsflashes/4127598865062403
-3. **RISC-V Assembly Programming with the Raspberry Pi Pico 2**
+1. **Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights**
+   - 来源：Power Electronics News (SiC/GaN) ｜ 时间：2026-12-25 23:00
+   - 摘要：Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with…
+   - 链接：https://powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights
+2. **Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters**
+   - 来源：Power Electronics News (SiC/GaN) ｜ 时间：2026-12-25 21:00
+   - 摘要：Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.
+   - 链接：https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters
+3. **Weekly Dose of Optimism #225**
+   - 来源：Not Boring ｜ 时间：2026-12-25 21:23
+   - 摘要：Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses.
+   - 链接：https://notboring.co/p/weekly-dose-of-optimism-225
+4. **京东上线行业首个Computer Use语音支付**
+   - 来源：36氪 ｜ 时间：2026-12-25 21:00
+   - 摘要：12月25日，京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。
+   - 链接：https://36kr.com/newsflashes/4127570968451846
+5. **大摩：到2035年全球Robotaxi车队规模将达到约240万辆**
+   - 来源：36氪 ｜ 时间：2026-12-25 20:59
+   - 摘要：摩根士丹利由Adam Jonas等分析师组成的具身智能研究团队发布的《2027年机器人年鉴》第三部分中指出，自动驾驶汽车的商业化进程正在加速。
+   - 链接：https://36kr.com/newsflashes/4127647106980356
+6. **RISC-V Assembly Programming with the Raspberry Pi Pico 2**
    - 来源：EE News Europe ｜ 时间：2026-12-25 19:00
    - 摘要：How much do you really know about what happens inside a microcontroller when your code runs?
    - 链接：https://eenewseurope.com/en/risc-v-assembly-programming-with-the-raspberry-pi-pico-2
-4. **Qnity expands Taiwan footprint to meet AI chip demand**
-   - 来源：EE News Europe ｜ 时间：2026-12-25 17:00
-   - 摘要：Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities…
-   - 链接：https://eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand
-   - 相关报道（共 2 源）：[Semiconductor Digest](https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging)
-5. **Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots**
-   - 来源：Pandaily ｜ 时间：2026-12-25 14:54
-   - 摘要：Light Origins unveils LightManip-0, a generalist manipulation model that combines reasoning and discrete actions in one autoregressive stream across…
-   - 链接：https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model
-6. **BAAI Releases and Open-Sources BrainToken, a Unified Encoder for Cross-Species Neural Data**
-   - 来源：Pandaily ｜ 时间：2026-12-25 14:54
-   - 摘要：BAAI releases and open-sources BrainToken, which maps eight kinds of neural and behavioral recordings from humans, monkeys and mice into one discrete…
-   - 链接：https://pandaily.com/baai-braintoken-cross-species-multimodal-neuroscience-encoder-open-source
 
-## 国际政治与地缘局势（6 条 / 24h 内共 126 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 122 条）
 
 1. **Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it**
-   - 来源：BBC World ｜ 时间：2026-12-25 20:09
+   - 来源：BBC World ｜ 时间：2026-12-25 21:03
    - 摘要：Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
    - 链接：https://bbc.co.uk/news/articles/c6eww2r589vzo
    - 相关报道（共 3 源）：[NYT World](https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html) · [WSJ World News](https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews)
-2. **How to Open the Strait of Hormuz**
-   - 来源：Foreign Affairs ｜ 时间：2026-12-25 17:00
-   - 摘要：The Montreux model and the path to a deal.
-   - 链接：https://foreignaffairs.com/iran/how-open-strait-hormuz
-3. **Amazon opens door to AI shopping assistants despite ad revenue threat**
-   - 来源：Financial Times · World ｜ 时间：2026-12-25 19:00
-   - 摘要：The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI.
-   - 链接：https://ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1
-4. **Photos: Christmas Celebrations Around the World**
-   - 来源：NYT World ｜ 时间：2026-12-25 16:48
+2. **Photos: Christmas Celebrations Around the World**
+   - 来源：NYT World ｜ 时间：2026-12-25 23:09
    - 摘要：The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.
    - 链接：https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
    - 相关报道（共 3 源）：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass) · [France 24](https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas)
-5. **The Political Aftermath of This Year’s Energy Shock**
-   - 来源：Foreign Policy ｜ 时间：2026-12-25 20:00
-   - 摘要：There is no going back to the way things were before the U.S.-Israeli war on Iran.
-   - 链接：https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads
-6. **Russian attacks kill two in Ukraine amid claims of Christmas truce violations**
-   - 来源：The Guardian World ｜ 时间：2026-12-25 19:58
-   - 摘要：Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding.
-   - 链接：https://theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
+3. **US storms leave over 200,000 without power and travel disrupted on Christmas Day**
+   - 来源：BBC World ｜ 时间：2026-12-25 21:26
+   - 摘要：About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.
+   - 链接：https://bbc.co.uk/news/articles/ck055pjm7gyno
+   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest)
+4. **How to Open the Strait of Hormuz**
+   - 来源：Foreign Affairs ｜ 时间：2026-12-25 17:00
+   - 摘要：The Montreux model and the path to a deal.
+   - 链接：https://foreignaffairs.com/iran/how-open-strait-hormuz
+5. **Amazon opens door to AI shopping assistants despite ad revenue threat**
+   - 来源：Financial Times · World ｜ 时间：2026-12-25 19:00
+   - 摘要：The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI.
+   - 链接：https://ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1
+6. **Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message**
+   - 来源：The Guardian World ｜ 时间：2026-12-25 22:57
+   - 摘要：Pontiff decries civilian suffering in Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of…
+   - 链接：https://theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message
 
-## 二级市场与美股宏观（6 条 / 24h 内共 74 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 71 条）
 
-1. **This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit**
+1. **The Premium Card War Is Coming With a Steep Price Tag for American Express**
+   - 来源：WSJ Markets ｜ 时间：2026-12-25 23:19
+   - 摘要：Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.
+   - 链接：https://wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main
+2. **Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks**
+   - 来源：Financial Times ｜ 时间：2026-12-25 22:00
+   - 摘要：Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher.
+   - 链接：https://ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1
+3. **This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit**
    - 来源：WSJ Markets ｜ 时间：2026-12-25 18:30
    - 摘要：Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.
    - 链接：https://wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main
-2. **The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart**
+4. **AI is accelerating cyberattacks. The playbook looks familiar**
+   - 来源：CNBC Top News ｜ 时间：2026-12-25 20:00
+   - 摘要：Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
+   - 链接：https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html
+5. **The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart**
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-25 19:30
    - 摘要：Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.
    - 链接：https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
-3. **Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate**
+6. **Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate**
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-25 18:05
    - 摘要：Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary.
    - 链接：https://marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories
-4. **Wine investors toast gains after three years in the red**
-   - 来源：Financial Times ｜ 时间：2026-12-25 13:00
-   - 摘要：Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy.
-   - 链接：https://ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1
-5. **‘Technologies come and go’: inside Oxford’s great library**
-   - 来源：Financial Times ｜ 时间：2026-12-25 13:00
-   - 摘要：As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community.
-   - 链接：https://ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1
-6. **Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties**
-   - 来源：CNBC Top News ｜ 时间：2026-12-25 13:49
-   - 摘要：The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.
-   - 链接：https://cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html
 
-## 数码与手机圈（6 条 / 24h 内共 97 条）
+## 数码与手机圈（6 条 / 24h 内共 88 条）
 
-1. **My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to**
+1. **Jensen Huang and the dark side of the founder myth**
+   - 来源：The Verge ｜ 时间：2026-12-25 21:19
+   - 摘要：It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised…
+   - 链接：https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
+2. **Here's another look at the iPhone 20 Pro's quad-curved front glass**
+   - 来源：GSMArena ｜ 时间：2026-12-25 23:00
+   - 摘要：Back in November, a tipster shared a video of what was claimed to be the quad-curved front glass of Apple's rumored iPhone 20 Pro lineup.
+   - 链接：https://gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php
+   - 相关报道（共 2 源）：[9to5Mac](https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak)
+3. **My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to**
    - 来源：Ars Technica ｜ 时间：2026-12-25 19:00
    - 摘要：This holiday season, give the gift of repairability.
    - 链接：https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to
-2. **MASS-ively Skeumorphic Interface Makes Digital Music Fun Again**
+4. **Egg Boy Color Was Designed to Crack a Smile No Matter the Size**
+   - 来源：Hackaday ｜ 时间：2026-12-25 23:00
+   - 摘要：A hand holding a tiny custom Game Boy game system comparing the size of the original model.
+   - 链接：https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size
+5. **The OnePlus N7 Lite could fix its predecessor's biggest limitation**
+   - 来源：GSMArena ｜ 时间：2026-12-25 22:01
+   - 摘要：OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone.
+   - 链接：https://gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php
+6. **MASS-ively Skeumorphic Interface Makes Digital Music Fun Again**
    - 来源：Hackaday ｜ 时间：2026-12-25 20:00
    - 摘要：There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago?
    - 链接：https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again
-3. **Oppo's Reno17 F is a familiar phone with a fresh coat of paint**
-   - 来源：GSMArena ｜ 时间：2026-12-25 19:11
-   - 摘要：Oppo has launched the Reno17 F in Indonesia, succeeding the Reno16 F that arrived globally in July.
-   - 链接：https://gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php
-4. **本周看什么 \| 最近值得一看的 10 部作品**
-   - 来源：少数派 ｜ 时间：2026-12-25 18:03
-   - 摘要：☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[。
-   - 链接：https://sspai.com/post/121577
-5. **Apple reportedly isn't expecting the iPhone Air 2 to sell very well**
-   - 来源：GSMArena ｜ 时间：2026-12-25 17:11
-   - 摘要：Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very…
-   - 链接：https://gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php
-6. **Experimental Demonstration of Electron–Photon Entanglement**
-   - 来源：Hackaday ｜ 时间：2026-12-25 17:00
-   - 摘要：In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s…
-   - 链接：https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement
 
-## 精选 YouTube 硬核频道（6 条 / 24h 内共 10 条）
+## 精选 YouTube 硬核频道（6 条 / 24h 内共 8 条）
 
 1. **用了几十年的密码，要被 AI 破解了？（10:20）**
    - 来源：林亦LYi · AI 与大模型 ｜ 时间：2026-12-25 19:00
@@ -162,10 +163,10 @@
    - 来源：Branch Education · 半导体与硬科技 ｜ 时间：2026-12-25 02:55
    - 摘要：Watch the behind-the-scenes fight over the PlayStation controller on Nebula, 50% off: https://go.nebula.tv/brancheducation I always thought video…
    - 链接：https://www.youtube.com/watch?v=6Vz6FdzikMQ
-6. **AI in 2027: faster than anyone expects \| The Economist（9:58）**
-   - 来源：The Economist · 国际时政与宏观 ｜ 时间：2026-12-24 23:00
-   - 摘要：How dangerous is artificial intelligence becoming, and how fast?
-   - 链接：https://www.youtube.com/watch?v=NcjogL087yU
+6. **The Death of Human Code Review? — Greptile CEO Daksh Gupta（1:24:53）**
+   - 来源：Latent Space · AI 与大模型 ｜ 时间：2026-12-25 03:22
+   - 摘要：Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today?
+   - 链接：https://www.youtube.com/watch?v=-qR0XiuQCDo
 
 ---
 候选合计：36 条。
