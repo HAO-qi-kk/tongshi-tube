@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-25 14:45",
- "total_items_7d": 1162,
+ "updated_at_shanghai": "2026-12-25 17:36",
+ "total_items_7d": 1153,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 301,
+   "count_7d": 296,
    "items": [
     {
      "id": "0512a3b8980f351b",
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 10 位 · 770 分 · 1060 条讨论。",
+     "summary": "HN 热榜第 12 位 · 839 分 · 1081 条讨论。",
      "published_shanghai": "2026-12-24 19:23",
      "cluster_count": 7,
      "related_links": [
@@ -43,7 +43,7 @@
        "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
       }
      ],
-     "weekly_score": 10.322
+     "weekly_score": 9.7347
     },
     {
      "id": "30ad5ba73d850a0d",
@@ -52,11 +52,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 134 分 · 33 条讨论。",
+     "summary": "HN 热榜第 2 位 · 532 分 · 169 条讨论。",
      "published_shanghai": "2026-12-25 13:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8413
+     "weekly_score": 2.091
     },
     {
      "id": "8ce43c5a1e76e11b",
@@ -69,7 +69,7 @@
      "published_shanghai": "2026-12-24 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0102
+     "weekly_score": 0.9606
     },
     {
      "id": "3d47c2339fb414b9",
@@ -82,33 +82,33 @@
      "published_shanghai": "2026-12-24 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9373
+     "weekly_score": 0.8906
     },
     {
-     "id": "4747a804fd458486",
-     "title": "stablyai/orca",
-     "url": "https://github.com/stablyai/orca",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "TypeScript · 3,035 stars today Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex).",
-     "published_shanghai": "2026-12-24 20:36",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9278
-    },
-    {
-     "id": "6130764af44928e6",
-     "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
-     "url": "https://infoq.cn/article/pivjDEOI7Md80TJMqav0",
-     "source_name": "InfoQ 中文",
+     "id": "07e6c0ead045a3fc",
+     "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
+     "url": "https://oschina.net/news/504556",
+     "source_name": "开源中国 OSChina",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡。",
-     "published_shanghai": "2026-12-25 03:10",
+     "summary": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。",
+     "published_shanghai": "2026-12-25 17:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8734
+     "weekly_score": 0.8893
+    },
+    {
+     "id": "3a947db587bff1c5",
+     "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+     "url": "https://oschina.net/news/504555",
+     "source_name": "开源中国 OSChina",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行。",
+     "published_shanghai": "2026-12-25 16:43",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8839
     }
    ]
   },
@@ -116,7 +116,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 236,
+   "count_7d": 235,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -150,7 +150,7 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 3.8236
+     "weekly_score": 3.6618
     },
     {
      "id": "a7d02f5167710796",
@@ -174,7 +174,26 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.7453
+     "weekly_score": 1.6612
+    },
+    {
+     "id": "f3a03f899bd16902",
+     "title": "Qnity expands Taiwan footprint to meet AI chip demand",
+     "url": "https://eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand",
+     "source_name": "EE News Europe",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan.",
+     "published_shanghai": "2026-12-25 17:00",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Semiconductor Digest",
+       "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
+       "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
+      }
+     ],
+     "weekly_score": 1.6385
     },
     {
      "id": "4b03962b19e2c6ba",
@@ -193,52 +212,33 @@
        "url": "https://semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics"
       }
      ],
-     "weekly_score": 1.1712
+     "weekly_score": 1.1133
     },
     {
-     "id": "6bab177159c0d3c2",
-     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-     "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
-     "source_name": "TechCrunch",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-     "published_shanghai": "2026-12-24 23:40",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Engadget",
-       "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-       "url": "https://engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton"
-      }
-     ],
-     "weekly_score": 1.121
-    },
-    {
-     "id": "e783cc5a759ed4d1",
-     "title": "冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人",
-     "url": "https://36kr.com/newsflashes/4127274922367492",
+     "id": "49a526cf928fd549",
+     "title": "阿里发布HappyShrimp 2.0音乐模型",
+     "url": "https://36kr.com/newsflashes/4127444805655040",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责人，将100%全职投入机器人业务，负责机器人整体硬件体系的建设和量产落地。",
-     "published_shanghai": "2026-12-25 14:41",
+     "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（中文名：快乐虾米）正式发布2.0版本。",
+     "published_shanghai": "2026-12-25 17:33",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0986
+     "weekly_score": 1.0992
     },
     {
-     "id": "f8123e521c173108",
-     "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
-     "url": "https://36kr.com/p/4121576025231369",
+     "id": "a6922042dc848562",
+     "title": "央行：储值账户运营Ⅱ类机构应当按日报送预付卡交易信息，主动甄别套现、洗钱等可疑交易",
+     "url": "https://36kr.com/newsflashes/4127441651423753",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "引言｜4.0夯爆了，普通人一句话也能成片？",
-     "published_shanghai": "2026-12-25 14:29",
+     "summary": "央行发布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》。",
+     "published_shanghai": "2026-12-25 17:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0944
+     "weekly_score": 1.0979
     }
    ]
   },
@@ -246,7 +246,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 233,
+   "count_7d": 231,
    "items": [
     {
      "id": "56a31dcccce6c303",
@@ -256,8 +256,8 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-     "published_shanghai": "2026-12-25 13:56",
-     "cluster_count": 5,
+     "published_shanghai": "2026-12-25 17:02",
+     "cluster_count": 6,
      "related_links": [
       {
        "source_name": "Al Jazeera",
@@ -270,12 +270,41 @@
        "url": "https://nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
       },
       {
+       "source_name": "France 24",
+       "title": "Pope Leo prays for peace as world celebrates Christmas",
+       "url": "https://france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+      },
+      {
        "source_name": "WSJ World News",
        "title": "Ukraine, Russia Begin Fragile Christmas Truce",
        "url": "https://wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 4.8224
+     "weekly_score": 6.7509
+    },
+    {
+     "id": "80c53cbb957171bc",
+     "title": "Photos: Christmas Celebrations Around the World",
+     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+     "published_shanghai": "2026-12-25 16:48",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass"
+      },
+      {
+       "source_name": "France 24",
+       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
+      }
+     ],
+     "weekly_score": 2.3093
     },
     {
      "id": "b6db52272ba62e22",
@@ -286,49 +315,20 @@
      "kind": "article",
      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce.",
      "published_shanghai": "2026-12-25 06:09",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
-      },
       {
        "source_name": "The Guardian World",
        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
        "url": "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-      }
-     ],
-     "weekly_score": 2.9831
-    },
-    {
-     "id": "eccd9dd3d7e419bf",
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://bbc.co.uk/news/articles/c3j44v14x8wzo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-     "published_shanghai": "2026-12-24 23:31",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-       "url": "https://nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
       },
       {
-       "source_name": "NPR World",
-       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-       "url": "https://npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
-      },
-      {
-       "source_name": "France 24",
-       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-       "url": "https://france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+       "source_name": "Investing.com News",
+       "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+       "url": "https://investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
       }
      ],
-     "weekly_score": 2.6299
+     "weekly_score": 2.0377
     },
     {
      "id": "9aeb5d686de251f2",
@@ -352,36 +352,41 @@
        "url": "https://cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html"
       }
      ],
-     "weekly_score": 2.0575
+     "weekly_score": 1.9412
     },
     {
-     "id": "80c53cbb957171bc",
-     "title": "Photos: Christmas Celebrations Around the World",
-     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "source_name": "NYT World",
+     "id": "10f2d991ed2228b7",
+     "title": "Why talk of US military action against Cuba is growing",
+     "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-     "published_shanghai": "2026-12-25 14:04",
-     "cluster_count": 2,
+     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+     "published_shanghai": "2026-12-25 03:30",
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "France 24",
-       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
+       "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+       "url": "https://france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
+      },
+      {
+       "source_name": "Financial Times · World",
+       "title": "Democrats say they will oppose any US military action in Cuba",
+       "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 1.6359
+     "weekly_score": 1.9388
     },
     {
-     "id": "16fd3cc43e3aea3f",
-     "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-     "url": "https://aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+     "id": "2bd693f391a8ee1b",
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
      "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
-     "published_shanghai": "2026-12-25 12:52",
+     "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+     "published_shanghai": "2026-12-25 16:54",
      "cluster_count": 2,
      "related_links": [
       {
@@ -390,7 +395,7 @@
        "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4509
+     "weekly_score": 1.4865
     }
    ]
   },
@@ -427,7 +432,7 @@
        "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
      ],
-     "weekly_score": 2.6322
+     "weekly_score": 2.4988
     },
     {
      "id": "293ce24a82134958",
@@ -446,7 +451,7 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.3746
+     "weekly_score": 1.3043
     },
     {
      "id": "b38ac4605e86f65a",
@@ -459,20 +464,20 @@
      "published_shanghai": "2026-12-25 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1575
+     "weekly_score": 1.0921
     },
     {
-     "id": "8c59de69d4bd8f18",
-     "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
-     "url": "https://ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+     "id": "9d830bd3b0cde5cc",
+     "title": "‘Technologies come and go’: inside Oxford’s great library",
+     "url": "https://ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand.",
+     "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community.",
      "published_shanghai": "2026-12-25 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1575
+     "weekly_score": 1.092
     },
     {
      "id": "e6c48b6d25f3522e",
@@ -485,7 +490,7 @@
      "published_shanghai": "2026-12-25 13:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0793
+     "weekly_score": 1.018
     },
     {
      "id": "a2390794b26781c6",
@@ -498,7 +503,7 @@
      "published_shanghai": "2026-12-25 13:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0695
+     "weekly_score": 1.0089
     }
    ]
   },
@@ -525,7 +530,7 @@
        "url": "https://macrumors.com/2026/12/24/apple-tv-cancels-8-shows"
       }
      ],
-     "weekly_score": 1.084
+     "weekly_score": 1.027
     },
     {
      "id": "3bebf0ce1bdd7b81",
@@ -544,7 +549,33 @@
        "url": "https://macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable"
       }
      ],
-     "weekly_score": 1.0565
+     "weekly_score": 1.0018
+    },
+    {
+     "id": "a69cc75e3b0fe9bb",
+     "title": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
+     "url": "https://gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very different scales.",
+     "published_shanghai": "2026-12-25 17:11",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9913
+    },
+    {
+     "id": "c0a01b34f92266d9",
+     "title": "Experimental Demonstration of Electron–Photon Entanglement",
+     "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels.",
+     "published_shanghai": "2026-12-25 17:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9876
     },
     {
      "id": "a55dbce2da981bcf",
@@ -563,46 +594,20 @@
        "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak"
       }
      ],
-     "weekly_score": 1.0215
+     "weekly_score": 0.9724
     },
     {
-     "id": "17a27551f308e601",
-     "title": "Merry Christmas!",
-     "url": "https://gsmarena.com/merry_christmas-news-76056.php",
-     "source_name": "GSMArena",
+     "id": "393505fdf846b833",
+     "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+     "url": "https://sspai.com/post/121353",
+     "source_name": "少数派",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Christmas is here, and it's time to put the spec sheets aside.",
-     "published_shanghai": "2026-12-25 14:01",
+     "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。",
+     "published_shanghai": "2026-12-25 15:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.985
-    },
-    {
-     "id": "f80019fa47d4f5c6",
-     "title": "Clamshell iBook G3 Gets Display Upgrade",
-     "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability.",
-     "published_shanghai": "2026-12-25 14:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9846
-    },
-    {
-     "id": "797bd189c506a154",
-     "title": "Extracting Time From Broadcast TV",
-     "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard.",
-     "published_shanghai": "2026-12-25 11:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.926
+     "weekly_score": 0.9477
     }
    ]
   },
@@ -610,8 +615,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 48,
+   "count_7d": 47,
    "items": [
+    {
+     "id": "7f47817b848d1c6a",
+     "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+     "url": "https://www.youtube.com/watch?v=jWNM-9Nv7LE",
+     "source_name": "影视飓风 Mediastorm",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "时隔两年，我们又和Links一起去徒步爬山了！这次来到新西兰，我们计划用三天，穿过森林、翻过山脊，挑战登顶。一路上的风雨和意外，让这趟旅程充满了变数。这一次，我们能走多远？和我们一起出发吧。如果你喜欢这期视频，请多多支持我们，并把视频分享给你的朋友们！ 我们的其他频道也在持续更新更多有趣的内容，欢迎订阅关注～⬇️ https://www.youtube.com/@One-In-a-Billion https://www.youtube.com/@STORMCREW-YSJF https://www.youtube.com/@MediaStorm_en…",
+     "published_shanghai": "2026-12-25 17:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0865
+    },
     {
      "id": "88ea5b94b66b2f0c",
      "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
@@ -623,7 +641,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9776
+     "weekly_score": 0.9259
     },
     {
      "id": "9598ae9388cd7b90",
@@ -636,7 +654,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9262
+     "weekly_score": 0.8765
     },
     {
      "id": "3bee911751320700",
@@ -649,7 +667,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.869
+     "weekly_score": 0.8236
     },
     {
      "id": "7cafc27a0f72c435",
@@ -662,7 +680,7 @@
      "published_shanghai": "2026-12-24 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8078
+     "weekly_score": 0.7672
     },
     {
      "id": "fd9862cc91e32270",
@@ -675,20 +693,7 @@
      "published_shanghai": "2026-12-25 03:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7968
-    },
-    {
-     "id": "4298c4d9df334204",
-     "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-     "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
-     "source_name": "Machine Learning Street Talk",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of neurolinguistics and a longtime mentee of Noam Chomsky.",
-     "published_shanghai": "2026-12-25 01:45",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7727
+     "weekly_score": 0.7551
     }
    ]
   }
