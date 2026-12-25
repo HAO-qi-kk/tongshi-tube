@@ -1,16 +1,29 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-26 02:29",
- "total_items_7d": 1138,
+ "updated_at_shanghai": "2026-12-26 05:25",
+ "total_items_7d": 1128,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 288,
+   "count_7d": 285,
    "items": [
+    {
+     "id": "32346b4cda5953c3",
+     "title": "Freenet 1.0",
+     "url": "https://freenet.org/about/news/freenet-1-0",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 1 位 · 351 分 · 112 条讨论。",
+     "published_shanghai": "2026-12-26 02:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.9955
+    },
     {
      "id": "c61199643eed1223",
      "title": "Found a backdoor on my NixOS laptop",
@@ -18,24 +31,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 337 分 · 210 条讨论。",
+     "summary": "HN 热榜第 5 位 · 444 分 · 343 条讨论。",
      "published_shanghai": "2026-12-25 22:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.979
+     "weekly_score": 1.8398
     },
     {
-     "id": "ff7027e9247ba78d",
-     "title": "The Grug Brained Developer (2022)",
-     "url": "https://grugbrain.dev/",
-     "source_name": "Hacker News 热榜",
+     "id": "9490666391e9013b",
+     "title": "Thysrael/Horizon",
+     "url": "https://github.com/Thysrael/Horizon",
+     "source_name": "GitHub Trending",
      "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 3 位 · 421 分 · 142 条讨论。",
-     "published_shanghai": "2026-12-25 21:35",
+     "kind": "repo",
+     "summary": "Python · 1,026 stars today 📡 Your own AI-powered news radar.",
+     "published_shanghai": "2026-12-26 05:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9364
+     "weekly_score": 1.4658
     },
     {
      "id": "97c28dfefe84e078",
@@ -48,7 +61,7 @@
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2974
+     "weekly_score": 1.2001
     },
     {
      "id": "55906b466b1cc676",
@@ -61,7 +74,7 @@
      "published_shanghai": "2026-12-26 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.089
+     "weekly_score": 1.0253
     },
     {
      "id": "b05f73bc79e0fe06",
@@ -74,20 +87,7 @@
      "published_shanghai": "2026-12-26 01:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0758
-    },
-    {
-     "id": "2f12dfd6c148e0ac",
-     "title": "Gamer92000/echo-dot-assist",
-     "url": "https://github.com/Gamer92000/echo-dot-assist",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "C · 293 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
-     "published_shanghai": "2026-12-25 20:29",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.039
+     "weekly_score": 1.0132
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 228,
+   "count_7d": 226,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -124,7 +124,7 @@
        "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 1.6803
+     "weekly_score": 1.6182
     },
     {
      "id": "a7d02f5167710796",
@@ -148,7 +148,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.4381
+     "weekly_score": 1.3756
     },
     {
      "id": "f3a03f899bd16902",
@@ -167,7 +167,20 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.371
+     "weekly_score": 1.2962
+    },
+    {
+     "id": "38da1c48be4dbfe1",
+     "title": "Coinbase Confirms Hack of Corporate Funds",
+     "url": "https://theinformation.com/briefings/coinbase-confirms-hack-corporate-funds",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Coinbase said “a small amount” of corporate cash was stolen Friday morning in a hack caused by a deposit processing bug.",
+     "published_shanghai": "2026-12-26 03:31",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1539
     },
     {
      "id": "f9409ffcca627a05",
@@ -180,7 +193,7 @@
      "published_shanghai": "2026-12-25 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.117
+     "weekly_score": 1.0531
     },
     {
      "id": "34fa2cc2c2ba2630",
@@ -193,20 +206,7 @@
      "published_shanghai": "2026-12-25 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0728
-    },
-    {
-     "id": "1be82295a106d8c7",
-     "title": "Weekly Dose of Optimism #225",
-     "url": "https://notboring.co/p/weekly-dose-of-optimism-225",
-     "source_name": "Not Boring",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses.",
-     "published_shanghai": "2026-12-25 21:23",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9913
+     "weekly_score": 1.0124
     }
    ]
   },
@@ -214,8 +214,32 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 239,
+   "count_7d": 234,
    "items": [
+    {
+     "id": "197382f68ac66e08",
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "url": "https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace.",
+     "published_shanghai": "2026-12-26 02:54",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+       "url": "https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+       "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+      }
+     ],
+     "weekly_score": 2.4314
+    },
     {
      "id": "426dac0989b60c8c",
      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -238,31 +262,7 @@
        "url": "https://npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
       }
      ],
-     "weekly_score": 2.4402
-    },
-    {
-     "id": "1615a8339f280634",
-     "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-     "url": "https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "President Alexander Stubb said this did not seem to be a deliberate attack.",
-     "published_shanghai": "2026-12-26 01:47",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-       "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Finland says it likely shot down an armed Russian cruise missile",
-       "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
-      }
-     ],
-     "weekly_score": 2.3138
+     "weekly_score": 2.2998
     },
     {
      "id": "10f2d991ed2228b7",
@@ -286,7 +286,7 @@
        "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 2.2922
+     "weekly_score": 2.1824
     },
     {
      "id": "d84fe25baacb019f",
@@ -300,17 +300,36 @@
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "Trump Will Reluctantly Sign Chip-Export Bill",
-       "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
-      },
-      {
        "source_name": "Investing.com News",
        "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
        "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+       "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.8316
+     "weekly_score": 1.7299
+    },
+    {
+     "id": "7fefbd4d94d70167",
+     "title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
+     "url": "https://wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+     "source_name": "WSJ World News",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "European leaders warn that even accidental incursions pose a grave risk of unintended escalation of the war in Ukraine.",
+     "published_shanghai": "2026-12-26 01:01",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Finland says it likely shot down an armed Russian cruise missile",
+       "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      }
+     ],
+     "weekly_score": 1.5157
     },
     {
      "id": "80c53cbb957171bc",
@@ -329,26 +348,7 @@
        "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
       }
      ],
-     "weekly_score": 1.5493
-    },
-    {
-     "id": "951285b6e35aa4b6",
-     "title": "Russia says ceasefire holding as both sides report thousands of violations",
-     "url": "https://aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-     "published_shanghai": "2026-12-25 21:23",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-       "url": "https://france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
-      }
-     ],
-     "weekly_score": 1.3588
+     "weekly_score": 1.4604
     }
    ]
   },
@@ -356,31 +356,20 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 123,
+   "count_7d": 122,
    "items": [
     {
-     "id": "a088c55560c87d28",
-     "title": "Stocks Rise After U.S., China Extend Trade Truce",
-     "url": "https://wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+     "id": "985e7c01a353b012",
+     "title": "Opinion | The Benefit of High Credit-Card Interest",
+     "url": "https://wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. stocks rose in a shortened Christmas Eve trading session after the U.S. and China agreed to extend their trade truce into the summer.",
-     "published_shanghai": "2026-12-24 23:34",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "US and China agree to extend trade truce by six months",
-       "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o"
-      },
-      {
-       "source_name": "CNBC Top News",
-       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-       "url": "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-      }
-     ],
-     "weekly_score": 1.5494
+     "summary": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
+     "published_shanghai": "2026-12-26 04:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1653
     },
     {
      "id": "371f988618538c0f",
@@ -393,20 +382,26 @@
      "published_shanghai": "2026-12-25 23:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2342
+     "weekly_score": 1.1631
     },
     {
-     "id": "58a7e8ffc2e7a6b9",
-     "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-     "url": "https://wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+     "id": "293ce24a82134958",
+     "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+     "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
-     "published_shanghai": "2026-12-25 23:19",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1242
+     "summary": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
+     "published_shanghai": "2026-12-25 00:50",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+       "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.066
     },
     {
      "id": "76d6305bbffe251d",
@@ -419,7 +414,7 @@
      "published_shanghai": "2026-12-25 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0947
+     "weekly_score": 1.0325
     },
     {
      "id": "a02f8a8914064ae0",
@@ -432,7 +427,7 @@
      "published_shanghai": "2026-12-25 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.964
+     "weekly_score": 0.9102
     },
     {
      "id": "b4510fabf9805586",
@@ -445,7 +440,7 @@
      "published_shanghai": "2026-12-25 19:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9545
+     "weekly_score": 0.9014
     }
    ]
   },
@@ -453,7 +448,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 219,
+   "count_7d": 220,
    "items": [
     {
      "id": "fc71d43182ec3da9",
@@ -472,20 +467,52 @@
        "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
       }
      ],
-     "weekly_score": 1.4036
+     "weekly_score": 1.3234
     },
     {
-     "id": "d264526a7a834b68",
-     "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
-     "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission",
+     "id": "27f096827634cbd4",
+     "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+     "url": "https://tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+     "source_name": "Tom's Hardware",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "President Trump said that the bill would hurt the U.S. economy.",
+     "published_shanghai": "2026-12-25 20:37",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "The Information",
+       "title": "President Trump Says He Will Sign AI Export Control Bills",
+       "url": "https://theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills"
+      }
+     ],
+     "weekly_score": 1.1368
+    },
+    {
+     "id": "b5ccc22fad305542",
+     "title": "It’s a Christmas E-ink Bauble Miracle!",
+     "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going.",
-     "published_shanghai": "2026-12-26 02:00",
+     "summary": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector.",
+     "published_shanghai": "2026-12-26 05:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9901
+     "weekly_score": 0.9914
+    },
+    {
+     "id": "a1583d051c3dda98",
+     "title": "2026 Winners and losers: Apple",
+     "url": "https://gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Apple had a rather eventful 2026, with some of its biggest changes in years.",
+     "published_shanghai": "2026-12-26 03:22",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9585
     },
     {
      "id": "55db88c86261f187",
@@ -498,46 +525,20 @@
      "published_shanghai": "2026-12-25 21:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9897
+     "weekly_score": 0.9338
     },
     {
-     "id": "da420828a4d044e9",
-     "title": "vivo teases a new Pro Max phone, could belong to the Y600 series",
-     "url": "https://gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "vivo unveiled the Y600 Pro in April this year with a 10,200mAh battery, followed by the standard Y600, which packs a 10,000mAh cell.",
-     "published_shanghai": "2026-12-26 00:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.95
-    },
-    {
-     "id": "ddbaaa2beeb14136",
-     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-     "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "This holiday season, give the gift of repairability.",
-     "published_shanghai": "2026-12-25 19:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9453
-    },
-    {
-     "id": "b58c69e2c025d0fc",
-     "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
-     "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size",
+     "id": "d264526a7a834b68",
+     "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
+     "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "A hand holding a tiny custom Game Boy game system comparing the size of the original model.",
-     "published_shanghai": "2026-12-25 23:00",
+     "summary": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going.",
+     "published_shanghai": "2026-12-26 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9311
+     "weekly_score": 0.9323
     }
    ]
   },
@@ -558,7 +559,7 @@
      "published_shanghai": "2026-12-25 23:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0436
+     "weekly_score": 0.9835
     },
     {
      "id": "110e937399303ef5",
@@ -571,7 +572,7 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9453
+     "weekly_score": 0.8929
     },
     {
      "id": "7f47817b848d1c6a",
@@ -584,7 +585,7 @@
      "published_shanghai": "2026-12-25 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9091
+     "weekly_score": 0.8595
     },
     {
      "id": "88ea5b94b66b2f0c",
@@ -597,7 +598,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7891
+     "weekly_score": 0.7509
     },
     {
      "id": "9598ae9388cd7b90",
@@ -610,7 +611,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.745
+     "weekly_score": 0.7082
     },
     {
      "id": "3bee911751320700",
@@ -623,7 +624,7 @@
      "published_shanghai": "2026-12-25 02:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7037
+     "weekly_score": 0.6702
     }
    ]
   }
