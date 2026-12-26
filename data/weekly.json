@@ -1,41 +1,41 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-26 23:21",
- "total_items_7d": 1123,
+ "updated_at_shanghai": "2026-12-27 02:23",
+ "total_items_7d": 1126,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 281,
+   "count_7d": 283,
    "items": [
     {
-     "id": "6d574da462dd727f",
-     "title": "Simpler, Faster, Alternative to Nix",
-     "url": "https://namios.dev/",
+     "id": "76ae0a6247fe05a8",
+     "title": "Everyone is building something and no one is using anything",
+     "url": "https://news.ycombinator.com/item?id=51061881",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 132 分 · 61 条讨论。",
-     "published_shanghai": "2026-12-26 21:08",
+     "summary": "HN 热榜第 2 位 · 503 分 · 363 条讨论。",
+     "published_shanghai": "2026-12-26 23:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8533
+     "weekly_score": 2.1019
     },
     {
-     "id": "885238e4d9485952",
-     "title": "Lost our home in Georgia to eminent domain for a data center",
-     "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+     "id": "a9af9ae6594c0b33",
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 4 位 · 153 分 · 103 条讨论。",
-     "published_shanghai": "2026-12-26 21:05",
+     "summary": "HN 热榜第 1 位 · 249 分 · 103 条讨论。",
+     "published_shanghai": "2026-12-27 00:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.79
+     "weekly_score": 1.9613
     },
     {
      "id": "9490666391e9013b",
@@ -48,20 +48,33 @@
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2992
+     "weekly_score": 1.2238
     },
     {
-     "id": "4ff2ea89060b6f7a",
-     "title": "future-agi/future-agi",
-     "url": "https://github.com/future-agi/future-agi",
+     "id": "41bac5d3929253e5",
+     "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+     "url": "https://infoq.cn/article/2OXBHwpRX0p9QPiGV1Te",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash。",
+     "published_shanghai": "2026-12-27 01:54",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0893
+    },
+    {
+     "id": "d4569617c6a221be",
+     "title": "google/or-tools",
+     "url": "https://github.com/google/or-tools",
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 1,180 stars today Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
+     "summary": "C++ · 247 stars today Google's Operations Research tools.",
      "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1325
+     "weekly_score": 1.0869
     },
     {
      "id": "d59d12699da52e02",
@@ -74,20 +87,7 @@
      "published_shanghai": "2026-12-26 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0061
-    },
-    {
-     "id": "799cd08a03a55f42",
-     "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-     "url": "https://infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践。",
-     "published_shanghai": "2026-12-26 18:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9865
+     "weekly_score": 0.9471
     }
    ]
   },
@@ -95,8 +95,21 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 224,
+   "count_7d": 225,
    "items": [
+    {
+     "id": "37eaadcca7c0db96",
+     "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
+     "url": "https://servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look",
+     "source_name": "ServeTheHome",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals.",
+     "published_shanghai": "2026-12-26 23:34",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1326
+    },
     {
      "id": "885dbced936b766c",
      "title": "Our 11 Favorite Videogames of 2026",
@@ -108,7 +121,7 @@
      "published_shanghai": "2026-12-26 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1915
+     "weekly_score": 1.1195
     },
     {
      "id": "7f99da8325787388",
@@ -121,31 +134,20 @@
      "published_shanghai": "2026-12-26 22:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1686
+     "weekly_score": 1.0984
     },
     {
-     "id": "a7d02f5167710796",
-     "title": "Megaspeed to face criminal charges in Singapore - report",
-     "url": "https://datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report",
-     "source_name": "Data Center Dynamics",
+     "id": "1e61881fa0b6d4bc",
+     "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
+     "url": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
+     "source_name": "Charged EVs (Battery Tech)",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Firm has been linked to illegal supply of Nvidia GPUs to China.",
-     "published_shanghai": "2026-12-24 18:51",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
-       "url": "https://wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "Singapore plans charges against Megaspeed",
-       "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
-      }
-     ],
-     "weekly_score": 1.0872
+     "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
+     "published_shanghai": "2026-12-26 23:20",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0334
     },
     {
      "id": "8806ec5b64b4aa81",
@@ -158,7 +160,7 @@
      "published_shanghai": "2026-12-26 19:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0217
+     "weekly_score": 0.9614
     },
     {
      "id": "ca281d43b3501130",
@@ -171,20 +173,7 @@
      "published_shanghai": "2026-12-26 19:41",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0204
-    },
-    {
-     "id": "5fb781c5e6acdf0a",
-     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
-     "source_name": "TechCrunch",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-     "published_shanghai": "2026-12-26 23:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9927
+     "weekly_score": 0.9602
     }
    ]
   },
@@ -195,52 +184,28 @@
    "count_7d": 235,
    "items": [
     {
-     "id": "c402edc6361ab455",
-     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-     "url": "https://ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-     "source_name": "Financial Times · World",
+     "id": "f80cd409322f21c3",
+     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+     "url": "https://nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water.",
-     "published_shanghai": "2026-12-26 21:23",
+     "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+     "published_shanghai": "2026-12-27 01:51",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "BBC World",
-       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-       "url": "https://bbc.co.uk/news/articles/cqlyyvv34eydo"
+       "source_name": "CNBC Top News",
+       "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+       "url": "https://cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
       },
       {
-       "source_name": "France 24",
-       "title": "Russia restarts strikes across Ukraine",
-       "url": "https://france24.com/en/russia-restarts-strikes-across-ukraine"
+       "source_name": "NPR World",
+       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+       "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 2.4594
-    },
-    {
-     "id": "276bac5fb5cd1d4f",
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "url": "https://bbc.co.uk/news/articles/cmy5530nvexxo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-     "published_shanghai": "2026-12-26 20:10",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "At least 14 die in retirement home fire in Brazil",
-       "url": "https://theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "At least 14 people killed in retirement home fire in southern Brazil",
-       "url": "https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
-      }
-     ],
-     "weekly_score": 2.3987
+     "weekly_score": 2.3216
     },
     {
      "id": "610471bed1a9603f",
@@ -259,7 +224,7 @@
        "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 2.0009
+     "weekly_score": 1.8869
     },
     {
      "id": "faebbe971af8d49b",
@@ -283,26 +248,7 @@
        "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       }
      ],
-     "weekly_score": 1.9931
-    },
-    {
-     "id": "696d4ea4cd799ffc",
-     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-     "url": "https://aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-     "published_shanghai": "2026-12-26 18:25",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Ex PM Hasina to return to Bangladesh on Monday",
-       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
-      }
-     ],
-     "weekly_score": 1.9293
+     "weekly_score": 1.8795
     },
     {
      "id": "197382f68ac66e08",
@@ -326,7 +272,45 @@
        "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
       }
      ],
-     "weekly_score": 1.8766
+     "weekly_score": 1.7767
+    },
+    {
+     "id": "601d88d008421aef",
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "url": "https://bbc.co.uk/news/articles/cqrkk011ggjno",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "published_shanghai": "2026-12-27 00:14",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Ex PM Hasina to return to Bangladesh on Monday",
+       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+      }
+     ],
+     "weekly_score": 1.7312
+    },
+    {
+     "id": "2b4dce1736c68842",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://bbc.co.uk/news/articles/cm700e9dg8xwo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+     "published_shanghai": "2026-12-26 23:19",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Boko Haram attacks kill 56 in Chad",
+       "url": "https://france24.com/en/boko-haram-attacks-kill-56-in-chad"
+      }
+     ],
+     "weekly_score": 1.6994
     }
    ]
   },
@@ -334,33 +318,46 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 119,
+   "count_7d": 116,
    "items": [
     {
-     "id": "f7890bbeb179d559",
-     "title": "Global real house prices suffer longest losing streak since 2008",
-     "url": "https://ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies.",
-     "published_shanghai": "2026-12-26 22:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1669
-    },
-    {
-     "id": "73ebdd194fc73a12",
-     "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-     "url": "https://marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+     "id": "b4510fabf9805586",
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-     "published_shanghai": "2026-12-26 23:10",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "published_shanghai": "2026-12-27 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0958
+     "weekly_score": 1.0913
+    },
+    {
+     "id": "221a6e529b21ebb1",
+     "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+     "url": "https://marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+     "published_shanghai": "2026-12-27 01:56",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0898
+    },
+    {
+     "id": "884e9bbf9febedc8",
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "url": "https://cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+     "published_shanghai": "2026-12-27 01:15",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0748
     },
     {
      "id": "fa4ddcfad64c27a0",
@@ -373,33 +370,7 @@
      "published_shanghai": "2026-12-26 21:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0684
-    },
-    {
-     "id": "323c0dba6e087ba9",
-     "title": "Buffett's children remain in control at Berkshire... for now",
-     "url": "https://cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-     "published_shanghai": "2026-12-26 21:52",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0668
-    },
-    {
-     "id": "300d9de6a00966cc",
-     "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-     "url": "https://marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year.",
-     "published_shanghai": "2026-12-26 21:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0482
+     "weekly_score": 1.0043
     },
     {
      "id": "73c2143d1eae45cf",
@@ -412,7 +383,20 @@
      "published_shanghai": "2026-12-26 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9752
+     "weekly_score": 0.9207
+    },
+    {
+     "id": "8f3af68cb258c71f",
+     "title": "Fidelity Emerging Markets Fund Q3 2026 Commentary",
+     "url": "https://seekingalpha.com/article/4980404-fidelity-emerging-markets-fund-q3-2026-commentary",
+     "source_name": "Seeking Alpha",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Fidelity Emerging Markets Fund Q3 2026 Commentary.",
+     "published_shanghai": "2026-12-27 01:20",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8806
     }
    ]
   },
@@ -420,26 +404,46 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 223,
+   "count_7d": 225,
    "items": [
     {
-     "id": "c230a777f3396ebe",
-     "title": "X's Articles feature for long-form content is now available to all users",
-     "url": "https://gsmarena.com/x_long_form_articles_free_users-news-76073.php",
+     "id": "5f80ca46c924fbae",
+     "title": "Excuse Me While I Boot My Font",
+     "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font.",
+     "published_shanghai": "2026-12-27 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9921
+    },
+    {
+     "id": "d6c9f8cdd135ad3f",
+     "title": "Samsung Galaxy A58 bags one more certification",
+     "url": "https://gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
      "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "X, formerly called Twitter, introduced the Articles feature in 2024, allowing users to share long-form content.",
-     "published_shanghai": "2026-12-26 19:01",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Engadget",
-       "title": "X's free users can now post long-form articles",
-       "url": "https://engadget.com/2356544/x-free-users-long-form-articles"
-      }
-     ],
-     "weekly_score": 1.3798
+     "summary": "Samsung unveiled the Galaxy A57 in March, and we expect the brand to announce the Galaxy A58 around the same time next year.",
+     "published_shanghai": "2026-12-27 01:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9724
+    },
+    {
+     "id": "23d0a9560467a6eb",
+     "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+     "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Once upon a time, bestselling games fit on a floppy disk or two — now we regularly share images that’d need half a box of floppies.",
+     "published_shanghai": "2026-12-26 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.933
     },
     {
      "id": "da8e035b7e79e62a",
@@ -458,7 +462,7 @@
        "url": "https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027"
       }
      ],
-     "weekly_score": 0.9763
+     "weekly_score": 0.9248
     },
     {
      "id": "68b6333e59dbb27d",
@@ -471,46 +475,20 @@
      "published_shanghai": "2026-12-26 22:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9731
+     "weekly_score": 0.9147
     },
     {
-     "id": "212c469221ac0365",
-     "title": "Improving Atari Video Output By Several Decades",
-     "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge.",
-     "published_shanghai": "2026-12-26 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9334
-    },
-    {
-     "id": "40a3f123fa770a6a",
-     "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
-     "url": "https://tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
+     "id": "0ad4f0e9f4e878ba",
+     "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+     "url": "https://tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
      "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
-     "published_shanghai": "2026-12-26 23:00",
+     "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
+     "published_shanghai": "2026-12-27 01:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8935
-    },
-    {
-     "id": "ca0538d3f4f716dc",
-     "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required",
-     "url": "https://tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
-     "source_name": "Tom's Hardware",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board).",
-     "published_shanghai": "2026-12-26 22:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8843
+     "weekly_score": 0.8837
     }
    ]
   },
@@ -518,7 +496,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 41,
+   "count_7d": 42,
    "items": [
     {
      "id": "439312978f447e05",
@@ -531,7 +509,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.12
+     "weekly_score": 1.0538
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -544,7 +522,20 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8965
+     "weekly_score": 0.8443
+    },
+    {
+     "id": "233e8be78a4b0df8",
+     "title": "I am sorry for Everything I said about Tesla",
+     "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+     "source_name": "JerryRigEverything",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "I am sorry for Everything I said about Tesla - I was a pawn - and I apologize.",
+     "published_shanghai": "2026-12-27 01:38",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.7879
     },
     {
      "id": "506fe98031caeb90",
@@ -557,7 +548,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8328
+     "weekly_score": 0.7877
     },
     {
      "id": "282bb301c6660eeb",
@@ -570,7 +561,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8306
+     "weekly_score": 0.7858
     },
     {
      "id": "bb535cb62a9fbe04",
@@ -583,20 +574,7 @@
      "published_shanghai": "2026-12-26 06:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.714
-    },
-    {
-     "id": "4781e91ec51d8e25",
-     "title": "Why Xi Jinping keeps purging China’s generals",
-     "url": "https://www.youtube.com/watch?v=JSLF-tfypsc",
-     "source_name": "CaspianReport",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Head to https://betterhelp.com/caspianreport with our paid partner, BetterHelp. For BetterHelp members in the U.S., therapy may cost less with insurance options available through select health plans. Many BetterHelp members pay $15 or less. Some pay $0.",
-     "published_shanghai": "2026-12-25 23:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7055
+     "weekly_score": 0.6765
     }
    ]
   }
