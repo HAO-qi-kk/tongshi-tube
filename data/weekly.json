@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-26 17:27",
- "total_items_7d": 1119,
+ "updated_at_shanghai": "2026-12-26 20:27",
+ "total_items_7d": 1114,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 283,
+   "count_7d": 281,
    "items": [
     {
      "id": "32346b4cda5953c3",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 1077 分 · 360 条讨论。",
+     "summary": "HN 热榜第 2 位 · 1216 分 · 424 条讨论。",
      "published_shanghai": "2026-12-26 02:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0179
+     "weekly_score": 1.8827
     },
     {
-     "id": "6305b525187b86ad",
-     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-     "url": "https://science.org/doi/10.1126/science.ael6556",
+     "id": "3b758437e1747f36",
+     "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 27 分 · 11 条讨论。",
-     "published_shanghai": "2026-12-26 14:21",
+     "summary": "HN 热榜第 1 位 · 43 分 · 6 条讨论。",
+     "published_shanghai": "2026-12-26 18:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.6821
+     "weekly_score": 1.7833
     },
     {
      "id": "9490666391e9013b",
@@ -44,50 +44,50 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 950 stars today 📡 Your own AI-powered news radar.",
+     "summary": "Python · 1,295 stars today 📡 Your own AI-powered news radar.",
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.4662
+     "weekly_score": 1.3774
     },
     {
-     "id": "97c28dfefe84e078",
-     "title": "ccch1mneyyy/dsh-Go",
-     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "id": "4ff2ea89060b6f7a",
+     "title": "future-agi/future-agi",
+     "url": "https://github.com/future-agi/future-agi",
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Dart · 2,375 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-     "published_shanghai": "2026-12-25 20:29",
+     "summary": "Python · 1,180 stars today Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
+     "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9617
+     "weekly_score": 1.2023
     },
     {
-     "id": "55906b466b1cc676",
-     "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-     "url": "https://infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q",
+     "id": "d59d12699da52e02",
+     "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+     "url": "https://infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化。",
-     "published_shanghai": "2026-12-26 02:00",
+     "summary": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包。",
+     "published_shanghai": "2026-12-26 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8126
+     "weekly_score": 1.0674
     },
     {
-     "id": "b05f73bc79e0fe06",
-     "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
-     "url": "https://infoq.cn/article/HGN4r3hop7GytlRAr4lv",
+     "id": "799cd08a03a55f42",
+     "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+     "url": "https://infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订。",
-     "published_shanghai": "2026-12-26 01:24",
+     "summary": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践。",
+     "published_shanghai": "2026-12-26 18:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8039
+     "weekly_score": 1.0462
     }
    ]
   },
@@ -95,8 +95,27 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 223,
+   "count_7d": 224,
    "items": [
+    {
+     "id": "db344b06be66616c",
+     "title": "蚂蚁百灵发布Ling-3.3-flash：参数规模不变，智能水平登顶开源Flash模型榜",
+     "url": "https://36kr.com/newsflashes/4128555985692419",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "12月26日，蚂蚁百灵正式发布并开源新一代Flash模型 Ling-3.3-flash。",
+     "published_shanghai": "2026-12-26 12:24",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "量子位",
+       "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+       "url": "https://qbitai.com/2026/12/519715.html"
+      }
+     ],
+     "weekly_score": 1.4097
+    },
     {
      "id": "1e5fdd3f39de051b",
      "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
@@ -124,7 +143,7 @@
        "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 1.4107
+     "weekly_score": 1.3684
     },
     {
      "id": "a7d02f5167710796",
@@ -148,33 +167,20 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.1672
+     "weekly_score": 1.1244
     },
     {
-     "id": "129eddac1707ac8f",
-     "title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
-     "url": "https://36kr.com/newsflashes/4128842112280071",
+     "id": "8806ec5b64b4aa81",
+     "title": "科氪 | 海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级，主打动态真彩",
+     "url": "https://36kr.com/p/4128989116311297",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。",
-     "published_shanghai": "2026-12-26 17:15",
+     "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。",
+     "published_shanghai": "2026-12-26 19:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0963
-    },
-    {
-     "id": "fbbe065a0b6415d2",
-     "title": "我国日均词元调用量超1200万亿",
-     "url": "https://36kr.com/newsflashes/4128757740136200",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "从国家数据局获悉，截至2026年11月底，我国日均词元调用量已超过1200万亿。",
-     "published_shanghai": "2026-12-26 17:07",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0934
+     "weekly_score": 1.0843
     },
     {
      "id": "60ccb0ec6b80bbe3",
@@ -187,7 +193,7 @@
      "published_shanghai": "2026-12-26 12:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0806
+     "weekly_score": 1.0176
     },
     {
      "id": "f3a03f899bd16902",
@@ -206,7 +212,7 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.0463
+     "weekly_score": 0.9951
     }
    ]
   },
@@ -214,8 +220,27 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 234,
+   "count_7d": 230,
    "items": [
+    {
+     "id": "696d4ea4cd799ffc",
+     "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+     "url": "https://aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+     "published_shanghai": "2026-12-26 18:25",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Ex PM Hasina to return to Bangladesh on Monday",
+       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+      }
+     ],
+     "weekly_score": 2.835
+    },
     {
      "id": "fdde4d5fa6f7f1bc",
      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
@@ -243,41 +268,17 @@
        "url": "https://macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley"
       }
      ],
-     "weekly_score": 2.9173
-    },
-    {
-     "id": "a499c293ea449468",
-     "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-     "url": "https://bbc.co.uk/news/articles/cqlyyvv34eydo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
-     "published_shanghai": "2026-12-26 15:32",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "NPR World",
-       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-       "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-       "url": "https://aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-      }
-     ],
-     "weekly_score": 2.4632
+     "weekly_score": 2.7415
     },
     {
      "id": "276bac5fb5cd1d4f",
-     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
      "url": "https://bbc.co.uk/news/articles/cmy5530nvexxo",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-     "published_shanghai": "2026-12-26 13:23",
+     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "published_shanghai": "2026-12-26 20:10",
      "cluster_count": 3,
      "related_links": [
       {
@@ -291,50 +292,31 @@
        "url": "https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
       }
      ],
-     "weekly_score": 2.3577
+     "weekly_score": 2.5462
     },
     {
-     "id": "197382f68ac66e08",
-     "title": "Finland says downed object was probably a Russian cruise missile",
-     "url": "https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "a499c293ea449468",
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "url": "https://bbc.co.uk/news/articles/cqlyyvv34eydo",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.",
-     "published_shanghai": "2026-12-26 07:29",
+     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+     "published_shanghai": "2026-12-26 17:35",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "NYT World",
-       "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-       "url": "https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+       "source_name": "Financial Times · World",
+       "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+       "url": "https://ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
       },
       {
-       "source_name": "CNBC Top News",
-       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-       "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+       "source_name": "The Guardian World",
+       "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+       "url": "https://theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
       }
      ],
-     "weekly_score": 2.0978
-    },
-    {
-     "id": "80c53cbb957171bc",
-     "title": "Photos: Christmas Celebrations Around the World",
-     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-     "published_shanghai": "2026-12-26 16:04",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
-      }
-     ],
-     "weekly_score": 1.6131
+     "weekly_score": 2.4139
     },
     {
      "id": "610471bed1a9603f",
@@ -345,15 +327,39 @@
      "kind": "article",
      "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the.",
      "published_shanghai": "2026-12-26 15:27",
-     "cluster_count": 2,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "France 24",
-       "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-       "url": "https://france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
+       "title": "Peru mudslide death toll rises to 73",
+       "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 1.593
+     "weekly_score": 2.1194
+    },
+    {
+     "id": "faebbe971af8d49b",
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "url": "https://theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area.",
+     "published_shanghai": "2026-12-26 15:15",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "Boko Haram attack kills dozens of Chadian soldiers",
+       "url": "https://npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+       "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+      }
+     ],
+     "weekly_score": 2.1111
     }
    ]
   },
@@ -361,26 +367,20 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 117,
+   "count_7d": 118,
    "items": [
     {
-     "id": "7927ee7fe6e69f5a",
-     "title": "Santa Claus Rally As 2026 Comes To A Close",
-     "url": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close",
-     "source_name": "Seeking Alpha",
+     "id": "003a6c5763fd4dc2",
+     "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+     "url": "https://cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Santa Claus Rally As 2026 Comes To A Close.",
-     "published_shanghai": "2026-12-26 11:55",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-       "url": "https://cnbc.com/2026/12/23/stock-market-today-live-updates.html"
-      }
-     ],
-     "weekly_score": 1.2129
+     "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+     "published_shanghai": "2026-12-26 19:13",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0724
     },
     {
      "id": "73c2143d1eae45cf",
@@ -393,7 +393,7 @@
      "published_shanghai": "2026-12-26 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0961
+     "weekly_score": 1.0318
     },
     {
      "id": "42df3030f6b59273",
@@ -406,20 +406,33 @@
      "published_shanghai": "2026-12-26 14:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0322
+     "weekly_score": 0.971
     },
     {
-     "id": "3ffab33e20da3ac3",
-     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-     "url": "https://cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-     "source_name": "CNBC Top News",
+     "id": "6350adc36a4643b3",
+     "title": "Best Dividend Aristocrats For 2027",
+     "url": "https://seekingalpha.com/article/4980381-best-dividend-aristocrats-for-2027",
+     "source_name": "Seeking Alpha",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand.",
-     "published_shanghai": "2026-12-26 14:00",
+     "summary": "Best Dividend Aristocrats For 2027.",
+     "published_shanghai": "2026-12-26 20:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0252
+     "weekly_score": 0.8991
+    },
+    {
+     "id": "d44f935a7e80a4cb",
+     "title": "My 2027 Outlook: A Major Market Pivot Is Coming",
+     "url": "https://seekingalpha.com/article/4980380-my-2027-outlook-major-market-pivot-coming",
+     "source_name": "Seeking Alpha",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "My 2027 Outlook: A Major Market Pivot Is Coming.",
+     "published_shanghai": "2026-12-26 20:18",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8975
     },
     {
      "id": "371f988618538c0f",
@@ -432,20 +445,7 @@
      "published_shanghai": "2026-12-25 23:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9254
-    },
-    {
-     "id": "985e7c01a353b012",
-     "title": "Opinion | The Benefit of High Credit-Card Interest",
-     "url": "https://wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
-     "published_shanghai": "2026-12-26 04:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9199
+     "weekly_score": 0.8769
     }
    ]
   },
@@ -453,8 +453,27 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 220,
+   "count_7d": 218,
    "items": [
+    {
+     "id": "c230a777f3396ebe",
+     "title": "X's Articles feature for long-form content is now available to all users",
+     "url": "https://gsmarena.com/x_long_form_articles_free_users-news-76073.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "X, formerly called Twitter, introduced the Articles feature in 2024, allowing users to share long-form content.",
+     "published_shanghai": "2026-12-26 19:01",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Engadget",
+       "title": "X's free users can now post long-form articles",
+       "url": "https://engadget.com/2356544/x-free-users-long-form-articles"
+      }
+     ],
+     "weekly_score": 1.4638
+    },
     {
      "id": "da8e035b7e79e62a",
      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
@@ -472,7 +491,7 @@
        "url": "https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027"
       }
      ],
-     "weekly_score": 1.0904
+     "weekly_score": 1.0298
     },
     {
      "id": "fc71d43182ec3da9",
@@ -491,7 +510,7 @@
        "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
       }
      ],
-     "weekly_score": 1.055
+     "weekly_score": 1.0002
     },
     {
      "id": "93271a7d5e5d91df",
@@ -504,20 +523,20 @@
      "published_shanghai": "2026-12-26 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9915
+     "weekly_score": 0.9316
     },
     {
-     "id": "179d970bb73e0cc1",
-     "title": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now",
-     "url": "https://gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
-     "source_name": "GSMArena",
+     "id": "ce4efc22fe44ea75",
+     "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+     "url": "https://tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK.",
-     "published_shanghai": "2026-12-26 16:01",
+     "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+     "published_shanghai": "2026-12-26 20:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9713
+     "weekly_score": 0.8963
     },
     {
      "id": "55db88c86261f187",
@@ -530,20 +549,7 @@
      "published_shanghai": "2026-12-26 10:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9465
-    },
-    {
-     "id": "efa34232f41fc873",
-     "title": "Sunset Vibes with a Camper Van Night Light",
-     "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source.",
-     "published_shanghai": "2026-12-26 14:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.932
+     "weekly_score": 0.8923
     }
    ]
   },
@@ -551,8 +557,34 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 42,
+   "count_7d": 43,
    "items": [
+    {
+     "id": "439312978f447e05",
+     "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
+     "url": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
+     "source_name": "SemiAnalysis",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "For the first half of 2026, everyone asked SemiAnalysis the same thing: what's the next bottleneck? Then June came around, and the question became who is going to pay for all of it.",
+     "published_shanghai": "2026-12-26 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1888
+    },
+    {
+     "id": "d5c8c3cdf7f305a2",
+     "title": "我也要創作嗎？ PICO Space Pro給了我造夢的能力？| 笔吧评测室",
+     "url": "https://www.youtube.com/watch?v=1Pk530l-Bjg",
+     "source_name": "笔吧评测室",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "#笔记本 #笔记本测评 #猪王测评 🔥 熱門影片 🔥 ThinkStation P620评测，地表最强电脑：鲁大师300万跑分！ | 笔吧评测室 👉https://bit.ly/3tLpR3O 爆肝测试164台笔记本，是时候告诉大家真实感受了！| 笔吧评测室 👉https://bit.ly/3LloJK5 联想拯救者Y9000P 2022首发评测：游戏本界“春晚”可别错过！",
+     "published_shanghai": "2026-12-26 18:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9507
+    },
     {
      "id": "506fe98031caeb90",
      "title": "细读经典：被骂了三十年 “无脑爽片”，原来是影史最狠辣的政治寓言《星河战队》",
@@ -564,7 +596,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9327
+     "weekly_score": 0.8795
     },
     {
      "id": "282bb301c6660eeb",
@@ -577,7 +609,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9301
+     "weekly_score": 0.8772
     },
     {
      "id": "bb535cb62a9fbe04",
@@ -590,7 +622,7 @@
      "published_shanghai": "2026-12-26 06:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7971
+     "weekly_score": 0.7529
     },
     {
      "id": "4781e91ec51d8e25",
@@ -603,33 +635,7 @@
      "published_shanghai": "2026-12-25 23:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7826
-    },
-    {
-     "id": "110e937399303ef5",
-     "title": "Anthropic 为啥不让你研究密码学？",
-     "url": "https://www.youtube.com/watch?v=zKrl_YpcT1g",
-     "source_name": "林亦LYi",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "12 月初，美国各机构前后脚发布联合声明，催促全行业升级密码系统。随后的三天，比特币暴跌 30%、网上谣言四起。咱们这次就来聊聊，密码到底从哪儿来？",
-     "published_shanghai": "2026-12-25 19:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7177
-    },
-    {
-     "id": "7f47817b848d1c6a",
-     "title": "和Links徒步三天，拍出了影视飓风最长的一期",
-     "url": "https://www.youtube.com/watch?v=jWNM-9Nv7LE",
-     "source_name": "影视飓风 Mediastorm",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "时隔两年，我们又和Links一起去徒步爬山了！这次来到新西兰，我们计划用三天，穿过森林、翻过山脊，挑战登顶。一路上的风雨和意外，让这趟旅程充满了变数。这一次，我们能走多远？和我们一起出发吧。如果你喜欢这期视频，请多多支持我们，并把视频分享给你的朋友们！ 我们的其他频道也在持续更新更多有趣的内容，欢迎订阅关注～⬇️ https://www.youtube.com/@One-In-a-Billion https://www.youtube.com/@STORMCREW-YSJF https://www.youtube.com/@MediaStorm_en…",
-     "published_shanghai": "2026-12-25 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6937
+     "weekly_score": 0.7416
     }
    ]
   }
