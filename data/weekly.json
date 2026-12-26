@@ -1,8 +1,8 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-26 20:27",
- "total_items_7d": 1114,
+ "updated_at_shanghai": "2026-12-26 23:21",
+ "total_items_7d": 1123,
  "total_selected": 36,
  "categories": [
   {
@@ -12,30 +12,30 @@
    "count_7d": 281,
    "items": [
     {
-     "id": "32346b4cda5953c3",
-     "title": "Freenet 1.0",
-     "url": "https://freenet.org/about/news/freenet-1-0",
+     "id": "6d574da462dd727f",
+     "title": "Simpler, Faster, Alternative to Nix",
+     "url": "https://namios.dev/",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 1216 分 · 424 条讨论。",
-     "published_shanghai": "2026-12-26 02:01",
+     "summary": "HN 热榜第 1 位 · 132 分 · 61 条讨论。",
+     "published_shanghai": "2026-12-26 21:08",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8827
+     "weekly_score": 1.8533
     },
     {
-     "id": "3b758437e1747f36",
-     "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+     "id": "885238e4d9485952",
+     "title": "Lost our home in Georgia to eminent domain for a data center",
+     "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 43 分 · 6 条讨论。",
-     "published_shanghai": "2026-12-26 18:26",
+     "summary": "HN 热榜第 4 位 · 153 分 · 103 条讨论。",
+     "published_shanghai": "2026-12-26 21:05",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.7833
+     "weekly_score": 1.79
     },
     {
      "id": "9490666391e9013b",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3774
+     "weekly_score": 1.2992
     },
     {
      "id": "4ff2ea89060b6f7a",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2023
+     "weekly_score": 1.1325
     },
     {
      "id": "d59d12699da52e02",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-26 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0674
+     "weekly_score": 1.0061
     },
     {
      "id": "799cd08a03a55f42",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-26 18:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0462
+     "weekly_score": 0.9865
     }
    ]
   },
@@ -98,52 +98,30 @@
    "count_7d": 224,
    "items": [
     {
-     "id": "db344b06be66616c",
-     "title": "蚂蚁百灵发布Ling-3.3-flash：参数规模不变，智能水平登顶开源Flash模型榜",
-     "url": "https://36kr.com/newsflashes/4128555985692419",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "12月26日，蚂蚁百灵正式发布并开源新一代Flash模型 Ling-3.3-flash。",
-     "published_shanghai": "2026-12-26 12:24",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "量子位",
-       "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-       "url": "https://qbitai.com/2026/12/519715.html"
-      }
-     ],
-     "weekly_score": 1.4097
-    },
-    {
-     "id": "1e5fdd3f39de051b",
-     "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
-     "url": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine",
+     "id": "885dbced936b766c",
+     "title": "Our 11 Favorite Videogames of 2026",
+     "url": "https://theinformation.com/articles/11-favorite-videogames-2026",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
-     "published_shanghai": "2026-12-24 06:55",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-       "url": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
-      },
-      {
-       "source_name": "Ars Technica",
-       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-       "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
-      }
-     ],
-     "weekly_score": 1.3684
+     "summary": "Even as early as the 1980s, it had become a journalistic cliche to invoke the economic milestones of videogames—“more profit than all of Hollywood combined!”",
+     "published_shanghai": "2026-12-26 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1915
+    },
+    {
+     "id": "7f99da8325787388",
+     "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
+     "url": "https://theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday.",
+     "published_shanghai": "2026-12-26 22:04",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1686
     },
     {
      "id": "a7d02f5167710796",
@@ -167,7 +145,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.1244
+     "weekly_score": 1.0872
     },
     {
      "id": "8806ec5b64b4aa81",
@@ -180,39 +158,33 @@
      "published_shanghai": "2026-12-26 19:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0843
+     "weekly_score": 1.0217
     },
     {
-     "id": "60ccb0ec6b80bbe3",
-     "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
-     "url": "https://servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026",
-     "source_name": "ServeTheHome",
+     "id": "ca281d43b3501130",
+     "title": "科氪 | 华为nova阔直板释放阔屏新体验，四大场景重新定义手机使用方式",
+     "url": "https://36kr.com/p/4128986043196933",
+     "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox.",
-     "published_shanghai": "2026-12-26 12:17",
+     "summary": "12月25日，华为终端围绕华为阔家族新成员nova 17 View发布了一组「阔」字创意海报，将手机融入文字设计，通过阅读、追剧、办公、游戏四大场景，直观呈现阔直板的产品价值。",
+     "published_shanghai": "2026-12-26 19:41",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0176
+     "weekly_score": 1.0204
     },
     {
-     "id": "f3a03f899bd16902",
-     "title": "Qnity expands Taiwan footprint to meet AI chip demand",
-     "url": "https://eenewseurope.com/en/qnity-expands-taiwan-footprint-to-meet-ai-chip-demand",
-     "source_name": "EE News Europe",
+     "id": "5fb781c5e6acdf0a",
+     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
+     "source_name": "TechCrunch",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Qnity Electronics has announced a $38 million investment to expand its advanced semiconductor manufacturing and research and development capabilities in Taiwan.",
-     "published_shanghai": "2026-12-25 17:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Semiconductor Digest",
-       "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
-       "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
-      }
-     ],
-     "weekly_score": 0.9951
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "published_shanghai": "2026-12-26 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9927
     }
    ]
   },
@@ -220,55 +192,31 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 230,
+   "count_7d": 235,
    "items": [
     {
-     "id": "696d4ea4cd799ffc",
-     "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-     "url": "https://aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-     "source_name": "Al Jazeera",
+     "id": "c402edc6361ab455",
+     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+     "url": "https://ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+     "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-     "published_shanghai": "2026-12-26 18:25",
-     "cluster_count": 4,
+     "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water.",
+     "published_shanghai": "2026-12-26 21:23",
+     "cluster_count": 3,
      "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+       "url": "https://bbc.co.uk/news/articles/cqlyyvv34eydo"
+      },
       {
        "source_name": "France 24",
-       "title": "Ex PM Hasina to return to Bangladesh on Monday",
-       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+       "title": "Russia restarts strikes across Ukraine",
+       "url": "https://france24.com/en/russia-restarts-strikes-across-ukraine"
       }
      ],
-     "weekly_score": 2.835
-    },
-    {
-     "id": "fdde4d5fa6f7f1bc",
-     "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
-     "published_shanghai": "2026-12-26 16:46",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "TechCrunch",
-       "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-       "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns"
-      },
-      {
-       "source_name": "MacRumors",
-       "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
-       "url": "https://macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley"
-      }
-     ],
-     "weekly_score": 2.7415
+     "weekly_score": 2.4594
     },
     {
      "id": "276bac5fb5cd1d4f",
@@ -292,31 +240,7 @@
        "url": "https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
       }
      ],
-     "weekly_score": 2.5462
-    },
-    {
-     "id": "a499c293ea449468",
-     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-     "url": "https://bbc.co.uk/news/articles/cqlyyvv34eydo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-     "published_shanghai": "2026-12-26 17:35",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Financial Times · World",
-       "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-       "url": "https://ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
-      },
-      {
-       "source_name": "The Guardian World",
-       "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-       "url": "https://theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-      }
-     ],
-     "weekly_score": 2.4139
+     "weekly_score": 2.3987
     },
     {
      "id": "610471bed1a9603f",
@@ -335,7 +259,7 @@
        "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 2.1194
+     "weekly_score": 2.0009
     },
     {
      "id": "faebbe971af8d49b",
@@ -359,7 +283,50 @@
        "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       }
      ],
-     "weekly_score": 2.1111
+     "weekly_score": 1.9931
+    },
+    {
+     "id": "696d4ea4cd799ffc",
+     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+     "url": "https://aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+     "published_shanghai": "2026-12-26 18:25",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Ex PM Hasina to return to Bangladesh on Monday",
+       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+      }
+     ],
+     "weekly_score": 1.9293
+    },
+    {
+     "id": "197382f68ac66e08",
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "url": "https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.",
+     "published_shanghai": "2026-12-26 07:29",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+       "url": "https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+       "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+      }
+     ],
+     "weekly_score": 1.8766
     }
    ]
   },
@@ -367,20 +334,72 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 118,
+   "count_7d": 119,
    "items": [
     {
-     "id": "003a6c5763fd4dc2",
-     "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-     "url": "https://cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "id": "f7890bbeb179d559",
+     "title": "Global real house prices suffer longest losing streak since 2008",
+     "url": "https://ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies.",
+     "published_shanghai": "2026-12-26 22:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1669
+    },
+    {
+     "id": "73ebdd194fc73a12",
+     "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+     "url": "https://marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+     "published_shanghai": "2026-12-26 23:10",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0958
+    },
+    {
+     "id": "fa4ddcfad64c27a0",
+     "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+     "url": "https://cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-     "published_shanghai": "2026-12-26 19:13",
+     "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
+     "published_shanghai": "2026-12-26 21:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0724
+     "weekly_score": 1.0684
+    },
+    {
+     "id": "323c0dba6e087ba9",
+     "title": "Buffett's children remain in control at Berkshire... for now",
+     "url": "https://cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+     "published_shanghai": "2026-12-26 21:52",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0668
+    },
+    {
+     "id": "300d9de6a00966cc",
+     "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+     "url": "https://marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year.",
+     "published_shanghai": "2026-12-26 21:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0482
     },
     {
      "id": "73c2143d1eae45cf",
@@ -393,59 +412,7 @@
      "published_shanghai": "2026-12-26 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0318
-    },
-    {
-     "id": "42df3030f6b59273",
-     "title": "Ecuador landslides triggered by heavy rains kill 17",
-     "url": "https://cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Heavy rains triggered deadly landslides in northern Ecuador, killing at least 17 as El Niño brings flooding and widespread damage.",
-     "published_shanghai": "2026-12-26 14:19",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.971
-    },
-    {
-     "id": "6350adc36a4643b3",
-     "title": "Best Dividend Aristocrats For 2027",
-     "url": "https://seekingalpha.com/article/4980381-best-dividend-aristocrats-for-2027",
-     "source_name": "Seeking Alpha",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Best Dividend Aristocrats For 2027.",
-     "published_shanghai": "2026-12-26 20:24",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8991
-    },
-    {
-     "id": "d44f935a7e80a4cb",
-     "title": "My 2027 Outlook: A Major Market Pivot Is Coming",
-     "url": "https://seekingalpha.com/article/4980380-my-2027-outlook-major-market-pivot-coming",
-     "source_name": "Seeking Alpha",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "My 2027 Outlook: A Major Market Pivot Is Coming.",
-     "published_shanghai": "2026-12-26 20:18",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8975
-    },
-    {
-     "id": "371f988618538c0f",
-     "title": "Net Interest 2026 Year in Review",
-     "url": "https://netinterest.co/p/net-interest-2026-year-in-review",
-     "source_name": "Net Interest",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Happy Christmas to All My Readers.",
-     "published_shanghai": "2026-12-25 23:57",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8769
+     "weekly_score": 0.9752
     }
    ]
   },
@@ -453,7 +420,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 218,
+   "count_7d": 223,
    "items": [
     {
      "id": "c230a777f3396ebe",
@@ -472,7 +439,7 @@
        "url": "https://engadget.com/2356544/x-free-users-long-form-articles"
       }
      ],
-     "weekly_score": 1.4638
+     "weekly_score": 1.3798
     },
     {
      "id": "da8e035b7e79e62a",
@@ -491,65 +458,59 @@
        "url": "https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027"
       }
      ],
-     "weekly_score": 1.0298
+     "weekly_score": 0.9763
     },
     {
-     "id": "fc71d43182ec3da9",
-     "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass",
-     "url": "https://gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
+     "id": "68b6333e59dbb27d",
+     "title": "Honor's first wide foldable may borrow a familiar camera island design",
+     "url": "https://gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
      "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Back in November, a tipster shared a video of what was claimed to be the quad-curved front glass of Apple's rumored iPhone 20 Pro lineup.",
-     "published_shanghai": "2026-12-25 23:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Mac",
-       "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-       "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
-      }
-     ],
-     "weekly_score": 1.0002
+     "summary": "Honor's first wide foldable is expected to debut in March 2027, reportedly as the Magic V7, and today a tipster on Weibo has shared a few more details about it.",
+     "published_shanghai": "2026-12-26 22:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9731
     },
     {
-     "id": "93271a7d5e5d91df",
-     "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
-     "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals",
+     "id": "212c469221ac0365",
+     "title": "Improving Atari Video Output By Several Decades",
+     "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning.",
-     "published_shanghai": "2026-12-26 17:00",
+     "summary": "Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge.",
+     "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9316
+     "weekly_score": 0.9334
     },
     {
-     "id": "ce4efc22fe44ea75",
-     "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
-     "url": "https://tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+     "id": "40a3f123fa770a6a",
+     "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+     "url": "https://tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
      "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
-     "published_shanghai": "2026-12-26 20:15",
+     "summary": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
+     "published_shanghai": "2026-12-26 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8963
+     "weekly_score": 0.8935
     },
     {
-     "id": "55db88c86261f187",
-     "title": "Jensen Huang and the dark side of the founder myth",
-     "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-     "source_name": "The Verge",
+     "id": "ca0538d3f4f716dc",
+     "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required",
+     "url": "https://tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
-     "published_shanghai": "2026-12-26 10:00",
+     "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board).",
+     "published_shanghai": "2026-12-26 22:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8923
+     "weekly_score": 0.8843
     }
    ]
   },
@@ -557,7 +518,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 43,
+   "count_7d": 41,
    "items": [
     {
      "id": "439312978f447e05",
@@ -570,7 +531,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1888
+     "weekly_score": 1.12
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -583,7 +544,7 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9507
+     "weekly_score": 0.8965
     },
     {
      "id": "506fe98031caeb90",
@@ -596,7 +557,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8795
+     "weekly_score": 0.8328
     },
     {
      "id": "282bb301c6660eeb",
@@ -609,7 +570,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8772
+     "weekly_score": 0.8306
     },
     {
      "id": "bb535cb62a9fbe04",
@@ -622,7 +583,7 @@
      "published_shanghai": "2026-12-26 06:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7529
+     "weekly_score": 0.714
     },
     {
      "id": "4781e91ec51d8e25",
@@ -635,7 +596,7 @@
      "published_shanghai": "2026-12-25 23:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7416
+     "weekly_score": 0.7055
     }
    ]
   }
