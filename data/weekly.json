@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-26 11:30",
- "total_items_7d": 1124,
+ "updated_at_shanghai": "2026-12-26 14:29",
+ "total_items_7d": 1118,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 283,
+   "count_7d": 282,
    "items": [
     {
      "id": "32346b4cda5953c3",
@@ -18,43 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 811 分 · 273 条讨论。",
+     "summary": "HN 热榜第 1 位 · 930 分 · 317 条讨论。",
      "published_shanghai": "2026-12-26 02:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1139
+     "weekly_score": 2.0816
     },
     {
-     "id": "a69dc25c1eee2533",
-     "title": "Iran vows to destroy US AI infrastructure if war resumes",
-     "url": "https://foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+     "id": "1387d9fdd946c1f8",
+     "title": "End of an Era",
+     "url": "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 31 位 · 11 分 · 5 条讨论。",
-     "published_shanghai": "2026-12-26 10:32",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-       "url": "https://aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
-      }
-     ],
-     "weekly_score": 1.9323
-    },
-    {
-     "id": "9490666391e9013b",
-     "title": "Thysrael/Horizon",
-     "url": "https://github.com/Thysrael/Horizon",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Python · 950 stars today 📡 Your own AI-powered news radar.",
-     "published_shanghai": "2026-12-26 05:24",
+     "summary": "HN 热榜第 4 位 · 221 分 · 206 条讨论。",
+     "published_shanghai": "2026-12-26 05:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2946
+     "weekly_score": 1.614
     },
     {
      "id": "97c28dfefe84e078",
@@ -67,7 +48,7 @@
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0692
+     "weekly_score": 1.0335
     },
     {
      "id": "55906b466b1cc676",
@@ -80,7 +61,7 @@
      "published_shanghai": "2026-12-26 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9085
+     "weekly_score": 0.8582
     },
     {
      "id": "b05f73bc79e0fe06",
@@ -93,7 +74,20 @@
      "published_shanghai": "2026-12-26 01:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8982
+     "weekly_score": 0.8488
+    },
+    {
+     "id": "2f12dfd6c148e0ac",
+     "title": "Gamer92000/echo-dot-assist",
+     "url": "https://github.com/Gamer92000/echo-dot-assist",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "C · 281 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
+     "published_shanghai": "2026-12-25 20:29",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8229
     }
    ]
   },
@@ -130,7 +124,7 @@
        "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 1.5045
+     "weekly_score": 1.4556
     },
     {
      "id": "a7d02f5167710796",
@@ -154,7 +148,20 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.261
+     "weekly_score": 1.2116
+    },
+    {
+     "id": "60ccb0ec6b80bbe3",
+     "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
+     "url": "https://servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026",
+     "source_name": "ServeTheHome",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox.",
+     "published_shanghai": "2026-12-26 12:17",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.147
     },
     {
      "id": "f3a03f899bd16902",
@@ -173,46 +180,33 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.1588
+     "weekly_score": 1.0998
     },
     {
-     "id": "c416f5a7607b0259",
-     "title": "本周125家A股上市公司接受机构调研 中际旭创最受青睐",
-     "url": "https://36kr.com/newsflashes/4128430546380551",
+     "id": "d81cccd5e4ec7ccd",
+     "title": "阿里B2B将进一步打通1688和阿里国际站",
+     "url": "https://36kr.com/newsflashes/4128543501281024",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "本周（12月21日—25日）共有125家A股上市公司接受机构投资者调研。",
-     "published_shanghai": "2026-12-26 11:28",
+     "summary": "12月26日消息，阿里巴巴全球B2B总裁张阔宣布，加大1688和阿里国际站协同出海力度，新年将推出1688跨境半托管模式，未来1688聚焦亚太、国际站聚焦欧美，符合准入条件的1688商家可“一店双开”。",
+     "published_shanghai": "2026-12-26 14:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0994
+     "weekly_score": 1.0993
     },
     {
-     "id": "363e61f8671c0f4a",
-     "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-     "url": "https://36kr.com/newsflashes/4128428267709954",
+     "id": "b9c1a8c8f9423819",
+     "title": "12月份沪牌拍卖结果公布：平均成交价为93784元",
+     "url": "https://36kr.com/newsflashes/4128541029180933",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "SpaceX首席执行官马斯克在社交平台X上表示，公司现在用22万块英伟达AI芯片GB300，约20天就能训练一个3.6万亿参数的模型，训练过程中共处理约130万亿token。",
-     "published_shanghai": "2026-12-26 11:13",
+     "summary": "“上海发布”消息，12月沪牌拍卖结果刚刚出炉：个人额度合计拍卖总数5198个，参加拍卖人数17738人，中标率29.3%。",
+     "published_shanghai": "2026-12-26 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0934
-    },
-    {
-     "id": "38da1c48be4dbfe1",
-     "title": "Coinbase Confirms Hack of Corporate Funds",
-     "url": "https://theinformation.com/briefings/coinbase-confirms-hack-corporate-funds",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Coinbase said “a small amount” of corporate cash was stolen Friday morning in a hack caused by a deposit processing bug.",
-     "published_shanghai": "2026-12-26 03:31",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0209
+     "weekly_score": 1.0892
     }
    ]
   },
@@ -220,8 +214,32 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 235,
+   "count_7d": 234,
    "items": [
+    {
+     "id": "5eef3a477eb8bab6",
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+     "url": "https://theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour.",
+     "published_shanghai": "2026-12-26 13:10",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+       "url": "https://france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+      }
+     ],
+     "weekly_score": 2.2847
+    },
     {
      "id": "197382f68ac66e08",
      "title": "Finland says downed object was probably a Russian cruise missile",
@@ -244,7 +262,7 @@
        "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
       }
      ],
-     "weekly_score": 2.3577
+     "weekly_score": 2.2215
     },
     {
      "id": "049799d67274d592",
@@ -268,31 +286,7 @@
        "url": "https://france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
       }
      ],
-     "weekly_score": 1.9986
-    },
-    {
-     "id": "10f2d991ed2228b7",
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-     "published_shanghai": "2026-12-25 03:30",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "Financial Times · World",
-       "title": "Democrats say they will oppose any US military action in Cuba",
-       "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Trump refuses to rule out military action against Cuba",
-       "url": "https://france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba"
-      }
-     ],
-     "weekly_score": 1.9806
+     "weekly_score": 1.8823
     },
     {
      "id": "b6f42b7066f62cf5",
@@ -321,50 +315,45 @@
        "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns"
       }
      ],
-     "weekly_score": 1.8979
+     "weekly_score": 1.818
     },
     {
-     "id": "d84fe25baacb019f",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "url": "https://npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "source_name": "NPR World",
+     "id": "276bac5fb5cd1d4f",
+     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+     "url": "https://bbc.co.uk/news/articles/cmy5530nvexxo",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-     "published_shanghai": "2026-12-25 18:56",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-       "url": "https://investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Trump Will Reluctantly Sign Chip-Export Bill",
-       "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.5437
-    },
-    {
-     "id": "80c53cbb957171bc",
-     "title": "Photos: Christmas Celebrations Around the World",
-     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-     "published_shanghai": "2026-12-26 06:14",
+     "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "published_shanghai": "2026-12-26 13:23",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
+       "source_name": "The Guardian World",
+       "title": "At least 14 die in retirement home fire in Brazil",
+       "url": "https://theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
       }
      ],
-     "weekly_score": 1.4891
+     "weekly_score": 1.7691
+    },
+    {
+     "id": "63d54dd5320dd664",
+     "title": "US warship spotted near Cuba as military tensions escalate",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+     "published_shanghai": "2026-12-26 13:16",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Why are tensions high between the US and Cuba right now?",
+       "url": "https://bbc.co.uk/news/articles/c6vggln8l99do"
+      }
+     ],
+     "weekly_score": 1.4707
     }
    ]
   },
@@ -372,20 +361,65 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 121,
+   "count_7d": 117,
    "items": [
     {
-     "id": "1af3909ff49d5634",
-     "title": "The wild year in the world’s hottest stock market",
-     "url": "https://ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+     "id": "7927ee7fe6e69f5a",
+     "title": "Santa Claus Rally As 2026 Comes To A Close",
+     "url": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close",
+     "source_name": "Seeking Alpha",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Santa Claus Rally As 2026 Comes To A Close.",
+     "published_shanghai": "2026-12-26 11:55",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+       "url": "https://cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+     ],
+     "weekly_score": 1.287
+    },
+    {
+     "id": "73c2143d1eae45cf",
+     "title": "Luxury yachts prove no safe harbour from cyber attack",
+     "url": "https://ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom.",
-     "published_shanghai": "2026-12-26 10:00",
+     "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail.",
+     "published_shanghai": "2026-12-26 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1631
+     "weekly_score": 1.1637
+    },
+    {
+     "id": "42df3030f6b59273",
+     "title": "Ecuador landslides triggered by heavy rains kill 17",
+     "url": "https://cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Heavy rains triggered deadly landslides in northern Ecuador, killing at least 17 as El Niño brings flooding and widespread damage.",
+     "published_shanghai": "2026-12-26 14:19",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0965
+    },
+    {
+     "id": "3ffab33e20da3ac3",
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "url": "https://cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand.",
+     "published_shanghai": "2026-12-26 14:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.089
     },
     {
      "id": "371f988618538c0f",
@@ -398,7 +432,7 @@
      "published_shanghai": "2026-12-25 23:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0325
+     "weekly_score": 0.9764
     },
     {
      "id": "985e7c01a353b012",
@@ -411,52 +445,7 @@
      "published_shanghai": "2026-12-26 04:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0305
-    },
-    {
-     "id": "293ce24a82134958",
-     "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
-     "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
-     "published_shanghai": "2026-12-25 00:50",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
-       "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 0.9703
-    },
-    {
-     "id": "76d6305bbffe251d",
-     "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-     "url": "https://ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher.",
-     "published_shanghai": "2026-12-25 22:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9184
-    },
-    {
-     "id": "6db3c625a0e6ec2c",
-     "title": "PCN: Positioned For Rate Hikes, But Returns Will Likely Still Disappoint",
-     "url": "https://seekingalpha.com/article/4980338-pcn-positioned-for-rate-hikes-but-returns-will-likely-still-disappoint",
-     "source_name": "Seeking Alpha",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "PCN: Positioned For Rate Hikes, But Returns Will Likely Still Disappoint.",
-     "published_shanghai": "2026-12-26 11:27",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8991
+     "weekly_score": 0.9726
     }
    ]
   },
@@ -483,7 +472,7 @@
        "url": "https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027"
       }
      ],
-     "weekly_score": 1.2244
+     "weekly_score": 1.1542
     },
     {
      "id": "fc71d43182ec3da9",
@@ -502,7 +491,7 @@
        "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
       }
      ],
-     "weekly_score": 1.176
+     "weekly_score": 1.1126
     },
     {
      "id": "55db88c86261f187",
@@ -515,7 +504,33 @@
      "published_shanghai": "2026-12-26 10:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0663
+     "weekly_score": 1.0036
+    },
+    {
+     "id": "efa34232f41fc873",
+     "title": "Sunset Vibes with a Camper Van Night Light",
+     "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source.",
+     "published_shanghai": "2026-12-26 14:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.99
+    },
+    {
+     "id": "da6b7c8201d772a8",
+     "title": "The Honor Tablet X10 Note is going on sale before the year ends",
+     "url": "https://gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale.",
+     "published_shanghai": "2026-12-26 13:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9704
     },
     {
      "id": "27f096827634cbd4",
@@ -534,33 +549,7 @@
        "url": "https://theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills"
       }
      ],
-     "weekly_score": 1.0125
-    },
-    {
-     "id": "e0a9e155d9dc4781",
-     "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
-     "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Have you ever wondered what would happen if a nuke went off near you?",
-     "published_shanghai": "2026-12-26 11:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9894
-    },
-    {
-     "id": "bfec65d8a6a30266",
-     "title": "iQOO 16R shows up in a carrier listing with a huge battery",
-     "url": "https://gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "According to a tipster on X, the iQOO 16R has surfaced in a China Telecom listing, along with the official images you can see below, with a January 13 launch date attached.",
-     "published_shanghai": "2026-12-26 10:03",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9702
+     "weekly_score": 0.959
     }
    ]
   },
@@ -581,7 +570,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.05
+     "weekly_score": 0.9885
     },
     {
      "id": "282bb301c6660eeb",
@@ -594,7 +583,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.047
+     "weekly_score": 0.9858
     },
     {
      "id": "bb535cb62a9fbe04",
@@ -607,7 +596,7 @@
      "published_shanghai": "2026-12-26 06:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8947
+     "weekly_score": 0.8436
     },
     {
      "id": "4781e91ec51d8e25",
@@ -620,7 +609,7 @@
      "published_shanghai": "2026-12-25 23:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8731
+     "weekly_score": 0.8257
     },
     {
      "id": "110e937399303ef5",
@@ -633,7 +622,7 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7966
+     "weekly_score": 0.7553
     },
     {
      "id": "7f47817b848d1c6a",
@@ -646,7 +635,7 @@
      "published_shanghai": "2026-12-25 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7684
+     "weekly_score": 0.7293
     }
    ]
   }
