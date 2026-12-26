@@ -1,28 +1,28 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 02:23",
- "total_items_7d": 1126,
+ "updated_at_shanghai": "2026-12-27 05:21",
+ "total_items_7d": 1121,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 283,
+   "count_7d": 282,
    "items": [
     {
      "id": "76ae0a6247fe05a8",
-     "title": "Everyone is building something and no one is using anything",
+     "title": "Tell HN: Everyone is building something and no one is using anything",
      "url": "https://news.ycombinator.com/item?id=51061881",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 503 分 · 363 条讨论。",
+     "summary": "HN 热榜第 4 位 · 952 分 · 710 条讨论。",
      "published_shanghai": "2026-12-26 23:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1019
+     "weekly_score": 2.2673
     },
     {
      "id": "a9af9ae6594c0b33",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 249 分 · 103 条讨论。",
+     "summary": "HN 热榜第 1 位 · 548 分 · 224 条讨论。",
      "published_shanghai": "2026-12-27 00:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9613
+     "weekly_score": 2.0919
     },
     {
      "id": "9490666391e9013b",
@@ -48,20 +48,7 @@
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2238
-    },
-    {
-     "id": "41bac5d3929253e5",
-     "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-     "url": "https://infoq.cn/article/2OXBHwpRX0p9QPiGV1Te",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash。",
-     "published_shanghai": "2026-12-27 01:54",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0893
+     "weekly_score": 1.1559
     },
     {
      "id": "d4569617c6a221be",
@@ -74,7 +61,20 @@
      "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0869
+     "weekly_score": 1.0251
+    },
+    {
+     "id": "41bac5d3929253e5",
+     "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+     "url": "https://infoq.cn/article/2OXBHwpRX0p9QPiGV1Te",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash。",
+     "published_shanghai": "2026-12-27 01:54",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0248
     },
     {
      "id": "d59d12699da52e02",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-26 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9471
+     "weekly_score": 0.8938
     }
    ]
   },
@@ -108,7 +108,7 @@
      "published_shanghai": "2026-12-26 23:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1326
+     "weekly_score": 1.0667
     },
     {
      "id": "885dbced936b766c",
@@ -121,7 +121,7 @@
      "published_shanghai": "2026-12-26 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1195
+     "weekly_score": 1.0546
     },
     {
      "id": "7f99da8325787388",
@@ -134,7 +134,20 @@
      "published_shanghai": "2026-12-26 22:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0984
+     "weekly_score": 1.0352
+    },
+    {
+     "id": "0b45e3586a8813b6",
+     "title": "It’s a tough time for influencers",
+     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+     "source_name": "TechCrunch",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+     "published_shanghai": "2026-12-27 04:56",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9915
     },
     {
      "id": "1e61881fa0b6d4bc",
@@ -147,33 +160,20 @@
      "published_shanghai": "2026-12-26 23:20",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0334
+     "weekly_score": 0.9733
     },
     {
-     "id": "8806ec5b64b4aa81",
-     "title": "科氪 | 海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级，主打动态真彩",
-     "url": "https://36kr.com/p/4128989116311297",
-     "source_name": "36氪",
+     "id": "fc0b80cb7d7c5bda",
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+     "source_name": "TechCrunch",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。",
-     "published_shanghai": "2026-12-26 19:45",
+     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+     "published_shanghai": "2026-12-27 02:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9614
-    },
-    {
-     "id": "ca281d43b3501130",
-     "title": "科氪 | 华为nova阔直板释放阔屏新体验，四大场景重新定义手机使用方式",
-     "url": "https://36kr.com/p/4128986043196933",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "12月25日，华为终端围绕华为阔家族新成员nova 17 View发布了一组「阔」字创意海报，将手机融入文字设计，通过阅读、追剧、办公、游戏四大场景，直观呈现阔直板的产品价值。",
-     "published_shanghai": "2026-12-26 19:41",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9602
+     "weekly_score": 0.9413
     }
    ]
   },
@@ -181,32 +181,8 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 235,
+   "count_7d": 231,
    "items": [
-    {
-     "id": "f80cd409322f21c3",
-     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-     "url": "https://nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-     "published_shanghai": "2026-12-27 01:51",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-       "url": "https://cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-       "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-      }
-     ],
-     "weekly_score": 2.3216
-    },
     {
      "id": "610471bed1a9603f",
      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
@@ -224,7 +200,7 @@
        "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 1.8869
+     "weekly_score": 1.7835
     },
     {
      "id": "faebbe971af8d49b",
@@ -248,7 +224,7 @@
        "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       }
      ],
-     "weekly_score": 1.8795
+     "weekly_score": 1.7771
     },
     {
      "id": "197382f68ac66e08",
@@ -272,7 +248,26 @@
        "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
       }
      ],
-     "weekly_score": 1.7767
+     "weekly_score": 1.6866
+    },
+    {
+     "id": "a7d606e57bae35ce",
+     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+     "url": "https://nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+     "published_shanghai": "2026-12-27 04:45",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Houthi Attack Kills 2 in Saudi Capital",
+       "url": "https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.6384
     },
     {
      "id": "601d88d008421aef",
@@ -291,7 +286,7 @@
        "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
       }
      ],
-     "weekly_score": 1.7312
+     "weekly_score": 1.6298
     },
     {
      "id": "2b4dce1736c68842",
@@ -310,7 +305,7 @@
        "url": "https://france24.com/en/boko-haram-attacks-kill-56-in-chad"
       }
      ],
-     "weekly_score": 1.6994
+     "weekly_score": 1.6007
     }
    ]
   },
@@ -318,33 +313,41 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 116,
+   "count_7d": 117,
    "items": [
     {
-     "id": "b4510fabf9805586",
-     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
+     "id": "003a6c5763fd4dc2",
+     "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+     "url": "https://cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "published_shanghai": "2026-12-27 02:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0913
-    },
-    {
-     "id": "221a6e529b21ebb1",
-     "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-     "url": "https://marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-     "published_shanghai": "2026-12-27 01:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0898
+     "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+     "published_shanghai": "2026-12-27 04:05",
+     "cluster_count": 5,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+       "url": "https://nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+      },
+      {
+       "source_name": "The Guardian World",
+       "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+       "url": "https://theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+       "url": "https://france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+       "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+      }
+     ],
+     "weekly_score": 4.3784
     },
     {
      "id": "884e9bbf9febedc8",
@@ -354,49 +357,62 @@
      "category": "markets_macro",
      "kind": "article",
      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-     "published_shanghai": "2026-12-27 01:15",
+     "published_shanghai": "2026-12-27 05:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0748
+     "weekly_score": 1.0937
     },
     {
-     "id": "fa4ddcfad64c27a0",
-     "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-     "url": "https://cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-     "source_name": "CNBC Top News",
+     "id": "87932882e1990074",
+     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+     "url": "https://marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
-     "published_shanghai": "2026-12-26 21:56",
+     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+     "published_shanghai": "2026-12-27 03:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0043
+     "weekly_score": 1.0688
     },
     {
-     "id": "73c2143d1eae45cf",
-     "title": "Luxury yachts prove no safe harbour from cyber attack",
-     "url": "https://ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "820ac5ce221ed4ca",
+     "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+     "url": "https://marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail.",
-     "published_shanghai": "2026-12-26 13:00",
+     "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast.",
+     "published_shanghai": "2026-12-27 02:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9207
+     "weekly_score": 1.04
     },
     {
-     "id": "8f3af68cb258c71f",
-     "title": "Fidelity Emerging Markets Fund Q3 2026 Commentary",
-     "url": "https://seekingalpha.com/article/4980404-fidelity-emerging-markets-fund-q3-2026-commentary",
+     "id": "708c75421ccea02b",
+     "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
+     "url": "https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral",
      "source_name": "Seeking Alpha",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Fidelity Emerging Markets Fund Q3 2026 Commentary.",
-     "published_shanghai": "2026-12-27 01:20",
+     "summary": "Ford: Cutting Costs With Earnings Stuck In Neutral.",
+     "published_shanghai": "2026-12-27 05:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8806
+     "weekly_score": 0.8985
+    },
+    {
+     "id": "e23d1e681d7f4a4e",
+     "title": "Weekly Indicators: Little Change On The Surface",
+     "url": "https://seekingalpha.com/article/4980405-weekly-indicators-little-change-on-the-surface",
+     "source_name": "Seeking Alpha",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Weekly Indicators: Little Change On The Surface.",
+     "published_shanghai": "2026-12-27 05:08",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8961
     }
    ]
   },
@@ -404,8 +420,34 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 225,
+   "count_7d": 224,
    "items": [
+    {
+     "id": "7dba4d8f7dd2077a",
+     "title": "Open Source, Modern Vehicle Tracking",
+     "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller.",
+     "published_shanghai": "2026-12-27 05:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9928
+    },
+    {
+     "id": "5960e83a620de0c8",
+     "title": "2026 Winners and Losers: Google",
+     "url": "https://gsmarena.com/2026_winners_and_losers_google-news-75904.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Damn, 2026 went by fast - is it really December?",
+     "published_shanghai": "2026-12-27 04:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.973
+    },
     {
      "id": "5f80ca46c924fbae",
      "title": "Excuse Me While I Boot My Font",
@@ -417,7 +459,7 @@
      "published_shanghai": "2026-12-27 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9921
+     "weekly_score": 0.9333
     },
     {
      "id": "d6c9f8cdd135ad3f",
@@ -430,20 +472,20 @@
      "published_shanghai": "2026-12-27 01:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9724
+     "weekly_score": 0.9152
     },
     {
-     "id": "23d0a9560467a6eb",
-     "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
-     "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope",
-     "source_name": "Hackaday",
+     "id": "043e36b2cb05809a",
+     "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+     "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease",
+     "source_name": "9to5Mac",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Once upon a time, bestselling games fit on a floppy disk or two — now we regularly share images that’d need half a box of floppies.",
-     "published_shanghai": "2026-12-26 23:00",
+     "summary": "Welcome to Indie App Spotlight. This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world.",
+     "published_shanghai": "2026-12-27 04:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.933
+     "weekly_score": 0.8842
     },
     {
      "id": "da8e035b7e79e62a",
@@ -462,33 +504,7 @@
        "url": "https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027"
       }
      ],
-     "weekly_score": 0.9248
-    },
-    {
-     "id": "68b6333e59dbb27d",
-     "title": "Honor's first wide foldable may borrow a familiar camera island design",
-     "url": "https://gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Honor's first wide foldable is expected to debut in March 2027, reportedly as the Magic V7, and today a tipster on Weibo has shared a few more details about it.",
-     "published_shanghai": "2026-12-26 22:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9147
-    },
-    {
-     "id": "0ad4f0e9f4e878ba",
-     "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
-     "url": "https://tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-     "source_name": "Tom's Hardware",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
-     "published_shanghai": "2026-12-27 01:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8837
+     "weekly_score": 0.8786
     }
    ]
   },
@@ -509,7 +525,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0538
+     "weekly_score": 0.9941
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -522,20 +538,7 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8443
-    },
-    {
-     "id": "233e8be78a4b0df8",
-     "title": "I am sorry for Everything I said about Tesla",
-     "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
-     "source_name": "JerryRigEverything",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "I am sorry for Everything I said about Tesla - I was a pawn - and I apologize.",
-     "published_shanghai": "2026-12-27 01:38",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7879
+     "weekly_score": 0.7972
     },
     {
      "id": "506fe98031caeb90",
@@ -548,7 +551,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7877
+     "weekly_score": 0.7471
     },
     {
      "id": "282bb301c6660eeb",
@@ -561,7 +564,20 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7858
+     "weekly_score": 0.7453
+    },
+    {
+     "id": "233e8be78a4b0df8",
+     "title": "I am sorry for Everything I said about Tesla",
+     "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+     "source_name": "JerryRigEverything",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "I am sorry for Everything I said about Tesla - I was a pawn - and I apologize.",
+     "published_shanghai": "2026-12-27 01:38",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.7413
     },
     {
      "id": "bb535cb62a9fbe04",
@@ -574,7 +590,7 @@
      "published_shanghai": "2026-12-26 06:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6765
+     "weekly_score": 0.6427
     }
    ]
   }

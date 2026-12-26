@@ -1,19 +1,16 @@
 # 通事资讯站 · 信源体检报告
 
-- 体检时间：2026-12-27 02:22（上海时间 UTC+8）
-- 累计记录运行次数：32（单源保留最近 24 次）
-- 本次健康度：**145/151** 正常，缓存兜底 5 个，需关注连续异常 **1** 个
+- 体检时间：2026-12-27 05:21（上海时间 UTC+8）
+- 累计记录运行次数：33（单源保留最近 24 次）
+- 本次健康度：**145/151** 正常，缓存兜底 0 个，需关注连续异常 **6** 个
 
 ## 持续异常信源（触发告警阈值）
 
 | 信源 | 分类 | 当前状态 | 异常说明 |
 |---|---|---|---|
-| 雷峰网 (`leiphone`) | vc_hardtech | cached_fallback | 连续 20 次回退缓存（HTTP 502） |
-
-## 临时缓存兜底（未达连续告警阈值）
-
-- arXiv cs.AI [`tech_ai`]：连续 5 次缓存兜底（ValueError: feed 中没有条目）
-- arXiv cs.AR [`tech_ai`]：连续 5 次缓存兜底（ValueError: feed 中没有条目）
-- arXiv cs.LG [`tech_ai`]：连续 5 次缓存兜底（ValueError: feed 中没有条目）
-- Import AI (Jack Clark) [`tech_ai`]：连续 5 次缓存兜底（HTTP 403）
-- ChinAI Newsletter [`vc_hardtech`]：连续 5 次缓存兜底（HTTP 403）
+| arXiv cs.AI (`arxiv_cs_ai`) | tech_ai | cached_fallback | 连续 6 次回退缓存（ValueError: feed 中没有条目） |
+| arXiv cs.AR (`arxiv_cs_ar`) | tech_ai | cached_fallback | 连续 6 次回退缓存（ValueError: feed 中没有条目） |
+| arXiv cs.LG (`arxiv_cs_lg`) | tech_ai | cached_fallback | 连续 6 次回退缓存（ValueError: feed 中没有条目） |
+| Import AI (Jack Clark) (`import_ai`) | tech_ai | cached_fallback | 连续 6 次回退缓存（HTTP 403） |
+| ChinAI Newsletter (`chinai`) | vc_hardtech | cached_fallback | 连续 6 次回退缓存（HTTP 403） |
+| 雷峰网 (`leiphone`) | vc_hardtech | cached_fallback | 连续 21 次回退缓存（HTTP 403） |
