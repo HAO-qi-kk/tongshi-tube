@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-26 14:29",
- "total_items_7d": 1118,
+ "updated_at_shanghai": "2026-12-26 17:27",
+ "total_items_7d": 1119,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 282,
+   "count_7d": 283,
    "items": [
     {
      "id": "32346b4cda5953c3",
@@ -18,24 +18,37 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 930 分 · 317 条讨论。",
+     "summary": "HN 热榜第 1 位 · 1077 分 · 360 条讨论。",
      "published_shanghai": "2026-12-26 02:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0816
+     "weekly_score": 2.0179
     },
     {
-     "id": "1387d9fdd946c1f8",
-     "title": "End of an Era",
-     "url": "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+     "id": "6305b525187b86ad",
+     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+     "url": "https://science.org/doi/10.1126/science.ael6556",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 4 位 · 221 分 · 206 条讨论。",
-     "published_shanghai": "2026-12-26 05:29",
+     "summary": "HN 热榜第 3 位 · 27 分 · 11 条讨论。",
+     "published_shanghai": "2026-12-26 14:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.614
+     "weekly_score": 1.6821
+    },
+    {
+     "id": "9490666391e9013b",
+     "title": "Thysrael/Horizon",
+     "url": "https://github.com/Thysrael/Horizon",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "Python · 950 stars today 📡 Your own AI-powered news radar.",
+     "published_shanghai": "2026-12-26 17:25",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.4662
     },
     {
      "id": "97c28dfefe84e078",
@@ -48,7 +61,7 @@
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0335
+     "weekly_score": 0.9617
     },
     {
      "id": "55906b466b1cc676",
@@ -61,7 +74,7 @@
      "published_shanghai": "2026-12-26 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8582
+     "weekly_score": 0.8126
     },
     {
      "id": "b05f73bc79e0fe06",
@@ -74,20 +87,7 @@
      "published_shanghai": "2026-12-26 01:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8488
-    },
-    {
-     "id": "2f12dfd6c148e0ac",
-     "title": "Gamer92000/echo-dot-assist",
-     "url": "https://github.com/Gamer92000/echo-dot-assist",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "C · 281 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
-     "published_shanghai": "2026-12-25 20:29",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8229
+     "weekly_score": 0.8039
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 224,
+   "count_7d": 223,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -124,7 +124,7 @@
        "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 1.4556
+     "weekly_score": 1.4107
     },
     {
      "id": "a7d02f5167710796",
@@ -148,7 +148,33 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.2116
+     "weekly_score": 1.1672
+    },
+    {
+     "id": "129eddac1707ac8f",
+     "title": "华熙生物推出国内首款口服麦角硫因ECM细胞饮",
+     "url": "https://36kr.com/newsflashes/4128842112280071",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。",
+     "published_shanghai": "2026-12-26 17:15",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0963
+    },
+    {
+     "id": "fbbe065a0b6415d2",
+     "title": "我国日均词元调用量超1200万亿",
+     "url": "https://36kr.com/newsflashes/4128757740136200",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "从国家数据局获悉，截至2026年11月底，我国日均词元调用量已超过1200万亿。",
+     "published_shanghai": "2026-12-26 17:07",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0934
     },
     {
      "id": "60ccb0ec6b80bbe3",
@@ -161,7 +187,7 @@
      "published_shanghai": "2026-12-26 12:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.147
+     "weekly_score": 1.0806
     },
     {
      "id": "f3a03f899bd16902",
@@ -180,33 +206,7 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.0998
-    },
-    {
-     "id": "d81cccd5e4ec7ccd",
-     "title": "阿里B2B将进一步打通1688和阿里国际站",
-     "url": "https://36kr.com/newsflashes/4128543501281024",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "12月26日消息，阿里巴巴全球B2B总裁张阔宣布，加大1688和阿里国际站协同出海力度，新年将推出1688跨境半托管模式，未来1688聚焦亚太、国际站聚焦欧美，符合准入条件的1688商家可“一店双开”。",
-     "published_shanghai": "2026-12-26 14:27",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0993
-    },
-    {
-     "id": "b9c1a8c8f9423819",
-     "title": "12月份沪牌拍卖结果公布：平均成交价为93784元",
-     "url": "https://36kr.com/newsflashes/4128541029180933",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "“上海发布”消息，12月沪牌拍卖结果刚刚出炉：个人额度合计拍卖总数5198个，参加拍卖人数17738人，中标率29.3%。",
-     "published_shanghai": "2026-12-26 14:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0892
+     "weekly_score": 1.0463
     }
    ]
   },
@@ -217,28 +217,81 @@
    "count_7d": 234,
    "items": [
     {
-     "id": "5eef3a477eb8bab6",
-     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-     "url": "https://theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "source_name": "The Guardian World",
+     "id": "fdde4d5fa6f7f1bc",
+     "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour.",
-     "published_shanghai": "2026-12-26 13:10",
+     "summary": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
+     "published_shanghai": "2026-12-26 16:46",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "TechCrunch",
+       "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks"
+      },
+      {
+       "source_name": "Engadget",
+       "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+       "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns"
+      },
+      {
+       "source_name": "MacRumors",
+       "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+       "url": "https://macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley"
+      }
+     ],
+     "weekly_score": 2.9173
+    },
+    {
+     "id": "a499c293ea449468",
+     "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+     "url": "https://bbc.co.uk/news/articles/cqlyyvv34eydo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+     "published_shanghai": "2026-12-26 15:32",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends"
+       "source_name": "NPR World",
+       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+       "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       },
       {
-       "source_name": "France 24",
-       "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
-       "url": "https://france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+       "source_name": "Al Jazeera",
+       "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+       "url": "https://aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
       }
      ],
-     "weekly_score": 2.2847
+     "weekly_score": 2.4632
+    },
+    {
+     "id": "276bac5fb5cd1d4f",
+     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+     "url": "https://bbc.co.uk/news/articles/cmy5530nvexxo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "published_shanghai": "2026-12-26 13:23",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "At least 14 die in retirement home fire in Brazil",
+       "url": "https://theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "At least 14 people killed in retirement home fire in southern Brazil",
+       "url": "https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
+      }
+     ],
+     "weekly_score": 2.3577
     },
     {
      "id": "197382f68ac66e08",
@@ -262,98 +315,45 @@
        "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
       }
      ],
-     "weekly_score": 2.2215
+     "weekly_score": 2.0978
     },
     {
-     "id": "049799d67274d592",
-     "title": "King Charles warns of technology’s potential for harm in Christmas message",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message",
-     "source_name": "Al Jazeera",
+     "id": "80c53cbb957171bc",
+     "title": "Photos: Christmas Celebrations Around the World",
+     "url": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech.",
-     "published_shanghai": "2026-12-26 08:19",
-     "cluster_count": 3,
+     "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+     "published_shanghai": "2026-12-26 16:04",
+     "cluster_count": 2,
      "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-       "url": "https://nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
-      },
       {
        "source_name": "France 24",
-       "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
-       "url": "https://france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
+       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+       "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
       }
      ],
-     "weekly_score": 1.8823
+     "weekly_score": 1.6131
     },
     {
-     "id": "b6f42b7066f62cf5",
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o",
-     "source_name": "BBC World",
+     "id": "610471bed1a9603f",
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+     "url": "https://theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-     "published_shanghai": "2026-12-25 00:40",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-       "url": "https://cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
-      },
-      {
-       "source_name": "The Verge",
-       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-       "url": "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-       "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns"
-      }
-     ],
-     "weekly_score": 1.818
-    },
-    {
-     "id": "276bac5fb5cd1d4f",
-     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-     "url": "https://bbc.co.uk/news/articles/cmy5530nvexxo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-     "published_shanghai": "2026-12-26 13:23",
+     "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the.",
+     "published_shanghai": "2026-12-26 15:27",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "The Guardian World",
-       "title": "At least 14 die in retirement home fire in Brazil",
-       "url": "https://theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+       "source_name": "France 24",
+       "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+       "url": "https://france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"
       }
      ],
-     "weekly_score": 1.7691
-    },
-    {
-     "id": "63d54dd5320dd664",
-     "title": "US warship spotted near Cuba as military tensions escalate",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-     "published_shanghai": "2026-12-26 13:16",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "Why are tensions high between the US and Cuba right now?",
-       "url": "https://bbc.co.uk/news/articles/c6vggln8l99do"
-      }
-     ],
-     "weekly_score": 1.4707
+     "weekly_score": 1.593
     }
    ]
   },
@@ -380,7 +380,7 @@
        "url": "https://cnbc.com/2026/12/23/stock-market-today-live-updates.html"
       }
      ],
-     "weekly_score": 1.287
+     "weekly_score": 1.2129
     },
     {
      "id": "73c2143d1eae45cf",
@@ -393,7 +393,7 @@
      "published_shanghai": "2026-12-26 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1637
+     "weekly_score": 1.0961
     },
     {
      "id": "42df3030f6b59273",
@@ -406,7 +406,7 @@
      "published_shanghai": "2026-12-26 14:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0965
+     "weekly_score": 1.0322
     },
     {
      "id": "3ffab33e20da3ac3",
@@ -419,7 +419,7 @@
      "published_shanghai": "2026-12-26 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.089
+     "weekly_score": 1.0252
     },
     {
      "id": "371f988618538c0f",
@@ -432,7 +432,7 @@
      "published_shanghai": "2026-12-25 23:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9764
+     "weekly_score": 0.9254
     },
     {
      "id": "985e7c01a353b012",
@@ -445,7 +445,7 @@
      "published_shanghai": "2026-12-26 04:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9726
+     "weekly_score": 0.9199
     }
    ]
   },
@@ -453,7 +453,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 219,
+   "count_7d": 220,
    "items": [
     {
      "id": "da8e035b7e79e62a",
@@ -472,7 +472,7 @@
        "url": "https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027"
       }
      ],
-     "weekly_score": 1.1542
+     "weekly_score": 1.0904
     },
     {
      "id": "fc71d43182ec3da9",
@@ -491,7 +491,33 @@
        "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
       }
      ],
-     "weekly_score": 1.1126
+     "weekly_score": 1.055
+    },
+    {
+     "id": "93271a7d5e5d91df",
+     "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+     "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning.",
+     "published_shanghai": "2026-12-26 17:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9915
+    },
+    {
+     "id": "179d970bb73e0cc1",
+     "title": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now",
+     "url": "https://gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK.",
+     "published_shanghai": "2026-12-26 16:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9713
     },
     {
      "id": "55db88c86261f187",
@@ -504,7 +530,7 @@
      "published_shanghai": "2026-12-26 10:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0036
+     "weekly_score": 0.9465
     },
     {
      "id": "efa34232f41fc873",
@@ -517,39 +543,7 @@
      "published_shanghai": "2026-12-26 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.99
-    },
-    {
-     "id": "da6b7c8201d772a8",
-     "title": "The Honor Tablet X10 Note is going on sale before the year ends",
-     "url": "https://gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale.",
-     "published_shanghai": "2026-12-26 13:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9704
-    },
-    {
-     "id": "27f096827634cbd4",
-     "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
-     "url": "https://tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-     "source_name": "Tom's Hardware",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "President Trump said that the bill would hurt the U.S. economy.",
-     "published_shanghai": "2026-12-25 20:37",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Information",
-       "title": "President Trump Says He Will Sign AI Export Control Bills",
-       "url": "https://theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills"
-      }
-     ],
-     "weekly_score": 0.959
+     "weekly_score": 0.932
     }
    ]
   },
@@ -570,7 +564,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9885
+     "weekly_score": 0.9327
     },
     {
      "id": "282bb301c6660eeb",
@@ -583,7 +577,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9858
+     "weekly_score": 0.9301
     },
     {
      "id": "bb535cb62a9fbe04",
@@ -596,7 +590,7 @@
      "published_shanghai": "2026-12-26 06:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8436
+     "weekly_score": 0.7971
     },
     {
      "id": "4781e91ec51d8e25",
@@ -609,7 +603,7 @@
      "published_shanghai": "2026-12-25 23:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8257
+     "weekly_score": 0.7826
     },
     {
      "id": "110e937399303ef5",
@@ -622,7 +616,7 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7553
+     "weekly_score": 0.7177
     },
     {
      "id": "7f47817b848d1c6a",
@@ -635,7 +629,7 @@
      "published_shanghai": "2026-12-25 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7293
+     "weekly_score": 0.6937
     }
    ]
   }

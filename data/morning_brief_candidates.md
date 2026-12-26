@@ -1,91 +1,93 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-26 14:29（上海时间 UTC+8）
-- 数据更新：2026-12-26 14:29（上海时间 UTC+8）
+- 生成时间：2026-12-26 17:25（上海时间 UTC+8）
+- 数据更新：2026-12-26 17:25（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 80 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 71 条）
 
 1. **Freenet 1.0**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 02:01
-   - 摘要：HN 热榜第 1 位 · 930 分 · 317 条讨论。
+   - 摘要：HN 热榜第 1 位 · 1077 分 · 360 条讨论。
    - 链接：https://freenet.org/about/news/freenet-1-0 ｜ 讨论：https://news.ycombinator.com/item?id=51052051
-2. **End of an Era**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 05:29
-   - 摘要：HN 热榜第 4 位 · 221 分 · 206 条讨论。
-   - 链接：https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era ｜ 讨论：https://news.ycombinator.com/item?id=51054158
-3. **ccch1mneyyy/dsh-Go**
+2. **Abandonment of safe medical advice by LLMs under patient resistance**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 14:21
+   - 摘要：HN 热榜第 3 位 · 27 分 · 11 条讨论。
+   - 链接：https://science.org/doi/10.1126/science.ael6556 ｜ 讨论：https://news.ycombinator.com/item?id=51058031
+3. **Thysrael/Horizon**
+   - 来源：GitHub Trending ｜ 时间：2026-12-26 17:25 首次收录
+   - 摘要：Python · 950 stars today 📡 Your own AI-powered news radar.
+   - 链接：https://github.com/Thysrael/Horizon
+4. **Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-26 19:00
+   - 链接：https://infoq.cn/article/ULVwZZPfiRdGxxHRyAru
+5. **复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-26 18:01
+   - 链接：https://infoq.cn/article/3jbql9ZjS9V4GVDAfQUk
+6. **ccch1mneyyy/dsh-Go**
    - 来源：GitHub Trending ｜ 时间：2026-12-25 20:29 首次收录
    - 摘要：Dart · 2,375 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
    - 链接：https://github.com/ccch1mneyyy/dsh-Go
-4. **当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-26 02:00
-   - 链接：https://infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q
-5. **AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-26 01:24
-   - 链接：https://infoq.cn/article/HGN4r3hop7GytlRAr4lv
-6. **Gamer92000/echo-dot-assist**
-   - 来源：GitHub Trending ｜ 时间：2026-12-25 20:29 首次收录
-   - 摘要：C · 281 stars today Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.
-   - 链接：https://github.com/Gamer92000/echo-dot-assist
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 57 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 51 条）
 
-1. **STH Weekly Newsletters You Want to Subscribe in Q4 2026**
+1. **华熙生物推出国内首款口服麦角硫因ECM细胞饮**
+   - 来源：36氪 ｜ 时间：2026-12-26 17:15
+   - 摘要：12月21日，华熙生物旗下华熙当康在京东健康独家首发国内首款L-麦角硫因饮——美丽肌因ECM细胞饮。
+   - 链接：https://36kr.com/newsflashes/4128842112280071
+2. **我国日均词元调用量超1200万亿**
+   - 来源：36氪 ｜ 时间：2026-12-26 17:07
+   - 摘要：从国家数据局获悉，截至2026年11月底，我国日均词元调用量已超过1200万亿。
+   - 链接：https://36kr.com/newsflashes/4128757740136200
+3. **STH Weekly Newsletters You Want to Subscribe in Q4 2026**
    - 来源：ServeTheHome ｜ 时间：2026-12-26 12:17
    - 摘要：Subscribe to our newsletters to stay up to date on the latest reviews and coverage from STH and more delivered to your inbox.
    - 链接：https://servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026
-2. **阿里B2B将进一步打通1688和阿里国际站**
-   - 来源：36氪 ｜ 时间：2026-12-26 14:27
-   - 摘要：12月26日消息，阿里巴巴全球B2B总裁张阔宣布，加大1688和阿里国际站协同出海力度，新年将推出1688跨境半托管模式，未来1688聚焦亚太、国际站聚焦欧美，符合准入条件的1688商家可“一店双开”。
-   - 链接：https://36kr.com/newsflashes/4128543501281024
-3. **12月份沪牌拍卖结果公布：平均成交价为93784元**
-   - 来源：36氪 ｜ 时间：2026-12-26 14:00
-   - 摘要：“上海发布”消息，12月沪牌拍卖结果刚刚出炉：个人额度合计拍卖总数5198个，参加拍卖人数17738人，中标率29.3%。
-   - 链接：https://36kr.com/newsflashes/4128541029180933
-4. **Coinbase Confirms Hack of Corporate Funds**
+4. **ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture**
+   - 来源：Pandaily ｜ 时间：2026-12-26 15:11
+   - 摘要：ACE Robotics showed three robots for on-demand retail, hotel laundry and open-environment operations, trained with a general model and its Kairos 3.2…
+   - 链接：https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture
+5. **China Unicom Showcases Desktop Version of Its Yuanjing Digital Employee Agent**
+   - 来源：Pandaily ｜ 时间：2026-12-26 15:11
+   - 摘要：China Unicom's desktop Yuanjing digital employee agent handles spreadsheet cleanup, scheduling pages and notices, with local processing and an…
+   - 链接：https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent
+6. **Coinbase Confirms Hack of Corporate Funds**
    - 来源：The Information ｜ 时间：2026-12-26 03:31
    - 摘要：Coinbase said “a small amount” of corporate cash was stolen Friday morning in a hack caused by a deposit processing bug.
    - 链接：https://theinformation.com/briefings/coinbase-confirms-hack-corporate-funds
-5. **Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights**
-   - 来源：Power Electronics News (SiC/GaN) ｜ 时间：2026-12-25 23:00
-   - 摘要：Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with…
-   - 链接：https://powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights
-6. **A look back at the European unicorns of 2026**
-   - 来源：TechCrunch ｜ 时间：2026-12-26 07:45
-   - 摘要：57 new unicorns were born out of Europe in 2026 — more than one a week.
-   - 链接：https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026
 
-## 国际政治与地缘局势（6 条 / 24h 内共 110 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 112 条）
 
-1. **At least 14 elderly killed in retirement home fire in southern Brazil**
+1. **Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor**
+   - 来源：BBC World ｜ 时间：2026-12-26 15:32
+   - 摘要：One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
+   - 链接：https://bbc.co.uk/news/articles/cqlyyvv34eydo
+   - 相关报道（共 3 源）：[NPR World](https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends) · [Al Jazeera](https://aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor)
+2. **Dutch court bans sales of Meta smart glasses amid growing privacy concerns**
+   - 来源：Al Jazeera ｜ 时间：2026-12-26 16:46
+   - 摘要：Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.
+   - 链接：https://aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns
+   - 相关报道（共 4 源）：[TechCrunch](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks) · [Engadget](https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns) · [MacRumors](https://macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley)
+3. **At least 14 elderly killed in retirement home fire in southern Brazil**
    - 来源：BBC World ｜ 时间：2026-12-26 13:23
    - 摘要：A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.
    - 链接：https://bbc.co.uk/news/articles/cmy5530nvexxo
-   - 相关报道（共 2 源）：[The Guardian World](https://theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil)
-2. **Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor**
-   - 来源：BBC World ｜ 时间：2026-12-26 12:59
-   - 摘要：At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
-   - 链接：https://bbc.co.uk/news/articles/cqlyyvv34eydo
-   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor)
-3. **Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor**
-   - 来源：The Guardian World ｜ 时间：2026-12-26 13:10
-   - 摘要：At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine…
-   - 链接：https://theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia
-   - 相关报道（共 3 源）：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends) · [France 24](https://france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends)
-4. **Finland says downed object was probably a Russian cruise missile**
+   - 相关报道（共 3 源）：[The Guardian World](https://theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil) · [Al Jazeera](https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil)
+4. **Photos: Christmas Celebrations Around the World**
+   - 来源：NYT World ｜ 时间：2026-12-26 16:04
+   - 摘要：The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.
+   - 链接：https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
+   - 相关报道（共 2 源）：[France 24](https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas)
+5. **Finland says downed object was probably a Russian cruise missile**
    - 来源：Financial Times · World ｜ 时间：2026-12-26 07:29
    - 摘要：Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.
    - 链接：https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1
    - 相关报道（共 3 源）：[NYT World](https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html) · [CNBC Top News](https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html)
-5. **The Iranian women defying singing ban**
-   - 来源：Financial Times · World ｜ 时间：2026-12-26 13:00
-   - 摘要：A new generation of female singers is challenging restrictions on artistic freedom.
-   - 链接：https://ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c
-6. **More wild weather on way for Australia’s south-east as Queensland braces for cyclone**
-   - 来源：The Guardian World ｜ 时间：2026-12-26 12:12
-   - 摘要：Forecast comes as Sydney breaks record for coldest.
-   - 链接：https://theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone
+6. **Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70**
+   - 来源：The Guardian World ｜ 时间：2026-12-26 15:27
+   - 摘要：El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed in landslides triggered by heavy rains in…
+   - 链接：https://theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru
+   - 相关报道（共 2 源）：[France 24](https://france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador)
 
 ## 二级市场与美股宏观（6 条 / 24h 内共 55 条）
 
@@ -109,39 +111,38 @@
    - 来源：WSJ Markets ｜ 时间：2026-12-26 04:00
    - 摘要：The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.
    - 链接：https://wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main
-6. **The Premium Card War Is Coming With a Steep Price Tag for American Express**
-   - 来源：WSJ Markets ｜ 时间：2026-12-25 23:19
-   - 摘要：Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.
-   - 链接：https://wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main
+6. **Canadians Still Have To Eat; Loblaw Is Still A Hold, And Downgrading Weston To A Hold**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-26 17:03
+   - 链接：https://seekingalpha.com/article/4980370-canadians-still-have-to-eat-loblaw-is-still-a-hold-downgrading-weston-to-a-hold
 
-## 数码与手机圈（6 条 / 24h 内共 66 条）
+## 数码与手机圈（6 条 / 24h 内共 64 条）
 
-1. **Jensen Huang and the dark side of the founder myth**
+1. **Investigating the Purpose of Vertical Pupils in Nocturnal Mammals**
+   - 来源：Hackaday ｜ 时间：2026-12-26 17:00
+   - 摘要：Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning.
+   - 链接：https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals
+2. **Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now**
+   - 来源：GSMArena ｜ 时间：2026-12-26 16:01
+   - 摘要：Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK.
+   - 链接：https://gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php
+3. **Jensen Huang and the dark side of the founder myth**
    - 来源：The Verge ｜ 时间：2026-12-26 10:00
    - 摘要：It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised…
    - 链接：https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
-2. **Sunset Vibes with a Camper Van Night Light**
+4. **Sunset Vibes with a Camper Van Night Light**
    - 来源：Hackaday ｜ 时间：2026-12-26 14:00
    - 摘要：We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source.
    - 链接：https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light
-3. **The Honor Tablet X10 Note is going on sale before the year ends**
+5. **The Honor Tablet X10 Note is going on sale before the year ends**
    - 来源：GSMArena ｜ 时间：2026-12-26 13:02
    - 摘要：Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale.
    - 链接：https://gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php
-4. **99 元，给新的一年留一点惊喜**
+6. **99 元，给新的一年留一点惊喜**
    - 来源：少数派 ｜ 时间：2026-12-26 12:01
    - 摘要：我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。
    - 链接：https://sspai.com/post/121563
-5. **WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need**
-   - 来源：Hackaday ｜ 时间：2026-12-26 11:00
-   - 摘要：Have you ever wondered what would happen if a nuke went off near you?
-   - 链接：https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need
-6. **iQOO 16R shows up in a carrier listing with a huge battery**
-   - 来源：GSMArena ｜ 时间：2026-12-26 10:03
-   - 摘要：According to a tipster on X, the iQOO 16R has surfaced in a China Telecom listing, along with the official images you can see below, with a January…
-   - 链接：https://gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php
 
-## 精选 YouTube 硬核频道（6 条 / 24h 内共 6 条）
+## 精选 YouTube 硬核频道（5 条 / 24h 内共 5 条）
 
 1. **细读经典：被骂了三十年 “无脑爽片”，原来是影史最狠辣的政治寓言《星河战队》（27:57）**
    - 来源：电影最TOP · 深度人文与影评 ｜ 时间：2026-12-26 09:15
@@ -163,10 +164,6 @@
    - 来源：林亦LYi · AI 与大模型 ｜ 时间：2026-12-25 19:00
    - 摘要：12 月初，美国各机构前后脚发布联合声明，催促全行业升级密码系统。
    - 链接：https://www.youtube.com/watch?v=zKrl_YpcT1g
-6. **和Links徒步三天，拍出了影视飓风最长的一期（1:04:37）**
-   - 来源：影视飓风 Mediastorm · 硬件工程与拆机 ｜ 时间：2026-12-25 17:00
-   - 摘要：时隔两年，我们又和Links一起去徒步爬山了！
-   - 链接：https://www.youtube.com/watch?v=jWNM-9Nv7LE
 
 ---
-候选合计：36 条。
+候选合计：35 条。
