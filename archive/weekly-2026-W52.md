@@ -1,18 +1,18 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-26 08:11（上海时间 UTC+8）
+- 更新时间：2026-12-26 08:29（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
 ## 前沿科技与学术开源（精选 6 条 / 近 7 天共 283 条）
 
 1. **Freenet 1.0**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 02:01
-   - 摘要：HN 热榜第 1 位 · 615 分 · 198 条讨论。
+   - 摘要：HN 热榜第 1 位 · 643 分 · 206 条讨论。
    - 链接：https://freenet.org/about/news/freenet-1-0
 2. **150 Years of the Telephone**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 06:34
-   - 摘要：HN 热榜第 2 位 · 27 分 · 4 条讨论。
+   - 摘要：HN 热榜第 2 位 · 34 分 · 6 条讨论。
    - 链接：https://spectrum.ieee.org/ieee-150-years-telephone
 3. **Thysrael/Horizon**
    - 来源：GitHub Trending ｜ 时间：2026-12-26 05:24
@@ -61,7 +61,7 @@
    - 摘要：57 new unicorns were born out of Europe in 2026 — more than one a week.
    - 链接：https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 236 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 237 条）
 
 1. **Finland says downed object was probably a Russian cruise missile** 【多源 · 3 家报道】
    - 来源：Financial Times · World ｜ 时间：2026-12-26 07:29

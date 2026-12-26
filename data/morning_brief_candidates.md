@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-26 08:10（上海时间 UTC+8）
-- 数据更新：2026-12-26 08:10（上海时间 UTC+8）
+- 生成时间：2026-12-26 08:29（上海时间 UTC+8）
+- 数据更新：2026-12-26 08:29（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 164 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 163 条）
 
 1. **Freenet 1.0**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 02:01
-   - 摘要：HN 热榜第 1 位 · 615 分 · 198 条讨论。
+   - 摘要：HN 热榜第 1 位 · 643 分 · 206 条讨论。
    - 链接：https://freenet.org/about/news/freenet-1-0 ｜ 讨论：https://news.ycombinator.com/item?id=51052051
 2. **150 Years of the Telephone**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 06:34
-   - 摘要：HN 热榜第 2 位 · 27 分 · 4 条讨论。
+   - 摘要：HN 热榜第 2 位 · 34 分 · 6 条讨论。
    - 链接：https://spectrum.ieee.org/ieee-150-years-telephone ｜ 讨论：https://news.ycombinator.com/item?id=51054657
 3. **Thysrael/Horizon**
    - 来源：GitHub Trending ｜ 时间：2026-12-26 05:24 首次收录
@@ -56,7 +56,7 @@
    - 摘要：Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses.
    - 链接：https://notboring.co/p/weekly-dose-of-optimism-225
 
-## 国际政治与地缘局势（6 条 / 24h 内共 110 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 109 条）
 
 1. **Finland says downed object was probably a Russian cruise missile**
    - 来源：Financial Times · World ｜ 时间：2026-12-26 07:29
@@ -87,7 +87,7 @@
    - 摘要：The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and…
    - 链接：https://nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
 
-## 二级市场与美股宏观（6 条 / 24h 内共 59 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 58 条）
 
 1. **Opinion \| The Benefit of High Credit-Card Interest**
    - 来源：WSJ Markets ｜ 时间：2026-12-26 04:00
@@ -114,7 +114,7 @@
    - 摘要：Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.
    - 链接：https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
 
-## 数码与手机圈（6 条 / 24h 内共 68 条）
+## 数码与手机圈（6 条 / 24h 内共 67 条）
 
 1. **ESP8266 DNS Blocker Makes a Hash of Ads**
    - 来源：Hackaday ｜ 时间：2026-12-26 08:00
