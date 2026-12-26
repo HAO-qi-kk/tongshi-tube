@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-26 05:25",
- "total_items_7d": 1128,
+ "updated_at_shanghai": "2026-12-26 08:11",
+ "total_items_7d": 1123,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 285,
+   "count_7d": 283,
    "items": [
     {
      "id": "32346b4cda5953c3",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 351 分 · 112 条讨论。",
+     "summary": "HN 热榜第 1 位 · 615 分 · 198 条讨论。",
      "published_shanghai": "2026-12-26 02:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9955
+     "weekly_score": 2.0993
     },
     {
-     "id": "c61199643eed1223",
-     "title": "Found a backdoor on my NixOS laptop",
-     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+     "id": "1f76b7fe38f63886",
+     "title": "150 Years of the Telephone",
+     "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 444 分 · 343 条讨论。",
-     "published_shanghai": "2026-12-25 22:59",
+     "summary": "HN 热榜第 2 位 · 27 分 · 4 条讨论。",
+     "published_shanghai": "2026-12-26 06:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8398
+     "weekly_score": 1.7584
     },
     {
      "id": "9490666391e9013b",
@@ -44,11 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 1,026 stars today 📡 Your own AI-powered news radar.",
+     "summary": "Python · 950 stars today 📡 Your own AI-powered news radar.",
      "published_shanghai": "2026-12-26 05:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.4658
+     "weekly_score": 1.3844
     },
     {
      "id": "97c28dfefe84e078",
@@ -57,11 +57,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Dart · 2,386 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "summary": "Dart · 2,375 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
      "published_shanghai": "2026-12-25 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2001
+     "weekly_score": 1.1379
     },
     {
      "id": "55906b466b1cc676",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-26 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0253
+     "weekly_score": 0.9698
     },
     {
      "id": "b05f73bc79e0fe06",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-26 01:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0132
+     "weekly_score": 0.9586
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 226,
+   "count_7d": 224,
    "items": [
     {
      "id": "1e5fdd3f39de051b",
@@ -124,7 +124,7 @@
        "url": "https://engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use"
       }
      ],
-     "weekly_score": 1.6182
+     "weekly_score": 1.5642
     },
     {
      "id": "a7d02f5167710796",
@@ -148,7 +148,7 @@
        "url": "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed"
       }
      ],
-     "weekly_score": 1.3756
+     "weekly_score": 1.3213
     },
     {
      "id": "f3a03f899bd16902",
@@ -167,7 +167,7 @@
        "url": "https://semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging"
       }
      ],
-     "weekly_score": 1.2962
+     "weekly_score": 1.2308
     },
     {
      "id": "38da1c48be4dbfe1",
@@ -180,7 +180,7 @@
      "published_shanghai": "2026-12-26 03:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1539
+     "weekly_score": 1.0907
     },
     {
      "id": "f9409ffcca627a05",
@@ -193,20 +193,20 @@
      "published_shanghai": "2026-12-25 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0531
+     "weekly_score": 0.9974
     },
     {
-     "id": "34fa2cc2c2ba2630",
-     "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
-     "url": "https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters",
-     "source_name": "Power Electronics News (SiC/GaN)",
+     "id": "9511fc155b2f2668",
+     "title": "A look back at the European unicorns of 2026",
+     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+     "source_name": "TechCrunch",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.",
-     "published_shanghai": "2026-12-25 21:00",
+     "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+     "published_shanghai": "2026-12-26 07:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0124
+     "weekly_score": 0.991
     }
    ]
   },
@@ -214,7 +214,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 234,
+   "count_7d": 236,
    "items": [
     {
      "id": "197382f68ac66e08",
@@ -223,8 +223,8 @@
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace.",
-     "published_shanghai": "2026-12-26 02:54",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.",
+     "published_shanghai": "2026-12-26 07:29",
      "cluster_count": 3,
      "related_links": [
       {
@@ -238,7 +238,7 @@
        "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
       }
      ],
-     "weekly_score": 2.4314
+     "weekly_score": 2.5242
     },
     {
      "id": "426dac0989b60c8c",
@@ -262,7 +262,7 @@
        "url": "https://npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
       }
      ],
-     "weekly_score": 2.2998
+     "weekly_score": 2.1768
     },
     {
      "id": "10f2d991ed2228b7",
@@ -286,7 +286,7 @@
        "url": "https://ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 2.1824
+     "weekly_score": 2.0863
     },
     {
      "id": "d84fe25baacb019f",
@@ -310,17 +310,17 @@
        "url": "https://wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7299
+     "weekly_score": 1.6416
     },
     {
-     "id": "7fefbd4d94d70167",
-     "title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
-     "url": "https://wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
-     "source_name": "WSJ World News",
+     "id": "a8e269ce8eb26c45",
+     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+     "url": "https://theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+     "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "European leaders warn that even accidental incursions pose a grave risk of unintended escalation of the war in Ukraine.",
-     "published_shanghai": "2026-12-26 01:01",
+     "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion.",
+     "published_shanghai": "2026-12-26 06:54",
      "cluster_count": 2,
      "related_links": [
       {
@@ -329,7 +329,7 @@
        "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
       }
      ],
-     "weekly_score": 1.5157
+     "weekly_score": 1.6159
     },
     {
      "id": "80c53cbb957171bc",
@@ -339,7 +339,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-     "published_shanghai": "2026-12-25 23:09",
+     "published_shanghai": "2026-12-26 06:14",
      "cluster_count": 2,
      "related_links": [
       {
@@ -348,7 +348,7 @@
        "url": "https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
       }
      ],
-     "weekly_score": 1.4604
+     "weekly_score": 1.5933
     }
    ]
   },
@@ -356,7 +356,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 122,
+   "count_7d": 120,
    "items": [
     {
      "id": "985e7c01a353b012",
@@ -369,7 +369,7 @@
      "published_shanghai": "2026-12-26 04:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1653
+     "weekly_score": 1.1013
     },
     {
      "id": "371f988618538c0f",
@@ -382,7 +382,7 @@
      "published_shanghai": "2026-12-25 23:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1631
+     "weekly_score": 1.101
     },
     {
      "id": "293ce24a82134958",
@@ -401,7 +401,7 @@
        "url": "https://wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.066
+     "weekly_score": 1.0205
     },
     {
      "id": "76d6305bbffe251d",
@@ -414,7 +414,7 @@
      "published_shanghai": "2026-12-25 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0325
+     "weekly_score": 0.9783
     },
     {
      "id": "a02f8a8914064ae0",
@@ -427,7 +427,7 @@
      "published_shanghai": "2026-12-25 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9102
+     "weekly_score": 0.8631
     },
     {
      "id": "b4510fabf9805586",
@@ -440,7 +440,7 @@
      "published_shanghai": "2026-12-25 19:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9014
+     "weekly_score": 0.855
     }
    ]
   },
@@ -448,8 +448,27 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 220,
+   "count_7d": 219,
    "items": [
+    {
+     "id": "da8e035b7e79e62a",
+     "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+     "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027",
+     "source_name": "9to5Mac",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Apple Pay is making its way back to Walmart’s online channels.",
+     "published_shanghai": "2026-12-26 06:28",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
+       "url": "https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027"
+      }
+     ],
+     "weekly_score": 1.3102
+    },
     {
      "id": "fc71d43182ec3da9",
      "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass",
@@ -467,7 +486,7 @@
        "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak"
       }
      ],
-     "weekly_score": 1.3234
+     "weekly_score": 1.2532
     },
     {
      "id": "27f096827634cbd4",
@@ -486,7 +505,33 @@
        "url": "https://theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills"
       }
      ],
-     "weekly_score": 1.1368
+     "weekly_score": 1.0776
+    },
+    {
+     "id": "1f73af4b710fd817",
+     "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
+     "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "There’s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers.",
+     "published_shanghai": "2026-12-26 08:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9962
+    },
+    {
+     "id": "b30dc3ca044b34ad",
+     "title": "Deal: Google Pixel 11 Pro gets a $350 price cut",
+     "url": "https://gsmarena.com/deal_google_pixel_11_pro_gets_a_350_price_cut-news-76068.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "If you’ve got the Pixel 9 or older, the Google Pixel 11 Pro makes for a good upgrade, especially when it’s available at a discount.",
+     "published_shanghai": "2026-12-26 07:09",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9788
     },
     {
      "id": "b5ccc22fad305542",
@@ -499,46 +544,7 @@
      "published_shanghai": "2026-12-26 05:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9914
-    },
-    {
-     "id": "a1583d051c3dda98",
-     "title": "2026 Winners and losers: Apple",
-     "url": "https://gsmarena.com/2026_winners_and_losers_apple-news-75922.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple had a rather eventful 2026, with some of its biggest changes in years.",
-     "published_shanghai": "2026-12-26 03:22",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9585
-    },
-    {
-     "id": "55db88c86261f187",
-     "title": "Jensen Huang and the dark side of the founder myth",
-     "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
-     "published_shanghai": "2026-12-25 21:19",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9338
-    },
-    {
-     "id": "d264526a7a834b68",
-     "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
-     "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going.",
-     "published_shanghai": "2026-12-26 02:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9323
+     "weekly_score": 0.9366
     }
    ]
   },
@@ -548,6 +554,19 @@
    "short": "YouTube",
    "count_7d": 41,
    "items": [
+    {
+     "id": "bb535cb62a9fbe04",
+     "title": "EEVblog 1793 - A Very Merry Dumpster Sony Xmas",
+     "url": "https://www.youtube.com/watch?v=uS1l_ewVI3Y",
+     "source_name": "EEVblog",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "A big find in the dumpster for Xmas! https://www.eevblog.com/forum/blog/eevblog-1793-a-merry-dumpster-sony-xmas/ Liked this video? You can 1-off donate: https://www.paypal.com/paypalme/eevblog https://donateopen.com/@eevblog Web Site: http://www.eevblog.com Hardware Store: https://eevblog.store/ Merch Store…",
+     "published_shanghai": "2026-12-26 06:03",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9571
+    },
     {
      "id": "4781e91ec51d8e25",
      "title": "Why Xi Jinping keeps purging China’s generals",
@@ -559,7 +578,7 @@
      "published_shanghai": "2026-12-25 23:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9835
+     "weekly_score": 0.9311
     },
     {
      "id": "110e937399303ef5",
@@ -572,7 +591,7 @@
      "published_shanghai": "2026-12-25 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8929
+     "weekly_score": 0.8472
     },
     {
      "id": "7f47817b848d1c6a",
@@ -585,7 +604,7 @@
      "published_shanghai": "2026-12-25 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8595
+     "weekly_score": 0.8162
     },
     {
      "id": "88ea5b94b66b2f0c",
@@ -598,7 +617,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7509
+     "weekly_score": 0.7175
     },
     {
      "id": "9598ae9388cd7b90",
@@ -611,20 +630,7 @@
      "published_shanghai": "2026-12-25 06:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7082
-    },
-    {
-     "id": "3bee911751320700",
-     "title": "How do Video Game Consoles Work?",
-     "url": "https://www.youtube.com/watch?v=6Vz6FdzikMQ",
-     "source_name": "Branch Education",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Watch the behind-the-scenes fight over the PlayStation controller on Nebula, 50% off: https://go.nebula.tv/brancheducation I always thought video game consoles were simply cheaper desktop computers that, you know, could only run video games.",
-     "published_shanghai": "2026-12-25 02:55",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6702
+     "weekly_score": 0.6762
     }
    ]
   }

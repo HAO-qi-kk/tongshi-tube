@@ -1,26 +1,26 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-26 05:24（上海时间 UTC+8）
-- 数据更新：2026-12-26 05:24（上海时间 UTC+8）
+- 生成时间：2026-12-26 08:10（上海时间 UTC+8）
+- 数据更新：2026-12-26 08:10（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 164 条）
 
 1. **Freenet 1.0**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 02:01
-   - 摘要：HN 热榜第 1 位 · 351 分 · 112 条讨论。
+   - 摘要：HN 热榜第 1 位 · 615 分 · 198 条讨论。
    - 链接：https://freenet.org/about/news/freenet-1-0 ｜ 讨论：https://news.ycombinator.com/item?id=51052051
-2. **Found a backdoor on my NixOS laptop**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-25 22:59
-   - 摘要：HN 热榜第 5 位 · 444 分 · 343 条讨论。
-   - 链接：https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 ｜ 讨论：https://news.ycombinator.com/item?id=51050196
+2. **150 Years of the Telephone**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 06:34
+   - 摘要：HN 热榜第 2 位 · 27 分 · 4 条讨论。
+   - 链接：https://spectrum.ieee.org/ieee-150-years-telephone ｜ 讨论：https://news.ycombinator.com/item?id=51054657
 3. **Thysrael/Horizon**
    - 来源：GitHub Trending ｜ 时间：2026-12-26 05:24 首次收录
-   - 摘要：Python · 1,026 stars today 📡 Your own AI-powered news radar.
+   - 摘要：Python · 950 stars today 📡 Your own AI-powered news radar.
    - 链接：https://github.com/Thysrael/Horizon
 4. **ccch1mneyyy/dsh-Go**
    - 来源：GitHub Trending ｜ 时间：2026-12-25 20:29 首次收录
-   - 摘要：Dart · 2,386 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+   - 摘要：Dart · 2,375 stars today dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
    - 链接：https://github.com/ccch1mneyyy/dsh-Go
 5. **当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-26 02:00
@@ -39,55 +39,55 @@
    - 来源：Power Electronics News (SiC/GaN) ｜ 时间：2026-12-25 23:00
    - 摘要：Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with…
    - 链接：https://powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights
-3. **Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters**
+3. **A look back at the European unicorns of 2026**
+   - 来源：TechCrunch ｜ 时间：2026-12-26 07:45
+   - 摘要：57 new unicorns were born out of Europe in 2026 — more than one a week.
+   - 链接：https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026
+4. **2026 was the year AI pace-quitting became a thing**
+   - 来源：TechCrunch ｜ 时间：2026-12-26 07:25
+   - 摘要：Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation…
+   - 链接：https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing
+5. **Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters**
    - 来源：Power Electronics News (SiC/GaN) ｜ 时间：2026-12-25 21:00
    - 摘要：Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.
    - 链接：https://powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters
-4. **Weekly Dose of Optimism #225**
+6. **Weekly Dose of Optimism #225**
    - 来源：Not Boring ｜ 时间：2026-12-25 21:23
    - 摘要：Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses.
    - 链接：https://notboring.co/p/weekly-dose-of-optimism-225
-5. **京东上线行业首个Computer Use语音支付**
-   - 来源：36氪 ｜ 时间：2026-12-25 21:00
-   - 摘要：12月25日，京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。
-   - 链接：https://36kr.com/newsflashes/4127570968451846
-6. **大摩：到2035年全球Robotaxi车队规模将达到约240万辆**
-   - 来源：36氪 ｜ 时间：2026-12-25 20:59
-   - 摘要：摩根士丹利由Adam Jonas等分析师组成的具身智能研究团队发布的《2027年机器人年鉴》第三部分中指出，自动驾驶汽车的商业化进程正在加速。
-   - 链接：https://36kr.com/newsflashes/4127647106980356
 
-## 国际政治与地缘局势（6 条 / 24h 内共 114 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 110 条）
 
 1. **Finland says downed object was probably a Russian cruise missile**
-   - 来源：Financial Times · World ｜ 时间：2026-12-26 02:54
-   - 摘要：Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace.
+   - 来源：Financial Times · World ｜ 时间：2026-12-26 07:29
+   - 摘要：Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.
    - 链接：https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1
    - 相关报道（共 3 源）：[NYT World](https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html) · [CNBC Top News](https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html)
-2. **US storms leave thousands without power and travel disrupted on Christmas Day**
-   - 来源：BBC World ｜ 时间：2026-12-26 05:15
-   - 摘要：The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
-   - 链接：https://bbc.co.uk/news/articles/ck055pjm7gyno
-   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest)
-3. **Christmas truce between Russia and Ukraine ends with no reports of major strikes**
-   - 来源：BBC World ｜ 时间：2026-12-26 05:14
-   - 摘要：The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
+2. **Russia launches missile attack on Kyiv after Christmas ceasefire expires**
+   - 来源：BBC World ｜ 时间：2026-12-26 07:21
+   - 摘要：Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
    - 链接：https://bbc.co.uk/news/articles/cqlyyvv34eydo
-   - 相关报道（共 2 源）：[France 24](https://france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce)
-4. **US chip controls would cause ‘massive shocks’ to supply chains, warns China**
-   - 来源：Financial Times · World ｜ 时间：2026-12-26 02:18
-   - 摘要：Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce.
-   - 链接：https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1
-5. **King Charles Warns of A.I. Dangers in Christmas Address**
-   - 来源：NYT World ｜ 时间：2026-12-26 03:26
-   - 摘要：The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within…
-   - 链接：https://nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
-6. **Finland Says It Shot Down a Russian Missile Violating NATO Airspace**
-   - 来源：WSJ World News ｜ 时间：2026-12-26 01:01
-   - 摘要：European leaders warn that even accidental incursions pose a grave risk of unintended escalation of the war in Ukraine.
-   - 链接：https://wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews
+3. **Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing**
+   - 来源：BBC World ｜ 时间：2026-12-26 00:09
+   - 摘要：The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
+   - 链接：https://bbc.co.uk/news/articles/crp331wp7gnlo
+   - 相关报道（共 3 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing) · [NPR World](https://npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message)
+4. **Nato to bolster defences after suspected Russian missile shot down over Finland**
+   - 来源：The Guardian World ｜ 时间：2026-12-26 06:54
+   - 摘要：Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion.
+   - 链接：https://theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland
    - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile)
+5. **Photos: Christmas Celebrations Around the World**
+   - 来源：NYT World ｜ 时间：2026-12-26 06:14
+   - 摘要：The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.
+   - 链接：https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
+   - 相关报道（共 2 源）：[France 24](https://france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas)
+6. **At Least 19 Killed During Christmas Day Stampede in Nigeria**
+   - 来源：NYT World ｜ 时间：2026-12-26 07:55
+   - 摘要：The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and…
+   - 链接：https://nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
 
-## 二级市场与美股宏观（6 条 / 24h 内共 60 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 59 条）
 
 1. **Opinion \| The Benefit of High Credit-Card Interest**
    - 来源：WSJ Markets ｜ 时间：2026-12-26 04:00
@@ -114,52 +114,52 @@
    - 摘要：Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.
    - 链接：https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
 
-## 数码与手机圈（6 条 / 24h 内共 71 条）
+## 数码与手机圈（6 条 / 24h 内共 68 条）
 
-1. **It’s a Christmas E-ink Bauble Miracle!**
+1. **ESP8266 DNS Blocker Makes a Hash of Ads**
+   - 来源：Hackaday ｜ 时间：2026-12-26 08:00
+   - 摘要：There’s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers.
+   - 链接：https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads
+2. **Deal: Google Pixel 11 Pro gets a $350 price cut**
+   - 来源：GSMArena ｜ 时间：2026-12-26 07:09
+   - 摘要：If you’ve got the Pixel 9 or older, the Google Pixel 11 Pro makes for a good upgrade, especially when it’s available at a discount.
+   - 链接：https://gsmarena.com/deal_google_pixel_11_pro_gets_a_350_price_cut-news-76068.php
+3. **It’s a Christmas E-ink Bauble Miracle!**
    - 来源：Hackaday ｜ 时间：2026-12-26 05:00
    - 摘要：[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector.
    - 链接：https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle
-2. **2026 Winners and losers: Apple**
+4. **2026 Winners and losers: Apple**
    - 来源：GSMArena ｜ 时间：2026-12-26 03:22
    - 摘要：Apple had a rather eventful 2026, with some of its biggest changes in years.
    - 链接：https://gsmarena.com/2026_winners_and_losers_apple-news-75922.php
-3. **Jensen Huang and the dark side of the founder myth**
+5. **Walmart’s Apple Pay rollout is back on track for online shoppers**
+   - 来源：9to5Mac ｜ 时间：2026-12-26 06:28
+   - 摘要：Apple Pay is making its way back to Walmart’s online channels.
+   - 链接：https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027
+   - 相关报道（共 2 源）：[MacRumors](https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027)
+6. **Jensen Huang and the dark side of the founder myth**
    - 来源：The Verge ｜ 时间：2026-12-25 21:19
    - 摘要：It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised…
    - 链接：https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
-4. **The Curiosity Rover Becomes Longest Operating Mars Surface Mission**
-   - 来源：Hackaday ｜ 时间：2026-12-26 02:00
-   - 摘要：Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity…
-   - 链接：https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission
-5. **Here's another look at the iPhone 20 Pro's quad-curved front glass**
-   - 来源：GSMArena ｜ 时间：2026-12-25 23:00
-   - 摘要：Back in November, a tipster shared a video of what was claimed to be the quad-curved front glass of Apple's rumored iPhone 20 Pro lineup.
-   - 链接：https://gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php
-   - 相关报道（共 2 源）：[9to5Mac](https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak)
-6. **My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to**
-   - 来源：Ars Technica ｜ 时间：2026-12-25 19:00
-   - 摘要：This holiday season, give the gift of repairability.
-   - 链接：https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to
 
 ## 精选 YouTube 硬核频道（4 条 / 24h 内共 4 条）
 
-1. **Why Xi Jinping keeps purging China’s generals（14:53）**
+1. **EEVblog 1793 - A Very Merry Dumpster Sony Xmas（13:50）**
+   - 来源：EEVblog · 硬件工程与拆机 ｜ 时间：2026-12-26 06:03
+   - 摘要：A big find in the dumpster for Xmas!
+   - 链接：https://www.youtube.com/watch?v=uS1l_ewVI3Y
+2. **Why Xi Jinping keeps purging China’s generals（14:53）**
    - 来源：CaspianReport · 国际时政与宏观 ｜ 时间：2026-12-25 23:56
    - 摘要：Head to https://betterhelp.com/caspianreport with our paid partner, BetterHelp.
    - 链接：https://www.youtube.com/watch?v=JSLF-tfypsc
-2. **用了几十年的密码，要被 AI 破解了？（10:20）**
+3. **用了几十年的密码，要被 AI 破解了？（10:20）**
    - 来源：林亦LYi · AI 与大模型 ｜ 时间：2026-12-25 19:00
    - 摘要：12 月初，美国各机构前后脚发布联合声明，催促全行业升级密码系统。
    - 链接：https://www.youtube.com/watch?v=zKrl_YpcT1g
-3. **和Links徒步三天，拍出了影视飓风最长的一期（1:04:37）**
+4. **和Links徒步三天，拍出了影视飓风最长的一期（1:04:37）**
    - 来源：影视飓风 Mediastorm · 硬件工程与拆机 ｜ 时间：2026-12-25 17:00
    - 摘要：时隔两年，我们又和Links一起去徒步爬山了！
    - 链接：https://www.youtube.com/watch?v=jWNM-9Nv7LE
-4. **Micron's Next Big Memory Scam: Robot RAM "Demand"（28:54）**
-   - 来源：Gamers Nexus · 硬件工程与拆机 ｜ 时间：2026-12-25 06:13
-   - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY Micron's post-consumer memory sales now look to a new type of consumer: Robots, in…
-   - 链接：https://www.youtube.com/watch?v=U6nmgTvAfgg
 
 ---
 候选合计：34 条。
