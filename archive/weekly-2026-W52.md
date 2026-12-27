@@ -1,31 +1,31 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-27 05:21（上海时间 UTC+8）
+- 更新时间：2026-12-27 08:07（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
 ## 前沿科技与学术开源（精选 6 条 / 近 7 天共 282 条）
 
 1. **Tell HN: Everyone is building something and no one is using anything**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 23:10
-   - 摘要：HN 热榜第 4 位 · 952 分 · 710 条讨论。
+   - 摘要：HN 热榜第 5 位 · 1195 分 · 878 条讨论。
    - 链接：https://news.ycombinator.com/item?id=51061881
 2. **Frontier AI arrives in laptop-sized open models approximately 11 months later**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-27 00:19
-   - 摘要：HN 热榜第 1 位 · 548 分 · 224 条讨论。
+   - 摘要：HN 热榜第 1 位 · 718 分 · 303 条讨论。
    - 链接：https://epoch.ai/data-insights/laptop-open-models-eci-gap
 3. **Thysrael/Horizon**
    - 来源：GitHub Trending ｜ 时间：2026-12-26 17:25
-   - 摘要：Python · 1,295 stars today 📡 Your own AI-powered news radar.
+   - 摘要：Python · 1,276 stars today 📡 Your own AI-powered news radar.
    - 链接：https://github.com/Thysrael/Horizon
-4. **google/or-tools**
-   - 来源：GitHub Trending ｜ 时间：2026-12-26 20:27
-   - 摘要：C++ · 247 stars today Google's Operations Research tools.
-   - 链接：https://github.com/google/or-tools
-5. **复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash**
+4. **复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-27 01:54
    - 摘要：复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash。
    - 链接：https://infoq.cn/article/2OXBHwpRX0p9QPiGV1Te
+5. **google/or-tools**
+   - 来源：GitHub Trending ｜ 时间：2026-12-26 20:27
+   - 摘要：C++ · 207 stars today Google's Operations Research tools.
+   - 链接：https://github.com/google/or-tools
 6. **Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-26 19:00
    - 摘要：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包。
@@ -45,20 +45,20 @@
    - 来源：The Information ｜ 时间：2026-12-26 22:04
    - 摘要：Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday.
    - 链接：https://theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says
-4. **It’s a tough time for influencers**
+4. **North Korean crypto hacks are reportedly powered by AI and social engineering**
+   - 来源：TechCrunch ｜ 时间：2026-12-27 05:30
+   - 摘要：vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
+   - 链接：https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering
+5. **It’s a tough time for influencers**
    - 来源：TechCrunch ｜ 时间：2026-12-27 04:56
    - 摘要：There’s been a sharp downturn in the financial prospects for most influencers.
    - 链接：https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers
-5. **EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters**
+6. **EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters**
    - 来源：Charged EVs (Battery Tech) ｜ 时间：2026-12-26 23:20
    - 摘要：Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.
    - 链接：https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters
-6. **Study finds AI chatbots abandon safe medical advice when users push back**
-   - 来源：TechCrunch ｜ 时间：2026-12-27 02:25
-   - 摘要：While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
-   - 链接：https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 231 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 236 条）
 
 1. **Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70** 【多源 · 3 家报道】
    - 来源：The Guardian World ｜ 时间：2026-12-26 15:27
@@ -75,23 +75,23 @@
    - 摘要：Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.
    - 链接：https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1
    - 关联报道：[NYT World](https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html)；[CNBC Top News](https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html)
-4. **Two Killed in Houthi Attack on Saudi Capital, Authorities Say** 【多源 · 2 家报道】
+4. **Pakistan Shuts Down Al Jazeera’s Islamabad Bureau** 【多源 · 2 家报道】
+   - 来源：NYT World ｜ 时间：2026-12-27 06:27
+   - 摘要：Officials attributed the move to regulatory violations.
+   - 链接：https://nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
+   - 关联报道：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau)
+5. **Two Killed in Houthi Attack on Saudi Capital, Authorities Say** 【多源 · 2 家报道】
    - 来源：NYT World ｜ 时间：2026-12-27 04:45
    - 摘要：Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.
    - 链接：https://nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
    - 关联报道：[WSJ World News](https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews)
-5. **Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return** 【多源 · 2 家报道】
+6. **Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return** 【多源 · 2 家报道】
    - 来源：BBC World ｜ 时间：2026-12-27 00:14
    - 摘要：Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
    - 链接：https://bbc.co.uk/news/articles/cqrkk011ggjno
    - 关联报道：[France 24](https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday)
-6. **Boko Haram kills 56 Chad soldiers near Niger border, army says** 【多源 · 2 家报道】
-   - 来源：BBC World ｜ 时间：2026-12-26 23:19
-   - 摘要：The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-   - 链接：https://bbc.co.uk/news/articles/cm700e9dg8xwo
-   - 关联报道：[France 24](https://france24.com/en/boko-haram-attacks-kill-56-in-chad)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 117 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 118 条）
 
 1. **Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends** 【多源 · 5 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-27 04:05
@@ -110,66 +110,65 @@
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-27 02:38
    - 摘要：Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast.
    - 链接：https://marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories
-5. **Ford: Cutting Costs With Earnings Stuck In Neutral**
+5. **BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-27 07:55
+   - 摘要：BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary.
+   - 链接：https://seekingalpha.com/article/4980409-blackrock-multi-asset-income-portfolio-q3-2026-commentary
+6. **Ford: Cutting Costs With Earnings Stuck In Neutral**
    - 来源：Seeking Alpha ｜ 时间：2026-12-27 05:16
    - 摘要：Ford: Cutting Costs With Earnings Stuck In Neutral.
    - 链接：https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral
-6. **Weekly Indicators: Little Change On The Surface**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-27 05:08
-   - 摘要：Weekly Indicators: Little Change On The Surface.
-   - 链接：https://seekingalpha.com/article/4980405-weekly-indicators-little-change-on-the-surface
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 224 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 225 条）
 
-1. **Open Source, Modern Vehicle Tracking**
+1. **Honor 800 series tipped to include a wide-screen smartphone**
+   - 来源：GSMArena ｜ 时间：2026-12-27 07:07
+   - 摘要：Last month, we heard that Honor was testing a wide-screen smartphone with an 8,000 mAh battery, a 6.39" display, and a 200MP primary camera.
+   - 链接：https://gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php
+2. **Open Source, Modern Vehicle Tracking**
    - 来源：Hackaday ｜ 时间：2026-12-27 05:00
    - 摘要：The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller.
    - 链接：https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking
-2. **2026 Winners and Losers: Google**
+3. **2026 Winners and Losers: Google**
    - 来源：GSMArena ｜ 时间：2026-12-27 04:02
    - 摘要：Damn, 2026 went by fast - is it really December?
    - 链接：https://gsmarena.com/2026_winners_and_losers_google-news-75904.php
-3. **Excuse Me While I Boot My Font**
+4. **Excuse Me While I Boot My Font**
    - 来源：Hackaday ｜ 时间：2026-12-27 02:00
    - 摘要：Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font.
    - 链接：https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font
-4. **Samsung Galaxy A58 bags one more certification**
-   - 来源：GSMArena ｜ 时间：2026-12-27 01:02
-   - 摘要：Samsung unveiled the Galaxy A57 in March, and we expect the brand to announce the Galaxy A58 around the same time next year.
-   - 链接：https://gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php
-5. **Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease**
-   - 来源：9to5Mac ｜ 时间：2026-12-27 04:30
-   - 摘要：Welcome to Indie App Spotlight. This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world.
-   - 链接：https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease
-6. **Walmart’s Apple Pay rollout is back on track for online shoppers** 【多源 · 2 家报道】
-   - 来源：9to5Mac ｜ 时间：2026-12-26 06:28
-   - 摘要：Apple Pay is making its way back to Walmart’s online channels.
-   - 链接：https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027
-   - 关联报道：[MacRumors](https://macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027)
+5. **Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]**
+   - 来源：9to5Google ｜ 时间：2026-12-27 06:52
+   - 摘要：Following Black Friday and Cyber Monday, the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5.
+   - 链接：https://9to5google.com/2026/12/26/google-store-pixel-11-holiday
+6. **Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it**
+   - 来源：9to5Mac ｜ 时间：2026-12-27 05:45
+   - 摘要：If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away.
+   - 链接：https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it
 
-## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 42 条）
+## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 43 条）
 
-1. **2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)**
+1. **Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO**
+   - 来源：Latent Space ｜ 时间：2026-12-27 07:22
+   - 摘要：“Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe flagged the model’s activations.
+   - 链接：https://www.youtube.com/watch?v=ftEec0Ein6E
+2. **2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)**
    - 来源：SemiAnalysis ｜ 时间：2026-12-26 20:00
    - 摘要：For the first half of 2026, everyone asked SemiAnalysis the same thing: what's the next bottleneck? Then June came around, and the question became who is going to pay for all of it.
    - 链接：https://www.youtube.com/watch?v=rfLgMnNM0JY
-2. **我也要創作嗎？ PICO Space Pro給了我造夢的能力？| 笔吧评测室**
+3. **我也要創作嗎？ PICO Space Pro給了我造夢的能力？| 笔吧评测室**
    - 来源：笔吧评测室 ｜ 时间：2026-12-26 18:00
    - 摘要：#笔记本 #笔记本测评 #猪王测评 🔥 熱門影片 🔥 ThinkStation P620评测，地表最强电脑：鲁大师300万跑分！ | 笔吧评测室 👉https://bit.ly/3tLpR3O 爆肝测试164台笔记本，是时候告诉大家真实感受了！| 笔吧评测室 👉https://bit.ly/3LloJK5 联想拯救者Y9000P 2022首发评测：游戏本界“春晚”可别错过！
    - 链接：https://www.youtube.com/watch?v=1Pk530l-Bjg
-3. **细读经典：被骂了三十年 “无脑爽片”，原来是影史最狠辣的政治寓言《星河战队》**
+4. **细读经典：被骂了三十年 “无脑爽片”，原来是影史最狠辣的政治寓言《星河战队》**
    - 来源：电影最TOP ｜ 时间：2026-12-26 09:15
    - 摘要：顺手给大家推荐一个目前全网价格最实惠的合租平台，奈飞，迪士尼，苹果tv，chagpt这种热门的软件全都有，而且还有一对一专属售后http://cn.goingbus.com?s=dianyingzuitop（优惠码：dyztop 仅限新客）
    - 链接：https://www.youtube.com/watch?v=o9Yq265AUTw
-4. **Best PC Cases of 2026: $60 to $280 Airflow, Thermals, Cable Management, & Budget**
+5. **Best PC Cases of 2026: $60 to $280 Airflow, Thermals, Cable Management, & Budget**
    - 来源：Gamers Nexus ｜ 时间：2026-12-26 09:07
    - 摘要：Sponsor: Arctic MX-7 Thermal Paste on Amazon https://geni.us/WbHJ The Best Cases round-up is back for 2026! This collection of our benchmarks and reviews for 2026 looks at its best PC gaming cases, high-airflow cases, and just uniquely engineered marvels.
    - 链接：https://www.youtube.com/watch?v=FutvZ-_Mem0
-5. **I am sorry for Everything I said about Tesla**
+6. **I am sorry for Everything I said about Tesla**
    - 来源：JerryRigEverything ｜ 时间：2026-12-27 01:38
    - 摘要：I am sorry for Everything I said about Tesla - I was a pawn - and I apologize.
    - 链接：https://www.youtube.com/watch?v=ww4C4RSbaC0
-6. **EEVblog 1793 - A Very Merry Dumpster Sony Xmas**
-   - 来源：EEVblog ｜ 时间：2026-12-26 06:03
-   - 摘要：A big find in the dumpster for Xmas! https://www.eevblog.com/forum/blog/eevblog-1793-a-merry-dumpster-sony-xmas/ Liked this video? You can 1-off donate: https://www.paypal.com/paypalme/eevblog https://donateopen.com/@eevblog Web Site: http://www.eevblog.com Hardware Store: https://eevblog.store/ Merch Store…
-   - 链接：https://www.youtube.com/watch?v=uS1l_ewVI3Y
