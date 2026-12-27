@@ -1,7 +1,7 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 08:26",
+ "updated_at_shanghai": "2026-12-27 11:37",
  "total_items_7d": 1130,
  "total_selected": 36,
  "categories": [
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 1216 分 · 892 条讨论。",
+     "summary": "HN 热榜第 3 位 · 1421 分 · 1019 条讨论。",
      "published_shanghai": "2026-12-26 23:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1362
+     "weekly_score": 2.0707
     },
     {
      "id": "a9af9ae6594c0b33",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 730 分 · 309 条讨论。",
+     "summary": "HN 热榜第 1 位 · 840 分 · 357 条讨论。",
      "published_shanghai": "2026-12-27 00:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1082
+     "weekly_score": 2.0621
     },
     {
      "id": "9490666391e9013b",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0911
+     "weekly_score": 1.0297
     },
     {
      "id": "41bac5d3929253e5",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-27 01:54",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9632
+     "weekly_score": 0.9049
     },
     {
      "id": "d4569617c6a221be",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9472
+     "weekly_score": 0.8925
     },
     {
      "id": "d59d12699da52e02",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-26 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.843
+     "weekly_score": 0.7949
     }
    ]
   },
@@ -95,8 +95,34 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 225,
+   "count_7d": 223,
    "items": [
+    {
+     "id": "13d36632477f88f3",
+     "title": "吉利星座完成一期组网收官 有能力向全球用户提供通信服务",
+     "url": "https://36kr.com/newsflashes/4129916035999492",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "捷龙三号运载火箭成功发射一箭12星，至此，吉利星座一期规划的72颗卫星全部部署完成，我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。",
+     "published_shanghai": "2026-12-27 11:27",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0963
+    },
+    {
+     "id": "e926114ab825c2f0",
+     "title": "中证协建议：完善央行工具配套，支持平准基金稳市能力",
+     "url": "https://36kr.com/newsflashes/4129864573789958",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》。",
+     "published_shanghai": "2026-12-27 11:20",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0935
+    },
     {
      "id": "37eaadcca7c0db96",
      "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
@@ -108,7 +134,7 @@
      "published_shanghai": "2026-12-26 23:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0037
+     "weekly_score": 0.9441
     },
     {
      "id": "885dbced936b766c",
@@ -121,7 +147,7 @@
      "published_shanghai": "2026-12-26 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9926
+     "weekly_score": 0.934
     },
     {
      "id": "7f99da8325787388",
@@ -134,7 +160,7 @@
      "published_shanghai": "2026-12-26 22:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9748
+     "weekly_score": 0.9176
     },
     {
      "id": "91b43cc492d4ece7",
@@ -147,33 +173,7 @@
      "published_shanghai": "2026-12-27 05:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9414
-    },
-    {
-     "id": "0b45e3586a8813b6",
-     "title": "It’s a tough time for influencers",
-     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
-     "source_name": "TechCrunch",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-     "published_shanghai": "2026-12-27 04:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9306
-    },
-    {
-     "id": "1e61881fa0b6d4bc",
-     "title": "EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters",
-     "url": "https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters",
-     "source_name": "Charged EVs (Battery Tech)",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.",
-     "published_shanghai": "2026-12-26 23:20",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9159
+     "weekly_score": 0.8828
     }
    ]
   },
@@ -183,6 +183,25 @@
    "short": "国际地缘",
    "count_7d": 237,
    "items": [
+    {
+     "id": "214b8e7ab6f13b79",
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "published_shanghai": "2026-12-27 08:38",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+       "url": "https://aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      }
+     ],
+     "weekly_score": 1.7017
+    },
     {
      "id": "610471bed1a9603f",
      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
@@ -200,7 +219,7 @@
        "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 1.6855
+     "weekly_score": 1.5924
     },
     {
      "id": "faebbe971af8d49b",
@@ -224,7 +243,26 @@
        "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       }
      ],
-     "weekly_score": 1.6794
+     "weekly_score": 1.5867
+    },
+    {
+     "id": "9cd251c639fe1756",
+     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+     "url": "https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.",
+     "published_shanghai": "2026-12-27 08:02",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Clashes erupt at anti-government protests in Israel",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel"
+      }
+     ],
+     "weekly_score": 1.5411
     },
     {
      "id": "197382f68ac66e08",
@@ -248,26 +286,7 @@
        "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
       }
      ],
-     "weekly_score": 1.6006
-    },
-    {
-     "id": "edff04d742414ddd",
-     "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-     "url": "https://nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Officials attributed the move to regulatory violations.",
-     "published_shanghai": "2026-12-27 06:27",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau"
-      }
-     ],
-     "weekly_score": 1.592
+     "weekly_score": 1.5192
     },
     {
      "id": "a7d606e57bae35ce",
@@ -286,26 +305,7 @@
        "url": "https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5377
-    },
-    {
-     "id": "601d88d008421aef",
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "url": "https://bbc.co.uk/news/articles/cqrkk011ggjno",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-     "published_shanghai": "2026-12-27 00:14",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Ex PM Hasina to return to Bangladesh on Monday",
-       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
-      }
-     ],
-     "weekly_score": 1.5332
+     "weekly_score": 1.4426
     }
    ]
   },
@@ -347,7 +347,33 @@
        "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 4.1107
+     "weekly_score": 3.8584
+    },
+    {
+     "id": "01ef26b1d634e682",
+     "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
+     "url": "https://wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.",
+     "published_shanghai": "2026-12-27 10:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1603
+    },
+    {
+     "id": "a896b4855e0a4ade",
+     "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+     "url": "https://wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+     "published_shanghai": "2026-12-27 10:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1603
     },
     {
      "id": "884e9bbf9febedc8",
@@ -360,7 +386,7 @@
      "published_shanghai": "2026-12-27 05:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0265
+     "weekly_score": 0.9628
     },
     {
      "id": "87932882e1990074",
@@ -373,7 +399,7 @@
      "published_shanghai": "2026-12-27 03:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0036
+     "weekly_score": 0.9419
     },
     {
      "id": "820ac5ce221ed4ca",
@@ -386,33 +412,7 @@
      "published_shanghai": "2026-12-27 02:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9772
-    },
-    {
-     "id": "bd428e391b5b1aba",
-     "title": "Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers",
-     "url": "https://seekingalpha.com/article/4980412-gabelli-cefs-q3-2026-insights-from-growth-portfolio-managers",
-     "source_name": "Seeking Alpha",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers.",
-     "published_shanghai": "2026-12-27 08:20",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.898
-    },
-    {
-     "id": "99d56ca50fc2855d",
-     "title": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary",
-     "url": "https://seekingalpha.com/article/4980411-western-asset-diversified-income-fund-inc-q3-2026-commentary",
-     "source_name": "Seeking Alpha",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary.",
-     "published_shanghai": "2026-12-27 08:10",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8949
+     "weekly_score": 0.9177
     }
    ]
   },
@@ -420,8 +420,34 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 225,
+   "count_7d": 227,
    "items": [
+    {
+     "id": "9ef777eba629b0bd",
+     "title": "Almighty Magnet Leads The Field",
+     "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Artist’s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800\" /> Zenno Astronautics are putting a new spin on satellite.",
+     "published_shanghai": "2026-12-27 11:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9873
+    },
+    {
+     "id": "a3df60191206cc41",
+     "title": "Huawei Watch 6 46mm review",
+     "url": "https://gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Huawei's smartwatch collection is a bit crazy.",
+     "published_shanghai": "2026-12-27 10:07",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9693
+    },
     {
      "id": "d0ae37e143a0c903",
      "title": "Vape breathes New Life as Metronome",
@@ -433,7 +459,7 @@
      "published_shanghai": "2026-12-27 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9911
+     "weekly_score": 0.9283
     },
     {
      "id": "8e0d68f0357e21c8",
@@ -446,59 +472,33 @@
      "published_shanghai": "2026-12-27 07:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.973
+     "weekly_score": 0.9117
     },
     {
-     "id": "7dba4d8f7dd2077a",
-     "title": "Open Source, Modern Vehicle Tracking",
-     "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller.",
-     "published_shanghai": "2026-12-27 05:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9318
-    },
-    {
-     "id": "5960e83a620de0c8",
-     "title": "2026 Winners and Losers: Google",
-     "url": "https://gsmarena.com/2026_winners_and_losers_google-news-75904.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Damn, 2026 went by fast - is it really December?",
-     "published_shanghai": "2026-12-27 04:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9136
-    },
-    {
-     "id": "bd8ab6fa6e67e3b8",
-     "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-     "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday",
-     "source_name": "9to5Google",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Following Black Friday and Cyber Monday, the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5.",
-     "published_shanghai": "2026-12-27 06:52",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8712
-    },
-    {
-     "id": "a68a2491855658de",
-     "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-     "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it",
+     "id": "45d6d7247049d650",
+     "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+     "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on",
      "source_name": "9to5Mac",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away.",
-     "published_shanghai": "2026-12-27 05:45",
+     "summary": "Belkin is now offering two new semi solid state batteries for your iPhone.",
+     "published_shanghai": "2026-12-27 10:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8517
+     "weekly_score": 0.874
+    },
+    {
+     "id": "bc633c3de5d1963e",
+     "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+     "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak",
+     "source_name": "9to5Google",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window.",
+     "published_shanghai": "2026-12-27 10:05",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8717
     }
    ]
   },
@@ -519,7 +519,7 @@
      "published_shanghai": "2026-12-27 07:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.978
+     "weekly_score": 0.9163
     },
     {
      "id": "439312978f447e05",
@@ -532,7 +532,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9371
+     "weekly_score": 0.8831
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -545,7 +545,7 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7522
+     "weekly_score": 0.7097
     },
     {
      "id": "506fe98031caeb90",
@@ -558,7 +558,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7083
+     "weekly_score": 0.6716
     },
     {
      "id": "282bb301c6660eeb",
@@ -571,7 +571,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7067
+     "weekly_score": 0.6701
     },
     {
      "id": "233e8be78a4b0df8",
@@ -584,7 +584,7 @@
      "published_shanghai": "2026-12-27 01:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6969
+     "weekly_score": 0.6548
     }
    ]
   }
