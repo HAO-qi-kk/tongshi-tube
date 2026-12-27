@@ -1,80 +1,67 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 17:25",
- "total_items_7d": 1129,
+ "updated_at_shanghai": "2026-12-27 20:26",
+ "total_items_7d": 1132,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 284,
+   "count_7d": 281,
    "items": [
     {
-     "id": "a9af9ae6594c0b33",
-     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "id": "9544241178bea17a",
+     "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+     "url": "https://eprint.iacr.org/2026/3595",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 1020 分 · 400 条讨论。",
-     "published_shanghai": "2026-12-27 00:19",
+     "summary": "HN 热榜第 1 位 · 80 分 · 15 条讨论。",
+     "published_shanghai": "2026-12-27 19:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9278
+     "weekly_score": 1.8439
     },
     {
-     "id": "b87a3d2adaf4ebf9",
-     "title": "Dav1d 1.6.0 Concorde",
-     "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0",
+     "id": "53fdb9ebe7e8be2a",
+     "title": "Asahi Linux Progress Linux 7.4",
+     "url": "https://asahilinux.org/2026/12/progress-report-7-4",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 84 分 · 11 条讨论。",
-     "published_shanghai": "2026-12-27 14:48",
+     "summary": "HN 热榜第 2 位 · 85 分 · 38 条讨论。",
+     "published_shanghai": "2026-12-27 18:13",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.797
+     "weekly_score": 1.7867
     },
     {
-     "id": "9490666391e9013b",
-     "title": "Thysrael/Horizon",
-     "url": "https://github.com/Thysrael/Horizon",
+     "id": "d00d272b2b99c11f",
+     "title": "Panniantong/Agent-Reach",
+     "url": "https://github.com/Panniantong/Agent-Reach",
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 1,276 stars today 📡 Your own AI-powered news radar.",
-     "published_shanghai": "2026-12-26 17:25",
+     "summary": "Python · 1,925 stars today Give your AI agent eyes to see the entire internet.",
+     "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9311
+     "weekly_score": 1.4073
     },
     {
-     "id": "41bac5d3929253e5",
-     "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-     "url": "https://infoq.cn/article/2OXBHwpRX0p9QPiGV1Te",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash。",
-     "published_shanghai": "2026-12-27 01:54",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8112
-    },
-    {
-     "id": "d4569617c6a221be",
-     "title": "google/or-tools",
-     "url": "https://github.com/google/or-tools",
+     "id": "c98ecbc1e203e318",
+     "title": "HeyPuter/everything",
+     "url": "https://github.com/HeyPuter/everything",
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "C++ · 207 stars today Google's Operations Research tools.",
-     "published_shanghai": "2026-12-26 20:27",
+     "summary": "JavaScript · 1,465 stars today We're rebuilding and open-sourcing the world’s software from scratch.",
+     "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8044
+     "weekly_score": 1.2314
     },
     {
      "id": "c5111a621192dac6",
@@ -87,7 +74,20 @@
      "published_shanghai": "2026-12-27 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.792
+     "weekly_score": 1.0676
+    },
+    {
+     "id": "66a95b1e74a89e96",
+     "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+     "url": "https://infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险。",
+     "published_shanghai": "2026-12-27 18:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0459
     }
    ]
   },
@@ -95,33 +95,59 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 222,
+   "count_7d": 224,
    "items": [
     {
-     "id": "74dc2350ed43c006",
-     "title": "东方甄选推出三款自营白酒",
-     "url": "https://36kr.com/newsflashes/4130259327887106",
+     "id": "9c58f87fde98cc46",
+     "title": "明起上海⇌北京更快了，京沪高铁一站直达",
+     "url": "https://36kr.com/newsflashes/4130318584047108",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "12月26日，东方甄选举办白酒联合发布会，推出三款自营白酒：与宝丰酒业联名的清香型、与泸州老窖联名的浓香型、与珍酒联名的酱香型。",
-     "published_shanghai": "2026-12-27 17:23",
+     "summary": "12月28日零时起，全国铁路实施2027年一季度列车运行图。",
+     "published_shanghai": "2026-12-27 18:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0991
+     "weekly_score": 1.0521
     },
     {
-     "id": "bdbc856e198cbaa1",
-     "title": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude",
-     "url": "https://36kr.com/newsflashes/4130159389533957",
+     "id": "09bf8a426e8f86b1",
+     "title": "看好中国资产，外资密集开展调研",
+     "url": "https://36kr.com/newsflashes/4130315779450368",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "将尚未公开的科研构想告诉人工智能（AI），随后竟收到AI开发企业员工发来的与自己科研构想存在明显重合的电子邮件。",
-     "published_shanghai": "2026-12-27 17:12",
+     "summary": "Wind数据显示，从7月1日至12月27日，下半年已有601家外资机构出现在A股上市公司调研名单中，累计调研A股公司4572次，覆盖849只股票，参与机构数量和调研频次均较上半年有所增加。",
+     "published_shanghai": "2026-12-27 18:14",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.095
+     "weekly_score": 1.0511
+    },
+    {
+     "id": "3d9a38ed52a86b8b",
+     "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
+     "url": "https://tmtpost.com/8254454.html",
+     "source_name": "钛媒体",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
+     "published_shanghai": "2026-12-27 19:39",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8854
+    },
+    {
+     "id": "701ac5611c8a9d5f",
+     "title": "老外开始组团来中国看病了",
+     "url": "https://tmtpost.com/8254413.html",
+     "source_name": "钛媒体",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
+     "published_shanghai": "2026-12-27 19:39",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8854
     },
     {
      "id": "ecc5c9d88c907955",
@@ -134,7 +160,7 @@
      "published_shanghai": "2026-12-27 12:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9
+     "weekly_score": 0.8477
     },
     {
      "id": "cb1ef34d2c489288",
@@ -147,33 +173,7 @@
      "published_shanghai": "2026-12-27 12:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9
-    },
-    {
-     "id": "37eaadcca7c0db96",
-     "title": "Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look",
-     "url": "https://servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look",
-     "source_name": "ServeTheHome",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals.",
-     "published_shanghai": "2026-12-26 23:34",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8483
-    },
-    {
-     "id": "885dbced936b766c",
-     "title": "Our 11 Favorite Videogames of 2026",
-     "url": "https://theinformation.com/articles/11-favorite-videogames-2026",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Even as early as the 1980s, it had become a journalistic cliche to invoke the economic milestones of videogames—“more profit than all of Hollywood combined!”",
-     "published_shanghai": "2026-12-26 23:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8396
+     "weekly_score": 0.8477
     }
    ]
   },
@@ -181,8 +181,32 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 233,
+   "count_7d": 237,
    "items": [
+    {
+     "id": "8e89d002989b20f7",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://bbc.co.uk/news/articles/c50mmvep8xwzo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+     "published_shanghai": "2026-12-27 17:13",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+       "url": "https://cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Pro-Netanyahu supporters clash with police, set fires",
+       "url": "https://france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires"
+      }
+     ],
+     "weekly_score": 2.3969
+    },
     {
      "id": "214b8e7ab6f13b79",
      "title": "Hezbollah's top military commander killed in Israeli air strike",
@@ -192,7 +216,7 @@
      "kind": "article",
      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
      "published_shanghai": "2026-12-27 14:48",
-     "cluster_count": 5,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "CNBC Top News",
@@ -203,19 +227,9 @@
        "source_name": "The Guardian World",
        "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
        "url": "https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-       "url": "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
       }
      ],
-     "weekly_score": 4.6449
+     "weekly_score": 2.2825
     },
     {
      "id": "ced7fcccf8e76b64",
@@ -239,83 +253,64 @@
        "url": "https://france24.com/en/serbia-to-hold-presidential-election"
       }
      ],
-     "weekly_score": 2.052
+     "weekly_score": 1.9296
     },
     {
-     "id": "8e89d002989b20f7",
-     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-     "url": "https://bbc.co.uk/news/articles/c50mmvep8xwzo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-     "published_shanghai": "2026-12-27 17:13",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-       "url": "https://cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html"
-      }
-     ],
-     "weekly_score": 1.8024
-    },
-    {
-     "id": "9cd251c639fe1756",
-     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-     "url": "https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.",
-     "published_shanghai": "2026-12-27 15:17",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Clashes erupt at anti-government protests in Israel",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel"
-      }
-     ],
-     "weekly_score": 1.5872
-    },
-    {
-     "id": "117aef9ef494962c",
-     "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-     "url": "https://aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "id": "01ba166307495676",
+     "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+     "url": "https://aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
      "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
-     "published_shanghai": "2026-12-27 15:17",
+     "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
+     "published_shanghai": "2026-12-27 19:24",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Ex PM Hasina to return to Bangladesh on Monday",
-       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+       "source_name": "Investing.com News",
+       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+       "url": "https://investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
       }
      ],
-     "weekly_score": 1.4427
+     "weekly_score": 1.4761
     },
     {
-     "id": "610471bed1a9603f",
-     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-     "url": "https://theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-     "source_name": "The Guardian World",
+     "id": "61eb9580101b4bce",
+     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "url": "https://aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the.",
-     "published_shanghai": "2026-12-26 15:27",
-     "cluster_count": 3,
+     "summary": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+     "published_shanghai": "2026-12-27 17:15",
+     "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Peru mudslide death toll rises to 73",
-       "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
+       "source_name": "NYT World",
+       "title": "What to Know About the Anti-Government Protests in Israel",
+       "url": "https://nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
       }
      ],
-     "weekly_score": 1.4427
+     "weekly_score": 1.4123
+    },
+    {
+     "id": "a7d606e57bae35ce",
+     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+     "url": "https://nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+     "published_shanghai": "2026-12-27 04:45",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Houthi Attack Kills Two in Saudi Capital",
+       "url": "https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.2192
     }
    ]
   },
@@ -323,7 +318,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 119,
+   "count_7d": 117,
    "items": [
     {
      "id": "003a6c5763fd4dc2",
@@ -357,59 +352,46 @@
        "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 3.451
+     "weekly_score": 3.2642
     },
     {
-     "id": "15d87e47db0e3a48",
-     "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-     "url": "https://ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv.",
-     "published_shanghai": "2026-12-27 15:49",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1609
-    },
-    {
-     "id": "93b7b7df747f470b",
-     "title": "Inside Ukraine’s $12bn scam call centre industry",
-     "url": "https://ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job.",
-     "published_shanghai": "2026-12-27 13:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.096
-    },
-    {
-     "id": "01ef26b1d634e682",
-     "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
-     "url": "https://wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
+     "id": "183604e9ba0002af",
+     "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
+     "url": "https://wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.",
-     "published_shanghai": "2026-12-27 10:00",
+     "summary": "Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.",
+     "published_shanghai": "2026-12-27 20:18",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0323
+     "weekly_score": 1.1964
     },
     {
-     "id": "a896b4855e0a4ade",
-     "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-     "url": "https://wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+     "id": "20420767879a1ce7",
+     "title": "Serbs vote for president to succeed Vučić in new political era",
+     "url": "https://ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast.",
+     "published_shanghai": "2026-12-27 19:44",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1827
+    },
+    {
+     "id": "88d3c132a4297f35",
+     "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+     "url": "https://wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
-     "published_shanghai": "2026-12-27 10:00",
+     "summary": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
+     "published_shanghai": "2026-12-27 18:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0323
+     "weekly_score": 1.1527
     },
     {
      "id": "fe77d458bdc8b4a4",
@@ -422,7 +404,20 @@
      "published_shanghai": "2026-12-27 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0252
+     "weekly_score": 0.9648
+    },
+    {
+     "id": "9b511e9a5b24f763",
+     "title": "Gabelli Love Our Planet & People ETF Q3 2026 Commentary",
+     "url": "https://seekingalpha.com/article/4980463-gabelli-love-our-planet-and-people-etf-q3-2026-commentary",
+     "source_name": "Seeking Alpha",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Gabelli Love Our Planet & People ETF Q3 2026 Commentary.",
+     "published_shanghai": "2026-12-27 20:05",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8933
     }
    ]
   },
@@ -430,8 +425,21 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 227,
+   "count_7d": 228,
    "items": [
+    {
+     "id": "9c4c8eccdaa763d7",
+     "title": "Overbuilding a Tape Dispenser with Hand Tools",
+     "url": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Of all the many kinds of tape in a hacker’s tool bag, duck tape remains the most versatile.",
+     "published_shanghai": "2026-12-27 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9909
+    },
     {
      "id": "e80916df5068e229",
      "title": "Emulating the Fairchild F8 processor with an AVR",
@@ -443,7 +451,7 @@
      "published_shanghai": "2026-12-27 17:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9948
+     "weekly_score": 0.9348
     },
     {
      "id": "cb908ed2e2cf54a5",
@@ -456,59 +464,46 @@
      "published_shanghai": "2026-12-27 17:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9919
+     "weekly_score": 0.9322
     },
     {
-     "id": "d513c1ccd55d5123",
-     "title": "Portable 64 is Getting Real Hardware",
-     "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware",
-     "source_name": "Hackaday",
+     "id": "fb87fde1a7259e30",
+     "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+     "url": "https://tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since.",
-     "published_shanghai": "2026-12-27 14:00",
+     "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
+     "published_shanghai": "2026-12-27 20:20",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9321
+     "weekly_score": 0.8979
     },
     {
-     "id": "a1091db36be638d3",
-     "title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
-     "url": "https://gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
-     "source_name": "GSMArena",
+     "id": "5055db940edcac39",
+     "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+     "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores",
+     "source_name": "9to5Google",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far.",
-     "published_shanghai": "2026-12-27 13:32",
+     "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone).",
+     "published_shanghai": "2026-12-27 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9232
+     "weekly_score": 0.8917
     },
     {
-     "id": "23ef6229014456c3",
-     "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-     "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
-     "source_name": "9to5Mac",
+     "id": "44fc58b0782d2f84",
+     "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+     "url": "https://tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Apple is bringing blind boxes to its New Year sale in Japan.",
-     "published_shanghai": "2026-12-27 12:47",
+     "summary": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
+     "published_shanghai": "2026-12-27 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8186
-    },
-    {
-     "id": "a3f24b5f2fceea20",
-     "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
-     "url": "https://macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago",
-     "source_name": "MacRumors",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music.",
-     "published_shanghai": "2026-12-27 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.793
+     "weekly_score": 0.8917
     }
    ]
   },
@@ -516,8 +511,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 44,
+   "count_7d": 45,
    "items": [
+    {
+     "id": "499c75de5a38ac4a",
+     "title": "光盤時代結束了：當年拼命推廣藍光的索尼如今自己也不賣播放器了",
+     "url": "https://www.youtube.com/watch?v=9Lgpd5V-9P4",
+     "source_name": "差评硬件部",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "歡迎來到【差評硬件部】！ 我們專注于科技數碼産品的開箱與深度體驗，帶妳壹探最新的科技産品背後究竟有何技術與創新。 我們的團隊由資深行業專家組成，憑借深厚的行業背景，爲妳提供最專業的技術解讀、知識科普以及行業趨勢分析。無論是手機、電腦、智能家居，還是各類數碼硬件，我們讓複雜的技術變得更通俗易懂。",
+     "published_shanghai": "2026-12-27 18:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.046
+    },
     {
      "id": "e1a8edcee8682d8a",
      "title": "科学不存在了？和毕导一起找出AI视频！",
@@ -529,7 +537,7 @@
      "published_shanghai": "2026-12-27 12:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9847
+     "weekly_score": 0.9276
     },
     {
      "id": "bd1b88eef50fe791",
@@ -542,7 +550,7 @@
      "published_shanghai": "2026-12-27 07:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8172
+     "weekly_score": 0.7716
     },
     {
      "id": "439312978f447e05",
@@ -555,7 +563,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7964
+     "weekly_score": 0.7564
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -568,7 +576,7 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6413
+     "weekly_score": 0.6098
     },
     {
      "id": "506fe98031caeb90",
@@ -581,20 +589,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6126
-    },
-    {
-     "id": "282bb301c6660eeb",
-     "title": "Best PC Cases of 2026: $60 to $280 Airflow, Thermals, Cable Management, & Budget",
-     "url": "https://www.youtube.com/watch?v=FutvZ-_Mem0",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Sponsor: Arctic MX-7 Thermal Paste on Amazon https://geni.us/WbHJ The Best Cases round-up is back for 2026! This collection of our benchmarks and reviews for 2026 looks at its best PC gaming cases, high-airflow cases, and just uniquely engineered marvels.",
-     "published_shanghai": "2026-12-26 09:07",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6113
+     "weekly_score": 0.5855
     }
    ]
   }
