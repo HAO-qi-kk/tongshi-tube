@@ -1,8 +1,8 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 20:26",
- "total_items_7d": 1132,
+ "updated_at_shanghai": "2026-12-27 23:21",
+ "total_items_7d": 1130,
  "total_selected": 36,
  "categories": [
   {
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 80 分 · 15 条讨论。",
+     "summary": "HN 热榜第 1 位 · 250 分 · 78 条讨论。",
      "published_shanghai": "2026-12-27 19:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8439
+     "weekly_score": 1.8792
     },
     {
-     "id": "53fdb9ebe7e8be2a",
-     "title": "Asahi Linux Progress Linux 7.4",
-     "url": "https://asahilinux.org/2026/12/progress-report-7-4",
+     "id": "3c93c85dd4f9a1ff",
+     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "url": "https://tinyapps.org/",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 85 分 · 38 条讨论。",
-     "published_shanghai": "2026-12-27 18:13",
+     "summary": "HN 热榜第 2 位 · 38 分 · 4 条讨论。",
+     "published_shanghai": "2026-12-27 21:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.7867
+     "weekly_score": 1.7682
     },
     {
      "id": "d00d272b2b99c11f",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.4073
+     "weekly_score": 1.3251
     },
     {
      "id": "c98ecbc1e203e318",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2314
+     "weekly_score": 1.1595
     },
     {
      "id": "c5111a621192dac6",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-27 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0676
+     "weekly_score": 1.0059
     },
     {
      "id": "66a95b1e74a89e96",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-27 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0459
+     "weekly_score": 0.9858
     }
    ]
   },
@@ -97,6 +97,19 @@
    "short": "商业硬科技",
    "count_7d": 224,
    "items": [
+    {
+     "id": "0047e2b1f9096b1e",
+     "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+     "source_name": "TechCrunch",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "published_shanghai": "2026-12-27 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9925
+    },
     {
      "id": "9c58f87fde98cc46",
      "title": "明起上海⇌北京更快了，京沪高铁一站直达",
@@ -108,7 +121,7 @@
      "published_shanghai": "2026-12-27 18:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0521
+     "weekly_score": 0.9916
     },
     {
      "id": "09bf8a426e8f86b1",
@@ -121,7 +134,7 @@
      "published_shanghai": "2026-12-27 18:14",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0511
+     "weekly_score": 0.9906
     },
     {
      "id": "3d9a38ed52a86b8b",
@@ -134,7 +147,7 @@
      "published_shanghai": "2026-12-27 19:39",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8854
+     "weekly_score": 0.834
     },
     {
      "id": "701ac5611c8a9d5f",
@@ -147,33 +160,31 @@
      "published_shanghai": "2026-12-27 19:39",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8854
+     "weekly_score": 0.834
     },
     {
-     "id": "ecc5c9d88c907955",
-     "title": "Hongxin Electronics Unit, Zhejiang Lab and Partner Plan Linked Space AI Constellations",
-     "url": "https://pandaily.com/hongxin-electronics-space-ai-computing-constellation-cooperation",
-     "source_name": "Pandaily",
+     "id": "1e5fdd3f39de051b",
+     "title": "SpaceX Says It Throttled Starlink Internet in Ukraine",
+     "url": "https://theinformation.com/briefings/spacex-says-throttled-starlink-internet-ukraine",
+     "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Hongxin Electronics' computing unit, an Xiamen satellite company and Zhejiang Lab agreed to link two space computing constellations and develop 11 satellites.",
-     "published_shanghai": "2026-12-27 12:16",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8477
-    },
-    {
-     "id": "cb1ef34d2c489288",
-     "title": "EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN",
-     "url": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
-     "source_name": "Pandaily",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "EngineAI says robots using its AWKN model can get on and off escalators on their own, using spatial memory and foothold prediction.",
-     "published_shanghai": "2026-12-27 12:16",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8477
+     "summary": "SpaceX on Wednesday acknowledged it had curbed its Starlink internet service in Ukraine earlier this year, saying it did so after learning that it was being used for drone warfare.",
+     "published_shanghai": "2026-12-24 06:55",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+       "url": "https://cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+      },
+      {
+       "source_name": "Ars Technica",
+       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
+      }
+     ],
+     "weekly_score": 0.805
     }
    ]
   },
@@ -181,8 +192,66 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 237,
+   "count_7d": 234,
    "items": [
+    {
+     "id": "4e994b15316c58b7",
+     "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
+     "url": "https://wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews",
+     "source_name": "WSJ World News",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The attack represents the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
+     "published_shanghai": "2026-12-27 22:37",
+     "cluster_count": 6,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+       "url": "https://npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Israeli military kills Hezbollah commander, group says",
+       "url": "https://cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+       "url": "https://aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+      },
+      {
+       "source_name": "Investing.com News",
+       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+       "url": "https://investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
+      }
+     ],
+     "weekly_score": 6.1639
+    },
+    {
+     "id": "214b8e7ab6f13b79",
+     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+     "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "published_shanghai": "2026-12-27 20:53",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+       "url": "https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Hezbollah commander killed near Beirut",
+       "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
+      }
+     ],
+     "weekly_score": 2.4339
+    },
     {
      "id": "8e89d002989b20f7",
      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
@@ -205,31 +274,31 @@
        "url": "https://france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires"
       }
      ],
-     "weekly_score": 2.3969
+     "weekly_score": 2.2602
     },
     {
-     "id": "214b8e7ab6f13b79",
-     "title": "Hezbollah's top military commander killed in Israeli air strike",
-     "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
-     "source_name": "BBC World",
+     "id": "ff7d2ce19d4947c1",
+     "title": "Tracking the US warship spotted off Cuba",
+     "url": "https://aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "published_shanghai": "2026-12-27 14:48",
+     "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+     "published_shanghai": "2026-12-27 22:02",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "CNBC Top News",
-       "title": "Israeli military kills Hezbollah commander, group says",
-       "url": "https://cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+       "source_name": "France 24",
+       "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
+       "url": "https://france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
       },
       {
-       "source_name": "The Guardian World",
-       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-       "url": "https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+       "source_name": "CNBC Top News",
+       "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+       "url": "https://cnbc.com/2026/12/26/us-cuba-navy-warship.html"
       }
      ],
-     "weekly_score": 2.2825
+     "weekly_score": 2.0765
     },
     {
      "id": "ced7fcccf8e76b64",
@@ -243,74 +312,31 @@
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-       "url": "https://aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
-      },
-      {
        "source_name": "France 24",
-       "title": "Serbia to hold presidential election",
-       "url": "https://france24.com/en/serbia-to-hold-presidential-election"
+       "title": "Serbia votes for new president in wake of deadly arms factory blast",
+       "url": "https://france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
       }
      ],
-     "weekly_score": 1.9296
+     "weekly_score": 1.821
     },
     {
-     "id": "01ba166307495676",
-     "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-     "url": "https://aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-     "published_shanghai": "2026-12-27 19:24",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-       "url": "https://investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
-      }
-     ],
-     "weekly_score": 1.4761
-    },
-    {
-     "id": "61eb9580101b4bce",
-     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-     "url": "https://aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
-     "published_shanghai": "2026-12-27 17:15",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "What to Know About the Anti-Government Protests in Israel",
-       "url": "https://nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
-      }
-     ],
-     "weekly_score": 1.4123
-    },
-    {
-     "id": "a7d606e57bae35ce",
-     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-     "url": "https://nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+     "id": "9cd251c639fe1756",
+     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+     "url": "https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
      "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
-     "published_shanghai": "2026-12-27 04:45",
+     "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.",
+     "published_shanghai": "2026-12-27 15:17",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "Houthi Attack Kills Two in Saudi Capital",
-       "url": "https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
+       "source_name": "France 24",
+       "title": "Thousands rally against Israel's new government, sparking clashes with police",
+       "url": "https://france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police"
       }
      ],
-     "weekly_score": 1.2192
+     "weekly_score": 1.409
     }
    ]
   },
@@ -318,7 +344,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 117,
+   "count_7d": 116,
    "items": [
     {
      "id": "003a6c5763fd4dc2",
@@ -352,7 +378,7 @@
        "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 3.2642
+     "weekly_score": 3.0974
     },
     {
      "id": "183604e9ba0002af",
@@ -365,7 +391,7 @@
      "published_shanghai": "2026-12-27 20:18",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1964
+     "weekly_score": 1.1266
     },
     {
      "id": "20420767879a1ce7",
@@ -378,7 +404,7 @@
      "published_shanghai": "2026-12-27 19:44",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1827
+     "weekly_score": 1.114
     },
     {
      "id": "88d3c132a4297f35",
@@ -391,33 +417,33 @@
      "published_shanghai": "2026-12-27 18:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1527
+     "weekly_score": 1.0863
     },
     {
-     "id": "fe77d458bdc8b4a4",
-     "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-     "url": "https://cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+     "id": "b25c4b390df46591",
+     "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+     "url": "https://cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-     "published_shanghai": "2026-12-27 14:00",
+     "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+     "published_shanghai": "2026-12-27 22:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9648
+     "weekly_score": 1.0759
     },
     {
-     "id": "9b511e9a5b24f763",
-     "title": "Gabelli Love Our Planet & People ETF Q3 2026 Commentary",
-     "url": "https://seekingalpha.com/article/4980463-gabelli-love-our-planet-and-people-etf-q3-2026-commentary",
-     "source_name": "Seeking Alpha",
+     "id": "ba87f3d05edff131",
+     "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+     "url": "https://marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Gabelli Love Our Planet & People ETF Q3 2026 Commentary.",
-     "published_shanghai": "2026-12-27 20:05",
+     "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research.",
+     "published_shanghai": "2026-12-27 21:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8933
+     "weekly_score": 1.053
     }
    ]
   },
@@ -425,8 +451,34 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 228,
+   "count_7d": 229,
    "items": [
+    {
+     "id": "ab4fc0e36149c403",
+     "title": "Building a Rover to Explore a Collapsed Tunnel",
+     "url": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, “Exploration is really the essence of the human spirit“.",
+     "published_shanghai": "2026-12-27 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9926
+    },
+    {
+     "id": "1113bb2d0bc39118",
+     "title": "Redmi Turbo 6 specs leak",
+     "url": "https://gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "We have heard a lot about the Redmi Turbo 6 Max over the past few months, including its screen details, design, and over 10,000 mAh battery.",
+     "published_shanghai": "2026-12-27 21:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9527
+    },
     {
      "id": "9c4c8eccdaa763d7",
      "title": "Overbuilding a Tape Dispenser with Hand Tools",
@@ -438,20 +490,33 @@
      "published_shanghai": "2026-12-27 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9909
+     "weekly_score": 0.9332
     },
     {
-     "id": "e80916df5068e229",
-     "title": "Emulating the Fairchild F8 processor with an AVR",
-     "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr",
-     "source_name": "Hackaday",
+     "id": "5d3a3cdf15b5735a",
+     "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+     "url": "https://tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend.",
-     "published_shanghai": "2026-12-27 17:10",
+     "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+     "published_shanghai": "2026-12-27 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9348
+     "weekly_score": 0.8932
+    },
+    {
+     "id": "454a2dfb0915bf15",
+     "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two coders have already shared OS build and booting guides",
+     "url": "https://tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+     "source_name": "Tom's Hardware",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+     "published_shanghai": "2026-12-27 22:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8856
     },
     {
      "id": "cb908ed2e2cf54a5",
@@ -464,46 +529,7 @@
      "published_shanghai": "2026-12-27 17:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9322
-    },
-    {
-     "id": "fb87fde1a7259e30",
-     "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
-     "url": "https://tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
-     "source_name": "Tom's Hardware",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
-     "published_shanghai": "2026-12-27 20:20",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8979
-    },
-    {
-     "id": "5055db940edcac39",
-     "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-     "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores",
-     "source_name": "9to5Google",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone).",
-     "published_shanghai": "2026-12-27 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8917
-    },
-    {
-     "id": "44fc58b0782d2f84",
-     "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
-     "url": "https://tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
-     "source_name": "Tom's Hardware",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
-     "published_shanghai": "2026-12-27 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8917
+     "weekly_score": 0.8791
     }
    ]
   },
@@ -511,8 +537,34 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 45,
+   "count_7d": 46,
    "items": [
+    {
+     "id": "ea4dbfbdb339a4dc",
+     "title": "一口气了解2026全球经济",
+     "url": "https://www.youtube.com/watch?v=B5EVEw_4ow4",
+     "source_name": "小Lin说",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "又是一年一度的总结视频了朋友们 我们来看看这一年全球经济都有什么大趋势、大事件。",
+     "published_shanghai": "2026-12-27 21:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1429
+    },
+    {
+     "id": "bf6b6eae77a9f7e4",
+     "title": "Everything Is a Slot Machine Now",
+     "url": "https://www.youtube.com/watch?v=F--eCydir4E",
+     "source_name": "Patrick Boyle",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Download the FREE Upside App here https://yt.link/y6aCrsV and use code PB25 to get an extra 25 cents back per gallon on your first tank of gas! Thank you Upside for sponsoring this video! Why does everything feel like gambling now?",
+     "published_shanghai": "2026-12-27 22:58",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0913
+    },
     {
      "id": "499c75de5a38ac4a",
      "title": "光盤時代結束了：當年拼命推廣藍光的索尼如今自己也不賣播放器了",
@@ -524,7 +576,7 @@
      "published_shanghai": "2026-12-27 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.046
+     "weekly_score": 0.986
     },
     {
      "id": "e1a8edcee8682d8a",
@@ -537,7 +589,7 @@
      "published_shanghai": "2026-12-27 12:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9276
+     "weekly_score": 0.8768
     },
     {
      "id": "bd1b88eef50fe791",
@@ -550,7 +602,7 @@
      "published_shanghai": "2026-12-27 07:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7716
+     "weekly_score": 0.7309
     },
     {
      "id": "439312978f447e05",
@@ -563,33 +615,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7564
-    },
-    {
-     "id": "d5c8c3cdf7f305a2",
-     "title": "我也要創作嗎？ PICO Space Pro給了我造夢的能力？| 笔吧评测室",
-     "url": "https://www.youtube.com/watch?v=1Pk530l-Bjg",
-     "source_name": "笔吧评测室",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "#笔记本 #笔记本测评 #猪王测评 🔥 熱門影片 🔥 ThinkStation P620评测，地表最强电脑：鲁大师300万跑分！ | 笔吧评测室 👉https://bit.ly/3tLpR3O 爆肝测试164台笔记本，是时候告诉大家真实感受了！| 笔吧评测室 👉https://bit.ly/3LloJK5 联想拯救者Y9000P 2022首发评测：游戏本界“春晚”可别错过！",
-     "published_shanghai": "2026-12-26 18:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6098
-    },
-    {
-     "id": "506fe98031caeb90",
-     "title": "细读经典：被骂了三十年 “无脑爽片”，原来是影史最狠辣的政治寓言《星河战队》",
-     "url": "https://www.youtube.com/watch?v=o9Yq265AUTw",
-     "source_name": "电影最TOP",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "顺手给大家推荐一个目前全网价格最实惠的合租平台，奈飞，迪士尼，苹果tv，chagpt这种热门的软件全都有，而且还有一对一专属售后http://cn.goingbus.com?s=dianyingzuitop（优惠码：dyztop 仅限新客）",
-     "published_shanghai": "2026-12-26 09:15",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.5855
+     "weekly_score": 0.7209
     }
    ]
   }
