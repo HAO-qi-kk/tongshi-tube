@@ -1,18 +1,18 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-27 08:07（上海时间 UTC+8）
+- 更新时间：2026-12-27 08:26（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
 ## 前沿科技与学术开源（精选 6 条 / 近 7 天共 282 条）
 
 1. **Tell HN: Everyone is building something and no one is using anything**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 23:10
-   - 摘要：HN 热榜第 5 位 · 1195 分 · 878 条讨论。
+   - 摘要：HN 热榜第 5 位 · 1216 分 · 892 条讨论。
    - 链接：https://news.ycombinator.com/item?id=51061881
 2. **Frontier AI arrives in laptop-sized open models approximately 11 months later**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-27 00:19
-   - 摘要：HN 热榜第 1 位 · 718 分 · 303 条讨论。
+   - 摘要：HN 热榜第 1 位 · 730 分 · 309 条讨论。
    - 链接：https://epoch.ai/data-insights/laptop-open-models-eci-gap
 3. **Thysrael/Horizon**
    - 来源：GitHub Trending ｜ 时间：2026-12-26 17:25
@@ -58,7 +58,7 @@
    - 摘要：Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion applications, including motor drives, industrial power supplies.
    - 链接：https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 236 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 237 条）
 
 1. **Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70** 【多源 · 3 家报道】
    - 来源：The Guardian World ｜ 时间：2026-12-26 15:27
@@ -110,33 +110,33 @@
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-27 02:38
    - 摘要：Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast.
    - 链接：https://marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories
-5. **BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-27 07:55
-   - 摘要：BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary.
-   - 链接：https://seekingalpha.com/article/4980409-blackrock-multi-asset-income-portfolio-q3-2026-commentary
-6. **Ford: Cutting Costs With Earnings Stuck In Neutral**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-27 05:16
-   - 摘要：Ford: Cutting Costs With Earnings Stuck In Neutral.
-   - 链接：https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral
+5. **Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-27 08:20
+   - 摘要：Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers.
+   - 链接：https://seekingalpha.com/article/4980412-gabelli-cefs-q3-2026-insights-from-growth-portfolio-managers
+6. **Western Asset Diversified Income Fund Inc. Q3 2026 Commentary**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-27 08:10
+   - 摘要：Western Asset Diversified Income Fund Inc. Q3 2026 Commentary.
+   - 链接：https://seekingalpha.com/article/4980411-western-asset-diversified-income-fund-inc-q3-2026-commentary
 
 ## 数码与手机圈（精选 6 条 / 近 7 天共 225 条）
 
-1. **Honor 800 series tipped to include a wide-screen smartphone**
+1. **Vape breathes New Life as Metronome**
+   - 来源：Hackaday ｜ 时间：2026-12-27 08:00
+   - 摘要：To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places.
+   - 链接：https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome
+2. **Honor 800 series tipped to include a wide-screen smartphone**
    - 来源：GSMArena ｜ 时间：2026-12-27 07:07
    - 摘要：Last month, we heard that Honor was testing a wide-screen smartphone with an 8,000 mAh battery, a 6.39" display, and a 200MP primary camera.
    - 链接：https://gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php
-2. **Open Source, Modern Vehicle Tracking**
+3. **Open Source, Modern Vehicle Tracking**
    - 来源：Hackaday ｜ 时间：2026-12-27 05:00
    - 摘要：The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller.
    - 链接：https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking
-3. **2026 Winners and Losers: Google**
+4. **2026 Winners and Losers: Google**
    - 来源：GSMArena ｜ 时间：2026-12-27 04:02
    - 摘要：Damn, 2026 went by fast - is it really December?
    - 链接：https://gsmarena.com/2026_winners_and_losers_google-news-75904.php
-4. **Excuse Me While I Boot My Font**
-   - 来源：Hackaday ｜ 时间：2026-12-27 02:00
-   - 摘要：Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font.
-   - 链接：https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font
 5. **Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]**
    - 来源：9to5Google ｜ 时间：2026-12-27 06:52
    - 摘要：Following Black Friday and Cyber Monday, the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5.

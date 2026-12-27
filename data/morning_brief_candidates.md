@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-27 08:07（上海时间 UTC+8）
-- 数据更新：2026-12-27 08:07（上海时间 UTC+8）
+- 生成时间：2026-12-27 08:26（上海时间 UTC+8）
+- 数据更新：2026-12-27 08:26（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 54 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 53 条）
 
 1. **Tell HN: Everyone is building something and no one is using anything**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 23:10
-   - 摘要：HN 热榜第 5 位 · 1195 分 · 878 条讨论。
+   - 摘要：HN 热榜第 5 位 · 1216 分 · 892 条讨论。
    - 链接：https://news.ycombinator.com/item?id=51061881
 2. **Frontier AI arrives in laptop-sized open models approximately 11 months later**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-27 00:19
-   - 摘要：HN 热榜第 1 位 · 718 分 · 303 条讨论。
+   - 摘要：HN 热榜第 1 位 · 730 分 · 309 条讨论。
    - 链接：https://epoch.ai/data-insights/laptop-open-models-eci-gap ｜ 讨论：https://news.ycombinator.com/item?id=51062875
 3. **Thysrael/Horizon**
    - 来源：GitHub Trending ｜ 时间：2026-12-26 17:25 首次收录
@@ -57,29 +57,29 @@
    - 摘要：Efficient Power Conversion (EPC) has begun mass production of the EPC2375, a 100 V gallium nitride (GaN) FET for high-current power conversion…
    - 链接：https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters
 
-## 国际政治与地缘局势（6 条 / 24h 内共 114 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 115 条）
 
-1. **Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured**
+1. **Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes**
+   - 来源：BBC World ｜ 时间：2026-12-27 08:03
+   - 摘要：How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
+   - 链接：https://bbc.co.uk/news/articles/c98rrdk7p86yo
+2. **Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured**
    - 来源：BBC World ｜ 时间：2026-12-27 07:50
    - 摘要：Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
    - 链接：https://bbc.co.uk/news/articles/c50mmvep8xwzo
-2. **Watch: Korean food is disappearing across the country - the BBC cooks some to find out why**
-   - 来源：BBC World ｜ 时间：2026-12-27 07:06
-   - 摘要：The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.
-   - 链接：https://bbc.co.uk/news/videos/c62kkdd52l3go
 3. **Pakistan Shuts Down Al Jazeera’s Islamabad Bureau**
    - 来源：NYT World ｜ 时间：2026-12-27 06:27
    - 摘要：Officials attributed the move to regulatory violations.
    - 链接：https://nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
    - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau)
-4. **Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**
-   - 来源：NYT World ｜ 时间：2026-12-27 08:02
-   - 摘要：Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.
-   - 链接：https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
-5. **Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses**
+4. **Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses**
    - 来源：Financial Times · World ｜ 时间：2026-12-27 03:48
    - 摘要：Kataib Hizbollah escalates tensions with Ali al-Zaidi as he tries to bring the country’s armed groups under government control.
    - 链接：https://ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1
+5. **Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government**
+   - 来源：NYT World ｜ 时间：2026-12-27 08:02
+   - 摘要：Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.
+   - 链接：https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
 6. **Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack**
    - 来源：The Guardian World ｜ 时间：2026-12-27 07:24
    - 摘要：Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands.
@@ -104,31 +104,32 @@
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-27 02:38
    - 摘要：Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast.
    - 链接：https://marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories
-5. **BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-27 07:55
-   - 链接：https://seekingalpha.com/article/4980409-blackrock-multi-asset-income-portfolio-q3-2026-commentary
-6. **Ford: Cutting Costs With Earnings Stuck In Neutral**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-27 05:16
-   - 链接：https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral
+5. **Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-27 08:20
+   - 链接：https://seekingalpha.com/article/4980412-gabelli-cefs-q3-2026-insights-from-growth-portfolio-managers
+6. **Western Asset Diversified Income Fund Inc. Q3 2026 Commentary**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-27 08:10
+   - 摘要：Western Asset Diversified Income Fund Inc.
+   - 链接：https://seekingalpha.com/article/4980411-western-asset-diversified-income-fund-inc-q3-2026-commentary
 
 ## 数码与手机圈（6 条 / 24h 内共 79 条）
 
-1. **Honor 800 series tipped to include a wide-screen smartphone**
+1. **Vape breathes New Life as Metronome**
+   - 来源：Hackaday ｜ 时间：2026-12-27 08:00
+   - 摘要：To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places.
+   - 链接：https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome
+2. **Honor 800 series tipped to include a wide-screen smartphone**
    - 来源：GSMArena ｜ 时间：2026-12-27 07:07
    - 摘要：Last month, we heard that Honor was testing a wide-screen smartphone with an 8,000 mAh battery, a 6.39" display, and a 200MP primary camera.
    - 链接：https://gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php
-2. **Open Source, Modern Vehicle Tracking**
+3. **Open Source, Modern Vehicle Tracking**
    - 来源：Hackaday ｜ 时间：2026-12-27 05:00
    - 摘要：The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been…
    - 链接：https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking
-3. **2026 Winners and Losers: Google**
+4. **2026 Winners and Losers: Google**
    - 来源：GSMArena ｜ 时间：2026-12-27 04:02
    - 摘要：Damn, 2026 went by fast - is it really December?
    - 链接：https://gsmarena.com/2026_winners_and_losers_google-news-75904.php
-4. **Excuse Me While I Boot My Font**
-   - 来源：Hackaday ｜ 时间：2026-12-27 02:00
-   - 摘要：Want a portable Unix-like OS?
-   - 链接：https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font
 5. **Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale \[Ends Sunday\]**
    - 来源：9to5Google ｜ 时间：2026-12-27 06:52
    - 摘要：Following Black Friday and Cyber Monday, the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series…

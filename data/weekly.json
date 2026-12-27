@@ -1,8 +1,8 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 08:07",
- "total_items_7d": 1129,
+ "updated_at_shanghai": "2026-12-27 08:26",
+ "total_items_7d": 1130,
  "total_selected": 36,
  "categories": [
   {
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 1195 分 · 878 条讨论。",
+     "summary": "HN 热榜第 5 位 · 1216 分 · 892 条讨论。",
      "published_shanghai": "2026-12-26 23:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1495
+     "weekly_score": 2.1362
     },
     {
      "id": "a9af9ae6594c0b33",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 718 分 · 303 条讨论。",
+     "summary": "HN 热榜第 1 位 · 730 分 · 309 条讨论。",
      "published_shanghai": "2026-12-27 00:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1122
+     "weekly_score": 2.1082
     },
     {
      "id": "9490666391e9013b",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0976
+     "weekly_score": 1.0911
     },
     {
      "id": "41bac5d3929253e5",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-27 01:54",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9694
+     "weekly_score": 0.9632
     },
     {
      "id": "d4569617c6a221be",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.953
+     "weekly_score": 0.9472
     },
     {
      "id": "d59d12699da52e02",
@@ -87,7 +87,7 @@
      "published_shanghai": "2026-12-26 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8481
+     "weekly_score": 0.843
     }
    ]
   },
@@ -108,7 +108,7 @@
      "published_shanghai": "2026-12-26 23:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.01
+     "weekly_score": 1.0037
     },
     {
      "id": "885dbced936b766c",
@@ -121,7 +121,7 @@
      "published_shanghai": "2026-12-26 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9988
+     "weekly_score": 0.9926
     },
     {
      "id": "7f99da8325787388",
@@ -134,7 +134,7 @@
      "published_shanghai": "2026-12-26 22:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9808
+     "weekly_score": 0.9748
     },
     {
      "id": "91b43cc492d4ece7",
@@ -147,7 +147,7 @@
      "published_shanghai": "2026-12-27 05:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9476
+     "weekly_score": 0.9414
     },
     {
      "id": "0b45e3586a8813b6",
@@ -160,7 +160,7 @@
      "published_shanghai": "2026-12-27 04:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9367
+     "weekly_score": 0.9306
     },
     {
      "id": "1e61881fa0b6d4bc",
@@ -173,7 +173,7 @@
      "published_shanghai": "2026-12-26 23:20",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9217
+     "weekly_score": 0.9159
     }
    ]
   },
@@ -181,7 +181,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 236,
+   "count_7d": 237,
    "items": [
     {
      "id": "610471bed1a9603f",
@@ -200,7 +200,7 @@
        "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 1.6954
+     "weekly_score": 1.6855
     },
     {
      "id": "faebbe971af8d49b",
@@ -224,7 +224,7 @@
        "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       }
      ],
-     "weekly_score": 1.6893
+     "weekly_score": 1.6794
     },
     {
      "id": "197382f68ac66e08",
@@ -248,7 +248,7 @@
        "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
       }
      ],
-     "weekly_score": 1.6091
+     "weekly_score": 1.6006
     },
     {
      "id": "edff04d742414ddd",
@@ -267,7 +267,7 @@
        "url": "https://aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau"
       }
      ],
-     "weekly_score": 1.6025
+     "weekly_score": 1.592
     },
     {
      "id": "a7d606e57bae35ce",
@@ -286,7 +286,7 @@
        "url": "https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5479
+     "weekly_score": 1.5377
     },
     {
      "id": "601d88d008421aef",
@@ -305,7 +305,7 @@
        "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
       }
      ],
-     "weekly_score": 1.5428
+     "weekly_score": 1.5332
     }
    ]
   },
@@ -347,7 +347,7 @@
        "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 4.1373
+     "weekly_score": 4.1107
     },
     {
      "id": "884e9bbf9febedc8",
@@ -360,7 +360,7 @@
      "published_shanghai": "2026-12-27 05:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0332
+     "weekly_score": 1.0265
     },
     {
      "id": "87932882e1990074",
@@ -373,7 +373,7 @@
      "published_shanghai": "2026-12-27 03:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0101
+     "weekly_score": 1.0036
     },
     {
      "id": "820ac5ce221ed4ca",
@@ -386,33 +386,33 @@
      "published_shanghai": "2026-12-27 02:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9834
+     "weekly_score": 0.9772
     },
     {
-     "id": "3eb7a9711b861fd7",
-     "title": "BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary",
-     "url": "https://seekingalpha.com/article/4980409-blackrock-multi-asset-income-portfolio-q3-2026-commentary",
+     "id": "bd428e391b5b1aba",
+     "title": "Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers",
+     "url": "https://seekingalpha.com/article/4980412-gabelli-cefs-q3-2026-insights-from-growth-portfolio-managers",
      "source_name": "Seeking Alpha",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary.",
-     "published_shanghai": "2026-12-27 07:55",
+     "summary": "Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers.",
+     "published_shanghai": "2026-12-27 08:20",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8962
+     "weekly_score": 0.898
     },
     {
-     "id": "708c75421ccea02b",
-     "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
-     "url": "https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral",
+     "id": "99d56ca50fc2855d",
+     "title": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary",
+     "url": "https://seekingalpha.com/article/4980411-western-asset-diversified-income-fund-inc-q3-2026-commentary",
      "source_name": "Seeking Alpha",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Ford: Cutting Costs With Earnings Stuck In Neutral.",
-     "published_shanghai": "2026-12-27 05:16",
+     "summary": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary.",
+     "published_shanghai": "2026-12-27 08:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8487
+     "weekly_score": 0.8949
     }
    ]
   },
@@ -422,6 +422,19 @@
    "short": "数码手机",
    "count_7d": 225,
    "items": [
+    {
+     "id": "d0ae37e143a0c903",
+     "title": "Vape breathes New Life as Metronome",
+     "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places.",
+     "published_shanghai": "2026-12-27 08:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9911
+    },
     {
      "id": "8e0d68f0357e21c8",
      "title": "Honor 800 series tipped to include a wide-screen smartphone",
@@ -433,7 +446,7 @@
      "published_shanghai": "2026-12-27 07:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9794
+     "weekly_score": 0.973
     },
     {
      "id": "7dba4d8f7dd2077a",
@@ -446,7 +459,7 @@
      "published_shanghai": "2026-12-27 05:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9379
+     "weekly_score": 0.9318
     },
     {
      "id": "5960e83a620de0c8",
@@ -459,20 +472,7 @@
      "published_shanghai": "2026-12-27 04:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9196
-    },
-    {
-     "id": "5f80ca46c924fbae",
-     "title": "Excuse Me While I Boot My Font",
-     "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font.",
-     "published_shanghai": "2026-12-27 02:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8828
+     "weekly_score": 0.9136
     },
     {
      "id": "bd8ab6fa6e67e3b8",
@@ -485,7 +485,7 @@
      "published_shanghai": "2026-12-27 06:52",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8769
+     "weekly_score": 0.8712
     },
     {
      "id": "a68a2491855658de",
@@ -498,7 +498,7 @@
      "published_shanghai": "2026-12-27 05:45",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8573
+     "weekly_score": 0.8517
     }
    ]
   },
@@ -519,7 +519,7 @@
      "published_shanghai": "2026-12-27 07:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9845
+     "weekly_score": 0.978
     },
     {
      "id": "439312978f447e05",
@@ -532,7 +532,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9428
+     "weekly_score": 0.9371
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -545,7 +545,7 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7567
+     "weekly_score": 0.7522
     },
     {
      "id": "506fe98031caeb90",
@@ -558,7 +558,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7122
+     "weekly_score": 0.7083
     },
     {
      "id": "282bb301c6660eeb",
@@ -571,7 +571,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7105
+     "weekly_score": 0.7067
     },
     {
      "id": "233e8be78a4b0df8",
@@ -584,7 +584,7 @@
      "published_shanghai": "2026-12-27 01:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7013
+     "weekly_score": 0.6969
     }
    ]
   }
