@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 14:30",
- "total_items_7d": 1130,
+ "updated_at_shanghai": "2026-12-27 17:25",
+ "total_items_7d": 1129,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 283,
+   "count_7d": 284,
    "items": [
     {
      "id": "a9af9ae6594c0b33",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 934 分 · 381 条讨论。",
+     "summary": "HN 热榜第 2 位 · 1020 分 · 400 条讨论。",
      "published_shanghai": "2026-12-27 00:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0177
+     "weekly_score": 1.9278
     },
     {
-     "id": "76ae0a6247fe05a8",
-     "title": "Tell HN: Everyone is building something and no one is using anything",
-     "url": "https://news.ycombinator.com/item?id=51061881",
+     "id": "b87a3d2adaf4ebf9",
+     "title": "Dav1d 1.6.0 Concorde",
+     "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 8 位 · 1566 分 · 1099 条讨论。",
-     "published_shanghai": "2026-12-26 23:10",
+     "summary": "HN 热榜第 1 位 · 84 分 · 11 条讨论。",
+     "published_shanghai": "2026-12-27 14:48",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.818
+     "weekly_score": 1.797
     },
     {
      "id": "9490666391e9013b",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9786
+     "weekly_score": 0.9311
     },
     {
      "id": "41bac5d3929253e5",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-27 01:54",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8564
+     "weekly_score": 0.8112
     },
     {
      "id": "d4569617c6a221be",
@@ -74,7 +74,7 @@
      "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8469
+     "weekly_score": 0.8044
     },
     {
      "id": "c5111a621192dac6",
@@ -98,30 +98,30 @@
    "count_7d": 222,
    "items": [
     {
-     "id": "a2ee93f0d6e44311",
-     "title": "雅培宣布召回部分治疗用营养品",
-     "url": "https://36kr.com/newsflashes/4130023799580420",
+     "id": "74dc2350ed43c006",
+     "title": "东方甄选推出三款自营白酒",
+     "url": "https://36kr.com/newsflashes/4130259327887106",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "美国食品和药物管理局12月26日发布公告说，雅培制药有限公司23日宣布自愿召回存在变质风险的52批次治疗用营养品。",
-     "published_shanghai": "2026-12-27 14:11",
+     "summary": "12月26日，东方甄选举办白酒联合发布会，推出三款自营白酒：与宝丰酒业联名的清香型、与泸州老窖联名的浓香型、与珍酒联名的酱香型。",
+     "published_shanghai": "2026-12-27 17:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0927
+     "weekly_score": 1.0991
     },
     {
-     "id": "97523ada42efea5b",
-     "title": "机构：HBM需求不再高度依赖英伟达，三星、海力士竞争将加剧",
-     "url": "https://36kr.com/newsflashes/4129973515757313",
+     "id": "bdbc856e198cbaa1",
+     "title": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude",
+     "url": "https://36kr.com/newsflashes/4130159389533957",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。",
-     "published_shanghai": "2026-12-27 13:50",
+     "summary": "将尚未公开的科研构想告诉人工智能（AI），随后竟收到AI开发企业员工发来的与自己科研构想存在明显重合的电子邮件。",
+     "published_shanghai": "2026-12-27 17:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0847
+     "weekly_score": 1.095
     },
     {
      "id": "ecc5c9d88c907955",
@@ -134,7 +134,7 @@
      "published_shanghai": "2026-12-27 12:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9548
+     "weekly_score": 0.9
     },
     {
      "id": "cb1ef34d2c489288",
@@ -147,7 +147,7 @@
      "published_shanghai": "2026-12-27 12:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9548
+     "weekly_score": 0.9
     },
     {
      "id": "37eaadcca7c0db96",
@@ -160,7 +160,7 @@
      "published_shanghai": "2026-12-26 23:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8945
+     "weekly_score": 0.8483
     },
     {
      "id": "885dbced936b766c",
@@ -173,7 +173,7 @@
      "published_shanghai": "2026-12-26 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8851
+     "weekly_score": 0.8396
     }
    ]
   },
@@ -181,7 +181,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 236,
+   "count_7d": 233,
    "items": [
     {
      "id": "214b8e7ab6f13b79",
@@ -191,9 +191,14 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "published_shanghai": "2026-12-27 13:17",
-     "cluster_count": 4,
+     "published_shanghai": "2026-12-27 14:48",
+     "cluster_count": 5,
      "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Israeli military kills Hezbollah commander, group says",
+       "url": "https://cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+      },
       {
        "source_name": "The Guardian World",
        "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
@@ -210,7 +215,88 @@
        "url": "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
       }
      ],
-     "weekly_score": 3.4587
+     "weekly_score": 4.6449
+    },
+    {
+     "id": "ced7fcccf8e76b64",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "url": "https://npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "source_name": "NPR World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years.",
+     "published_shanghai": "2026-12-27 15:31",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+       "url": "https://aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Serbia to hold presidential election",
+       "url": "https://france24.com/en/serbia-to-hold-presidential-election"
+      }
+     ],
+     "weekly_score": 2.052
+    },
+    {
+     "id": "8e89d002989b20f7",
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://bbc.co.uk/news/articles/c50mmvep8xwzo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+     "published_shanghai": "2026-12-27 17:13",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+       "url": "https://cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html"
+      }
+     ],
+     "weekly_score": 1.8024
+    },
+    {
+     "id": "9cd251c639fe1756",
+     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+     "url": "https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.",
+     "published_shanghai": "2026-12-27 15:17",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Clashes erupt at anti-government protests in Israel",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel"
+      }
+     ],
+     "weekly_score": 1.5872
+    },
+    {
+     "id": "117aef9ef494962c",
+     "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+     "url": "https://aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+     "published_shanghai": "2026-12-27 15:17",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Ex PM Hasina to return to Bangladesh on Monday",
+       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+      }
+     ],
+     "weekly_score": 1.4427
     },
     {
      "id": "610471bed1a9603f",
@@ -229,88 +315,7 @@
        "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 1.5151
-    },
-    {
-     "id": "faebbe971af8d49b",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "url": "https://theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area.",
-     "published_shanghai": "2026-12-26 15:15",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "NPR World",
-       "title": "Boko Haram attack kills dozens of Chadian soldiers",
-       "url": "https://npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-       "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-      }
-     ],
-     "weekly_score": 1.5099
-    },
-    {
-     "id": "9cd251c639fe1756",
-     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-     "url": "https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.",
-     "published_shanghai": "2026-12-27 08:02",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Clashes erupt at anti-government protests in Israel",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel"
-      }
-     ],
-     "weekly_score": 1.4543
-    },
-    {
-     "id": "601d88d008421aef",
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "url": "https://bbc.co.uk/news/articles/cqrkk011ggjno",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-     "published_shanghai": "2026-12-27 00:14",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Ex PM Hasina to return to Bangladesh on Monday",
-       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
-      }
-     ],
-     "weekly_score": 1.3655
-    },
-    {
-     "id": "a7d606e57bae35ce",
-     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-     "url": "https://nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
-     "published_shanghai": "2026-12-27 04:45",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Houthi Attack Kills Two in Saudi Capital",
-       "url": "https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.3634
+     "weekly_score": 1.4427
     }
    ]
   },
@@ -318,7 +323,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 120,
+   "count_7d": 119,
    "items": [
     {
      "id": "003a6c5763fd4dc2",
@@ -352,7 +357,20 @@
        "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 3.6473
+     "weekly_score": 3.451
+    },
+    {
+     "id": "15d87e47db0e3a48",
+     "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+     "url": "https://ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv.",
+     "published_shanghai": "2026-12-27 15:49",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1609
     },
     {
      "id": "93b7b7df747f470b",
@@ -365,7 +383,7 @@
      "published_shanghai": "2026-12-27 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1631
+     "weekly_score": 1.096
     },
     {
      "id": "01ef26b1d634e682",
@@ -378,7 +396,7 @@
      "published_shanghai": "2026-12-27 10:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.094
+     "weekly_score": 1.0323
     },
     {
      "id": "a896b4855e0a4ade",
@@ -391,7 +409,7 @@
      "published_shanghai": "2026-12-27 10:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.094
+     "weekly_score": 1.0323
     },
     {
      "id": "fe77d458bdc8b4a4",
@@ -404,20 +422,7 @@
      "published_shanghai": "2026-12-27 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0884
-    },
-    {
-     "id": "87932882e1990074",
-     "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-     "url": "https://marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-     "published_shanghai": "2026-12-27 03:58",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8906
+     "weekly_score": 1.0252
     }
    ]
   },
@@ -425,8 +430,34 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 226,
+   "count_7d": 227,
    "items": [
+    {
+     "id": "e80916df5068e229",
+     "title": "Emulating the Fairchild F8 processor with an AVR",
+     "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend.",
+     "published_shanghai": "2026-12-27 17:10",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9948
+    },
+    {
+     "id": "cb908ed2e2cf54a5",
+     "title": "Ulefone Armor 35 Pro hands-on",
+     "url": "https://gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Rugged phones have been the unorthodox proving ground, embracing maximalist “everything but the kitchen-sink” engineering that mainstream brands wouldn't dare touch.",
+     "published_shanghai": "2026-12-27 17:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9919
+    },
     {
      "id": "d513c1ccd55d5123",
      "title": "Portable 64 is Getting Real Hardware",
@@ -438,7 +469,7 @@
      "published_shanghai": "2026-12-27 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9896
+     "weekly_score": 0.9321
     },
     {
      "id": "a1091db36be638d3",
@@ -451,33 +482,7 @@
      "published_shanghai": "2026-12-27 13:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9799
-    },
-    {
-     "id": "9ef777eba629b0bd",
-     "title": "Almighty Magnet Leads The Field",
-     "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Artist’s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800\" /> Zenno Astronautics are putting a new spin on satellite.",
-     "published_shanghai": "2026-12-27 11:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9306
-    },
-    {
-     "id": "a3df60191206cc41",
-     "title": "Huawei Watch 6 46mm review",
-     "url": "https://gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Huawei's smartwatch collection is a bit crazy.",
-     "published_shanghai": "2026-12-27 10:07",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9139
+     "weekly_score": 0.9232
     },
     {
      "id": "23ef6229014456c3",
@@ -490,20 +495,20 @@
      "published_shanghai": "2026-12-27 12:47",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8687
+     "weekly_score": 0.8186
     },
     {
-     "id": "45d6d7247049d650",
-     "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
-     "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on",
-     "source_name": "9to5Mac",
+     "id": "a3f24b5f2fceea20",
+     "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+     "url": "https://macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago",
+     "source_name": "MacRumors",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Belkin is now offering two new semi solid state batteries for your iPhone.",
-     "published_shanghai": "2026-12-27 10:12",
+     "summary": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music.",
+     "published_shanghai": "2026-12-27 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.824
+     "weekly_score": 0.793
     }
    ]
   },
@@ -511,8 +516,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 43,
+   "count_7d": 44,
    "items": [
+    {
+     "id": "e1a8edcee8682d8a",
+     "title": "科学不存在了？和毕导一起找出AI视频！",
+     "url": "https://www.youtube.com/watch?v=93CwRygfti4",
+     "source_name": "影视飓风 Mediastorm",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "现在 AI 生成的视频越来越离谱了，这次我们找来了一些看起来有点不科学的视频，还请来了做了10年科普的毕导！我们想和你一起挑战一下，究竟这些视频，哪些是实拍，哪些是 AI 生成的？如果你喜欢这期视频，也欢迎分享给你的朋友们一起挑战一下～ 我们的其他频道也在持续更新更多有趣的内容，欢迎订阅关注～⬇️ https://www.youtube.com/@One-In-a-Billion https://www.youtube.com/@STORMCREW-YSJF https://www.youtube.com/@MediaStorm_en…",
+     "published_shanghai": "2026-12-27 12:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9847
+    },
     {
      "id": "bd1b88eef50fe791",
      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -524,7 +542,7 @@
      "published_shanghai": "2026-12-27 07:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.865
+     "weekly_score": 0.8172
     },
     {
      "id": "439312978f447e05",
@@ -537,7 +555,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8382
+     "weekly_score": 0.7964
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -550,7 +568,7 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6743
+     "weekly_score": 0.6413
     },
     {
      "id": "506fe98031caeb90",
@@ -563,7 +581,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6411
+     "weekly_score": 0.6126
     },
     {
      "id": "282bb301c6660eeb",
@@ -576,20 +594,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6397
-    },
-    {
-     "id": "233e8be78a4b0df8",
-     "title": "I am sorry for Everything I said about Tesla",
-     "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
-     "source_name": "JerryRigEverything",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "I am sorry for Everything I said about Tesla - I was a pawn - and I apologize.",
-     "published_shanghai": "2026-12-27 01:38",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6197
+     "weekly_score": 0.6113
     }
    ]
   }
