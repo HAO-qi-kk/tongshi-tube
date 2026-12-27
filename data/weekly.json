@@ -1,7 +1,7 @@
 {
  "week_id": "2026-W52",
  "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 11:37",
+ "updated_at_shanghai": "2026-12-27 14:30",
  "total_items_7d": 1130,
  "total_selected": 36,
  "categories": [
@@ -9,21 +9,8 @@
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 282,
+   "count_7d": 283,
    "items": [
-    {
-     "id": "76ae0a6247fe05a8",
-     "title": "Tell HN: Everyone is building something and no one is using anything",
-     "url": "https://news.ycombinator.com/item?id=51061881",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 3 位 · 1421 分 · 1019 条讨论。",
-     "published_shanghai": "2026-12-26 23:10",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.0707
-    },
     {
      "id": "a9af9ae6594c0b33",
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -31,11 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 840 分 · 357 条讨论。",
+     "summary": "HN 热榜第 1 位 · 934 分 · 381 条讨论。",
      "published_shanghai": "2026-12-27 00:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0621
+     "weekly_score": 2.0177
+    },
+    {
+     "id": "76ae0a6247fe05a8",
+     "title": "Tell HN: Everyone is building something and no one is using anything",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 8 位 · 1566 分 · 1099 条讨论。",
+     "published_shanghai": "2026-12-26 23:10",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.818
     },
     {
      "id": "9490666391e9013b",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-26 17:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0297
+     "weekly_score": 0.9786
     },
     {
      "id": "41bac5d3929253e5",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-27 01:54",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9049
+     "weekly_score": 0.8564
     },
     {
      "id": "d4569617c6a221be",
@@ -74,20 +74,20 @@
      "published_shanghai": "2026-12-26 20:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8925
+     "weekly_score": 0.8469
     },
     {
-     "id": "d59d12699da52e02",
-     "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
-     "url": "https://infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
+     "id": "c5111a621192dac6",
+     "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+     "url": "https://infoq.cn/article/aBUev7R3SXzZWBYyreK4",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包。",
-     "published_shanghai": "2026-12-26 19:00",
+     "summary": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表。",
+     "published_shanghai": "2026-12-27 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7949
+     "weekly_score": 0.792
     }
    ]
   },
@@ -95,33 +95,59 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 223,
+   "count_7d": 222,
    "items": [
     {
-     "id": "13d36632477f88f3",
-     "title": "吉利星座完成一期组网收官 有能力向全球用户提供通信服务",
-     "url": "https://36kr.com/newsflashes/4129916035999492",
+     "id": "a2ee93f0d6e44311",
+     "title": "雅培宣布召回部分治疗用营养品",
+     "url": "https://36kr.com/newsflashes/4130023799580420",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "捷龙三号运载火箭成功发射一箭12星，至此，吉利星座一期规划的72颗卫星全部部署完成，我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。",
-     "published_shanghai": "2026-12-27 11:27",
+     "summary": "美国食品和药物管理局12月26日发布公告说，雅培制药有限公司23日宣布自愿召回存在变质风险的52批次治疗用营养品。",
+     "published_shanghai": "2026-12-27 14:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0963
+     "weekly_score": 1.0927
     },
     {
-     "id": "e926114ab825c2f0",
-     "title": "中证协建议：完善央行工具配套，支持平准基金稳市能力",
-     "url": "https://36kr.com/newsflashes/4129864573789958",
+     "id": "97523ada42efea5b",
+     "title": "机构：HBM需求不再高度依赖英伟达，三星、海力士竞争将加剧",
+     "url": "https://36kr.com/newsflashes/4129973515757313",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》。",
-     "published_shanghai": "2026-12-27 11:20",
+     "summary": "市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。",
+     "published_shanghai": "2026-12-27 13:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0935
+     "weekly_score": 1.0847
+    },
+    {
+     "id": "ecc5c9d88c907955",
+     "title": "Hongxin Electronics Unit, Zhejiang Lab and Partner Plan Linked Space AI Constellations",
+     "url": "https://pandaily.com/hongxin-electronics-space-ai-computing-constellation-cooperation",
+     "source_name": "Pandaily",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Hongxin Electronics' computing unit, an Xiamen satellite company and Zhejiang Lab agreed to link two space computing constellations and develop 11 satellites.",
+     "published_shanghai": "2026-12-27 12:16",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9548
+    },
+    {
+     "id": "cb1ef34d2c489288",
+     "title": "EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN",
+     "url": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
+     "source_name": "Pandaily",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "EngineAI says robots using its AWKN model can get on and off escalators on their own, using spatial memory and foothold prediction.",
+     "published_shanghai": "2026-12-27 12:16",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9548
     },
     {
      "id": "37eaadcca7c0db96",
@@ -134,7 +160,7 @@
      "published_shanghai": "2026-12-26 23:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9441
+     "weekly_score": 0.8945
     },
     {
      "id": "885dbced936b766c",
@@ -147,33 +173,7 @@
      "published_shanghai": "2026-12-26 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.934
-    },
-    {
-     "id": "7f99da8325787388",
-     "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
-     "url": "https://theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday.",
-     "published_shanghai": "2026-12-26 22:04",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9176
-    },
-    {
-     "id": "91b43cc492d4ece7",
-     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-     "source_name": "TechCrunch",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-     "published_shanghai": "2026-12-27 05:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8828
+     "weekly_score": 0.8851
     }
    ]
   },
@@ -181,26 +181,36 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 237,
+   "count_7d": 236,
    "items": [
     {
      "id": "214b8e7ab6f13b79",
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "title": "Hezbollah's top military commander killed in Israeli air strike",
      "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "published_shanghai": "2026-12-27 08:38",
-     "cluster_count": 2,
+     "published_shanghai": "2026-12-27 13:17",
+     "cluster_count": 4,
      "related_links": [
       {
+       "source_name": "The Guardian World",
+       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+       "url": "https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+      },
+      {
        "source_name": "Al Jazeera",
-       "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-       "url": "https://aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+       "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+       "url": "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
       }
      ],
-     "weekly_score": 1.7017
+     "weekly_score": 3.4587
     },
     {
      "id": "610471bed1a9603f",
@@ -219,7 +229,7 @@
        "url": "https://france24.com/en/peru-mudslide-death-toll-rises-to-73"
       }
      ],
-     "weekly_score": 1.5924
+     "weekly_score": 1.5151
     },
     {
      "id": "faebbe971af8d49b",
@@ -243,7 +253,7 @@
        "url": "https://france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
       }
      ],
-     "weekly_score": 1.5867
+     "weekly_score": 1.5099
     },
     {
      "id": "9cd251c639fe1756",
@@ -262,31 +272,26 @@
        "url": "https://aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel"
       }
      ],
-     "weekly_score": 1.5411
+     "weekly_score": 1.4543
     },
     {
-     "id": "197382f68ac66e08",
-     "title": "Finland says downed object was probably a Russian cruise missile",
-     "url": "https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "601d88d008421aef",
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "url": "https://bbc.co.uk/news/articles/cqrkk011ggjno",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.",
-     "published_shanghai": "2026-12-26 07:29",
-     "cluster_count": 3,
+     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "published_shanghai": "2026-12-27 00:14",
+     "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "NYT World",
-       "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-       "url": "https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-      },
-      {
-       "source_name": "CNBC Top News",
-       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-       "url": "https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+       "source_name": "France 24",
+       "title": "Ex PM Hasina to return to Bangladesh on Monday",
+       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
       }
      ],
-     "weekly_score": 1.5192
+     "weekly_score": 1.3655
     },
     {
      "id": "a7d606e57bae35ce",
@@ -305,7 +310,7 @@
        "url": "https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4426
+     "weekly_score": 1.3634
     }
    ]
   },
@@ -313,7 +318,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 118,
+   "count_7d": 120,
    "items": [
     {
      "id": "003a6c5763fd4dc2",
@@ -347,7 +352,20 @@
        "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 3.8584
+     "weekly_score": 3.6473
+    },
+    {
+     "id": "93b7b7df747f470b",
+     "title": "Inside Ukraine’s $12bn scam call centre industry",
+     "url": "https://ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job.",
+     "published_shanghai": "2026-12-27 13:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1631
     },
     {
      "id": "01ef26b1d634e682",
@@ -360,7 +378,7 @@
      "published_shanghai": "2026-12-27 10:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1603
+     "weekly_score": 1.094
     },
     {
      "id": "a896b4855e0a4ade",
@@ -373,20 +391,20 @@
      "published_shanghai": "2026-12-27 10:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1603
+     "weekly_score": 1.094
     },
     {
-     "id": "884e9bbf9febedc8",
-     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-     "url": "https://cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "id": "fe77d458bdc8b4a4",
+     "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+     "url": "https://cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-     "published_shanghai": "2026-12-27 05:04",
+     "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+     "published_shanghai": "2026-12-27 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9628
+     "weekly_score": 1.0884
     },
     {
      "id": "87932882e1990074",
@@ -399,20 +417,7 @@
      "published_shanghai": "2026-12-27 03:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9419
-    },
-    {
-     "id": "820ac5ce221ed4ca",
-     "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-     "url": "https://marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast.",
-     "published_shanghai": "2026-12-27 02:38",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9177
+     "weekly_score": 0.8906
     }
    ]
   },
@@ -420,8 +425,34 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 227,
+   "count_7d": 226,
    "items": [
+    {
+     "id": "d513c1ccd55d5123",
+     "title": "Portable 64 is Getting Real Hardware",
+     "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since.",
+     "published_shanghai": "2026-12-27 14:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9896
+    },
+    {
+     "id": "a1091db36be638d3",
+     "title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+     "url": "https://gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far.",
+     "published_shanghai": "2026-12-27 13:32",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9799
+    },
     {
      "id": "9ef777eba629b0bd",
      "title": "Almighty Magnet Leads The Field",
@@ -433,7 +464,7 @@
      "published_shanghai": "2026-12-27 11:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9873
+     "weekly_score": 0.9306
     },
     {
      "id": "a3df60191206cc41",
@@ -446,33 +477,20 @@
      "published_shanghai": "2026-12-27 10:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9693
+     "weekly_score": 0.9139
     },
     {
-     "id": "d0ae37e143a0c903",
-     "title": "Vape breathes New Life as Metronome",
-     "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome",
-     "source_name": "Hackaday",
+     "id": "23ef6229014456c3",
+     "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+     "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box",
+     "source_name": "9to5Mac",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places.",
-     "published_shanghai": "2026-12-27 08:00",
+     "summary": "Apple is bringing blind boxes to its New Year sale in Japan.",
+     "published_shanghai": "2026-12-27 12:47",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9283
-    },
-    {
-     "id": "8e0d68f0357e21c8",
-     "title": "Honor 800 series tipped to include a wide-screen smartphone",
-     "url": "https://gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Last month, we heard that Honor was testing a wide-screen smartphone with an 8,000 mAh battery, a 6.39\" display, and a 200MP primary camera.",
-     "published_shanghai": "2026-12-27 07:07",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9117
+     "weekly_score": 0.8687
     },
     {
      "id": "45d6d7247049d650",
@@ -485,20 +503,7 @@
      "published_shanghai": "2026-12-27 10:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.874
-    },
-    {
-     "id": "bc633c3de5d1963e",
-     "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
-     "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak",
-     "source_name": "9to5Google",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window.",
-     "published_shanghai": "2026-12-27 10:05",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8717
+     "weekly_score": 0.824
     }
    ]
   },
@@ -519,7 +524,7 @@
      "published_shanghai": "2026-12-27 07:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9163
+     "weekly_score": 0.865
     },
     {
      "id": "439312978f447e05",
@@ -532,7 +537,7 @@
      "published_shanghai": "2026-12-26 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8831
+     "weekly_score": 0.8382
     },
     {
      "id": "d5c8c3cdf7f305a2",
@@ -545,7 +550,7 @@
      "published_shanghai": "2026-12-26 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7097
+     "weekly_score": 0.6743
     },
     {
      "id": "506fe98031caeb90",
@@ -558,7 +563,7 @@
      "published_shanghai": "2026-12-26 09:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6716
+     "weekly_score": 0.6411
     },
     {
      "id": "282bb301c6660eeb",
@@ -571,7 +576,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6701
+     "weekly_score": 0.6397
     },
     {
      "id": "233e8be78a4b0df8",
@@ -584,7 +589,7 @@
      "published_shanghai": "2026-12-27 01:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6548
+     "weekly_score": 0.6197
     }
    ]
   }

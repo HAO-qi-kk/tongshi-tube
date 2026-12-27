@@ -1,19 +1,19 @@
 # 通事硬核周报 · 2026-W52
 
 - 统计周期：2026-12-21 至 2026-12-27（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-27 11:37（上海时间 UTC+8）
+- 更新时间：2026-12-27 14:30（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 282 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 283 条）
 
-1. **Tell HN: Everyone is building something and no one is using anything**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 23:10
-   - 摘要：HN 热榜第 3 位 · 1421 分 · 1019 条讨论。
-   - 链接：https://news.ycombinator.com/item?id=51061881
-2. **Frontier AI arrives in laptop-sized open models approximately 11 months later**
+1. **Frontier AI arrives in laptop-sized open models approximately 11 months later**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-27 00:19
-   - 摘要：HN 热榜第 1 位 · 840 分 · 357 条讨论。
+   - 摘要：HN 热榜第 1 位 · 934 分 · 381 条讨论。
    - 链接：https://epoch.ai/data-insights/laptop-open-models-eci-gap
+2. **Tell HN: Everyone is building something and no one is using anything**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-26 23:10
+   - 摘要：HN 热榜第 8 位 · 1566 分 · 1099 条讨论。
+   - 链接：https://news.ycombinator.com/item?id=51061881
 3. **Thysrael/Horizon**
    - 来源：GitHub Trending ｜ 时间：2026-12-26 17:25
    - 摘要：Python · 1,276 stars today 📡 Your own AI-powered news radar.
@@ -26,45 +26,45 @@
    - 来源：GitHub Trending ｜ 时间：2026-12-26 20:27
    - 摘要：C++ · 207 stars today Google's Operations Research tools.
    - 链接：https://github.com/google/or-tools
-6. **Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-26 19:00
-   - 摘要：Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包。
-   - 链接：https://infoq.cn/article/ULVwZZPfiRdGxxHRyAru
+6. **Cloudsmith 发布面向智能体技能治理的 AI 技能注册表**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-27 19:00
+   - 摘要：Cloudsmith 发布面向智能体技能治理的 AI 技能注册表。
+   - 链接：https://infoq.cn/article/aBUev7R3SXzZWBYyreK4
 
-## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 223 条）
+## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 222 条）
 
-1. **吉利星座完成一期组网收官 有能力向全球用户提供通信服务**
-   - 来源：36氪 ｜ 时间：2026-12-27 11:27
-   - 摘要：捷龙三号运载火箭成功发射一箭12星，至此，吉利星座一期规划的72颗卫星全部部署完成，我国商业航天企业自主建设的低轨卫星物联网星座完成一期组网，形成面向全球用户提供通信服务的能力。
-   - 链接：https://36kr.com/newsflashes/4129916035999492
-2. **中证协建议：完善央行工具配套，支持平准基金稳市能力**
-   - 来源：36氪 ｜ 时间：2026-12-27 11:20
-   - 摘要：中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》。
-   - 链接：https://36kr.com/newsflashes/4129864573789958
-3. **Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look**
+1. **雅培宣布召回部分治疗用营养品**
+   - 来源：36氪 ｜ 时间：2026-12-27 14:11
+   - 摘要：美国食品和药物管理局12月26日发布公告说，雅培制药有限公司23日宣布自愿召回存在变质风险的52批次治疗用营养品。
+   - 链接：https://36kr.com/newsflashes/4130023799580420
+2. **机构：HBM需求不再高度依赖英伟达，三星、海力士竞争将加剧**
+   - 来源：36氪 ｜ 时间：2026-12-27 13:50
+   - 摘要：市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。
+   - 链接：https://36kr.com/newsflashes/4129973515757313
+3. **Hongxin Electronics Unit, Zhejiang Lab and Partner Plan Linked Space AI Constellations**
+   - 来源：Pandaily ｜ 时间：2026-12-27 12:16
+   - 摘要：Hongxin Electronics' computing unit, an Xiamen satellite company and Zhejiang Lab agreed to link two space computing constellations and develop 11 satellites.
+   - 链接：https://pandaily.com/hongxin-electronics-space-ai-computing-constellation-cooperation
+4. **EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN**
+   - 来源：Pandaily ｜ 时间：2026-12-27 12:16
+   - 摘要：EngineAI says robots using its AWKN model can get on and off escalators on their own, using spatial memory and foothold prediction.
+   - 链接：https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory
+5. **Dell Pro 7 Rechargeable Compact Keyboard & Mouse Quick Look**
    - 来源：ServeTheHome ｜ 时间：2026-12-26 23:34
    - 摘要：Today we are taking a quick look at Dell's Pro 7 Rechargeable Compact Keyboard and Mouse, which offer Bluetooth plus USB RF dongle connectivity for the supercapacitor-powered peripherals.
    - 链接：https://servethehome.com/dell-pro-7-rechargeable-compact-keyboard-mouse-quick-look
-4. **Our 11 Favorite Videogames of 2026**
+6. **Our 11 Favorite Videogames of 2026**
    - 来源：The Information ｜ 时间：2026-12-26 23:00
    - 摘要：Even as early as the 1980s, it had become a journalistic cliche to invoke the economic milestones of videogames—“more profit than all of Hollywood combined!”
    - 链接：https://theinformation.com/articles/11-favorite-videogames-2026
-5. **Amazon in Talks With Meta, OpenAI on Agent Access, Report Says**
-   - 来源：The Information ｜ 时间：2026-12-26 22:04
-   - 摘要：Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday.
-   - 链接：https://theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says
-6. **North Korean crypto hacks are reportedly powered by AI and social engineering**
-   - 来源：TechCrunch ｜ 时间：2026-12-27 05:30
-   - 摘要：vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
-   - 链接：https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 237 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 236 条）
 
-1. **Hezbollah's top military commander targeted in air strike, Israel says** 【多源 · 2 家报道】
-   - 来源：BBC World ｜ 时间：2026-12-27 08:38
+1. **Hezbollah's top military commander killed in Israeli air strike** 【多源 · 4 家报道】
+   - 来源：BBC World ｜ 时间：2026-12-27 13:17
    - 摘要：It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
    - 链接：https://bbc.co.uk/news/articles/cw5yy4l24873o
-   - 关联报道：[Al Jazeera](https://aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut)
+   - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire)；[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2)；[France 24](https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut)
 2. **Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70** 【多源 · 3 家报道】
    - 来源：The Guardian World ｜ 时间：2026-12-26 15:27
    - 摘要：El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the.
@@ -80,71 +80,71 @@
    - 摘要：Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.
    - 链接：https://nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
    - 关联报道：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel)
-5. **Finland says downed object was probably a Russian cruise missile** 【多源 · 3 家报道】
-   - 来源：Financial Times · World ｜ 时间：2026-12-26 07:29
-   - 摘要：Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv.
-   - 链接：https://ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1
-   - 关联报道：[NYT World](https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html)；[CNBC Top News](https://cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html)
+5. **Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return** 【多源 · 2 家报道】
+   - 来源：BBC World ｜ 时间：2026-12-27 00:14
+   - 摘要：Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
+   - 链接：https://bbc.co.uk/news/articles/cqrkk011ggjno
+   - 关联报道：[France 24](https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday)
 6. **Two Killed in Houthi Attack on Saudi Capital, Authorities Say** 【多源 · 2 家报道】
    - 来源：NYT World ｜ 时间：2026-12-27 04:45
    - 摘要：Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.
    - 链接：https://nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
    - 关联报道：[WSJ World News](https://wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 118 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 120 条）
 
 1. **Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends** 【多源 · 5 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-27 04:05
    - 摘要：The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.
    - 链接：https://cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html
    - 关联报道：[NYT World](https://nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html)；[The Guardian World](https://theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia)；[France 24](https://france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends)；[NPR World](https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends)
-2. **Your Home Insurance Claim Was Denied. Here’s What to Do Next.**
+2. **Inside Ukraine’s $12bn scam call centre industry**
+   - 来源：Financial Times ｜ 时间：2026-12-27 13:00
+   - 摘要：In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job.
+   - 链接：https://ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1
+3. **Your Home Insurance Claim Was Denied. Here’s What to Do Next.**
    - 来源：WSJ Markets ｜ 时间：2026-12-27 10:00
    - 摘要：Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.
    - 链接：https://wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main
-3. **Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.**
+4. **Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.**
    - 来源：WSJ Markets ｜ 时间：2026-12-27 10:00
    - 摘要：Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.
    - 链接：https://wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main
-4. **U.S. Navy warship spotted off Cuba as fears of a strike grow**
-   - 来源：CNBC Top News ｜ 时间：2026-12-27 05:04
-   - 摘要：Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.
-   - 链接：https://cnbc.com/2026/12/26/us-cuba-navy-warship.html
-5. **‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement**
+5. **China's lookalike cars are forcing Western automakers into a fight on two fronts**
+   - 来源：CNBC Top News ｜ 时间：2026-12-27 14:00
+   - 摘要：BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.
+   - 链接：https://cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html
+6. **‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement**
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-27 03:58
    - 摘要：Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.
    - 链接：https://marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories
-6. **It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-27 02:38
-   - 摘要：Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast.
-   - 链接：https://marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 227 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 226 条）
 
-1. **Almighty Magnet Leads The Field**
+1. **Portable 64 is Getting Real Hardware**
+   - 来源：Hackaday ｜ 时间：2026-12-27 14:00
+   - 摘要：About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since.
+   - 链接：https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware
+2. **Huawei nova 17 SE battery tipped to reach a new record for the brand**
+   - 来源：GSMArena ｜ 时间：2026-12-27 13:32
+   - 摘要：Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far.
+   - 链接：https://gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php
+3. **Almighty Magnet Leads The Field**
    - 来源：Hackaday ｜ 时间：2026-12-27 11:00
    - 摘要：Artist’s impression of Starburst-1 Credit: Portal Space Systems " data-large-file="https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800" /> Zenno Astronautics are putting a new spin on satellite.
    - 链接：https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field
-2. **Huawei Watch 6 46mm review**
+4. **Huawei Watch 6 46mm review**
    - 来源：GSMArena ｜ 时间：2026-12-27 10:07
    - 摘要：Huawei's smartwatch collection is a bit crazy.
    - 链接：https://gsmarena.com/huawei_watch_6_46mm_review-news-75725.php
-3. **Vape breathes New Life as Metronome**
-   - 来源：Hackaday ｜ 时间：2026-12-27 08:00
-   - 摘要：To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places.
-   - 链接：https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome
-4. **Honor 800 series tipped to include a wide-screen smartphone**
-   - 来源：GSMArena ｜ 时间：2026-12-27 07:07
-   - 摘要：Last month, we heard that Honor was testing a wide-screen smartphone with an 8,000 mAh battery, a 6.39" display, and a 200MP primary camera.
-   - 链接：https://gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php
-5. **Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry**
+5. **Apple brings blind boxes to Japan’s New Year sale with six AirTag cases**
+   - 来源：9to5Mac ｜ 时间：2026-12-27 12:47
+   - 摘要：Apple is bringing blind boxes to its New Year sale in Japan.
+   - 链接：https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box
+6. **Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry**
    - 来源：9to5Mac ｜ 时间：2026-12-27 10:12
    - 摘要：Belkin is now offering two new semi solid state batteries for your iPhone.
    - 链接：https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on
-6. **Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]**
-   - 来源：9to5Google ｜ 时间：2026-12-27 10:05
-   - 摘要：A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window.
-   - 链接：https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 43 条）
 
