@@ -1,41 +1,47 @@
 {
- "week_id": "2026-W52",
- "range_label": "2026-12-21 至 2026-12-27",
- "updated_at_shanghai": "2026-12-27 23:21",
- "total_items_7d": 1130,
+ "week_id": "2026-W53",
+ "range_label": "2026-12-28 至 2027-01-03",
+ "updated_at_shanghai": "2026-12-28 02:23",
+ "total_items_7d": 1123,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 281,
+   "count_7d": 279,
    "items": [
     {
-     "id": "9544241178bea17a",
-     "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-     "url": "https://eprint.iacr.org/2026/3595",
+     "id": "2d05c0423e5cc977",
+     "title": "Windows 3.1 source code leaked",
+     "url": "https://osnews.com/story/147188/windows-3-1-source-code-leaked",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 250 分 · 78 条讨论。",
-     "published_shanghai": "2026-12-27 19:10",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.8792
+     "summary": "HN 热榜第 23 位 · 13 分 · 1 条讨论。",
+     "published_shanghai": "2026-12-28 00:58",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Tom's Hardware",
+       "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+       "url": "https://tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides"
+      }
+     ],
+     "weekly_score": 1.916
     },
     {
-     "id": "3c93c85dd4f9a1ff",
-     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-     "url": "https://tinyapps.org/",
+     "id": "53084d8572030b89",
+     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "url": "https://chunkofcoal.com/posts/gpu-json",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 38 分 · 4 条讨论。",
-     "published_shanghai": "2026-12-27 21:45",
+     "summary": "HN 热榜第 1 位 · 80 分 · 14 条讨论。",
+     "published_shanghai": "2026-12-28 00:51",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.7682
+     "weekly_score": 1.8333
     },
     {
      "id": "d00d272b2b99c11f",
@@ -48,20 +54,20 @@
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3251
+     "weekly_score": 1.2466
     },
     {
-     "id": "c98ecbc1e203e318",
-     "title": "HeyPuter/everything",
-     "url": "https://github.com/HeyPuter/everything",
+     "id": "8abd18d318e8ccc5",
+     "title": "yushui2022/Moltskin-Browser",
+     "url": "https://github.com/yushui2022/Moltskin-Browser",
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 1,465 stars today We're rebuilding and open-sourcing the world’s software from scratch.",
-     "published_shanghai": "2026-12-27 20:26",
+     "summary": "Python · 227 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+     "published_shanghai": "2026-12-28 02:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1595
+     "weekly_score": 1.0853
     },
     {
      "id": "c5111a621192dac6",
@@ -74,7 +80,7 @@
      "published_shanghai": "2026-12-27 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0059
+     "weekly_score": 0.9469
     },
     {
      "id": "66a95b1e74a89e96",
@@ -87,7 +93,7 @@
      "published_shanghai": "2026-12-27 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9858
+     "weekly_score": 0.9285
     }
    ]
   },
@@ -95,20 +101,46 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 224,
+   "count_7d": 225,
    "items": [
     {
-     "id": "0047e2b1f9096b1e",
-     "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+     "id": "609c7ed066efed7b",
+     "title": "The Best New Tech and Business Podcasts 2026",
+     "url": "https://theinformation.com/articles/best-new-tech-business-podcasts-2026",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "A good podcast has a few essential elements: It’s novel, chatty and enlightening.",
+     "published_shanghai": "2026-12-28 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1906
+    },
+    {
+     "id": "fd570beb6c838ea2",
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
      "source_name": "TechCrunch",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-     "published_shanghai": "2026-12-27 23:00",
+     "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+     "published_shanghai": "2026-12-28 01:18",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9925
+     "weekly_score": 0.9779
+    },
+    {
+     "id": "1048b4170192570a",
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+     "source_name": "TechCrunch",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+     "published_shanghai": "2026-12-28 01:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9716
     },
     {
      "id": "9c58f87fde98cc46",
@@ -121,7 +153,7 @@
      "published_shanghai": "2026-12-27 18:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9916
+     "weekly_score": 0.9337
     },
     {
      "id": "09bf8a426e8f86b1",
@@ -134,33 +166,7 @@
      "published_shanghai": "2026-12-27 18:14",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9906
-    },
-    {
-     "id": "3d9a38ed52a86b8b",
-     "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
-     "url": "https://tmtpost.com/8254454.html",
-     "source_name": "钛媒体",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
-     "published_shanghai": "2026-12-27 19:39",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.834
-    },
-    {
-     "id": "701ac5611c8a9d5f",
-     "title": "老外开始组团来中国看病了",
-     "url": "https://tmtpost.com/8254413.html",
-     "source_name": "钛媒体",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
-     "published_shanghai": "2026-12-27 19:39",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.834
+     "weekly_score": 0.9328
     },
     {
      "id": "1e5fdd3f39de051b",
@@ -184,7 +190,7 @@
        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine"
       }
      ],
-     "weekly_score": 0.805
+     "weekly_score": 0.7915
     }
    ]
   },
@@ -192,8 +198,66 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 234,
+   "count_7d": 232,
    "items": [
+    {
+     "id": "214b8e7ab6f13b79",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "published_shanghai": "2026-12-28 01:51",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike"
+      },
+      {
+       "source_name": "The Guardian World",
+       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+       "url": "https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Hezbollah commander killed near Beirut",
+       "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
+      }
+     ],
+     "weekly_score": 3.5078
+    },
+    {
+     "id": "b7bcdd8c878dd753",
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://bbc.co.uk/news/articles/cv5yye85lrrro",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+     "published_shanghai": "2026-12-27 23:37",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+       "url": "https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+       "url": "https://nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+       "url": "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+      }
+     ],
+     "weekly_score": 3.3502
+    },
     {
      "id": "4e994b15316c58b7",
      "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
@@ -201,9 +265,9 @@
      "source_name": "WSJ World News",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The attack represents the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
+     "summary": "The attack represented the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
      "published_shanghai": "2026-12-27 22:37",
-     "cluster_count": 6,
+     "cluster_count": 4,
      "related_links": [
       {
        "source_name": "NPR World",
@@ -216,65 +280,12 @@
        "url": "https://cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
       },
       {
-       "source_name": "Al Jazeera",
-       "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-       "url": "https://aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
-      },
-      {
        "source_name": "Investing.com News",
        "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
        "url": "https://investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
       }
      ],
-     "weekly_score": 6.1639
-    },
-    {
-     "id": "214b8e7ab6f13b79",
-     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-     "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "published_shanghai": "2026-12-27 20:53",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-       "url": "https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Hezbollah commander killed near Beirut",
-       "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
-      }
-     ],
-     "weekly_score": 2.4339
-    },
-    {
-     "id": "8e89d002989b20f7",
-     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-     "url": "https://bbc.co.uk/news/articles/c50mmvep8xwzo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-     "published_shanghai": "2026-12-27 17:13",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-       "url": "https://cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Pro-Netanyahu supporters clash with police, set fires",
-       "url": "https://france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires"
-      }
-     ],
-     "weekly_score": 2.2602
+     "weekly_score": 3.0092
     },
     {
      "id": "ff7d2ce19d4947c1",
@@ -289,7 +300,7 @@
      "related_links": [
       {
        "source_name": "France 24",
-       "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
+       "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
        "url": "https://france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
       },
       {
@@ -298,26 +309,7 @@
        "url": "https://cnbc.com/2026/12/26/us-cuba-navy-warship.html"
       }
      ],
-     "weekly_score": 2.0765
-    },
-    {
-     "id": "ced7fcccf8e76b64",
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "url": "https://npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-     "source_name": "NPR World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years.",
-     "published_shanghai": "2026-12-27 15:31",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Serbia votes for new president in wake of deadly arms factory blast",
-       "url": "https://france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
-      }
-     ],
-     "weekly_score": 1.821
+     "weekly_score": 1.9521
     },
     {
      "id": "9cd251c639fe1756",
@@ -336,7 +328,26 @@
        "url": "https://france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police"
       }
      ],
-     "weekly_score": 1.409
+     "weekly_score": 1.3286
+    },
+    {
+     "id": "99e9f972582552f8",
+     "title": "Ex PM Hasina to return to Bangladesh",
+     "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+     "source_name": "France 24",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India.",
+     "published_shanghai": "2026-12-27 21:17",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+       "url": "https://bbc.co.uk/news/articles/cqrkk011ggjno"
+      }
+     ],
+     "weekly_score": 1.2226
     }
    ]
   },
@@ -355,7 +366,7 @@
      "kind": "article",
      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
      "published_shanghai": "2026-12-27 04:05",
-     "cluster_count": 5,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "NYT World",
@@ -363,22 +374,51 @@
        "url": "https://nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
       },
       {
-       "source_name": "The Guardian World",
-       "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-       "url": "https://theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-       "url": "https://france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
-      },
-      {
        "source_name": "NPR World",
        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
        "url": "https://npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
       }
      ],
-     "weekly_score": 3.0974
+     "weekly_score": 1.5344
+    },
+    {
+     "id": "6ea0e69f74611119",
+     "title": "AI debt insurance cost surges to record level",
+     "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks.",
+     "published_shanghai": "2026-12-28 01:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1659
+    },
+    {
+     "id": "f0b5125e88237229",
+     "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+     "url": "https://wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage.",
+     "published_shanghai": "2026-12-28 00:49",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1615
+    },
+    {
+     "id": "b4510fabf9805586",
+     "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "published_shanghai": "2026-12-28 01:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0687
     },
     {
      "id": "183604e9ba0002af",
@@ -391,59 +431,20 @@
      "published_shanghai": "2026-12-27 20:18",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1266
+     "weekly_score": 1.0599
     },
     {
-     "id": "20420767879a1ce7",
-     "title": "Serbs vote for president to succeed Vučić in new political era",
-     "url": "https://ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast.",
-     "published_shanghai": "2026-12-27 19:44",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.114
-    },
-    {
-     "id": "88d3c132a4297f35",
-     "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
-     "url": "https://wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
-     "published_shanghai": "2026-12-27 18:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0863
-    },
-    {
-     "id": "b25c4b390df46591",
-     "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-     "url": "https://cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-     "published_shanghai": "2026-12-27 22:17",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0759
-    },
-    {
-     "id": "ba87f3d05edff131",
-     "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-     "url": "https://marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+     "id": "4e3f4e08a09ea039",
+     "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+     "url": "https://marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research.",
-     "published_shanghai": "2026-12-27 21:15",
+     "summary": "Investors are often guilty of the ‘gambler’s fallacy.’",
+     "published_shanghai": "2026-12-27 23:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.053
+     "weekly_score": 1.0346
     }
    ]
   },
@@ -451,8 +452,53 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 229,
+   "count_7d": 226,
    "items": [
+    {
+     "id": "dc546664b049738e",
+     "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
+     "url": "https://engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think",
+     "source_name": "Engadget",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Don't procrastinate bringing in those gifts you want to return.",
+     "published_shanghai": "2026-12-28 01:45",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+       "url": "https://macrumors.com/2026/12/25/apple-gift-return-january-8"
+      }
+     ],
+     "weekly_score": 1.1904
+    },
+    {
+     "id": "f326445803b8f213",
+     "title": "How Computers Align 3D Scans With Iterative Closest Point",
+     "url": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other.",
+     "published_shanghai": "2026-12-28 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.992
+    },
+    {
+     "id": "17cdf7ebfa24f47e",
+     "title": "2026 Winners and losers: Samsung",
+     "url": "https://gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "2026 was a tough year in the smartphone world.",
+     "published_shanghai": "2026-12-28 01:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9719
+    },
     {
      "id": "ab4fc0e36149c403",
      "title": "Building a Rover to Explore a Collapsed Tunnel",
@@ -464,7 +510,7 @@
      "published_shanghai": "2026-12-27 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9926
+     "weekly_score": 0.9327
     },
     {
      "id": "1113bb2d0bc39118",
@@ -477,59 +523,20 @@
      "published_shanghai": "2026-12-27 21:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9527
+     "weekly_score": 0.896
     },
     {
-     "id": "9c4c8eccdaa763d7",
-     "title": "Overbuilding a Tape Dispenser with Hand Tools",
-     "url": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Of all the many kinds of tape in a hacker’s tool bag, duck tape remains the most versatile.",
-     "published_shanghai": "2026-12-27 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9332
-    },
-    {
-     "id": "5d3a3cdf15b5735a",
-     "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
-     "url": "https://tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+     "id": "180b1ce45f4206a4",
+     "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+     "url": "https://tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
      "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
-     "published_shanghai": "2026-12-27 23:00",
+     "summary": "Bookworm, an open-source browser-based app, turns PDFs, EPUBs, and more into 3D books with rich lighting and animations.",
+     "published_shanghai": "2026-12-28 01:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8932
-    },
-    {
-     "id": "454a2dfb0915bf15",
-     "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two coders have already shared OS build and booting guides",
-     "url": "https://tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
-     "source_name": "Tom's Hardware",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
-     "published_shanghai": "2026-12-27 22:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8856
-    },
-    {
-     "id": "cb908ed2e2cf54a5",
-     "title": "Ulefone Armor 35 Pro hands-on",
-     "url": "https://gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Rugged phones have been the unorthodox proving ground, embracing maximalist “everything but the kitchen-sink” engineering that mainstream brands wouldn't dare touch.",
-     "published_shanghai": "2026-12-27 17:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8791
+     "weekly_score": 0.8921
     }
    ]
   },
@@ -537,8 +544,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 46,
+   "count_7d": 45,
    "items": [
+    {
+     "id": "849f0db1f7b4c206",
+     "title": "Five stories to watch in 2027 | The Economist",
+     "url": "https://www.youtube.com/watch?v=WSLotUrr9bU",
+     "source_name": "The Economist",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "What are the biggest stories that will shape 2027? Don’t count on a lame-duck Donald Trump to bring about global stability. Unpredictable presidents, weather and rogue artificial intelligence already look set to cause chaos.",
+     "published_shanghai": "2026-12-28 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0912
+    },
     {
      "id": "ea4dbfbdb339a4dc",
      "title": "一口气了解2026全球经济",
@@ -550,7 +570,7 @@
      "published_shanghai": "2026-12-27 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1429
+     "weekly_score": 1.0749
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -563,7 +583,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0913
+     "weekly_score": 1.0254
     },
     {
      "id": "499c75de5a38ac4a",
@@ -576,7 +596,7 @@
      "published_shanghai": "2026-12-27 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.986
+     "weekly_score": 0.9286
     },
     {
      "id": "e1a8edcee8682d8a",
@@ -589,7 +609,7 @@
      "published_shanghai": "2026-12-27 12:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8768
+     "weekly_score": 0.8282
     },
     {
      "id": "bd1b88eef50fe791",
@@ -602,25 +622,18 @@
      "published_shanghai": "2026-12-27 07:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7309
-    },
-    {
-     "id": "439312978f447e05",
-     "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
-     "url": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
-     "source_name": "SemiAnalysis",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "For the first half of 2026, everyone asked SemiAnalysis the same thing: what's the next bottleneck? Then June came around, and the question became who is going to pay for all of it.",
-     "published_shanghai": "2026-12-26 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7209
+     "weekly_score": 0.6921
     }
    ]
   }
  ],
  "archives": [
+  {
+   "week_id": "2026-W53",
+   "filename": "weekly-2026-W53.md",
+   "local_path": "../archive/weekly-2026-W53.md",
+   "github_url": "https://github.com/HAO-qi-kk/tongshi-tube/blob/main/archive/weekly-2026-W53.md"
+  },
   {
    "week_id": "2026-W52",
    "filename": "weekly-2026-W52.md",
