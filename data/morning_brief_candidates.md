@@ -1,61 +1,62 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-28 02:23（上海时间 UTC+8）
-- 数据更新：2026-12-28 02:23（上海时间 UTC+8）
+- 生成时间：2026-12-28 05:21（上海时间 UTC+8）
+- 数据更新：2026-12-28 05:21（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 43 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 46 条）
 
-1. **JSON Huang: an algorithm for parsing JSON on GPUs**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 00:51
-   - 摘要：HN 热榜第 1 位 · 80 分 · 14 条讨论。
-   - 链接：https://chunkofcoal.com/posts/gpu-json ｜ 讨论：https://news.ycombinator.com/item?id=51075712
-2. **Pulling Up the Ladder, Locking Down the Future**
+1. **Pulling Up the Ladder, Locking Down the Future**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-27 23:02
-   - 摘要：HN 热榜第 2 位 · 163 分 · 68 条讨论。
+   - 摘要：HN 热榜第 2 位 · 493 分 · 202 条讨论。
    - 链接：https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future ｜ 讨论：https://news.ycombinator.com/item?id=51074546
+2. **JSON Huang: an algorithm for parsing JSON on GPUs**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 00:51
+   - 摘要：HN 热榜第 1 位 · 335 分 · 62 条讨论。
+   - 链接：https://chunkofcoal.com/posts/gpu-json ｜ 讨论：https://news.ycombinator.com/item?id=51075712
 3. **Panniantong/Agent-Reach**
    - 来源：GitHub Trending ｜ 时间：2026-12-27 20:26 首次收录
    - 摘要：Python · 1,925 stars today Give your AI agent eyes to see the entire internet.
    - 链接：https://github.com/Panniantong/Agent-Reach
-4. **OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告**
+4. **OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-28 04:26
+   - 摘要：OpenAI内部怎么用智能体？
+   - 链接：https://infoq.cn/article/vclI0CLu3xz0Odf67aaq
+5. **OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-28 04:21
    - 摘要：OpenAI 内部 17 个智能体办了场仙侠婚礼？
    - 链接：https://infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb
-5. **yushui2022/Moltskin-Browser**
+6. **yushui2022/Moltskin-Browser**
    - 来源：GitHub Trending ｜ 时间：2026-12-28 02:23 首次收录
    - 摘要：Python · 227 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI…
    - 链接：https://github.com/yushui2022/Moltskin-Browser
-6. **Cloudsmith 发布面向智能体技能治理的 AI 技能注册表**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-27 19:00
-   - 链接：https://infoq.cn/article/aBUev7R3SXzZWBYyreK4
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 52 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 54 条）
 
-1. **The Best New Tech and Business Podcasts 2026**
-   - 来源：The Information ｜ 时间：2026-12-28 02:00
-   - 摘要：A good podcast has a few essential elements: It’s novel, chatty and enlightening.
-   - 链接：https://theinformation.com/articles/best-new-tech-business-podcasts-2026
-2. **Vodafone says cyberattack affected ‘limited information about some customers’**
-   - 来源：TechCrunch ｜ 时间：2026-12-28 01:18
-   - 摘要：Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."
-   - 链接：https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers
-3. **Asia-Pacific ends 2026 on high cyber alert**
-   - 来源：TechCrunch ｜ 时间：2026-12-28 01:00
-   - 摘要：Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of…
-   - 链接：https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert
-4. **明起上海⇌北京更快了，京沪高铁一站直达**
+1. **White House Warns Chip Bill Makes Chinese Attack on Taiwan ‘Inevitable’**
+   - 来源：The Information ｜ 时间：2026-12-28 04:42
+   - 摘要：The White House is warning Republican lawmakers that the chip export-control bill Congress passed unanimously makes a Chinese attack on Taiwan…
+   - 链接：https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable
+2. **Google Bars Gemini From Helping Break Encryption**
+   - 来源：The Information ｜ 时间：2026-12-28 04:40
+   - 摘要：Google DeepMind said Sunday it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, meant to stop people from using them…
+   - 链接：https://theinformation.com/briefings/google-bars-gemini-helping-break-encryption
+3. **Elizabeth Holmes has a new legal team**
+   - 来源：TechCrunch ｜ 时间：2026-12-28 04:46
+   - 摘要：Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.
+   - 链接：https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team
+4. **Google says it’s adding guardrails to prevent Gemini from weakening cryptography**
+   - 来源：TechCrunch ｜ 时间：2026-12-28 03:32
+   - 摘要：It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+   - 链接：https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography
+5. **明起上海⇌北京更快了，京沪高铁一站直达**
    - 来源：36氪 ｜ 时间：2026-12-27 18:17
    - 摘要：12月28日零时起，全国铁路实施2027年一季度列车运行图。
    - 链接：https://36kr.com/newsflashes/4130318584047108
-5. **看好中国资产，外资密集开展调研**
+6. **看好中国资产，外资密集开展调研**
    - 来源：36氪 ｜ 时间：2026-12-27 18:14
    - 摘要：Wind数据显示，从7月1日至12月27日，下半年已有601家外资机构出现在A股上市公司调研名单中，累计调研A股公司4572次，覆盖849只股票，参与机构数量和调研频次均较上半年有所增加。
    - 链接：https://36kr.com/newsflashes/4130315779450368
-6. **比亚迪和吉利的第二战场，打到了新能源轻卡**
-   - 来源：钛媒体 ｜ 时间：2026-12-27 19:39
-   - 摘要：对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。
-   - 链接：https://tmtpost.com/8254454.html
 
 ## 国际政治与地缘局势（6 条 / 24h 内共 119 条）
 
@@ -64,82 +65,84 @@
    - 摘要：It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
    - 链接：https://bbc.co.uk/news/articles/cw5yy4l24873o
    - 相关报道（共 4 源）：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike) · [The Guardian World](https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire) · [France 24](https://france24.com/en/hezbollah-commander-killed-near-beirut)
-2. **More than 20 killed in crush at Cameroon stadium before Tiakola concert**
-   - 来源：BBC World ｜ 时间：2026-12-27 23:37
-   - 摘要：People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.
-   - 链接：https://bbc.co.uk/news/articles/cv5yye85lrrro
-   - 相关报道（共 4 源）：[The Guardian World](https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon) · [NYT World](https://nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html) · [Al Jazeera](https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon)
-3. **Israel Kills Top Hezbollah Military Commander in Lebanon**
-   - 来源：WSJ World News ｜ 时间：2026-12-27 22:37
-   - 摘要：The attack represented the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.
-   - 链接：https://wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews
-   - 相关报道（共 4 源）：[NPR World](https://npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon) · [CNBC Top News](https://cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html) · [Investing.com News](https://investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191)
-4. **Kremlin’s war against Ukraine spills across borders**
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 01:03
-   - 摘要：Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile.
-   - 链接：https://ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1
-5. **Israel kills Hizbollah commander as protests flare against Eisenkot’s government**
-   - 来源：Financial Times · World ｜ 时间：2026-12-27 23:37
-   - 摘要：Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv.
-   - 链接：https://ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363
-6. **Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone**
-   - 来源：NYT World ｜ 时间：2026-12-28 02:07
-   - 摘要：An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.
-   - 链接：https://nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
+2. **At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon**
+   - 来源：NYT World ｜ 时间：2026-12-28 05:06
+   - 摘要：Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.
+   - 链接：https://nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
+   - 相关报道（共 4 源）：[BBC World](https://bbc.co.uk/news/articles/cv5yye85lrrro) · [The Guardian World](https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon) · [Al Jazeera](https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon)
+3. **Serbia's student-led movement declares victory in presidential election**
+   - 来源：BBC World ｜ 时间：2026-12-28 05:08
+   - 摘要：Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
+   - 链接：https://bbc.co.uk/news/articles/cw2447qzr0vro
+   - 相关报道（共 2 源）：[France 24](https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite)
+4. **US builds up military presence near Cuba as speculation of strike mounts**
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 04:13
+   - 摘要：Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises.
+   - 链接：https://ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1
+5. **Serbia’s Saičić set to win presidential election, exit polls suggest**
+   - 来源：The Guardian World ｜ 时间：2026-12-28 05:02
+   - 摘要：Student-backed professor takes 83.7% of vote, according to preliminary data, in race boycotted by main opposition.
+   - 链接：https://theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest
+   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election)
+6. **Planning for united Ireland to be stepped up, says deputy Irish PM**
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 01:41
+   - 摘要：Proposals for ‘next natural step’ towards reunification likely to be presented next year, Simon Harris insists, but UK government dismisses…
+   - 链接：https://ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1
 
-## 二级市场与美股宏观（6 条 / 24h 内共 62 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 64 条）
 
-1. **AI debt insurance cost surges to record level**
-   - 来源：Financial Times ｜ 时间：2026-12-28 01:00
-   - 摘要：The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks.
-   - 链接：https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1
-2. **Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.**
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 00:49
-   - 摘要：Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage.
-   - 链接：https://wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main
-3. **The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart**
+1. **Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander**
+   - 来源：CNBC Top News ｜ 时间：2026-12-28 03:33
+   - 摘要：Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
+   - 链接：https://cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html
+   - 相关报道（共 3 源）：[WSJ World News](https://wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews) · [France 24](https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut)
+2. **Opinion \| A Proxy Adviser Conflict Exposed**
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 04:45
+   - 摘要：A new House report reveals how ISS exploits its market power.
+   - 链接：https://wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main
+3. **Opinion \| Rhode Island’s Pension Reform Success**
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 04:40
+   - 摘要：Gina Raimondo dared to make changes that helped workers and taxpayers.
+   - 链接：https://wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main
+4. **Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses**
+   - 来源：Financial Times ｜ 时间：2026-12-28 03:00
+   - 摘要：Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand.
+   - 链接：https://ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1
+5. **The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-28 02:29
+   - 摘要：Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead.
+   - 链接：https://marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories
+6. **The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart**
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-28 01:00
    - 摘要：Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.
    - 链接：https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
-4. **An Affordable Youth Sport Becomes a Gold Rush for Private Equity**
-   - 来源：WSJ Markets ｜ 时间：2026-12-27 20:18
-   - 摘要：Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.
-   - 链接：https://wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main
-5. **Why history gives the stock market a 74.1% chance of rising again in 2027**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-27 23:25
-   - 摘要：Investors are often guilty of the ‘gambler’s fallacy.’
-   - 链接：https://marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories
-6. **Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio**
-   - 来源：CNBC Top News ｜ 时间：2026-12-27 22:17
-   - 摘要：Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.
-   - 链接：https://cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html
 
-## 数码与手机圈（6 条 / 24h 内共 77 条）
+## 数码与手机圈（6 条 / 24h 内共 76 条）
 
-1. **How Computers Align 3D Scans With Iterative Closest Point**
+1. **Hidden in the Noise: DIY Motorcycle IMU Learnings**
+   - 来源：Hackaday ｜ 时间：2026-12-28 05:00
+   - 摘要：It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the…
+   - 链接：https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings
+2. **Top 10 most popular reviews of 2026 Q1**
+   - 来源：GSMArena ｜ 时间：2026-12-28 05:00
+   - 摘要：The year is almost over, and it's time to look back to the beginning and see what you, our dear readers, found most interesting.
+   - 链接：https://gsmarena.com/top_10_most_popular_reviews_of_2026_q1-news-75978.php
+3. **How Computers Align 3D Scans With Iterative Closest Point**
    - 来源：Hackaday ｜ 时间：2026-12-28 02:00
    - 摘要：When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other.
    - 链接：https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point
-2. **2026 Winners and losers: Samsung**
+4. **2026 Winners and losers: Samsung**
    - 来源：GSMArena ｜ 时间：2026-12-28 01:01
    - 摘要：2026 was a tough year in the smartphone world.
    - 链接：https://gsmarena.com/2026_winners_and_losers_samsung-news-75967.php
-3. **Building a Rover to Explore a Collapsed Tunnel**
-   - 来源：Hackaday ｜ 时间：2026-12-27 23:00
-   - 摘要：Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, “Exploration is really the essence of the human spirit“.
-   - 链接：https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel
-4. **Redmi Turbo 6 specs leak**
-   - 来源：GSMArena ｜ 时间：2026-12-27 21:01
-   - 摘要：We have heard a lot about the Redmi Turbo 6 Max over the past few months, including its screen details, design, and over 10,000 mAh battery.
-   - 链接：https://gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php
-5. **Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser**
-   - 来源：Tom's Hardware ｜ 时间：2026-12-28 01:58
-   - 摘要：Bookworm, an open-source browser-based app, turns PDFs, EPUBs, and more into 3D books with rich lighting and animations.
-   - 链接：https://tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync
-6. **'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables — latency between browser and public servers provides an approximate area, helps with VPN location testing**
-   - 来源：Tom's Hardware ｜ 时间：2026-12-28 01:35
-   - 摘要：Roughly Here is a website that uses the latency between your browser and the 50+ public servers it sends requests to in order to get an estimated…
-   - 链接：https://tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing
+5. **Here are my five favorite accessory picks to make iPhone Duo easier to use**
+   - 来源：9to5Mac ｜ 时间：2026-12-28 05:11
+   - 摘要：iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone.
+   - 链接：https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more
+6. **MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy**
+   - 来源：Tom's Hardware ｜ 时间：2026-12-28 02:25
+   - 摘要：MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.
+   - 链接：https://tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199
 
 ## 精选 YouTube 硬核频道（6 条 / 24h 内共 6 条）
 
