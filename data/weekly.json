@@ -1,28 +1,49 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-28 17:47",
- "total_items_7d": 1020,
+ "updated_at_shanghai": "2026-12-28 20:39",
+ "total_items_7d": 1018,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 233,
+   "count_7d": 234,
    "items": [
     {
-     "id": "5837efec41d73713",
-     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "id": "38843b2d662e547b",
+     "title": "U.S. Has Launched Military Strike on Cuba",
+     "url": "https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 7 位 · 1398 分 · 394 条讨论。",
-     "published_shanghai": "2026-12-28 10:32",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.1544
+     "summary": "HN 热榜第 11 位 · 434 分 · 373 条讨论。",
+     "published_shanghai": "2026-12-28 17:09",
+     "cluster_count": 11,
+     "related_links": [
+      {
+       "source_name": "Financial Times · World",
+       "title": "Trump says US has launched ‘precision strike’ on Cuba",
+       "url": "https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+       "url": "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers",
+       "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Oil Rises After U.S. Strike on Cuba",
+       "url": "https://wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 31.0209
     },
     {
      "id": "d026d5f2b16fe363",
@@ -31,11 +52,37 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 263 分 · 112 条讨论。",
+     "summary": "HN 热榜第 1 位 · 934 分 · 375 条讨论。",
      "published_shanghai": "2026-12-28 15:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.97
+     "weekly_score": 2.4099
+    },
+    {
+     "id": "f1d229086fa491ea",
+     "title": "thisnick/agent-wechat",
+     "url": "https://github.com/thisnick/agent-wechat",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "Rust · 2,895 stars · 1,183 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.",
+     "published_shanghai": "2026-12-28 20:39",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.4075
+    },
+    {
+     "id": "48e2323d9000979b",
+     "title": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "Python · 26,882 stars · 1,547 stars today Autonomous Hacking Agent for Red Team.",
+     "published_shanghai": "2026-12-28 20:39",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.3781
     },
     {
      "id": "0f1ee0be9447fd03",
@@ -54,46 +101,20 @@
        "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
       }
      ],
-     "weekly_score": 1.4401
+     "weekly_score": 1.3698
     },
     {
-     "id": "d00d272b2b99c11f",
-     "title": "Panniantong/Agent-Reach",
-     "url": "https://github.com/Panniantong/Agent-Reach",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Python · 127,753 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.",
-     "published_shanghai": "2026-12-27 20:26",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9352
-    },
-    {
-     "id": "c67b45327e912617",
-     "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
-     "url": "https://oschina.net/news/504594/esr-osai-defense",
-     "source_name": "开源中国 OSChina",
+     "id": "f2cd5356ceb9da66",
+     "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+     "url": "https://infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
+     "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。",
-     "published_shanghai": "2026-12-28 17:36",
+     "summary": "Jaeger 推出链路追踪 AI 辅助排障预览版。",
+     "published_shanghai": "2026-12-28 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8966
-    },
-    {
-     "id": "ef315bcd77c1b4ec",
-     "title": "香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench",
-     "url": "https://oschina.net/doc/867",
-     "source_name": "开源中国 OSChina",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？",
-     "published_shanghai": "2026-12-28 17:12",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8892
+     "weekly_score": 1.1
     }
    ]
   },
@@ -101,7 +122,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 222,
+   "count_7d": 223,
    "items": [
     {
      "id": "fbd289a0fb7b0d60",
@@ -112,7 +133,7 @@
      "kind": "article",
      "summary": "Singapore has charged Megaspeed, the Singapore-incorporated company at the center of an Nvidia chip smuggling scandal, for conspiring to transfer 576 servers containing Nvidia chips worth $161.84 million.",
      "published_shanghai": "2026-12-28 16:07",
-     "cluster_count": 5,
+     "cluster_count": 4,
      "related_links": [
       {
        "source_name": "Financial Times · World",
@@ -128,14 +149,9 @@
        "source_name": "NPR World",
        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
        "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-       "url": "https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
       }
      ],
-     "weekly_score": 5.8744
+     "weekly_score": 3.8145
     },
     {
      "id": "f8117834e09e36bc",
@@ -148,59 +164,59 @@
      "published_shanghai": "2026-12-28 17:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2858
+     "weekly_score": 1.2123
     },
     {
-     "id": "5cfd9c024f17371c",
-     "title": "China’s Legislature Reviews Draft AI Law",
-     "url": "https://theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
-     "source_name": "The Information",
+     "id": "7b3457bdc55acd15",
+     "title": "2026 YEAR IN REVIEW: Top Newcomer Scoops & Insights From an Epic Year in Venture Capital",
+     "url": "https://newcomer.co/p/2026-year-in-review-top-newcomer",
+     "source_name": "Newcomer",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "China’s National People’s Congress will review a draft artificial intelligence law this week, Chinese state media Xinhua News Agency reported.",
-     "published_shanghai": "2026-12-28 16:11",
+     "summary": "VC fund performance, who got rich, how industry sentiment is evolving, and much more.",
+     "published_shanghai": "2026-12-28 20:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.161
+     "weekly_score": 1.1847
     },
     {
-     "id": "0ea858e84c0964ce",
-     "title": "2026 AABC Keynotes: LMR, Sodium-Ion, and Particle Engineering",
-     "url": "https://batterypoweronline.com/news/2026-aabc-keynotes-lmr-sodium-ion-and-particle-engineering",
-     "source_name": "Battery Power Online",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "BATTERY POWER ONLINE | The 2026 Advanced Automotive Battery Conference was held December 8-10 in Los Angeles, Calif.",
-     "published_shanghai": "2026-12-28 16:11",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.161
-    },
-    {
-     "id": "15f14d804701c555",
-     "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
-     "url": "https://datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators",
+     "id": "7b737548c6742fb9",
+     "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+     "url": "https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
      "source_name": "Data Center Dynamics",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Yet to be deployed in live grid operations.",
-     "published_shanghai": "2026-12-28 16:01",
+     "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem.",
+     "published_shanghai": "2026-12-28 19:40",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1568
+     "weekly_score": 1.1758
     },
     {
-     "id": "7069d795cee78350",
-     "title": "大唐发电：潮州三期机组全部建成投运",
-     "url": "https://36kr.com/newsflashes/4131691978860292",
+     "id": "42f3ffc0b75ebce9",
+     "title": "3天2板秦川机床：暂未直接生产销售人形机器人关节产品",
+     "url": "https://36kr.com/newsflashes/4131863767934721",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "大唐发电公告，公司控股子公司广东大唐国际潮州发电有限责任公司负责开发建设的潮州三期2×100万千瓦扩建工程项目6号机组已于近日顺利通过168小时满负荷试运行，投入商业运营。",
-     "published_shanghai": "2026-12-28 17:46",
+     "summary": "秦川机床发布股票交易异常波动公告，公司目前主要从事工业机器人关节减速器相关产品的业务，暂未直接生产销售人形机器人关节产品。",
+     "published_shanghai": "2026-12-28 20:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0996
+     "weekly_score": 1.0984
+    },
+    {
+     "id": "c1e46aaafb11dc8f",
+     "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
+     "url": "https://36kr.com/newsflashes/4131858481096201",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "*ST英飞公告，公司为执行重整计划转增的13.19亿股股票已全部转增完毕，总股本由11.99亿股增至25.17亿股。",
+     "published_shanghai": "2026-12-28 20:32",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0975
     }
    ]
   },
@@ -208,42 +224,8 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 215,
+   "count_7d": 212,
    "items": [
-    {
-     "id": "acfbdd8b200089e4",
-     "title": "Trump says US has launched ‘precision strike’ on Cuba",
-     "url": "https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Cuban government says attack ‘violates international law’.",
-     "published_shanghai": "2026-12-28 17:44",
-     "cluster_count": 7,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-       "url": "https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
-      },
-      {
-       "source_name": "CNBC Top News",
-       "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-       "url": "https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Trump says U.S. launched 'precision strike' against Cuba",
-       "url": "https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Trump says US launched strike against Cuba",
-       "url": "https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-      }
-     ],
-     "weekly_score": 10.1491
-    },
     {
      "id": "ee8c24e1479856c9",
      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
@@ -252,9 +234,14 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "Former prime minister vows to try again next month despite facing death sentence.",
-     "published_shanghai": "2026-12-28 16:27",
+     "published_shanghai": "2026-12-28 19:58",
      "cluster_count": 4,
      "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+       "url": "https://bbc.co.uk/news/articles/cm755z9y31plo"
+      },
       {
        "source_name": "NYT World",
        "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
@@ -266,7 +253,7 @@
        "url": "https://france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
       }
      ],
-     "weekly_score": 3.8655
+     "weekly_score": 4.1273
     },
     {
      "id": "8659e06046d59407",
@@ -290,50 +277,64 @@
        "url": "https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
       }
      ],
-     "weekly_score": 2.5072
+     "weekly_score": 2.3704
     },
     {
-     "id": "24550c99246b79e2",
-     "title": "US strikes Cuba live: Trump announces Havana port attacks",
-     "url": "https://aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
-     "source_name": "Al Jazeera",
+     "id": "ddc6252a20c0c416",
+     "title": "A Truth Commission for Trump’s Foreign Policy",
+     "url": "https://foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy",
+     "source_name": "Foreign Affairs",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "US President Donald Trump has said the United States launched a strike against Cuba.",
-     "published_shanghai": "2026-12-28 15:15",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Havana port strikes: Trump talks of 'freeing Cuba'",
-       "url": "https://france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba"
-      }
-     ],
-     "weekly_score": 2.1474
-    },
-    {
-     "id": "214b8e7ab6f13b79",
-     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-     "url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "published_shanghai": "2026-12-28 01:51",
-     "cluster_count": 3,
+     "summary": "What America can learn from transitional justice efforts elsewhere.",
+     "published_shanghai": "2026-12-28 17:00",
+     "cluster_count": 2,
      "related_links": [
       {
        "source_name": "The Guardian World",
-       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-       "url": "https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Hezbollah commander killed near Beirut",
-       "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
+       "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+       "url": "https://theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond"
       }
      ],
-     "weekly_score": 2.0989
+     "weekly_score": 1.9275
+    },
+    {
+     "id": "75756aff6e0f5ab9",
+     "title": "US launches ‘precision strike’ against Cuba, Trump says",
+     "url": "https://theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Washington previously imposed an oil blockade and sanctions, devastating.",
+     "published_shanghai": "2026-12-28 18:49",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+       "url": "https://france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana"
+      }
+     ],
+     "weekly_score": 1.789
+    },
+    {
+     "id": "27f2c6609554a07e",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+     "published_shanghai": "2026-12-28 16:29",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+       "url": "https://france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+      }
+     ],
+     "weekly_score": 1.761
     },
     {
      "id": "52b83105d7e2f28d",
@@ -352,7 +353,7 @@
        "url": "https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
       }
      ],
-     "weekly_score": 1.7127
+     "weekly_score": 1.6153
     }
    ]
   },
@@ -363,28 +364,33 @@
    "count_7d": 114,
    "items": [
     {
-     "id": "54503ea6bf437e89",
-     "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
-     "url": "https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+     "id": "1d3d2c6196ebc8af",
+     "title": "Trump’s Military Attack on Cuba",
+     "url": "https://wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. stock futures fell after Trump said the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
-     "published_shanghai": "2026-12-28 17:29",
-     "cluster_count": 3,
+     "summary": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill.",
+     "published_shanghai": "2026-12-28 19:01",
+     "cluster_count": 5,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
-       "url": "https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_worldnews"
+       "source_name": "Al Jazeera",
+       "title": "World reacts to US military attack on Cuba",
+       "url": "https://aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
       },
       {
-       "source_name": "CNBC Top News",
-       "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
-       "url": "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+       "source_name": "NPR World",
+       "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+       "url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+      },
+      {
+       "source_name": "France 24",
+       "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+       "url": "https://france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
       }
      ],
-     "weekly_score": 2.6974
+     "weekly_score": 5.5927
     },
     {
      "id": "abeb9f82a47491e2",
@@ -403,26 +409,7 @@
        "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6472
-    },
-    {
-     "id": "089aab1f103a9517",
-     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-     "url": "https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump.",
-     "published_shanghai": "2026-12-28 10:29",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-       "url": "https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia"
-      }
-     ],
-     "weekly_score": 1.5161
+     "weekly_score": 1.5558
     },
     {
      "id": "0d9f0219c1648849",
@@ -441,33 +428,46 @@
        "url": "https://wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.3275
+     "weekly_score": 1.2596
     },
     {
-     "id": "a9dd4ac1865f67f6",
-     "title": "The silent epidemic unleashed by heat",
-     "url": "https://ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "2b1cb866ddaf0c71",
+     "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
+     "url": "https://cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.",
-     "published_shanghai": "2026-12-28 13:00",
+     "summary": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
+     "published_shanghai": "2026-12-28 20:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0879
+     "weekly_score": 1.0967
     },
     {
-     "id": "8f6434c99d91cf67",
-     "title": "Otter Tail: A Cheap Utility With An Expensive Complication",
-     "url": "https://seekingalpha.com/article/4980530-otter-tail-a-cheap-utility-with-an-expensive-complication",
-     "source_name": "Seeking Alpha",
+     "id": "4192e3da26a9f4bc",
+     "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+     "url": "https://marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Otter Tail: A Cheap Utility With An Expensive Complication.",
-     "published_shanghai": "2026-12-28 17:38",
+     "summary": "Who will get chips now that U.S. restrictions look like they’re here to stay.",
+     "published_shanghai": "2026-12-28 20:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8974
+     "weekly_score": 1.0911
+    },
+    {
+     "id": "de6a80a41292e0d0",
+     "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+     "url": "https://marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now.",
+     "published_shanghai": "2026-12-28 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0851
     }
    ]
   },
@@ -475,39 +475,70 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 217,
+   "count_7d": 216,
    "items": [
     {
-     "id": "d61fc0c358cd2104",
-     "title": "Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event",
-     "url": "https://androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015",
-     "source_name": "Android Authority",
+     "id": "f6468e3514a28a3a",
+     "title": "Samsung Galaxy S27 Ultra colors leak",
+     "url": "https://gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php",
+     "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Samsung's next flagship could have some delicious-sounding colors.",
-     "published_shanghai": "2026-12-28 12:41",
-     "cluster_count": 2,
+     "summary": "There's been some confusion about when Samsung plans on announcing the Galaxy S27 series, with different reports claiming different months.",
+     "published_shanghai": "2026-12-28 19:33",
+     "cluster_count": 4,
      "related_links": [
+      {
+       "source_name": "Android Authority",
+       "title": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
+       "url": "https://androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092"
+      },
       {
        "source_name": "9to5Google",
        "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak"
       }
      ],
-     "weekly_score": 1.296
+     "weekly_score": 3.2357
     },
     {
-     "id": "695964b4106e3bbd",
-     "title": "vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed",
-     "url": "https://gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php",
-     "source_name": "GSMArena",
+     "id": "38ecb67bb9d1bca2",
+     "title": "TV Technica: Our picks for best 2026 shows",
+     "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows",
+     "source_name": "Ars Technica",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which we initially thought would be part of the Y600 lineup.",
-     "published_shanghai": "2026-12-28 17:17",
+     "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+     "published_shanghai": "2026-12-28 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9895
+     "weekly_score": 1.0852
+    },
+    {
+     "id": "66924267f77cf67a",
+     "title": "The Cube Collective Is Listening",
+     "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "A cube with a complex, glowing surface, sits in the corner of the room.",
+     "published_shanghai": "2026-12-28 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9867
+    },
+    {
+     "id": "beb87a2105895f35",
+     "title": "派评 | 近期值得关注的 App",
+     "url": "https://sspai.com/post/121804",
+     "source_name": "少数派",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀。",
+     "published_shanghai": "2026-12-28 18:03",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9477
     },
     {
      "id": "2c41cf5fb056faf3",
@@ -526,46 +557,20 @@
        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box"
       }
      ],
-     "weekly_score": 0.9876
+     "weekly_score": 0.9364
     },
     {
-     "id": "70c7dbec882ade10",
-     "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
-     "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown.",
-     "published_shanghai": "2026-12-28 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9839
-    },
-    {
-     "id": "51f80ef144a1758e",
-     "title": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
-     "url": "https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
+     "id": "695964b4106e3bbd",
+     "title": "vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed",
+     "url": "https://gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php",
      "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.",
-     "published_shanghai": "2026-12-28 15:41",
+     "summary": "Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which we initially thought would be part of the Y600 lineup.",
+     "published_shanghai": "2026-12-28 17:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9574
-    },
-    {
-     "id": "8ce686e827662bdb",
-     "title": "教育的新目标，绝不是换套题来做",
-     "url": "https://sspai.com/post/121710",
-     "source_name": "少数派",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "去感受另一种教育，去成就另一种人。",
-     "published_shanghai": "2026-12-28 14:14",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9295
+     "weekly_score": 0.933
     }
    ]
   },
@@ -586,7 +591,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9671
+     "weekly_score": 0.916
     },
     {
      "id": "6560cbe4223fed89",
@@ -599,7 +604,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9111
+     "weekly_score": 0.8624
     },
     {
      "id": "b5d12443b1b6f650",
@@ -612,20 +617,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.863
-    },
-    {
-     "id": "849f0db1f7b4c206",
-     "title": "Five stories to watch in 2027 | The Economist",
-     "url": "https://www.youtube.com/watch?v=WSLotUrr9bU",
-     "source_name": "The Economist",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "What are the biggest stories that will shape 2027? Don’t count on a lame-duck Donald Trump to bring about global stability, he has his eye on Cuba. Unpredictable presidents, weather and rogue artificial intelligence already look set to cause chaos.",
-     "published_shanghai": "2026-12-28 02:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8071
+     "weekly_score": 0.818
     },
     {
      "id": "ea4dbfbdb339a4dc",
@@ -638,7 +630,20 @@
      "published_shanghai": "2026-12-27 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8052
+     "weekly_score": 0.7666
+    },
+    {
+     "id": "849f0db1f7b4c206",
+     "title": "Five stories to watch in 2027 | The Economist",
+     "url": "https://www.youtube.com/watch?v=WSLotUrr9bU",
+     "source_name": "The Economist",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "What are the biggest stories that will shape 2027? Don’t count on a lame-duck Donald Trump to bring about global stability, he has his eye on Cuba. Unpredictable presidents, weather and rogue artificial intelligence already look set to cause chaos.",
+     "published_shanghai": "2026-12-28 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.7664
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -651,7 +656,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7642
+     "weekly_score": 0.7268
     }
    ]
   }

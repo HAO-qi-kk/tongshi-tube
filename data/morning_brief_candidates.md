@@ -1,150 +1,150 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-28 17:47（上海时间 UTC+8）
-- 数据更新：2026-12-28 17:47（上海时间 UTC+8）
+- 生成时间：2026-12-28 20:39（上海时间 UTC+8）
+- 数据更新：2026-12-28 20:39（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 70 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 69 条）
 
-1. **Anthropic engineer confirms putting a trojan in Claude Desktop**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:32
-   - 摘要：HN 热榜第 7 位 · 1398 分 · 394 条讨论。
-   - 链接：https://twitter.com/addyosmani/status/2137276318526148657 ｜ 讨论：https://news.ycombinator.com/item?id=51080837
+1. **U.S. Has Launched Military Strike on Cuba**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 17:09
+   - 摘要：HN 热榜第 11 位 · 434 分 · 373 条讨论。
+   - 链接：https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military ｜ 讨论：https://news.ycombinator.com/item?id=51084326
+   - 相关报道（共 11 源）：[Financial Times · World](https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1) · [CNBC Top News](https://cnbc.com/2026/12/27/stock-market-today-live-updates.html) · [NYT World](https://nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html) · [WSJ World News](https://wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews)
 2. **I'm Exhausted**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 15:38
-   - 摘要：HN 热榜第 1 位 · 263 分 · 112 条讨论。
+   - 摘要：HN 热榜第 1 位 · 934 分 · 375 条讨论。
    - 链接：https://news.ycombinator.com/item?id=51083345
-3. **为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-28 19:15
-   - 链接：https://infoq.cn/article/0Kmu6KXktcZZIVoP1p9E
-4. **浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-28 18:45
-   - 链接：https://infoq.cn/article/wqtuJFsx5KqFuyzqmEvI
-5. **Dedicated cryptanalysis safeguards for Gemini**
-   - 来源：Google DeepMind Blog ｜ 时间：2026-12-27 22:50
-   - 链接：https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini
-   - 相关报道（共 2 源）：[9to5Google](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards)
-6. **Panniantong/Agent-Reach**
-   - 来源：GitHub Trending ｜ 时间：2026-12-27 20:26 首次收录
-   - 摘要：Python · 127,753 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.
-   - 链接：https://github.com/Panniantong/Agent-Reach
+3. **thisnick/agent-wechat**
+   - 来源：GitHub Trending ｜ 时间：2026-12-28 20:39 首次收录
+   - 摘要：Rust · 2,895 stars · 1,183 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.
+   - 链接：https://github.com/thisnick/agent-wechat
+4. **BitterSecurity/Decepticon**
+   - 来源：GitHub Trending ｜ 时间：2026-12-28 20:39 首次收录
+   - 摘要：Python · 26,882 stars · 1,547 stars today Autonomous Hacking Agent for Red Team.
+   - 链接：https://github.com/BitterSecurity/Decepticon
+5. **AI 时代技术团队独有的人类优势**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-28 22:00
+   - 链接：https://infoq.cn/article/HVZOhP4kCwPsbp0vmDqo
+6. **Jaeger 推出链路追踪 AI 辅助排障预览版**
+   - 来源：InfoQ 中文 ｜ 时间：2026-12-28 21:00
+   - 链接：https://infoq.cn/article/IMRiOSXaUlWYczvxJGGc
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 68 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 73 条）
 
 1. **Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips**
    - 来源：The Information ｜ 时间：2026-12-28 16:07
    - 摘要：Singapore has charged Megaspeed, the Singapore-incorporated company at the center of an Nvidia chip smuggling scandal, for conspiring to transfer 576…
    - 链接：https://theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips
-   - 相关报道（共 5 源）：[Financial Times · World](https://ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1) · [WSJ World News](https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews) · [NPR World](https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips) · [Al Jazeera](https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips)
+   - 相关报道（共 4 源）：[Financial Times · World](https://ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1) · [WSJ World News](https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews) · [NPR World](https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips)
 2. **From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement**
    - 来源：EE Times ｜ 时间：2026-12-28 17:15
    - 摘要：Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity…
    - 链接：https://eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement
-3. **China’s Legislature Reviews Draft AI Law**
-   - 来源：The Information ｜ 时间：2026-12-28 16:11
-   - 摘要：China’s National People’s Congress will review a draft artificial intelligence law this week, Chinese state media Xinhua News Agency reported.
-   - 链接：https://theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law
-4. **2026 AABC Keynotes: LMR, Sodium-Ion, and Particle Engineering**
-   - 来源：Battery Power Online ｜ 时间：2026-12-28 16:11
-   - 摘要：BATTERY POWER ONLINE | The 2026 Advanced Automotive Battery Conference was held December 8-10 in Los Angeles, Calif.
-   - 链接：https://batterypoweronline.com/news/2026-aabc-keynotes-lmr-sodium-ion-and-particle-engineering
-5. **Google DeepMind launches two ML models to relieve power congestion for grid operators**
-   - 来源：Data Center Dynamics ｜ 时间：2026-12-28 16:01
-   - 摘要：Yet to be deployed in live grid operations.
-   - 链接：https://datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators
-6. **大唐发电：潮州三期机组全部建成投运**
-   - 来源：36氪 ｜ 时间：2026-12-28 17:46
-   - 摘要：大唐发电公告，公司控股子公司广东大唐国际潮州发电有限责任公司负责开发建设的潮州三期2×100万千瓦扩建工程项目6号机组已于近日顺利通过168小时满负荷试运行，投入商业运营。
-   - 链接：https://36kr.com/newsflashes/4131691978860292
+3. **2026 YEAR IN REVIEW: Top Newcomer Scoops & Insights From an Epic Year in Venture Capital**
+   - 来源：Newcomer ｜ 时间：2026-12-28 20:02
+   - 摘要：VC fund performance, who got rich, how industry sentiment is evolving, and much more.
+   - 链接：https://newcomer.co/p/2026-year-in-review-top-newcomer
+4. **Gas turbines as prime power: what changes when the on-site plant is the utility**
+   - 来源：Data Center Dynamics ｜ 时间：2026-12-28 19:40
+   - 摘要：Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem.
+   - 链接：https://datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility
+5. **3天2板秦川机床：暂未直接生产销售人形机器人关节产品**
+   - 来源：36氪 ｜ 时间：2026-12-28 20:35
+   - 摘要：秦川机床发布股票交易异常波动公告，公司目前主要从事工业机器人关节减速器相关产品的业务，暂未直接生产销售人形机器人关节产品。
+   - 链接：https://36kr.com/newsflashes/4131863767934721
+6. ***ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌**
+   - 来源：36氪 ｜ 时间：2026-12-28 20:32
+   - 摘要：*ST英飞公告，公司为执行重整计划转增的13.19亿股股票已全部转增完毕，总股本由11.99亿股增至25.17亿股。
+   - 链接：https://36kr.com/newsflashes/4131858481096201
 
-## 国际政治与地缘局势（6 条 / 24h 内共 117 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 124 条）
 
-1. **Trump says US has launched ‘precision strike’ on Cuba**
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 17:44
-   - 摘要：Cuban government says attack ‘violates international law’.
-   - 链接：https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1
-   - 相关报道（共 7 源）：[NYT World](https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) · [CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html) · [NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike) · [Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)
-2. **Bangladesh’s Sheikh Hasina blocked after attempting return from India**
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 16:27
+1. **Bangladesh’s Sheikh Hasina blocked after attempting return from India**
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 19:58
    - 摘要：Former prime minister vows to try again next month despite facing death sentence.
    - 链接：https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1
-   - 相关报道（共 4 源）：[NYT World](https://nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html) · [France 24](https://france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence)
+   - 相关报道（共 4 源）：[BBC World](https://bbc.co.uk/news/articles/cm755z9y31plo) · [NYT World](https://nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html) · [France 24](https://france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence)
+2. **A Truth Commission for Trump’s Foreign Policy**
+   - 来源：Foreign Affairs ｜ 时间：2026-12-28 17:00
+   - 摘要：What America can learn from transitional justice efforts elsewhere.
+   - 链接：https://foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy
+   - 相关报道（共 2 源）：[The Guardian World](https://theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond)
 3. **Serbia's student-led movement declares victory in presidential election**
    - 来源：BBC World ｜ 时间：2026-12-28 11:10
    - 摘要：Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
    - 链接：https://bbc.co.uk/news/articles/cw2447qzr0vro
    - 相关报道（共 3 源）：[The Guardian World](https://theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest) · [France 24](https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite)
-4. **Trump says he will not sign bill that puts tight limits on AI chip exports**
+4. **US launches ‘precision strike’ against Cuba, Trump says**
+   - 来源：The Guardian World ｜ 时间：2026-12-28 18:49
+   - 摘要：Washington previously imposed an oil blockade and sanctions, devastating.
+   - 链接：https://theguardian.com/world/2026/dec/28/cuba-attack-trump-administration
+   - 相关报道（共 2 源）：[France 24](https://france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana)
+5. **Trump says he will not sign bill that puts tight limits on AI chip exports**
    - 来源：BBC World ｜ 时间：2026-12-28 16:29
    - 摘要：Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
    - 链接：https://bbc.co.uk/news/articles/cr4ggw79p2qvo
    - 相关报道（共 2 源）：[France 24](https://france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions)
-5. **Taiwan Rejects Trump’s Claim that Island is Part of China**
-   - 来源：NYT World ｜ 时间：2026-12-28 16:31
-   - 摘要：President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I.
-   - 链接：https://nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
-   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china)
-6. **US strikes Cuba live: Trump announces Havana port attacks**
-   - 来源：Al Jazeera ｜ 时间：2026-12-28 15:15
-   - 摘要：US President Donald Trump has said the United States launched a strike against Cuba.
-   - 链接：https://aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba
-   - 相关报道（共 3 源）：[France 24](https://france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba)
+6. **America’s Untapped Advantage in Africa**
+   - 来源：Foreign Affairs ｜ 时间：2026-12-28 17:00
+   - 摘要：How Washington Can Challenge China’s Mineral Dominance.
+   - 链接：https://foreignaffairs.com/china/americas-untapped-advantage-africa
 
-## 二级市场与美股宏观（6 条 / 24h 内共 71 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 78 条）
 
-1. **Stock Futures Fall After Trump Says U.S. Struck Cuba**
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 17:29
+1. **Trump’s Military Attack on Cuba**
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 19:01
+   - 摘要：Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill.
+   - 链接：https://wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main
+   - 相关报道（共 5 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba) · [NPR World](https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle) · [France 24](https://france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action)
+2. **Stock Futures Fall After Trump Says U.S. Struck Cuba**
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 20:03
    - 摘要：U.S.
    - 链接：https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main
-   - 相关报道（共 3 源）：[WSJ World News](https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_worldnews) · [CNBC Top News](https://cnbc.com/2026/12/27/stock-market-today-live-updates.html)
-2. **Hotel Stocks Mostly Up After Cuba Strikes**
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 17:40
-   - 摘要：Cruise and airline stocks fell in early extended hours, but some hotel stocks—even those with large operations in the Caribbean—remained resilient…
-   - 链接：https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main
-3. **The silent epidemic unleashed by heat**
-   - 来源：Financial Times ｜ 时间：2026-12-28 13:00
-   - 摘要：With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.
-   - 链接：https://ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1
-4. **The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates**
-   - 来源：CNBC Top News ｜ 时间：2026-12-28 10:29
-   - 摘要："The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump.
-   - 链接：https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
-   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia)
-5. **How the world’s super rich are investing in 2027 — and what they’re avoiding**
-   - 来源：CNBC Top News ｜ 时间：2026-12-28 14:00
-   - 摘要：The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.
-   - 链接：https://cnbc.com/2026/12/28/billionaire-investing-2027.html
-6. **Otter Tail: A Cheap Utility With An Expensive Complication**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-28 17:38
-   - 链接：https://seekingalpha.com/article/4980530-otter-tail-a-cheap-utility-with-an-expensive-complication
+3. **This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says**
+   - 来源：CNBC Top News ｜ 时间：2026-12-28 20:30
+   - 摘要：SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.
+   - 链接：https://cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html
+4. **U.S. closes Cuba airspace to commercial flights after attack**
+   - 来源：CNBC Top News ｜ 时间：2026-12-28 20:25
+   - 摘要：American Airlines operates more flights between the U.S.
+   - 链接：https://cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html
+5. **U.S. strikes Cuba. Why tech stocks were already falling.**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-28 20:16
+   - 摘要：Who will get chips now that U.S.
+   - 链接：https://marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories
+6. **Google just pulled off a surprising AI comeback. Here’s how.**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-28 20:00
+   - 摘要：After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now.
+   - 链接：https://marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories
 
-## 数码与手机圈（6 条 / 24h 内共 99 条）
+## 数码与手机圈（6 条 / 24h 内共 107 条）
 
-1. **vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed**
+1. **Samsung Galaxy S27 Ultra colors leak**
+   - 来源：GSMArena ｜ 时间：2026-12-28 19:33
+   - 摘要：There's been some confusion about when Samsung plans on announcing the Galaxy S27 series, with different reports claiming different months.
+   - 链接：https://gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php
+   - 相关报道（共 4 源）：[Android Authority](https://androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092) · [9to5Google](https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak)
+2. **TV Technica: Our picks for best 2026 shows**
+   - 来源：Ars Technica ｜ 时间：2026-12-28 20:00
+   - 摘要：Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.
+   - 链接：https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows
+3. **The Cube Collective Is Listening**
+   - 来源：Hackaday ｜ 时间：2026-12-28 20:00
+   - 摘要：A cube with a complex, glowing surface, sits in the corner of the room.
+   - 链接：https://hackaday.com/2026/12/28/the-cube-collective-is-listening
+4. **派评 \| 近期值得关注的 App**
+   - 来源：少数派 ｜ 时间：2026-12-28 18:03
+   - 摘要：>下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀。
+   - 链接：https://sspai.com/post/121804
+5. **vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed**
    - 来源：GSMArena ｜ 时间：2026-12-28 17:17
    - 摘要：Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which we initially thought would be part of the Y600 lineup.
    - 链接：https://gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php
-2. **Reverse-Engineering an Ultra-Optimized Panel Voltage Meter**
+6. **Reverse-Engineering an Ultra-Optimized Panel Voltage Meter**
    - 来源：Hackaday ｜ 时间：2026-12-28 17:00
    - 摘要：Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently…
    - 链接：https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter
-3. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
-   - 来源：GSMArena ｜ 时间：2026-12-28 15:41
-   - 摘要：As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.
-   - 链接：https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php
-4. **教育的新目标，绝不是换套题来做**
-   - 来源：少数派 ｜ 时间：2026-12-28 14:14
-   - 摘要：去感受另一种教育，去成就另一种人。
-   - 链接：https://sspai.com/post/121710
-5. **Floptini: USB Floppy Controller on a Pico 2**
-   - 来源：Hackaday ｜ 时间：2026-12-28 14:00
-   - 摘要：The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a…
-   - 链接：https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2
-6. **Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event**
-   - 来源：Android Authority ｜ 时间：2026-12-28 12:41
-   - 摘要：Samsung's next flagship could have some delicious-sounding colors.
-   - 链接：https://androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015
-   - 相关报道（共 2 源）：[9to5Google](https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak)
 
 ## 精选 YouTube 硬核频道（6 条 / 24h 内共 6 条）
 
@@ -160,14 +160,14 @@
    - 来源：Gamers Nexus · 硬件工程与拆机 ｜ 时间：2026-12-28 05:35
    - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish…
    - 链接：https://www.youtube.com/watch?v=dq1M4FwWnoA
-4. **Five stories to watch in 2027 \| The Economist（13:46）**
-   - 来源：The Economist · 国际时政与宏观 ｜ 时间：2026-12-28 02:00
-   - 摘要：What are the biggest stories that will shape 2027?
-   - 链接：https://www.youtube.com/watch?v=WSLotUrr9bU
-5. **一口气了解2026全球经济（31:40）**
+4. **一口气了解2026全球经济（31:40）**
    - 来源：小Lin说 · VC 与金融量化 ｜ 时间：2026-12-27 21:00
    - 摘要：又是一年一度的总结视频了朋友们 我们来看看这一年全球经济都有什么大趋势、大事件。
    - 链接：https://www.youtube.com/watch?v=B5EVEw_4ow4
+5. **Five stories to watch in 2027 \| The Economist（13:46）**
+   - 来源：The Economist · 国际时政与宏观 ｜ 时间：2026-12-28 02:00
+   - 摘要：What are the biggest stories that will shape 2027?
+   - 链接：https://www.youtube.com/watch?v=WSLotUrr9bU
 6. **Everything Is a Slot Machine Now（35:41）**
    - 来源：Patrick Boyle · VC 与金融量化 ｜ 时间：2026-12-27 22:58
    - 摘要：Download the FREE Upside App here https://yt.link/y6aCrsV and use code PB25 to get an extra 25 cents back per gallon on your first tank of gas!
