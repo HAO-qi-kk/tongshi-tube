@@ -1,18 +1,18 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-28 08:11（上海时间 UTC+8）
+- 更新时间：2026-12-28 08:30（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
 ## 前沿科技与学术开源（精选 6 条 / 近 7 天共 271 条）
 
 1. **Pulling Up the Ladder, Locking Down the Future**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-27 23:02
-   - 摘要：HN 热榜第 1 位 · 890 分 · 403 条讨论。
+   - 摘要：HN 热榜第 1 位 · 921 分 · 421 条讨论。
    - 链接：https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future
 2. **AI debt insurance cost surges to record level** 【多源 · 2 家报道】
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 03:28
-   - 摘要：HN 热榜第 14 位 · 152 分 · 81 条讨论。
+   - 摘要：HN 热榜第 14 位 · 162 分 · 85 条讨论。
    - 链接：https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de
    - 关联报道：[Financial Times](https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1)
 3. **Panniantong/Agent-Reach**
@@ -47,14 +47,14 @@
    - 来源：ServeTheHome ｜ 时间：2026-12-28 06:55
    - 摘要：Today we are looking at Dynatron's towering 4U J25 cooler for socket SP7 processors.
    - 链接：https://servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look
-4. **股债金联动增强，公募重塑组合“收益底盘”**
-   - 来源：36氪 ｜ 时间：2026-12-28 08:10
-   - 摘要：回顾2026年，从海外货币紧缩预期升温到流动性冲击，多类资产在部分时段同步承压。
-   - 链接：https://36kr.com/newsflashes/4131120301270534
-5. **韩国延世大学称遭黑客攻击，银行账户等个人信息泄露**
-   - 来源：36氪 ｜ 时间：2026-12-28 08:06
-   - 摘要：韩国延世大学日前表示，已请求首尔警方调查一起数据泄露事件，泄露的信息包括居民登记号码、银行账户号码和兵役记录。
-   - 链接：https://36kr.com/newsflashes/4131119604098564
+4. **全球航空业格局重塑，国内民航整合预期升温**
+   - 来源：36氪 ｜ 时间：2026-12-28 08:27
+   - 摘要：航线停摆、股权易主、资产整合，一场席卷全球航空业的重塑正在上演。
+   - 链接：https://36kr.com/newsflashes/4131139314362121
+5. **招商局置地：7.31亿元收购花园城商场项目公司100%股权及债权**
+   - 来源：36氪 ｜ 时间：2026-12-28 08:22
+   - 摘要：招商局置地港交所公告，公司间接非全资附属公司招商南京12月25日与转让方及南京信盛商业管理有限公司（简称“项目公司”）订立股权转让协议及债权转让协议，招商南京按代价约2.59亿元收购南京信盛商业管理有限公司100%股权。
+   - 链接：https://36kr.com/newsflashes/4131139153159684
 6. **Tired of doomscrolling? Try these apps instead**
    - 来源：TechCrunch ｜ 时间：2026-12-28 06:00
    - 摘要：It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
@@ -82,8 +82,8 @@
    - 摘要：President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US.
    - 链接：https://ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html)
-5. **Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill** 【多源 · 2 家报道】
-   - 来源：WSJ World News ｜ 时间：2026-12-28 06:25
+5. **Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill** 【多源 · 2 家报道】
+   - 来源：WSJ World News ｜ 时间：2026-12-28 08:10
    - 摘要：Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.
    - 链接：https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable)
@@ -93,7 +93,7 @@
    - 链接：https://theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us
    - 关联报道：[NPR World](https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 116 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 115 条）
 
 1. **Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander** 【多源 · 3 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-28 03:33
@@ -133,22 +133,22 @@
    - 来源：Hackaday ｜ 时间：2026-12-28 08:00
    - 摘要：Radio waves reflect off of a lot of things.
    - 链接：https://hackaday.com/2026/12/27/watching-the-geminids-by-radio
-3. **Hidden in the Noise: DIY Motorcycle IMU Learnings**
+3. **派早报：国补带动销售超 2.4 万亿，将优化实施机制**
+   - 来源：少数派 ｜ 时间：2026-12-28 07:21
+   - 摘要：国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规。
+   - 链接：https://sspai.com/post/121734
+4. **Hidden in the Noise: DIY Motorcycle IMU Learnings**
    - 来源：Hackaday ｜ 时间：2026-12-28 05:00
    - 摘要：It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking.
    - 链接：https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings
-4. **Top 10 most popular reviews of 2026 Q1**
+5. **Top 10 most popular reviews of 2026 Q1**
    - 来源：GSMArena ｜ 时间：2026-12-28 05:00
    - 摘要：The year is almost over, and it's time to look back to the beginning and see what you, our dear readers, found most interesting.
    - 链接：https://gsmarena.com/top_10_most_popular_reviews_of_2026_q1-news-75978.php
-5. **早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密**
+6. **早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密**
    - 来源：爱范儿 ｜ 时间：2026-12-28 08:00
    - 摘要：我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版。
    - 链接：https://ifanr.com/1704750
-6. **Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III**
-   - 来源：Tom's Hardware ｜ 时间：2026-12-28 07:20
-   - 摘要：Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.
-   - 链接：https://tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 45 条）
 

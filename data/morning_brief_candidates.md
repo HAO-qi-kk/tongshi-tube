@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-28 08:11（上海时间 UTC+8）
-- 数据更新：2026-12-28 08:11（上海时间 UTC+8）
+- 生成时间：2026-12-28 08:30（上海时间 UTC+8）
+- 数据更新：2026-12-28 08:30（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 45 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 46 条）
 
 1. **Pulling Up the Ladder, Locking Down the Future**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-27 23:02
-   - 摘要：HN 热榜第 1 位 · 890 分 · 403 条讨论。
+   - 摘要：HN 热榜第 1 位 · 921 分 · 421 条讨论。
    - 链接：https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future ｜ 讨论：https://news.ycombinator.com/item?id=51074546
 2. **JSON Huang: an algorithm for parsing JSON on GPUs**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 00:51
-   - 摘要：HN 热榜第 2 位 · 426 分 · 83 条讨论。
+   - 摘要：HN 热榜第 2 位 · 430 分 · 83 条讨论。
    - 链接：https://chunkofcoal.com/posts/gpu-json ｜ 讨论：https://news.ycombinator.com/item?id=51075712
 3. **Panniantong/Agent-Reach**
    - 来源：GitHub Trending ｜ 时间：2026-12-27 20:26 首次收录
@@ -46,20 +46,20 @@
    - 来源：ServeTheHome ｜ 时间：2026-12-28 06:55
    - 摘要：Today we are looking at Dynatron's towering 4U J25 cooler for socket SP7 processors.
    - 链接：https://servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look
-4. **股债金联动增强，公募重塑组合“收益底盘”**
-   - 来源：36氪 ｜ 时间：2026-12-28 08:10
-   - 摘要：回顾2026年，从海外货币紧缩预期升温到流动性冲击，多类资产在部分时段同步承压。
-   - 链接：https://36kr.com/newsflashes/4131120301270534
-5. **韩国延世大学称遭黑客攻击，银行账户等个人信息泄露**
-   - 来源：36氪 ｜ 时间：2026-12-28 08:06
-   - 摘要：韩国延世大学日前表示，已请求首尔警方调查一起数据泄露事件，泄露的信息包括居民登记号码、银行账户号码和兵役记录。
-   - 链接：https://36kr.com/newsflashes/4131119604098564
+4. **全球航空业格局重塑，国内民航整合预期升温**
+   - 来源：36氪 ｜ 时间：2026-12-28 08:27
+   - 摘要：航线停摆、股权易主、资产整合，一场席卷全球航空业的重塑正在上演。
+   - 链接：https://36kr.com/newsflashes/4131139314362121
+5. **招商局置地：7.31亿元收购花园城商场项目公司100%股权及债权**
+   - 来源：36氪 ｜ 时间：2026-12-28 08:22
+   - 摘要：招商局置地港交所公告，公司间接非全资附属公司招商南京12月25日与转让方及南京信盛商业管理有限公司（简称“项目公司”）订立股权转让协议及债权转让协议，招商南京按代价约2.59亿元收购南京信盛商业管理有限公司100%股权。
+   - 链接：https://36kr.com/newsflashes/4131139153159684
 6. **Tired of doomscrolling? Try these apps instead**
    - 来源：TechCrunch ｜ 时间：2026-12-28 06:00
    - 摘要：It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and…
    - 链接：https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling
 
-## 国际政治与地缘局势（6 条 / 24h 内共 116 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 117 条）
 
 1. **More than 20 killed in crush at Cameroon stadium before Tiakola concert**
    - 来源：BBC World ｜ 时间：2026-12-28 05:55
@@ -76,20 +76,20 @@
    - 摘要：President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US.
    - 链接：https://ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1
    - 相关报道（共 2 源）：[CNBC Top News](https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html)
-4. **US builds up military presence near Cuba as speculation of strike mounts**
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 06:38
-   - 摘要：Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises.
-   - 链接：https://ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1
-5. **Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return**
+4. **Voters will not wait another decade for change, union chief warns Burnham**
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 08:01
+   - 摘要：TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills.
+   - 链接：https://ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1
+5. **Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill**
+   - 来源：WSJ World News ｜ 时间：2026-12-28 08:10
+   - 摘要：Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.
+   - 链接：https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews
+   - 相关报道（共 2 源）：[TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable)
+6. **Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return**
    - 来源：Al Jazeera ｜ 时间：2026-12-28 07:30
    - 摘要：One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.
    - 链接：https://aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return
    - 相关报道（共 3 源）：[France 24](https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh) · [BBC World](https://bbc.co.uk/news/articles/cqrkk011ggjno)
-6. **Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill**
-   - 来源：WSJ World News ｜ 时间：2026-12-28 06:25
-   - 摘要：Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.
-   - 链接：https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews
-   - 相关报道（共 2 源）：[TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable)
 
 ## 二级市场与美股宏观（6 条 / 24h 内共 68 条）
 
@@ -120,32 +120,32 @@
    - 摘要：For decades, the paycheck got you out of bed.
    - 链接：https://marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories
 
-## 数码与手机圈（6 条 / 24h 内共 79 条）
+## 数码与手机圈（6 条 / 24h 内共 80 条）
 
 1. **Watching the Geminids By Radio**
    - 来源：Hackaday ｜ 时间：2026-12-28 08:00
    - 摘要：Radio waves reflect off of a lot of things.
    - 链接：https://hackaday.com/2026/12/27/watching-the-geminids-by-radio
-2. **Hidden in the Noise: DIY Motorcycle IMU Learnings**
+2. **派早报：国补带动销售超 2.4 万亿，将优化实施机制**
+   - 来源：少数派 ｜ 时间：2026-12-28 07:21
+   - 摘要：国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规。
+   - 链接：https://sspai.com/post/121734
+3. **Hidden in the Noise: DIY Motorcycle IMU Learnings**
    - 来源：Hackaday ｜ 时间：2026-12-28 05:00
    - 摘要：It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the…
    - 链接：https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings
-3. **Top 10 most popular reviews of 2026 Q1**
+4. **Top 10 most popular reviews of 2026 Q1**
    - 来源：GSMArena ｜ 时间：2026-12-28 05:00
    - 摘要：The year is almost over, and it's time to look back to the beginning and see what you, our dear readers, found most interesting.
    - 链接：https://gsmarena.com/top_10_most_popular_reviews_of_2026_q1-news-75978.php
-4. **早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密**
+5. **早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密**
    - 来源：爱范儿 ｜ 时间：2026-12-28 08:00
    - 摘要：我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版。
    - 链接：https://ifanr.com/1704750
-5. **Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III**
+6. **Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III**
    - 来源：Tom's Hardware ｜ 时间：2026-12-28 07:20
    - 摘要：Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World…
    - 链接：https://tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress
-6. **These are the first things I do when setting up a new Mac**
-   - 来源：9to5Mac ｜ 时间：2026-12-28 06:31
-   - 摘要：One of my favorite things about the Mac is just how much you can customize the experience.
-   - 链接：https://9to5mac.com/2026/12/27/setting-up-a-new-mac
 
 ## 精选 YouTube 硬核频道（6 条 / 24h 内共 7 条）
 
