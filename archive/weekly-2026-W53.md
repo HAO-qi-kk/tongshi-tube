@@ -1,20 +1,19 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-28 17:01（上海时间 UTC+8）
+- 更新时间：2026-12-28 17:03（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
 ## 前沿科技与学术开源（精选 6 条 / 近 7 天共 270 条）
 
-1. **US Launches Strike on Cuba** 【多源 · 6 家报道】
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 15:39
-   - 摘要：HN 热榜第 34 位 · 216 分 · 196 条讨论。
-   - 链接：https://cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk
-   - 关联报道：[Financial Times · World](https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1)；[WSJ Markets](https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main)；[Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)；[France 24](https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces)
-2. **Anthropic engineer confirms putting a trojan in Claude Desktop**
+1. **Anthropic engineer confirms putting a trojan in Claude Desktop**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:32
-   - 摘要：HN 热榜第 6 位 · 1268 分 · 350 条讨论。
+   - 摘要：HN 热榜第 6 位 · 1274 分 · 352 条讨论。
    - 链接：https://twitter.com/addyosmani/status/2137276318526148657
+2. **M4 Max on Linux: up to 2.8× the battery life**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 08:56
+   - 摘要：HN 热榜第 2 位 · 471 分 · 250 条讨论。
+   - 链接：https://axxzywastaken.github.io/aurora-feed
 3. **Dedicated cryptanalysis safeguards for Gemini** 【多源 · 2 家报道】
    - 来源：Google DeepMind Blog ｜ 时间：2026-12-27 22:50
    - 摘要：Dedicated cryptanalysis safeguards for Gemini.
@@ -52,27 +51,27 @@
    - 来源：Data Center Dynamics ｜ 时间：2026-12-28 16:01
    - 摘要：Yet to be deployed in live grid operations.
    - 链接：https://datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators
-5. **鲸鸿动能助力开发者商业化提速，2026年生态伙伴收益增长575%**
-   - 来源：36氪 ｜ 时间：2026-12-28 16:58
-   - 摘要：近日，基于鸿蒙生态的全场景智慧营销平台鲸鸿动能公布数据：2026年生态伙伴收益增长575%。
-   - 链接：https://36kr.com/newsflashes/4131657015846658
-6. **字节番茄系版图再扩大，海内外短剧业务完成整合**
-   - 来源：36氪 ｜ 时间：2026-12-28 16:53
-   - 摘要：近日TikTok旗下短剧业务已经整合进“番茄系”（包含番茄小说、红果短剧等在内的业务），与红果短剧等并列，原TikTok短剧业务负责人陈是向张超汇报。
-   - 链接：https://36kr.com/p/4131651264226823
+5. **工信部：前11个月电信业务收入累计完成1.57万亿元，同比下降2.8%**
+   - 来源：36氪 ｜ 时间：2026-12-28 17:01
+   - 摘要：工信部发布2026年前11个月通信业经济运行情况，前11个月，电信业务收入累计完成1.57万亿元，同比下降2.8%。
+   - 链接：https://36kr.com/newsflashes/4131659645756932
+6. **VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope**
+   - 来源：EE News Europe ｜ 时间：2026-12-28 17:00
+   - 摘要：A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration.
+   - 链接：https://eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope
 
 ## 国际政治与地缘局势（精选 6 条 / 近 7 天共 223 条）
 
-1. **Bangladesh’s Sheikh Hasina blocked after attempting return from India** 【多源 · 4 家报道】
+1. **Trump says US has launched ‘precision strike’ on Cuba** 【多源 · 6 家报道】
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 16:39
+   - 摘要：Attack targeted drone and missile programme following days of American military build-up.
+   - 链接：https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1
+   - 关联报道：[NYT World](https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)；[CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html)；[NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike)；[Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)
+2. **Bangladesh’s Sheikh Hasina blocked after attempting return from India** 【多源 · 4 家报道】
    - 来源：Financial Times · World ｜ 时间：2026-12-28 16:27
    - 摘要：Former prime minister vows to try again next month despite facing death sentence.
    - 链接：https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1
    - 关联报道：[NYT World](https://nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html)；[France 24](https://france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence)
-2. **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba** 【多源 · 3 家报道】
-   - 来源：NYT World ｜ 时间：2026-12-28 16:56
-   - 摘要：The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated.
-   - 链接：https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
-   - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html)；[NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike)
 3. **Serbia's student-led movement declares victory in presidential election** 【多源 · 3 家报道】
    - 来源：BBC World ｜ 时间：2026-12-28 11:10
    - 摘要：Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
@@ -94,23 +93,23 @@
    - 链接：https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 113 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 114 条）
 
-1. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom** 【多源 · 2 家报道】
+1. **Financial Markets Mixed After Trump Says U.S. Launches Strike Against Cuba** 【多源 · 2 家报道】
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 16:01
+   - 摘要：Financial markets were mixed after Trump said the U.S. launched a strike against Cuba which destroyed the military facility and naval shipyard in the Port of Havana.
+   - 链接：https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main
+   - 关联报道：[Investing.com News](https://investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283)
+2. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-28 13:12
    - 摘要：Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.
    - 链接：https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews)
-2. **The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates** 【多源 · 2 家报道】
+3. **The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates** 【多源 · 2 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-28 10:29
    - 摘要："The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump.
    - 链接：https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
    - 关联报道：[Al Jazeera](https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia)
-3. **Opinion | A Judicial Power Grab Threatens Companies Everywhere** 【多源 · 2 家报道】
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 05:42
-   - 摘要：A South Carolina state judge usurps the authority of a British company’s board.
-   - 链接：https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main
-   - 关联报道：[WSJ World News](https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews)
 4. **Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander** 【多源 · 2 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-28 03:33
    - 摘要：Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.

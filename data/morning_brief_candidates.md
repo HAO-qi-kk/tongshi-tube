@@ -1,20 +1,19 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-28 17:00（上海时间 UTC+8）
-- 数据更新：2026-12-28 17:00（上海时间 UTC+8）
+- 生成时间：2026-12-28 17:02（上海时间 UTC+8）
+- 数据更新：2026-12-28 17:02（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 73 条）
 
-1. **US Launches Strike on Cuba**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 15:39
-   - 摘要：HN 热榜第 34 位 · 216 分 · 196 条讨论。
-   - 链接：https://cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk ｜ 讨论：https://news.ycombinator.com/item?id=51083354
-   - 相关报道（共 6 源）：[Financial Times · World](https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1) · [WSJ Markets](https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main) · [Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba) · [France 24](https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces)
-2. **Anthropic engineer confirms putting a trojan in Claude Desktop**
+1. **Anthropic engineer confirms putting a trojan in Claude Desktop**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:32
-   - 摘要：HN 热榜第 6 位 · 1268 分 · 350 条讨论。
+   - 摘要：HN 热榜第 6 位 · 1274 分 · 352 条讨论。
    - 链接：https://twitter.com/addyosmani/status/2137276318526148657 ｜ 讨论：https://news.ycombinator.com/item?id=51080837
+2. **M4 Max on Linux: up to 2.8× the battery life**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 08:56
+   - 摘要：HN 热榜第 2 位 · 471 分 · 250 条讨论。
+   - 链接：https://axxzywastaken.github.io/aurora-feed ｜ 讨论：https://news.ycombinator.com/item?id=51080048
 3. **浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-28 18:45
    - 链接：https://infoq.cn/article/wqtuJFsx5KqFuyzqmEvI
@@ -31,7 +30,7 @@
    - 摘要：12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。
    - 链接：https://oschina.net/news/504591/surprising-agent-behavior-in-eim1
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 68 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 69 条）
 
 1. **Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips**
    - 来源：The Information ｜ 时间：2026-12-28 16:07
@@ -50,77 +49,76 @@
    - 来源：Data Center Dynamics ｜ 时间：2026-12-28 16:01
    - 摘要：Yet to be deployed in live grid operations.
    - 链接：https://datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators
-5. **鲸鸿动能助力开发者商业化提速，2026年生态伙伴收益增长575%**
-   - 来源：36氪 ｜ 时间：2026-12-28 16:58
-   - 摘要：近日，基于鸿蒙生态的全场景智慧营销平台鲸鸿动能公布数据：2026年生态伙伴收益增长575%。
-   - 链接：https://36kr.com/newsflashes/4131657015846658
-6. **字节番茄系版图再扩大，海内外短剧业务完成整合**
-   - 来源：36氪 ｜ 时间：2026-12-28 16:53
-   - 摘要：近日TikTok旗下短剧业务已经整合进“番茄系”（包含番茄小说、红果短剧等在内的业务），与红果短剧等并列，原TikTok短剧业务负责人陈是向张超汇报。
-   - 链接：https://36kr.com/p/4131651264226823
+5. **工信部：前11个月电信业务收入累计完成1.57万亿元，同比下降2.8%**
+   - 来源：36氪 ｜ 时间：2026-12-28 17:01
+   - 摘要：工信部发布2026年前11个月通信业经济运行情况，前11个月，电信业务收入累计完成1.57万亿元，同比下降2.8%。
+   - 链接：https://36kr.com/newsflashes/4131659645756932
+6. **VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope**
+   - 来源：EE News Europe ｜ 时间：2026-12-28 17:00
+   - 摘要：A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration.
+   - 链接：https://eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope
 
 ## 国际政治与地缘局势（6 条 / 24h 内共 120 条）
 
-1. **Bangladesh’s Sheikh Hasina blocked after attempting return from India**
+1. **Trump says US has launched ‘precision strike’ on Cuba**
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 16:39
+   - 摘要：Attack targeted drone and missile programme following days of American military build-up.
+   - 链接：https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1
+   - 相关报道（共 6 源）：[NYT World](https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) · [CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html) · [NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike) · [Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)
+2. **Bangladesh’s Sheikh Hasina blocked after attempting return from India**
    - 来源：Financial Times · World ｜ 时间：2026-12-28 16:27
    - 摘要：Former prime minister vows to try again next month despite facing death sentence.
    - 链接：https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1
    - 相关报道（共 4 源）：[NYT World](https://nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html) · [France 24](https://france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence)
-2. **Trump says he will not sign bill that puts tight limits on AI chip exports**
+3. **Trump says he will not sign bill that puts tight limits on AI chip exports**
    - 来源：BBC World ｜ 时间：2026-12-28 16:29
    - 摘要：Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
    - 链接：https://bbc.co.uk/news/articles/cr4ggw79p2qvo
    - 相关报道（共 2 源）：[France 24](https://france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions)
-3. **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba**
-   - 来源：NYT World ｜ 时间：2026-12-28 16:56
-   - 摘要：The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated.
-   - 链接：https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
-   - 相关报道（共 3 源）：[CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html) · [NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike)
 4. **Serbia's student-led movement declares victory in presidential election**
    - 来源：BBC World ｜ 时间：2026-12-28 11:10
    - 摘要：Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
    - 链接：https://bbc.co.uk/news/articles/cw2447qzr0vro
    - 相关报道（共 3 源）：[The Guardian World](https://theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest) · [France 24](https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite)
-5. **US attack targets Cuba’s drone and missile programme, Trump says**
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 16:22
-   - 摘要：President said ‘precision strike’ overnight destroyed military facility and naval shipyard in Havana.
-   - 链接：https://ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5
-6. **Taiwan Rejects Trump’s Claim that Island is Part of China**
+5. **Taiwan Rejects Trump’s Claim that Island is Part of China**
    - 来源：NYT World ｜ 时间：2026-12-28 16:31
    - 摘要：President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I.
    - 链接：https://nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
    - 相关报道（共 2 源）：[Investing.com News](https://investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249)
+6. **Here’s the latest.**
+   - 来源：NYT World ｜ 时间：2026-12-28 16:51
+   - 链接：https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest
 
-## 二级市场与美股宏观（6 条 / 24h 内共 69 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 70 条）
 
-1. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom**
+1. **Financial Markets Mixed After Trump Says U.S. Launches Strike Against Cuba**
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 16:01
+   - 摘要：Financial markets were mixed after Trump said the U.S.
+   - 链接：https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main
+   - 相关报道（共 2 源）：[Investing.com News](https://investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283)
+2. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom**
    - 来源：WSJ Markets ｜ 时间：2026-12-28 13:12
    - 摘要：Asian equities fell Monday morning amid renewed concerns over U.S.
    - 链接：https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main
    - 相关报道（共 2 源）：[WSJ World News](https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews)
-2. **The silent epidemic unleashed by heat**
+3. **The silent epidemic unleashed by heat**
    - 来源：Financial Times ｜ 时间：2026-12-28 13:00
    - 摘要：With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.
    - 链接：https://ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1
-3. **Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates**
+4. **Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates**
    - 来源：CNBC Top News ｜ 时间：2026-12-28 16:57
    - 摘要：Inflation worries continue to weigh on the U.S.
    - 链接：https://cnbc.com/2026/12/27/stock-market-today-live-updates.html
-4. **How the world’s super rich are investing in 2027 — and what they’re avoiding**
+5. **How the world’s super rich are investing in 2027 — and what they’re avoiding**
    - 来源：CNBC Top News ｜ 时间：2026-12-28 14:00
    - 摘要：The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.
    - 链接：https://cnbc.com/2026/12/28/billionaire-investing-2027.html
-5. **Opinion \| A Judicial Power Grab Threatens Companies Everywhere**
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 05:42
-   - 摘要：A South Carolina state judge usurps the authority of a British company’s board.
-   - 链接：https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main
-   - 相关报道（共 2 源）：[WSJ World News](https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews)
 6. **Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.**
    - 来源：MarketWatch Top Stories ｜ 时间：2026-12-28 06:56
    - 摘要：For decades, the paycheck got you out of bed.
    - 链接：https://marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories
 
-## 数码与手机圈（6 条 / 24h 内共 96 条）
+## 数码与手机圈（6 条 / 24h 内共 97 条）
 
 1. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
    - 来源：GSMArena ｜ 时间：2026-12-28 15:41
@@ -138,14 +136,14 @@
    - 来源：GSMArena ｜ 时间：2026-12-28 13:01
    - 摘要：In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers.
    - 链接：https://gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php
-5. **史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3**
+5. **Samsung’s 14-inch ‘Origin’ Android laptop makes its first appearance in a new leak**
+   - 来源：Android Authority ｜ 时间：2026-12-28 16:58
+   - 摘要：Samsung's next laptop might have more in common with your phone.
+   - 链接：https://androidauthority.com/samsung-galaxy-book-android-first-look-3750100
+6. **史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3**
    - 来源：爱范儿 ｜ 时间：2026-12-28 16:49
    - 摘要：纯电的 M，会是更好的 M 吗？
    - 链接：https://ifanr.com/1704934
-6. **一日一技 \| 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势**
-   - 来源：少数派 ｜ 时间：2026-12-28 11:33
-   - 摘要：突破通用控制限制，让三指手势也能传递。
-   - 链接：https://sspai.com/post/121230
 
 ## 精选 YouTube 硬核频道（6 条 / 24h 内共 6 条）
 
