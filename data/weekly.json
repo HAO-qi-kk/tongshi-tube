@@ -1,8 +1,8 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-28 08:30",
- "total_items_7d": 1109,
+ "updated_at_shanghai": "2026-12-28 11:44",
+ "total_items_7d": 1113,
  "total_selected": 36,
  "categories": [
   {
@@ -13,35 +13,48 @@
    "items": [
     {
      "id": "4d1fe06858b57347",
-     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "title": "Pulling up the ladder, locking down the future",
      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 921 分 · 421 条讨论。",
+     "summary": "HN 热榜第 2 位 · 1166 分 · 533 条讨论。",
      "published_shanghai": "2026-12-27 23:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1976
+     "weekly_score": 2.0911
     },
     {
-     "id": "308ef73869abfa21",
-     "title": "AI debt insurance cost surges to record level",
-     "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "id": "9622b49c6e402cbb",
+     "title": "M4 Max on Linux: up to 2.8× the battery life",
+     "url": "https://axxzywastaken.github.io/aurora-feed",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 14 位 · 162 分 · 85 条讨论。",
-     "published_shanghai": "2026-12-28 03:28",
+     "summary": "HN 热榜第 1 位 · 211 分 · 89 条讨论。",
+     "published_shanghai": "2026-12-28 08:56",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.8992
+    },
+    {
+     "id": "0f1ee0be9447fd03",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+     "source_name": "Google DeepMind Blog",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "Dedicated cryptanalysis safeguards for Gemini.",
+     "published_shanghai": "2026-12-27 22:50",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Financial Times",
-       "title": "AI debt insurance cost surges to record level",
-       "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
+       "source_name": "9to5Google",
+       "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+       "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
       }
      ],
-     "weekly_score": 2.1801
+     "weekly_score": 1.5177
     },
     {
      "id": "d00d272b2b99c11f",
@@ -54,7 +67,7 @@
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1069
+     "weekly_score": 1.0419
     },
     {
      "id": "d88113a135e52979",
@@ -67,7 +80,7 @@
      "published_shanghai": "2026-12-28 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0119
+     "weekly_score": 0.9484
     },
     {
      "id": "30f28917bf328341",
@@ -80,20 +93,7 @@
      "published_shanghai": "2026-12-28 04:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0104
-    },
-    {
-     "id": "8abd18d318e8ccc5",
-     "title": "yushui2022/Moltskin-Browser",
-     "url": "https://github.com/yushui2022/Moltskin-Browser",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Python · 227 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-     "published_shanghai": "2026-12-28 02:23",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9582
+     "weekly_score": 0.9471
     }
    ]
   },
@@ -104,28 +104,43 @@
    "count_7d": 224,
    "items": [
     {
-     "id": "bc7183d48ed36e79",
-     "title": "Trump Won’t Veto Chip Export Bill but Refuses to Sign It",
-     "url": "https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
+     "id": "a3e75420acd22932",
+     "title": "ByteDance Bets on Microdramas for Its Next Global Hit",
+     "url": "https://theinformation.com/articles/bytedance-bets-microdramas-next-global-hit",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "President Trump said Sunday he won’t veto the chip export-control bill Congress passed unanimously, but he won’t sign it either, calling it “so bad and dangerous for our Country.”",
-     "published_shanghai": "2026-12-28 04:42",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Trump says he will not sign bill tightening AI chip export restrictions",
-       "url": "https://france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
-      },
-      {
-       "source_name": "Investing.com News",
-       "title": "Trump says he won’t sign China chip bill but will let it become law",
-       "url": "https://investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
-      }
-     ],
-     "weekly_score": 2.3691
+     "summary": "For its next global hit, TikTok creator ByteDance is looking to a new entertainment format that has swept China and is starting to catch on internationally: serialized smartphone shows whose episodes typically run just.",
+     "published_shanghai": "2026-12-28 09:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1343
+    },
+    {
+     "id": "172c7415f03ab96c",
+     "title": "截至12月初，2026年我国创新药对外授权潜在交易总金额达到1806亿美元",
+     "url": "https://36kr.com/newsflashes/4131319781418760",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "国家发改委数据显示，今年前三季度，我国创新药对外技术授权总额约1300亿美元，已接近2025年全年水平。",
+     "published_shanghai": "2026-12-28 11:40",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0985
+    },
+    {
+     "id": "859a4f150300385b",
+     "title": "国有资产法草案进一步体现企业国有资产在推动科技进步中的重要作用",
+     "url": "https://36kr.com/newsflashes/4131338761709065",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "国有资产法草案12月28日提请十四届全国人大常委会第二十六次会议三次审议。",
+     "published_shanghai": "2026-12-28 11:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0964
     },
     {
      "id": "5778dd0874f64621",
@@ -138,7 +153,7 @@
      "published_shanghai": "2026-12-28 07:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1638
+     "weekly_score": 1.0894
     },
     {
      "id": "e5d98fe48ce905de",
@@ -151,46 +166,20 @@
      "published_shanghai": "2026-12-28 06:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1613
+     "weekly_score": 1.0871
     },
     {
-     "id": "e0b193beb31bb966",
-     "title": "全球航空业格局重塑，国内民航整合预期升温",
-     "url": "https://36kr.com/newsflashes/4131139314362121",
-     "source_name": "36氪",
+     "id": "5ee72ff5c3af41d6",
+     "title": "China Mobile Beijing's Thousand-Card Computing Center Runs at Full Load in Its First Month",
+     "url": "https://pandaily.com/china-mobile-beijing-computing-center-moore-threads-mtt-s5000-first-month-full-load",
+     "source_name": "Pandaily",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "航线停摆、股权易主、资产整合，一场席卷全球航空业的重塑正在上演。",
-     "published_shanghai": "2026-12-28 08:27",
+     "summary": "China Mobile Beijing's thousand-card computing center, built on Moore Threads MTT S5000 GPUs, ran at full load in its first month with 1,500P of AI compute.",
+     "published_shanghai": "2026-12-28 09:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0989
-    },
-    {
-     "id": "28ca69fe754d9fe0",
-     "title": "招商局置地：7.31亿元收购花园城商场项目公司100%股权及债权",
-     "url": "https://36kr.com/newsflashes/4131139153159684",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "招商局置地港交所公告，公司间接非全资附属公司招商南京12月25日与转让方及南京信盛商业管理有限公司（简称“项目公司”）订立股权转让协议及债权转让协议，招商南京按代价约2.59亿元收购南京信盛商业管理有限公司100%股权。",
-     "published_shanghai": "2026-12-28 08:22",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0973
-    },
-    {
-     "id": "0104056583cb7add",
-     "title": "Tired of doomscrolling? Try these apps instead",
-     "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
-     "source_name": "TechCrunch",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-     "published_shanghai": "2026-12-28 06:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9497
+     "weekly_score": 0.9633
     }
    ]
   },
@@ -198,36 +187,36 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 226,
+   "count_7d": 228,
    "items": [
     {
-     "id": "b7bcdd8c878dd753",
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-     "url": "https://bbc.co.uk/news/articles/cv5yye85lrrro",
+     "id": "8659e06046d59407",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://bbc.co.uk/news/articles/cw2447qzr0vro",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-     "published_shanghai": "2026-12-28 05:55",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "published_shanghai": "2026-12-28 11:10",
      "cluster_count": 4,
      "related_links": [
       {
-       "source_name": "NYT World",
-       "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-       "url": "https://nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
-      },
-      {
        "source_name": "The Guardian World",
-       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-       "url": "https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+       "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+       "url": "https://theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
       },
       {
        "source_name": "Al Jazeera",
-       "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-       "url": "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+       "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+       "url": "https://aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+      },
+      {
+       "source_name": "France 24",
+       "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+       "url": "https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
       }
      ],
-     "weekly_score": 3.364
+     "weekly_score": 3.5062
     },
     {
      "id": "214b8e7ab6f13b79",
@@ -238,13 +227,8 @@
      "kind": "article",
      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
      "published_shanghai": "2026-12-28 01:51",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike"
-      },
       {
        "source_name": "The Guardian World",
        "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
@@ -256,31 +240,7 @@
        "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
       }
      ],
-     "weekly_score": 3.0989
-    },
-    {
-     "id": "97950c27817f9fe8",
-     "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-     "url": "https://aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-     "published_shanghai": "2026-12-28 07:30",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Ex PM Hasina to return to Bangladesh",
-       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
-      },
-      {
-       "source_name": "BBC World",
-       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-       "url": "https://bbc.co.uk/news/articles/cqrkk011ggjno"
-      }
-     ],
-     "weekly_score": 2.0904
+     "weekly_score": 2.0997
     },
     {
      "id": "483b25c7e7a786c1",
@@ -299,7 +259,7 @@
        "url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
       }
      ],
-     "weekly_score": 1.776
+     "weekly_score": 1.662
     },
     {
      "id": "77d097b56e9b9130",
@@ -318,7 +278,7 @@
        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
       }
      ],
-     "weekly_score": 1.6473
+     "weekly_score": 1.5412
     },
     {
      "id": "6c6d3844521b81f7",
@@ -337,7 +297,26 @@
        "url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
       }
      ],
-     "weekly_score": 1.5686
+     "weekly_score": 1.4693
+    },
+    {
+     "id": "c676a3e197c04ef4",
+     "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+     "published_shanghai": "2026-12-28 10:00",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Ex PM Hasina to return to Bangladesh",
+       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
+      }
+     ],
+     "weekly_score": 1.4549
     }
    ]
   },
@@ -369,7 +348,26 @@
        "url": "https://france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
       }
      ],
-     "weekly_score": 2.1214
+     "weekly_score": 1.9893
+    },
+    {
+     "id": "abeb9f82a47491e2",
+     "title": "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+     "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Asian equities declined, after President Trump said that he would allow proposed restrictions on the export of advanced chips to U.S. adversaries to become law.",
+     "published_shanghai": "2026-12-28 10:20",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+       "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.7575
     },
     {
      "id": "e782aab4682b849f",
@@ -388,33 +386,20 @@
        "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.708
-    },
-    {
-     "id": "7192f50596cc7594",
-     "title": "Opinion | How Founder CEOs Avoid Accountability",
-     "url": "https://wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Institutional investors can take three steps to assert the power of shareholders to govern companies.",
-     "published_shanghai": "2026-12-28 05:38",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1311
+     "weekly_score": 1.5999
     },
     {
      "id": "756b417f64f0ba19",
-     "title": "Stock futures are little changed ahead of final trading week of 2026: Live updates",
+     "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
      "url": "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
-     "published_shanghai": "2026-12-28 08:10",
+     "published_shanghai": "2026-12-28 10:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0927
+     "weekly_score": 1.083
     },
     {
      "id": "7bdb4d0bbac735f0",
@@ -427,7 +412,7 @@
      "published_shanghai": "2026-12-28 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0725
+     "weekly_score": 1.006
     },
     {
      "id": "2eb4ddd63fd69a0d",
@@ -440,7 +425,7 @@
      "published_shanghai": "2026-12-28 06:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0649
+     "weekly_score": 0.9969
     }
    ]
   },
@@ -448,7 +433,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 228,
+   "count_7d": 229,
    "items": [
     {
      "id": "2c41cf5fb056faf3",
@@ -467,7 +452,20 @@
        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box"
       }
      ],
-     "weekly_score": 1.1169
+     "weekly_score": 1.0469
+    },
+    {
+     "id": "616f759ec4142ab6",
+     "title": "My top 5 phones of 2026 - Kaloyan",
+     "url": "https://gsmarena.com/my_top_5_phones_of_2026__kaloyan-news-75996.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "What a year it was! If I had to describe it, I’d call it the Quiet Crisis.",
+     "published_shanghai": "2026-12-28 09:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9457
     },
     {
      "id": "cf2a2bda4f81dae4",
@@ -480,7 +478,7 @@
      "published_shanghai": "2026-12-28 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9897
+     "weekly_score": 0.926
     },
     {
      "id": "534b9dd0ce738ce2",
@@ -493,46 +491,33 @@
      "published_shanghai": "2026-12-28 07:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9765
+     "weekly_score": 0.9139
     },
     {
-     "id": "88ad444731e313c2",
-     "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-     "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings",
-     "source_name": "Hackaday",
+     "id": "469e24be02e2a1d1",
+     "title": "Samsung’s code just gave us a clearer picture of the Galaxy Z Fold 9’s S Pen plans",
+     "url": "https://androidauthority.com/samsung-galaxy-z-fold-9-s-pen-support-samsung-notes-apk-teardown-3749995",
+     "source_name": "Android Authority",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking.",
-     "published_shanghai": "2026-12-28 05:00",
+     "summary": "We dug into Samsung Notes and found more signs that Samsung is preparing the app for pen input on its next foldables.",
+     "published_shanghai": "2026-12-28 11:41",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9306
+     "weekly_score": 0.8992
     },
     {
-     "id": "24eee985e0179bf8",
-     "title": "Top 10 most popular reviews of 2026 Q1",
-     "url": "https://gsmarena.com/top_10_most_popular_reviews_of_2026_q1-news-75978.php",
-     "source_name": "GSMArena",
+     "id": "1ce14f3b89216e06",
+     "title": "From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone",
+     "url": "https://androidauthority.com/google-pixel-internal-wallpapers-all-generations-3749988",
+     "source_name": "Android Authority",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "The year is almost over, and it's time to look back to the beginning and see what you, our dear readers, found most interesting.",
-     "published_shanghai": "2026-12-28 05:00",
+     "summary": "Finally, a way to see your Pixel's insides without risking a cracked screen.",
+     "published_shanghai": "2026-12-28 10:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9305
-    },
-    {
-     "id": "e54f139280d42599",
-     "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-     "url": "https://ifanr.com/1704750",
-     "source_name": "爱范儿",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版。",
-     "published_shanghai": "2026-12-28 08:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.891
+     "weekly_score": 0.883
     }
    ]
   },
@@ -540,7 +525,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 45,
+   "count_7d": 46,
    "items": [
     {
      "id": "346356adbc3b34dd",
@@ -553,7 +538,20 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1635
+     "weekly_score": 1.0891
+    },
+    {
+     "id": "6560cbe4223fed89",
+     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
+     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
+     "source_name": "Branch Education",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
+     "published_shanghai": "2026-12-28 08:25",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0274
     },
     {
      "id": "b5d12443b1b6f650",
@@ -566,7 +564,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0361
+     "weekly_score": 0.9706
     },
     {
      "id": "849f0db1f7b4c206",
@@ -579,7 +577,7 @@
      "published_shanghai": "2026-12-28 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9638
+     "weekly_score": 0.9045
     },
     {
      "id": "ea4dbfbdb339a4dc",
@@ -592,7 +590,7 @@
      "published_shanghai": "2026-12-27 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.954
+     "weekly_score": 0.8977
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -605,20 +603,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9083
-    },
-    {
-     "id": "499c75de5a38ac4a",
-     "title": "光盤時代結束了：當年拼命推廣藍光的索尼如今自己也不賣播放器了",
-     "url": "https://www.youtube.com/watch?v=9Lgpd5V-9P4",
-     "source_name": "差评硬件部",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "歡迎來到【差評硬件部】！ 我們專注于科技數碼産品的開箱與深度體驗，帶妳壹探最新的科技産品背後究竟有何技術與創新。 我們的團隊由資深行業專家組成，憑借深厚的行業背景，爲妳提供最專業的技術解讀、知識科普以及行業趨勢分析。無論是手機、電腦、智能家居，還是各類數碼硬件，我們讓複雜的技術變得更通俗易懂。",
-     "published_shanghai": "2026-12-27 18:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8266
+     "weekly_score": 0.8537
     }
    ]
   }
