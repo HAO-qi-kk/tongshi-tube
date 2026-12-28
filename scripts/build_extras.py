@@ -352,6 +352,9 @@ def build_paper_radar(data: dict, cfg: dict, now_utc: dt.datetime) -> dict:
             "topics": matched_ids,
             "topic_names": matched_names,
         })
+        for fld in ("upvotes", "comments", "github_stars", "engagement", "corroborated_count"):
+            if it.get(fld) is not None:
+                matched_items[-1][fld] = it[fld]
 
     matched_items.sort(
         key=lambda x: (

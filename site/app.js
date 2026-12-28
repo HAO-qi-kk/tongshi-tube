@@ -262,14 +262,63 @@
     return cut.replace(/[\s,，;；:：]+$/, '') + '…';
   }
 
+  function fmtStarCount(n) {
+    if (n == null) return '';
+    if (n >= 10000) {
+      var v = (n / 10000).toFixed(n >= 100000 ? 0 : 1).replace(/\.0$/, '');
+      return v + '万';
+    }
+    return String(n);
+  }
+
+  function articleEngagement(it) {
+    if (!it || it.kind === 'video') return '';
+    var e = it.engagement || {};
+    if (it.source_id === 'hn_top' || (it.points != null && it.hn_rank != null)) {
+      var pts = e.score != null ? e.score : it.points;
+      var cm = e.comments != null ? e.comments : it.comments;
+      if (pts == null) return '';
+      return pts + ' 热度' + (cm != null ? ' · ' + cm + ' 评' : '');
+    }
+    if (it.kind === 'repo' || it.source_id === 'github_trending') {
+      var stars = e.stars != null ? e.stars : it.stars;
+      var today = e.stars_today != null ? e.stars_today : it.stars_today;
+      var parts = [];
+      if (stars != null) parts.push('★ ' + fmtStarCount(stars));
+      if (today != null) parts.push('今日 +' + today);
+      return parts.join(' · ');
+    }
+    if (it.source_id === 'hf_daily_papers' || it.upvotes != null || e.upvotes != null) {
+      var up = e.upvotes != null ? e.upvotes : it.upvotes;
+      if (up == null) return '';
+      var label = up + ' 赞';
+      var hc = e.comments != null ? e.comments : it.comments;
+      if (hc != null && hc > 0) label += ' · ' + hc + ' 评';
+      return label;
+    }
+    return '';
+  }
+
+  function engagementBadge(it) {
+    var t = articleEngagement(it);
+    return t ? '<span class="engage-badge">' + esc(t) + '</span>' : '';
+  }
+
+  function corroboratedBadge(it) {
+    var n = it.corroborated_count || 0;
+    if (n < 2) return '';
+    if ((it.cluster_count || 0) > 1 && it.related_links && it.related_links.length) return '';
+    return '<span class="engage-badge corr">' + n + ' 源报道</span>';
+  }
+
   function clusterHtml(it) {
-    if (!((it.cluster_count || 0) > 1) || !it.related_links || !it.related_links.length) return '';
-    var n = it.cluster_count;
+    var n = it.corroborated_count || it.cluster_count || 0;
+    if (n < 2 || !((it.cluster_count || 0) > 1) || !it.related_links || !it.related_links.length) return '';
     var open = !!state.clusterOpen[it.id];
     var links = it.related_links.map(function (r) {
       return '<li><span class="src">' + esc(r.source_name || '') + '</span><a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title || r.url) + '</a></li>';
     }).join('');
-    return '<button type="button" class="cluster-badge" data-cluster="' + esc(it.id) + '" aria-expanded="' + open + '" title="展开 / 收起其他来源报道">多源 · ' + n + ' 家报道</button>' +
+    return '<button type="button" class="cluster-badge" data-cluster="' + esc(it.id) + '" aria-expanded="' + open + '" title="展开 / 收起其他来源报道">' + n + ' 源报道</button>' +
       '<ul class="cluster-links" data-cluster-list="' + esc(it.id) + '"' + (open ? '' : ' hidden') + '>' + links + '</ul>';
   }
 
@@ -286,6 +335,8 @@
       (isVideo && it.duration_seconds != null ? '<span class="tag">' + esc(fmtDuration(it.duration_seconds)) + '</span>' : '') +
       (it.also_in && it.also_in.length && !((it.cluster_count || 0) > 1 && it.related_links && it.related_links.length) ? '<span>亦见于 ' + esc(it.also_in.slice(0, 3).join('、')) + '</span>' : '') +
       (it.discussion_url && it.discussion_url !== it.url ? '<a href="' + esc(it.discussion_url) + '" target="_blank" rel="noopener noreferrer">讨论</a>' : '') +
+      engagementBadge(it) +
+      corroboratedBadge(it) +
       '</div>';
     return '<article class="news-item' + (thumb ? ' has-thumb' : '') + (state.read[it.id] ? ' is-read' : '') + '" data-id="' + esc(it.id) + '">' +
       timeCell(it) + thumb +
@@ -512,7 +563,7 @@
       return '<article class="news-item' + (state.read[x.id] ? ' is-read' : '') + '" data-id="' + esc(x.id) + '">' +
         '<div class="news-time"><span class="abs">' + esc((x.published_shanghai || '').slice(5) || '近期') + '</span></div>' +
         '<div class="news-body"><h3 class="news-title"><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer" data-open="' + esc(x.id) + '">' + esc(x.title) + '</a></h3>' +
-        '<div class="news-meta"><span class="src-name">' + esc(x.source_name) + '</span>' + tags + '</div>' +
+        '<div class="news-meta"><span class="src-name">' + esc(x.source_name) + '</span>' + tags + engagementBadge(x) + corroboratedBadge(x) + '</div>' +
         (x.summary ? '<p class="news-sum">' + esc(x.summary) + '</p>' : '') +
         links + '</div>' +
         '<div class="news-actions">' + actionButtons(x) + '</div></article>';

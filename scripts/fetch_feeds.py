@@ -764,14 +764,45 @@ def parse_hf_daily(src, text):
             continue
         published = parse_date(p.get("publishedAt") or paper.get("submittedOnDailyAt") or paper.get("publishedAt"))
         up = paper.get("upvotes")
+        comments = p.get("numComments")
+        gh_stars = paper.get("githubStars")
         summ = clean_text(p.get("summary") or paper.get("summary"), 1500)
         if isinstance(up, int):
             summ = f"▲ {up} · " + summ
+        eng = {}
+        if isinstance(up, int):
+            eng["upvotes"] = up
+        if isinstance(comments, int):
+            eng["comments"] = comments
+        if isinstance(gh_stars, int):
+            eng["github_stars"] = gh_stars
+        extra = {"upvotes": up, "thumbnail": p.get("thumbnail")}
+        if isinstance(comments, int):
+            extra["comments"] = comments
+        if isinstance(gh_stars, int):
+            extra["github_stars"] = gh_stars
+        if eng:
+            extra["engagement"] = eng
         items.append(base_item(src, title, f"https://huggingface.co/papers/{pid}", published, summ, kind="paper",
-                               upvotes=up, thumbnail=p.get("thumbnail")))
+                               **extra))
     if not items:
         raise ValueError("HF Daily Papers 未返回论文")
     return items
+
+
+
+def _gh_link_count(article_html: str, repo: str, kind: str):
+    """从 Trending 卡片链接中读取真实 star / fork 数。数字前可能夹着 SVG，不能假设紧跟在 > 后面。"""
+    m = re.search(r'href="/' + re.escape(repo) + r'/' + kind + r'"[^>]*>(.*?)</a>', article_html, re.S)
+    if not m:
+        return None
+    num = re.search(r'([\d,]+)', re.sub(r'<[^>]+>', ' ', m.group(1)))
+    if not num:
+        return None
+    try:
+        return int(num.group(1).replace(",", ""))
+    except ValueError:
+        return None
 
 
 def parse_github_trending(src, text):
@@ -785,18 +816,34 @@ def parse_github_trending(src, text):
         dm = re.search(r'<p class="col-9[^"]*"[^>]*>(.*?)</p>', a, re.S)
         desc = clean_text(dm.group(1), 280) if dm else ""
         lang = re.search(r'itemprop="programmingLanguage">([^<]+)<', a)
-        stars = re.search(r'href="/' + re.escape(repo) + r'/stargazers"[^>]*>\s*([\d,]+)', a, re.S)
+        stars_n = _gh_link_count(a, repo, "stargazers")
+        forks_n = _gh_link_count(a, repo, "forks")
         today = re.search(r'([\d,]+)\s+stars\s+(today|this week|this month)', a)
+        today_n = int(today.group(1).replace(",", "")) if today else None
         meta = []
         if lang:
             meta.append(clean_text(lang.group(1)))
-        if stars:
-            meta.append(f"{stars.group(1)} stars")
+        if stars_n is not None:
+            meta.append(f"{stars_n:,} stars")
         if today:
             meta.append(f"{today.group(1)} stars {today.group(2)}")
         summary = (" · ".join(meta) + ("　" if meta and desc else "") + desc).strip()
+        eng = {}
+        if stars_n is not None:
+            eng["stars"] = stars_n
+        if today_n is not None:
+            eng["stars_today"] = today_n
+        if forks_n is not None:
+            eng["forks"] = forks_n
         it = base_item(src, repo, "https://github.com/" + repo, None, summary, kind="repo",
-                       stars_today=int(today.group(1).replace(",", "")) if today else None, trending_rank=rank + 1)
+                       stars=stars_n, stars_today=today_n, forks=forks_n, trending_rank=rank + 1,
+                       engagement=eng or None)
+        if it.get("engagement") is None:
+            it.pop("engagement", None)
+        if it.get("stars") is None:
+            it.pop("stars", None)
+        if it.get("forks") is None:
+            it.pop("forks", None)
         it["_weight"] *= 1.0 + max(0, 10 - rank) / 40.0
         items.append(it)
     if not items:
@@ -820,7 +867,8 @@ def hn_story_to_item(src, rank, s):
     pts, cm = int(s.get("score", 0) or 0), int(s.get("descendants", 0) or 0)
     it = base_item(src, clean_text(s["title"], 300), url, published,
                    f"HN 热榜第 {rank + 1} 位 · {pts} 分 · {cm} 条讨论",
-                   points=pts, comments=cm, discussion_url=discuss, hn_rank=rank + 1)
+                   points=pts, comments=cm, discussion_url=discuss, hn_rank=rank + 1,
+                   engagement={"score": pts, "comments": cm})
     it["_weight"] *= 1.0 + max(0, 20 - rank) / 50.0
     return it
 
@@ -1449,6 +1497,225 @@ def classify_video(v, now, tier="broad"):
 # ======================================================================
 # 主流程
 # ======================================================================
+
+# ======================================================================
+# 非 YouTube 版面：真实互动审核 + 标准 RSS 质量审核（纯规则，不编造浏览/点赞）
+# ======================================================================
+ARTICLE_ENGAGEMENT_RULES = {
+    "hn": {
+        "score_min": 80,
+        "discussion_score_min": 50,
+        "discussion_comments_min": 25,
+        "fresh_hours": 4,
+        "fresh_score_min": 35,
+    },
+    "github_trending": {"stars_today_min": 80, "stars_min": 1500},
+    "hf_daily_papers": {"upvotes_min": 15, "fresh_hours": 12, "fresh_upvotes_min": 5},
+}
+
+_DEAL_PROMO_RE = re.compile(
+    r"(?:"
+    r"^\s*deals?\s*[:：]"
+    r"|\bdeals?\s*[:：]"
+    r"|\b\d{1,3}\s*%\s*off\b"
+    r"|\bsave\s+(?:up\s+to\s+)?\$\s*\d"
+    r"|\$\s*\d[\d,]*\s+off\b"
+    r"|\bpromo\s+code\b|\bcoupons?\b|\bcoupon\s+code\b"
+    r"|\bgift\s+guide\b"
+    r"|\bwhere\s+to\s+buy\b"
+    r"|\blowest\s+price\b|\ball[- ]time\s+low\b"
+    r"|\bprice\s+cut\b|\bprice\s+drop\b"
+    r"|\bflash\s+sale\b"
+    r"|\b(?:is|are|gets?|got)\s+(?:already\s+)?discounted\b"
+    r"|\bdiscount(?:ed)?\s+cuts\b"
+    r"|\bcleared\s+out\b"
+    r"|\bcnbc\s+select\b"
+    r"|^\s*sponsored\s*[:：]"
+    r"|\bsponsored\s+(?:content|post)\b"
+    r"|\bgiveaway\b|\bsweepstakes\b"
+    r"|好价|直降|立减|领券|国补好价|促销|限时优惠|优惠券|到手价"
+    r")",
+    re.I,
+)
+_BESTBUY_RE = re.compile(r"\bbest\s+buy\b", re.I)
+_BESTBUY_PRICE_RE = re.compile(r"\b(?:save|off|drops?|deal|low|discount(?:ed)?|price|cut)\b|\$", re.I)
+_AMAZON_DEAL_RE = re.compile(r"\bamazon\b.{0,40}\b(?:deal|discount|%\s*off|coupon)\b|\b(?:deal|discount).{0,40}\bamazon\b", re.I)
+
+_LOW_QUALITY_ARTICLE_RE = re.compile(
+    r"(?:"
+    r"^\s*(?:quiz|horoscopes?|crossword)\s*[:：]"
+    r"|\bhoroscopes?\b|\bcrossword\b"
+    r"|\bthe\s+week\s+in\s+pictures\b|^\s*in\s+pictures\s*[:：]"
+    r"|^\s*watch\s*[:：].*\b(?:cooks?|recipe|food)\b"
+    r"|\brecipe\s+of\s+the\s+(?:day|week)\b"
+    r"|\bcelebrity\s+gossip\b"
+    r"|\bbest\s+(?:new\s+)?(?:tech\s+and\s+business\s+)?podcasts\b"
+    r"|\bpodcasts?\s+(?:picks|recommendations|roundup)\b"
+    r"|^\s*(?:pr\s*newswire|globe\s*newswire|business\s*wire)\b"
+    r"|\bgift\s+card\b.*\b(?:ways\s+to\s+spend|how\s+to)\b"
+    r"|\bhow\s+to\s+(?:send|collect)\b.*\bgift\b"
+    r"|\bjust\s+got\s+a\b.*\bchristmas\b"
+    r"|\breaders\s+got\s+for\s+christmas\b"
+    r"|娱乐八卦|明星八卦|星座运势|抽奖活动"
+    r")",
+    re.I,
+)
+
+_PUBLISHER_RULES = (
+    (re.compile(r"financial\s*times|^ft\b", re.I), "financial times"),
+    (re.compile(r"^cnbc\b", re.I), "cnbc"),
+    (re.compile(r"^wsj\b|wall\s+street\s+journal", re.I), "wsj"),
+    (re.compile(r"^nyt\b|new\s+york\s+times", re.I), "nyt"),
+    (re.compile(r"^bbc\b", re.I), "bbc"),
+    (re.compile(r"techcrunch", re.I), "techcrunch"),
+    (re.compile(r"hugging\s*face", re.I), "hugging face"),
+    (re.compile(r"^arxiv\b", re.I), "arxiv"),
+)
+
+
+def publisher_key(name: str | None, source_id: str | None = None) -> str:
+    """把同一媒体的不同栏目归一成独立信源键，避免把 FT World / FT 算成两家。"""
+    raw = (name or "").strip()
+    sid = (source_id or "").strip().lower()
+    blob = raw + " " + sid.replace("_", " ")
+    for pat, key in _PUBLISHER_RULES:
+        if pat.search(raw) or pat.search(sid.replace("_", " ")):
+            return key
+    base = re.split(r"\s*[·|]\s*", raw)[0].strip().lower()
+    base = re.sub(r"\s+", " ", base)
+    return base or sid
+
+
+def _as_int(v):
+    if isinstance(v, bool) or v is None:
+        return None
+    if isinstance(v, int):
+        return v
+    if isinstance(v, float) and v.is_integer():
+        return int(v)
+    if isinstance(v, str):
+        s = v.replace(",", "").strip()
+        if re.fullmatch(r"-?\d+", s):
+            return int(s)
+    return None
+
+
+def audit_hn_engagement(it, now) -> str | None:
+    """HN：score>=80 通过；或 score>=50 且 comments>=25；或发布不足 4 小时且 score>=35。"""
+    pts = _as_int(it.get("points"))
+    if pts is None and isinstance(it.get("engagement"), dict):
+        pts = _as_int(it["engagement"].get("score"))
+    comments = _as_int(it.get("comments"))
+    if comments is None and isinstance(it.get("engagement"), dict):
+        comments = _as_int(it["engagement"].get("comments"))
+    if pts is None:
+        return "low_engagement"
+    comments = comments or 0
+    rule = ARTICLE_ENGAGEMENT_RULES["hn"]
+    if pts >= rule["score_min"]:
+        return None
+    if pts >= rule["discussion_score_min"] and comments >= rule["discussion_comments_min"]:
+        return None
+    pub = it.get("_published") or (parse_date(it.get("published_utc")) if it.get("published_utc") else None)
+    age_h = (now - pub).total_seconds() / 3600.0 if pub else 1e9
+    if age_h < rule["fresh_hours"] and pts >= rule["fresh_score_min"]:
+        return None
+    return "low_engagement"
+
+
+def audit_github_engagement(it) -> str | None:
+    """GitHub Trending：今日新增 star < 80 且总 star < 1500 才丢弃。缺总 star 时不把未知当成 0。"""
+    today = _as_int(it.get("stars_today"))
+    stars = _as_int(it.get("stars"))
+    eng = it.get("engagement") if isinstance(it.get("engagement"), dict) else {}
+    if today is None:
+        today = _as_int(eng.get("stars_today"))
+    if stars is None:
+        stars = _as_int(eng.get("stars"))
+    rule = ARTICLE_ENGAGEMENT_RULES["github_trending"]
+    if today is not None and today >= rule["stars_today_min"]:
+        return None
+    if stars is not None and stars >= rule["stars_min"]:
+        return None
+    if today is None and stars is None:
+        return None
+    if stars is None and today is not None and today < rule["stars_today_min"]:
+        # 总 star 未知，不能确认 < 1500，保留以免误杀高星低日增仓库
+        return None
+    if today is None and stars is not None and stars < rule["stars_min"]:
+        return "low_engagement"
+    return "low_engagement"
+
+
+def audit_hf_engagement(it, now) -> str | None:
+    """HF Daily Papers：超过 12 小时要求 upvotes>=15；12 小时内要求 upvotes>=5。"""
+    up = _as_int(it.get("upvotes"))
+    if up is None and isinstance(it.get("engagement"), dict):
+        up = _as_int(it["engagement"].get("upvotes"))
+    if up is None:
+        return "low_engagement"
+    pub = it.get("_published") or (parse_date(it.get("published_utc")) if it.get("published_utc") else None)
+    age_h = (now - pub).total_seconds() / 3600.0 if pub else 1e9
+    rule = ARTICLE_ENGAGEMENT_RULES["hf_daily_papers"]
+    floor = rule["fresh_upvotes_min"] if age_h <= rule["fresh_hours"] else rule["upvotes_min"]
+    if up < floor:
+        return "low_engagement"
+    return None
+
+
+def is_deal_or_promo(title: str) -> bool:
+    t = title or ""
+    if _DEAL_PROMO_RE.search(t):
+        return True
+    if _BESTBUY_RE.search(t) and _BESTBUY_PRICE_RE.search(t):
+        return True
+    if _AMAZON_DEAL_RE.search(t):
+        return True
+    return False
+
+
+def is_low_quality_article(title: str, summary: str = "") -> bool:
+    t = (title or "").strip()
+    if not t or len(t) <= 2:
+        return True
+    if is_clickbait_or_reprint(t):
+        return True
+    if _LOW_QUALITY_ARTICLE_RE.search(t):
+        return True
+    return False
+
+
+def annotate_corroboration(items: list[dict]) -> int:
+    """按独立媒体统计 48h 跨源印证数，写入 corroborated_count。返回 corroborated_count>=2 的主条目数。"""
+    members: dict[str, list[dict]] = {}
+    for it in items:
+        parent = it.get("_clustered_into") or it.get("clustered_into")
+        if parent:
+            members.setdefault(parent, []).append(it)
+    multi = 0
+    for it in items:
+        if it.get("kind") == "video":
+            continue
+        if it.get("_clustered_into") or it.get("clustered_into"):
+            it["corroborated_count"] = 1
+            continue
+        pubs = set()
+        pubs.add(publisher_key(it.get("source_name"), it.get("source_id")))
+        for n in it.get("also_in") or []:
+            pubs.add(publisher_key(n))
+        for m in members.get(it.get("id"), []):
+            pubs.add(publisher_key(m.get("source_name"), m.get("source_id")))
+            for n in m.get("also_in") or []:
+                pubs.add(publisher_key(n))
+        pubs.discard("")
+        n = max(1, len(pubs))
+        it["corroborated_count"] = n
+        if n >= 2:
+            multi += 1
+            it["score"] = round(float(it.get("score") or 0.0) * (1.0 + min(n - 1, 4) * 0.06), 4)
+    return multi
+
+
 def run(args, paths: Paths | None = None) -> dict:
     paths = paths or Paths(ROOT)
     t_start = time.monotonic()
@@ -1566,13 +1833,46 @@ def run(args, paths: Paths | None = None) -> dict:
     kept_fresh = []
     video_filter_counts = {"filtered_shorts": 0, "filtered_low_quality": 0, "filtered_low_engagement": 0,
                            "filtered_unverified_engagement": 0}
+    article_filter_counts = {
+        "filtered_low_engagement_articles": 0,
+        "filtered_deals_promo": 0,
+        "filtered_low_quality_articles": 0,
+        "filtered_low_engagement_hn": 0,
+        "filtered_low_engagement_github": 0,
+        "filtered_low_engagement_hf": 0,
+    }
     for it in fresh:
         if it.get("kind") == "video":
             if is_youtube_gossip(it.get("title", "")) or is_youtube_low_quality(it.get("title", "")):
                 video_filter_counts["filtered_low_quality"] += 1
                 continue
-        elif is_clickbait_or_reprint(it.get("title", "")):
-            continue
+        else:
+            sid = it.get("source_id")
+            if sid == "hn_top":
+                if audit_hn_engagement(it, now):
+                    article_filter_counts["filtered_low_engagement_articles"] += 1
+                    article_filter_counts["filtered_low_engagement_hn"] += 1
+                    continue
+            elif sid == "github_trending":
+                if audit_github_engagement(it):
+                    article_filter_counts["filtered_low_engagement_articles"] += 1
+                    article_filter_counts["filtered_low_engagement_github"] += 1
+                    continue
+            elif sid == "hf_daily_papers":
+                if audit_hf_engagement(it, now):
+                    article_filter_counts["filtered_low_engagement_articles"] += 1
+                    article_filter_counts["filtered_low_engagement_hf"] += 1
+                    continue
+            elif it.get("kind") != "paper":
+                if is_deal_or_promo(it.get("title", "")):
+                    article_filter_counts["filtered_deals_promo"] += 1
+                    continue
+                if is_low_quality_article(it.get("title", ""), it.get("summary", "")):
+                    article_filter_counts["filtered_low_quality_articles"] += 1
+                    continue
+            elif is_clickbait_or_reprint(it.get("title", "")):
+                article_filter_counts["filtered_low_quality_articles"] += 1
+                continue
         kept_fresh.append(it)
     fresh = kept_fresh
 
@@ -1636,6 +1936,7 @@ def run(args, paths: Paths | None = None) -> dict:
         if cu and it.get("kind") != "video":
             it["url"] = cu  # 去掉 ?f=rss 等追踪参数后的干净链接
     deduped, clustered_count = cluster_events(deduped)
+    corroborated_multi = annotate_corroboration(deduped)
 
     live_ids = {it["id"] for it in deduped}
     first_seen = {k: v for k, v in first_seen.items() if k in live_ids}
@@ -1702,6 +2003,8 @@ def run(args, paths: Paths | None = None) -> dict:
         "duration_coverage": round(dur_known / len(videos), 4) if videos else 0,
         "shorts_count": sum(1 for v in videos if v.get("is_short")),
         **video_filter_counts,
+        **article_filter_counts,
+        "corroborated_multi_source": corroborated_multi,
         "videos_with_likes": sum(1 for v in videos if v.get("likes") is not None),
         "videos_views_only": sum(1 for v in videos if v.get("engagement_audit") == "views_only"),
         "elapsed_seconds": round(time.monotonic() - t_start, 1),
@@ -1736,6 +2039,9 @@ def run(args, paths: Paths | None = None) -> dict:
                               {"item_count": len(deduped), "video_count": len(videos),
                                "duplicates_removed": removed, "duration_known": dur_known,
                                **video_filter_counts,
+                               **article_filter_counts,
+                               "corroborated_multi_source": corroborated_multi,
+                               "engagement_rules": ARTICLE_ENGAGEMENT_RULES,
                                "videos_with_likes": stats["videos_with_likes"],
                                "youtube_via": {h["id"]: h.get("via", "rss") for h in healths
                                                if h.get("type") == "youtube" and h["status"] in ("ok", "not_modified")}})
