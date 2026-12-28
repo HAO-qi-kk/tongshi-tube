@@ -1,19 +1,19 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-28 17:03（上海时间 UTC+8）
+- 更新时间：2026-12-28 17:29（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 270 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 236 条）
 
 1. **Anthropic engineer confirms putting a trojan in Claude Desktop**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:32
-   - 摘要：HN 热榜第 6 位 · 1274 分 · 352 条讨论。
+   - 摘要：HN 热榜第 7 位 · 1343 分 · 381 条讨论。
    - 链接：https://twitter.com/addyosmani/status/2137276318526148657
-2. **M4 Max on Linux: up to 2.8× the battery life**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 08:56
-   - 摘要：HN 热榜第 2 位 · 471 分 · 250 条讨论。
-   - 链接：https://axxzywastaken.github.io/aurora-feed
+2. **Writing Leads to Thinking**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:59
+   - 摘要：HN 热榜第 1 位 · 362 分 · 87 条讨论。
+   - 链接：https://historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010
 3. **Dedicated cryptanalysis safeguards for Gemini** 【多源 · 2 家报道】
    - 来源：Google DeepMind Blog ｜ 时间：2026-12-27 22:50
    - 摘要：Dedicated cryptanalysis safeguards for Gemini.
@@ -21,50 +21,50 @@
    - 关联报道：[9to5Google](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards)
 4. **Panniantong/Agent-Reach**
    - 来源：GitHub Trending ｜ 时间：2026-12-27 20:26
-   - 摘要：Python · 1,913 stars today Give your AI agent eyes to see the entire internet.
+   - 摘要：Python · 127,734 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.
    - 链接：https://github.com/Panniantong/Agent-Reach
-5. **OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼**
+5. **香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench**
+   - 来源：开源中国 OSChina ｜ 时间：2026-12-28 17:12
+   - 摘要：给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？
+   - 链接：https://oschina.net/doc/867
+6. **OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼**
    - 来源：开源中国 OSChina ｜ 时间：2026-12-28 16:51
    - 摘要：12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。
    - 链接：https://oschina.net/news/504591/surprising-agent-behavior-in-eim1
-6. **AtomUI OSS 语义化版本与公开 API 兼容性规范**
-   - 来源：开源中国 OSChina ｜ 时间：2026-12-28 16:01
-   - 摘要：AtomUI OSS 的版本发布与公开 API 变更严格遵循语义化版本规范 2.0.0（Semantic Versioning，简称 SemVer）。
-   - 链接：https://oschina.net/news/504590
 
-## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 223 条）
+## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 222 条）
 
 1. **Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips** 【多源 · 5 家报道】
    - 来源：The Information ｜ 时间：2026-12-28 16:07
    - 摘要：Singapore has charged Megaspeed, the Singapore-incorporated company at the center of an Nvidia chip smuggling scandal, for conspiring to transfer 576 servers containing Nvidia chips worth $161.84 million.
    - 链接：https://theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips
    - 关联报道：[Financial Times · World](https://ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1)；[WSJ World News](https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips)；[Al Jazeera](https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips)
-2. **China’s Legislature Reviews Draft AI Law**
+2. **From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement**
+   - 来源：EE Times ｜ 时间：2026-12-28 17:15
+   - 摘要：Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.
+   - 链接：https://eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement
+3. **China’s Legislature Reviews Draft AI Law**
    - 来源：The Information ｜ 时间：2026-12-28 16:11
    - 摘要：China’s National People’s Congress will review a draft artificial intelligence law this week, Chinese state media Xinhua News Agency reported.
    - 链接：https://theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law
-3. **2026 AABC Keynotes: LMR, Sodium-Ion, and Particle Engineering**
+4. **2026 AABC Keynotes: LMR, Sodium-Ion, and Particle Engineering**
    - 来源：Battery Power Online ｜ 时间：2026-12-28 16:11
    - 摘要：BATTERY POWER ONLINE | The 2026 Advanced Automotive Battery Conference was held December 8-10 in Los Angeles, Calif.
    - 链接：https://batterypoweronline.com/news/2026-aabc-keynotes-lmr-sodium-ion-and-particle-engineering
-4. **Google DeepMind launches two ML models to relieve power congestion for grid operators**
+5. **Google DeepMind launches two ML models to relieve power congestion for grid operators**
    - 来源：Data Center Dynamics ｜ 时间：2026-12-28 16:01
    - 摘要：Yet to be deployed in live grid operations.
    - 链接：https://datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators
-5. **工信部：前11个月电信业务收入累计完成1.57万亿元，同比下降2.8%**
-   - 来源：36氪 ｜ 时间：2026-12-28 17:01
-   - 摘要：工信部发布2026年前11个月通信业经济运行情况，前11个月，电信业务收入累计完成1.57万亿元，同比下降2.8%。
-   - 链接：https://36kr.com/newsflashes/4131659645756932
-6. **VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope**
-   - 来源：EE News Europe ｜ 时间：2026-12-28 17:00
-   - 摘要：A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration.
-   - 链接：https://eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope
+6. **Anthropic CEO达里奥利用Claude辅助公司决策**
+   - 来源：36氪 ｜ 时间：2026-12-28 17:27
+   - 摘要：Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。
+   - 链接：https://36kr.com/newsflashes/4131685213644295
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 223 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 219 条）
 
-1. **Trump says US has launched ‘precision strike’ on Cuba** 【多源 · 6 家报道】
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 16:39
-   - 摘要：Attack targeted drone and missile programme following days of American military build-up.
+1. **Trump says US has launched ‘precision strike’ on Cuba** 【多源 · 7 家报道】
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 17:16
+   - 摘要：Cuban government says attack ‘violates international law’.
    - 链接：https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1
    - 关联报道：[NYT World](https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)；[CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html)；[NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike)；[Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)
 2. **Bangladesh’s Sheikh Hasina blocked after attempting return from India** 【多源 · 4 家报道】
@@ -95,21 +95,21 @@
 
 ## 二级市场与美股宏观（精选 6 条 / 近 7 天共 114 条）
 
-1. **Financial Markets Mixed After Trump Says U.S. Launches Strike Against Cuba** 【多源 · 2 家报道】
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 16:01
-   - 摘要：Financial markets were mixed after Trump said the U.S. launched a strike against Cuba which destroyed the military facility and naval shipyard in the Port of Havana.
-   - 链接：https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main
-   - 关联报道：[Investing.com News](https://investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283)
-2. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom** 【多源 · 2 家报道】
+1. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-28 13:12
    - 摘要：Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.
    - 链接：https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews)
-3. **The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates** 【多源 · 2 家报道】
+2. **The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates** 【多源 · 2 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-28 10:29
    - 摘要："The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump.
    - 链接：https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
    - 关联报道：[Al Jazeera](https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia)
+3. **Opinion | A Judicial Power Grab Threatens Companies Everywhere** 【多源 · 2 家报道】
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 05:42
+   - 摘要：A South Carolina state judge usurps the authority of a British company’s board.
+   - 链接：https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main
+   - 关联报道：[WSJ World News](https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews)
 4. **Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander** 【多源 · 2 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-28 03:33
    - 摘要：Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
@@ -119,39 +119,39 @@
    - 来源：Financial Times ｜ 时间：2026-12-28 13:00
    - 摘要：With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.
    - 链接：https://ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1
-6. **Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-28 06:56
-   - 摘要：For decades, the paycheck got you out of bed.
-   - 链接：https://marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories
+6. **OPEC Monthly Oil Market Report, December 2026**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-28 17:05
+   - 摘要：OPEC Monthly Oil Market Report, December 2026.
+   - 链接：https://seekingalpha.com/article/4980528-opec-monthly-oil-market-report-december-2026
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 231 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 217 条）
 
 1. **Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event** 【多源 · 2 家报道】
    - 来源：Android Authority ｜ 时间：2026-12-28 12:41
    - 摘要：Samsung's next flagship could have some delicious-sounding colors.
    - 链接：https://androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015
    - 关联报道：[9to5Google](https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak)
-2. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
-   - 来源：GSMArena ｜ 时间：2026-12-28 15:41
-   - 摘要：As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.
-   - 链接：https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php
+2. **vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed**
+   - 来源：GSMArena ｜ 时间：2026-12-28 17:17
+   - 摘要：Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which we initially thought would be part of the Y600 lineup.
+   - 链接：https://gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php
 3. **Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'** 【多源 · 2 家报道】
    - 来源：MacRumors ｜ 时间：2026-12-28 04:45
    - 摘要：Apple will begin selling limited-edition AirTag cases in Japan on January 2, with each "blind box" containing one of six designs at random.
    - 链接：https://macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes
    - 关联报道：[9to5Mac](https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box)
-4. **教育的新目标，绝不是换套题来做**
+4. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
+   - 来源：GSMArena ｜ 时间：2026-12-28 15:41
+   - 摘要：As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.
+   - 链接：https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php
+5. **教育的新目标，绝不是换套题来做**
    - 来源：少数派 ｜ 时间：2026-12-28 14:14
    - 摘要：去感受另一种教育，去成就另一种人。
    - 链接：https://sspai.com/post/121710
-5. **Floptini: USB Floppy Controller on a Pico 2**
+6. **Floptini: USB Floppy Controller on a Pico 2**
    - 来源：Hackaday ｜ 时间：2026-12-28 14:00
    - 摘要：The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device.
    - 链接：https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2
-6. **Top 10 most popular reviews of 2026 Q2**
-   - 来源：GSMArena ｜ 时间：2026-12-28 13:01
-   - 摘要：In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers.
-   - 链接：https://gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 19 条）
 

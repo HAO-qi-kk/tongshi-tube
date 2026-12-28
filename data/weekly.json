@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-28 17:03",
- "total_items_7d": 1080,
+ "updated_at_shanghai": "2026-12-28 17:29",
+ "total_items_7d": 1027,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 270,
+   "count_7d": 236,
    "items": [
     {
      "id": "5837efec41d73713",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 6 位 · 1274 分 · 352 条讨论。",
+     "summary": "HN 热榜第 7 位 · 1343 分 · 381 条讨论。",
      "published_shanghai": "2026-12-28 10:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.2206
+     "weekly_score": 2.1675
     },
     {
-     "id": "9622b49c6e402cbb",
-     "title": "M4 Max on Linux: up to 2.8× the battery life",
-     "url": "https://axxzywastaken.github.io/aurora-feed",
+     "id": "66013cdb0bb0e3ee",
+     "title": "Writing Leads to Thinking",
+     "url": "https://historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 471 分 · 250 条讨论。",
-     "published_shanghai": "2026-12-28 08:56",
+     "summary": "HN 热榜第 1 位 · 362 分 · 87 条讨论。",
+     "published_shanghai": "2026-12-28 10:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8816
+     "weekly_score": 1.8832
     },
     {
      "id": "0f1ee0be9447fd03",
@@ -54,7 +54,7 @@
        "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
       }
      ],
-     "weekly_score": 1.3768
+     "weekly_score": 1.448
     },
     {
      "id": "d00d272b2b99c11f",
@@ -63,11 +63,24 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 1,913 stars today Give your AI agent eyes to see the entire internet.",
+     "summary": "Python · 127,734 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.",
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9474
+     "weekly_score": 0.9402
+    },
+    {
+     "id": "ef315bcd77c1b4ec",
+     "title": "香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench",
+     "url": "https://oschina.net/doc/867",
+     "source_name": "开源中国 OSChina",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？",
+     "published_shanghai": "2026-12-28 17:12",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8949
     },
     {
      "id": "1a461f1345ae4b83",
@@ -80,20 +93,7 @@
      "published_shanghai": "2026-12-28 16:51",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8964
-    },
-    {
-     "id": "427d9751bf03a5b5",
-     "title": "AtomUI OSS 语义化版本与公开 API 兼容性规范",
-     "url": "https://oschina.net/news/504590",
-     "source_name": "开源中国 OSChina",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "AtomUI OSS 的版本发布与公开 API 变更严格遵循语义化版本规范 2.0.0（Semantic Versioning，简称 SemVer）。",
-     "published_shanghai": "2026-12-28 16:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.881
+     "weekly_score": 0.8883
     }
    ]
   },
@@ -101,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 223,
+   "count_7d": 222,
    "items": [
     {
      "id": "fbd289a0fb7b0d60",
@@ -135,7 +135,20 @@
        "url": "https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
       }
      ],
-     "weekly_score": 4.8098
+     "weekly_score": 5.9108
+    },
+    {
+     "id": "f8117834e09e36bc",
+     "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+     "url": "https://eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement",
+     "source_name": "EE Times",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.",
+     "published_shanghai": "2026-12-28 17:15",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.294
     },
     {
      "id": "5cfd9c024f17371c",
@@ -148,7 +161,7 @@
      "published_shanghai": "2026-12-28 16:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.179
+     "weekly_score": 1.1684
     },
     {
      "id": "0ea858e84c0964ce",
@@ -161,7 +174,7 @@
      "published_shanghai": "2026-12-28 16:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.179
+     "weekly_score": 1.1684
     },
     {
      "id": "15f14d804701c555",
@@ -174,33 +187,20 @@
      "published_shanghai": "2026-12-28 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1747
+     "weekly_score": 1.1641
     },
     {
-     "id": "29fb823fc1913650",
-     "title": "工信部：前11个月电信业务收入累计完成1.57万亿元，同比下降2.8%",
-     "url": "https://36kr.com/newsflashes/4131659645756932",
+     "id": "b716f39bfa277858",
+     "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
+     "url": "https://36kr.com/newsflashes/4131685213644295",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "工信部发布2026年前11个月通信业经济运行情况，前11个月，电信业务收入累计完成1.57万亿元，同比下降2.8%。",
-     "published_shanghai": "2026-12-28 17:01",
+     "summary": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。",
+     "published_shanghai": "2026-12-28 17:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0995
-    },
-    {
-     "id": "02c4176b4bf8d587",
-     "title": "VOYAH Takes Electric SUV Technology to a 45-Degree Snow Slope",
-     "url": "https://eenewseurope.com/en/voyah-takes-electric-suv-technology-to-a-45-degree-snow-slope",
-     "source_name": "EE News Europe",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "A snow-covered slope with a 100% gradient is an unusual setting for an automotive technology demonstration.",
-     "published_shanghai": "2026-12-28 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0993
+     "weekly_score": 1.0994
     }
    ]
   },
@@ -208,7 +208,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 223,
+   "count_7d": 219,
    "items": [
     {
      "id": "acfbdd8b200089e4",
@@ -217,9 +217,9 @@
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Attack targeted drone and missile programme following days of American military build-up.",
-     "published_shanghai": "2026-12-28 16:39",
-     "cluster_count": 6,
+     "summary": "Cuban government says attack ‘violates international law’.",
+     "published_shanghai": "2026-12-28 17:16",
+     "cluster_count": 7,
      "related_links": [
       {
        "source_name": "NYT World",
@@ -242,7 +242,7 @@
        "url": "https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
       }
      ],
-     "weekly_score": 6.774
+     "weekly_score": 10.1198
     },
     {
      "id": "ee8c24e1479856c9",
@@ -266,7 +266,7 @@
        "url": "https://france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
       }
      ],
-     "weekly_score": 3.5048
+     "weekly_score": 3.8904
     },
     {
      "id": "8659e06046d59407",
@@ -290,7 +290,7 @@
        "url": "https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
       }
      ],
-     "weekly_score": 2.272
+     "weekly_score": 2.5224
     },
     {
      "id": "214b8e7ab6f13b79",
@@ -314,7 +314,7 @@
        "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
       }
      ],
-     "weekly_score": 1.8996
+     "weekly_score": 2.1105
     },
     {
      "id": "52b83105d7e2f28d",
@@ -333,7 +333,7 @@
        "url": "https://investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249"
       }
      ],
-     "weekly_score": 1.6408
+     "weekly_score": 1.7235
     },
     {
      "id": "77d097b56e9b9130",
@@ -352,7 +352,7 @@
        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
       }
      ],
-     "weekly_score": 1.5489
+     "weekly_score": 1.6272
     }
    ]
   },
@@ -362,25 +362,6 @@
    "short": "市场宏观",
    "count_7d": 114,
    "items": [
-    {
-     "id": "57239bc6404a7ff3",
-     "title": "Financial Markets Mixed After Trump Says U.S. Launches Strike Against Cuba",
-     "url": "https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Financial markets were mixed after Trump said the U.S. launched a strike against Cuba which destroyed the military facility and naval shipyard in the Port of Havana.",
-     "published_shanghai": "2026-12-28 16:01",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "Trump says U.S. launches ‘precision strike’ against Cuba",
-       "url": "https://investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283"
-      }
-     ],
-     "weekly_score": 1.7713
-    },
     {
      "id": "abeb9f82a47491e2",
      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
@@ -398,7 +379,7 @@
        "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6721
+     "weekly_score": 1.6573
     },
     {
      "id": "089aab1f103a9517",
@@ -417,7 +398,26 @@
        "url": "https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia"
       }
      ],
-     "weekly_score": 1.4514
+     "weekly_score": 1.5253
+    },
+    {
+     "id": "e782aab4682b849f",
+     "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+     "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "A South Carolina state judge usurps the authority of a British company’s board.",
+     "published_shanghai": "2026-12-28 05:42",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+       "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.4309
     },
     {
      "id": "0d9f0219c1648849",
@@ -436,7 +436,7 @@
        "url": "https://wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2699
+     "weekly_score": 1.335
     },
     {
      "id": "a9dd4ac1865f67f6",
@@ -449,20 +449,20 @@
      "published_shanghai": "2026-12-28 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1044
+     "weekly_score": 1.0947
     },
     {
-     "id": "2eb4ddd63fd69a0d",
-     "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-     "url": "https://marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
+     "id": "943d6b4deb76d8db",
+     "title": "OPEC Monthly Oil Market Report, December 2026",
+     "url": "https://seekingalpha.com/article/4980528-opec-monthly-oil-market-report-december-2026",
+     "source_name": "Seeking Alpha",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "For decades, the paycheck got you out of bed.",
-     "published_shanghai": "2026-12-28 06:56",
+     "summary": "OPEC Monthly Oil Market Report, December 2026.",
+     "published_shanghai": "2026-12-28 17:05",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.898
+     "weekly_score": 0.8925
     }
    ]
   },
@@ -470,7 +470,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 231,
+   "count_7d": 217,
    "items": [
     {
      "id": "d61fc0c358cd2104",
@@ -489,20 +489,20 @@
        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak"
       }
      ],
-     "weekly_score": 1.2411
+     "weekly_score": 1.304
     },
     {
-     "id": "51f80ef144a1758e",
-     "title": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
-     "url": "https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
+     "id": "695964b4106e3bbd",
+     "title": "vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed",
+     "url": "https://gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php",
      "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.",
-     "published_shanghai": "2026-12-28 15:41",
+     "summary": "Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which we initially thought would be part of the Y600 lineup.",
+     "published_shanghai": "2026-12-28 17:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9722
+     "weekly_score": 0.9959
     },
     {
      "id": "2c41cf5fb056faf3",
@@ -521,7 +521,20 @@
        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box"
       }
      ],
-     "weekly_score": 0.9448
+     "weekly_score": 0.9933
+    },
+    {
+     "id": "51f80ef144a1758e",
+     "title": "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery",
+     "url": "https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.",
+     "published_shanghai": "2026-12-28 15:41",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9634
     },
     {
      "id": "8ce686e827662bdb",
@@ -534,7 +547,7 @@
      "published_shanghai": "2026-12-28 14:14",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9437
+     "weekly_score": 0.9353
     },
     {
      "id": "c77997723e8edf90",
@@ -547,20 +560,7 @@
      "published_shanghai": "2026-12-28 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9393
-    },
-    {
-     "id": "81a5132434bc4f1e",
-     "title": "Top 10 most popular reviews of 2026 Q2",
-     "url": "https://gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers.",
-     "published_shanghai": "2026-12-28 13:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9206
+     "weekly_score": 0.931
     }
    ]
   },
@@ -581,7 +581,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.981
+     "weekly_score": 0.9728
     },
     {
      "id": "6560cbe4223fed89",
@@ -594,7 +594,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9244
+     "weekly_score": 0.9165
     },
     {
      "id": "b5d12443b1b6f650",
@@ -607,7 +607,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8753
+     "weekly_score": 0.8681
     },
     {
      "id": "849f0db1f7b4c206",
@@ -620,7 +620,7 @@
      "published_shanghai": "2026-12-28 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8183
+     "weekly_score": 0.8117
     },
     {
      "id": "ea4dbfbdb339a4dc",
@@ -633,7 +633,7 @@
      "published_shanghai": "2026-12-27 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8158
+     "weekly_score": 0.8096
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -646,7 +646,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7745
+     "weekly_score": 0.7684
     }
    ]
   }
