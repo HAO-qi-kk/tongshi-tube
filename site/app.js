@@ -71,6 +71,19 @@
     if (n >= 1e8) return (n / 1e8).toFixed(1) + ' 亿次观看';
     return n + ' 次观看';
   }
+  function fmtCompact(n) {
+    if (n == null) return '';
+    if (n >= 1e8) return (n / 1e8).toFixed(1) + '亿';
+    if (n >= 1e4) return (n / 1e4).toFixed(n >= 1e6 ? 0 : 1) + '万';
+    if (n >= 1e3) return (n / 1e3).toFixed(1) + '千';
+    return String(n);
+  }
+  function fmtEngagement(v) {
+    var parts = [];
+    if (v.views != null) parts.push(fmtCompact(v.views) + '播放');
+    if (v.likes != null) parts.push(fmtCompact(v.likes) + '赞');
+    return parts.join(' · ');
+  }
   function debounce(fn, ms) { var t; return function () { var a = arguments, c = this; clearTimeout(t); t = setTimeout(function () { fn.apply(c, a); }, ms); }; }
 
   // ---------------------------------------------------------------- state
@@ -337,7 +350,8 @@
       (state.read[v.id] ? '<span class="watched-flag">已看</span>' : '') + '</div>' +
       '<h3 class="video-title" data-play="' + esc(v.id) + '">' + esc(v.title) + '</h3>' +
       '<div class="video-meta"><span class="src-name">' + esc(v.source_name) + '</span><span>·</span><span>' + esc(relTime(v._ts)) + '</span><span>·</span><span>' + esc(fmtSH(v._ts)) + '</span>' +
-      (v.track ? '<span class="tag">' + esc(trackName(v.track)) + '</span>' : '') + '</div>' +
+      (v.track ? '<span class="tag">' + esc(trackName(v.track)) + '</span>' : '') +
+      (fmtEngagement(v) ? '<span class="engagement">' + esc(fmtEngagement(v)) + '</span>' : '') + '</div>' +
       '<div class="video-actions">' + actionButtons(v, true) + '</div></article>';
   }
 
@@ -745,7 +759,7 @@
     if (v.track) parts.push(trackName(v.track));
     parts.push('发布于 ' + fmtSH(v._ts, true) + '（上海时间）');
     if (v.duration_seconds != null) parts.push('时长 ' + fmtDuration(v.duration_seconds));
-    if (v.views != null) parts.push(fmtViews(v.views));
+    if (fmtEngagement(v)) parts.push(fmtEngagement(v));
     return parts.join(' · ');
   }
   function playerActionsHtml(v) {

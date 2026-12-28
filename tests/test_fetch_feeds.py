@@ -434,8 +434,9 @@ class TestEndToEndMocked(unittest.TestCase):
                 self.assertTrue((root / p).exists(), p)
             data = json.loads((root / "data/feeds.json").read_text(encoding="utf-8"))
             self.assertEqual(data["stats"]["source_failed"], 1)
-            self.assertEqual(data["stats"]["video_count"], 2)
-            self.assertEqual(data["stats"]["duration_known"], 2)
+            self.assertEqual(data["stats"]["video_count"], 1)  # Shorts 已在入库前剔除
+            self.assertEqual(data["stats"]["filtered_shorts"], 1)
+            self.assertEqual(data["stats"]["duration_known"], 1)
             vids = {v["video_id"]: v for v in data["videos"]}
             self.assertEqual(vids["aPqG5OIbiJo"]["duration_seconds"], 384)
             health = json.loads((root / "data/health.json").read_text(encoding="utf-8"))

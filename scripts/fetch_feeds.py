@@ -79,10 +79,8 @@ BASE_HEADERS = {
 
 MAX_AGE_DAYS = 30            # 超过 30 天的旧条目不收录
 FALLBACK_MAX_AGE_DAYS = 7    # 失败回退只使用 7 天内的缓存
-SHORTS_THRESHOLD = 65        # 短于 65 秒视为 Shorts
-YT_FEED_RETRIES = 4          # YouTube RSS 间歇性 503：少量快速重试，仍失败则回退缓存（下次运行再试）
-YT_BACKOFF = 0.35            # YouTube 重试基础间隔（秒）
-YT_MAX_DELAY = 0.8           # YouTube 重试最大间隔（秒）
+SHORTS_THRESHOLD = 90        # 时长不超过 90 秒视为 Shorts（含等于）
+# YouTube RSS 在 GitHub Actions 机房 IP 上易被 503 限流：低并发 + 节流 + 指数退避，仍失败则回退频道页
 MAX_DELAY = 2.5              # 其他信源重试最大间隔（秒）
 
 _print_lock = threading.Lock()
@@ -664,6 +662,12 @@ def parse_xml_feed(text: str):
                     rec["views"] = int(c.get("views"))
                 except ValueError:
                     pass
+            elif ln == "starRating" and c.get("count") is not None:
+                # YouTube Atom：<media:starRating count="..."> 的 count 即公开点赞数（已与 watch 页 likeCount 实测一致）
+                try:
+                    rec["likes"] = int(c.get("count"))
+                except ValueError:
+                    pass
             elif ln == "thumbnail" and c.get("url") and "thumbnail" not in rec:
                 rec["thumbnail"] = c.get("url")
         if "thumbnail" not in rec:
@@ -738,7 +742,8 @@ def parse_youtube_source(src, text):
             clean_text(r.get("summary_raw", ""), 320), kind="video", video_id=vid,
             channel_id=src.get("channel_id"),
             thumbnail=r.get("thumbnail") or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
-            views=r.get("views"), duration_seconds=None, is_short="/shorts/" in (r["url"] or "")))
+            views=r.get("views"), likes=r.get("likes"), duration_seconds=None,
+            is_short="/shorts/" in (r["url"] or "")))
     if not items:
         raise ValueError("频道 feed 中没有视频")
     return items
@@ -837,6 +842,155 @@ def _serialize_for_cache(items):
     return [{k: v for k, v in it.items() if not k.startswith("_")} for it in items]
 
 
+# ======================================================================
+# YouTube 限速、退避与频道页回退（应对 GitHub Actions 机房 IP 的 RSS 503 限流）
+# ======================================================================
+YT_WORKERS = 2                 # YouTube 专用低并发
+YT_PACE_RANGE = (0.45, 0.9)    # 相邻两次 YouTube 请求之间的随机间隔（秒）
+YT_FEED_RETRIES = 3            # RSS 最多尝试次数
+YT_BACKOFF = 1.5               # 503/429 指数退避基础间隔（秒）
+YT_MAX_DELAY = 6.0
+YT_CHANNEL_PAGE = "https://www.youtube.com/channel/{cid}/videos"
+YT_INNERTUBE = "https://www.youtube.com/youtubei/v1/browse?prettyPrint=false"
+YT_VIDEOS_TAB_PARAMS = "EgZ2aWRlb3PyBgQKAjoA"   # 频道「视频」标签页
+
+
+class _Pacer:
+    """全局节流器：保证相邻请求起点间隔在给定随机范围内（跨线程共享）。"""
+
+    def __init__(self, lo, hi):
+        self.lo, self.hi = lo, hi
+        self._lock = threading.Lock()
+        self._next_at = 0.0
+
+    def wait(self, sleep=time.sleep):
+        with self._lock:
+            now = time.monotonic()
+            start = max(now, self._next_at)
+            self._next_at = start + random.uniform(self.lo, self.hi)
+        if start > now:
+            sleep(start - now)
+
+
+YT_PACER = _Pacer(*YT_PACE_RANGE)
+
+
+def _paced_get(url, **kw):
+    YT_PACER.wait()
+    return http_get(url, **kw)
+
+
+def _json_after(text, marker):
+    i = text.find(marker)
+    if i < 0:
+        return None
+    j = text.find("{", i)
+    if j < 0:
+        return None
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(text[j:])
+        return obj
+    except ValueError:
+        return None
+
+
+def _walk(obj):
+    if isinstance(obj, dict):
+        yield obj
+        for v in obj.values():
+            yield from _walk(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            yield from _walk(v)
+
+
+def _badge_seconds(txt):
+    if not txt or not re.fullmatch(r"\d{1,2}(?::\d{2}){1,2}", txt.strip()):
+        return None
+    secs = 0
+    for part in txt.strip().split(":"):
+        secs = secs * 60 + int(part)
+    return secs
+
+
+def parse_channel_videos_json(data, limit=30):
+    """从频道「视频」页 ytInitialData 或 innertube browse JSON 提取视频列表。
+
+    频道页只给出缩写播放量（如 31K）与相对时间（如 9 hours ago），因此这里只取
+    video_id、标题与时长角标；精确播放量、点赞数与发布时间随后由 watch 页元数据补全。
+    """
+    out, seen = [], set()
+    for node in _walk(data):
+        lv = node.get("lockupViewModel")
+        if isinstance(lv, dict) and lv.get("contentType") in (None, "LOCKUP_CONTENT_TYPE_VIDEO"):
+            vid = lv.get("contentId")
+            title = None
+            try:
+                title = lv["metadata"]["lockupMetadataViewModel"]["title"]["content"]
+            except (KeyError, TypeError):
+                pass
+            dur = None
+            for sub in _walk(lv.get("contentImage", {})):
+                b = sub.get("thumbnailBadgeViewModel")
+                if isinstance(b, dict) and _badge_seconds(b.get("text")) is not None:
+                    dur = _badge_seconds(b.get("text"))
+                    break
+            if vid and title and vid not in seen and re.fullmatch(r"[\w-]{11}", vid):
+                seen.add(vid)
+                out.append({"video_id": vid, "title": clean_text(title, 300), "duration_seconds": dur,
+                            "is_short": False})
+        vr = node.get("videoRenderer") or node.get("gridVideoRenderer")
+        if isinstance(vr, dict) and vr.get("videoId") and vr["videoId"] not in seen:
+            vid = vr["videoId"]
+            title = ""
+            t = vr.get("title") or {}
+            if isinstance(t, dict):
+                title = t.get("simpleText") or "".join(r.get("text", "") for r in t.get("runs", []))
+            dur = _badge_seconds(((vr.get("lengthText") or {}).get("simpleText")))
+            seen.add(vid)
+            out.append({"video_id": vid, "title": clean_text(title, 300), "duration_seconds": dur,
+                        "is_short": False})
+    return out[:limit]
+
+
+def fetch_channel_listing(src, timeout=12.0):
+    """RSS 被限流时的回退：频道 /videos 页 HTML → innertube browse。返回 (列表, 方式, http状态)。"""
+    cid = src.get("channel_id")
+    if not cid:
+        raise FetchError("缺少 channel_id，无法回退频道页")
+    errors = []
+    status = None
+    try:
+        resp = _paced_get(YT_CHANNEL_PAGE.format(cid=cid), timeout=timeout, retries=2, conditional=False,
+                          backoff=1.5, max_delay=5.0)
+        status = resp["status"]
+        data = _json_after(resp["text"], "ytInitialData")
+        vids = parse_channel_videos_json(data) if data else []
+        if vids:
+            return vids, "channel_page", status
+        errors.append("频道页无视频列表")
+    except FetchError as e:
+        status = e.status
+        errors.append(f"频道页 {e}")
+    key = None
+    try:
+        YT_PACER.wait()
+        body = json.dumps({"context": {"client": {"clientName": "WEB", "clientVersion": "2.20251222.00.00",
+                                                  "hl": "en", "gl": "US"}},
+                           "browseId": cid, "params": YT_VIDEOS_TAB_PARAMS}).encode("utf-8")
+        req = urllib.request.Request(YT_INNERTUBE, data=body, headers={
+            "User-Agent": UA, "Content-Type": "application/json", "Accept-Language": "en-US,en;q=0.9"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            data = json.loads(_decode_body(r.read(), r.headers))
+        vids = parse_channel_videos_json(data)
+        if vids:
+            return vids, "innertube", 200
+        errors.append("innertube 无视频列表")
+    except Exception as e:
+        errors.append(f"innertube {type(e).__name__}")
+    raise FetchError("；".join(errors) or "频道页回退失败", status)
+
+
 def fetch_source(src, cache_entry=None, *, timeout=15.0, retries=3, use_cache=True, workers=8, now=None):
     """抓取单个信源，永不抛出异常。返回 (items, health, new_cache_entry)。"""
     now = now or dt.datetime.now(UTC)
@@ -851,9 +1005,23 @@ def fetch_source(src, cache_entry=None, *, timeout=15.0, retries=3, use_cache=Tr
     etag = (cache_entry or {}).get("etag") if use_cache else None
     last_mod = (cache_entry or {}).get("last_modified") if use_cache else None
     try:
-        resp = http_get(src["url"], timeout=timeout_eff, retries=retries_eff, etag=etag, last_modified=last_mod,
-                        conditional=use_cache,
-                        **({"backoff": YT_BACKOFF, "max_delay": YT_MAX_DELAY} if typ == "youtube" else {}))
+        getter = _paced_get if typ == "youtube" else http_get
+        urls = [src["url"]] + [u for u in (src.get("fallback_urls") or []) if u and u != src["url"]]
+        resp = None
+        primary_err = None
+        for ui, url in enumerate(urls):
+            try:
+                resp = getter(url, timeout=timeout_eff, retries=retries_eff if ui == 0 else 2,
+                              etag=etag if ui == 0 else None, last_modified=last_mod if ui == 0 else None,
+                              conditional=use_cache and ui == 0,
+                              **({"backoff": YT_BACKOFF, "max_delay": YT_MAX_DELAY} if typ == "youtube" else {}))
+                if ui > 0:
+                    health["via"] = "fallback_url"
+                break
+            except FetchError as e:
+                primary_err = primary_err or e
+                if ui == len(urls) - 1:
+                    raise primary_err
         health["http_status"] = resp["status"]
         health["attempts"] = resp["attempts"]
         if resp["not_modified"]:
@@ -909,6 +1077,28 @@ def fetch_source(src, cache_entry=None, *, timeout=15.0, retries=3, use_cache=Tr
             health["http_status"] = e.status
         health["error"] = (f"{type(e).__name__}: {e}" if not isinstance(e, FetchError) else str(e))[:200]
         items = []
+        if typ == "youtube":
+            try:
+                listing, via, st = fetch_channel_listing(src, timeout=timeout_eff)
+                items = []
+                for r in listing[: int(src.get("max_items", 15))]:
+                    if is_youtube_gossip(r["title"]):
+                        continue
+                    vid = r["video_id"]
+                    items.append(base_item(
+                        src, r["title"], f"https://www.youtube.com/watch?v={vid}", None,
+                        "", kind="video", video_id=vid, channel_id=src.get("channel_id"),
+                        thumbnail=f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+                        views=None, likes=None, duration_seconds=r.get("duration_seconds"),
+                        is_short=bool(r.get("is_short")), needs_watch_meta=True))
+                if items:
+                    health.update(status="ok", item_count=len(items), via=via, from_cache=False,
+                                  error=(health["error"] or "") + f"；已改用{via}回退")
+                    health["rss_http_status"] = health["http_status"]
+                    health["http_status"] = st
+                    return items, health, cache_entry
+            except Exception as fe:
+                health["error"] = (health["error"] + f"；频道页回退失败：{fe}")[:240]
         fetched_at = parse_date((cache_entry or {}).get("fetched_at_utc"))
         if cache_entry and fetched_at and (now - fetched_at).days < FALLBACK_MAX_AGE_DAYS:
             items = _cache_entry_items(cache_entry)
@@ -937,7 +1127,14 @@ DURATION_FALLBACK_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.goog
 _watch_blocked = threading.Event()
 
 
-def _extract_duration(text):
+VIEWCOUNT_RE = re.compile(r'"viewCount":"(\d+)"')
+LIKECOUNT_RE = re.compile(r'"likeCount":"?(\d+)')
+PUBDATE_RE = re.compile(r'"publishDate":"([^"]+)"')
+LIVE_RE = re.compile(r'"isLive(?:Content)?":true|"isUpcoming":true')
+
+
+def _extract_watch_meta(text):
+    """从 watch 页公开数据提取时长、Shorts 标记、精确播放量、点赞数、发布时间。全部取页面原文数字。"""
     if not text or "google.com/sorry" in text[:3000] or '"status":"LOGIN_REQUIRED"' in text:
         return None
     m = LEN_RE.search(text)
@@ -945,17 +1142,37 @@ def _extract_duration(text):
         return None
     secs = int(m.group(1))
     canon = CANON_RE.search(text)
-    short = secs < SHORTS_THRESHOLD or bool(canon and "/shorts/" in canon.group(1))
-    return secs, short
+    short = secs <= SHORTS_THRESHOLD or bool(canon and "/shorts/" in canon.group(1))
+    meta = {"duration_seconds": secs, "is_short": short}
+    mv = VIEWCOUNT_RE.search(text)
+    if mv:
+        meta["views"] = int(mv.group(1))
+    ml = LIKECOUNT_RE.search(text)
+    if ml:
+        meta["likes"] = int(ml.group(1))
+    mp = PUBDATE_RE.search(text)
+    if mp:
+        d = parse_date(mp.group(1))
+        if d:
+            meta["published_utc"] = iso_utc(d)
+    if '"isLive":true' in text or '"isUpcoming":true' in text:
+        meta["is_live_or_upcoming"] = True
+    return meta
 
 
-def fetch_duration(vid, timeout=8.0):
-    """返回 (vid, seconds, is_short)；失败返回 (vid, None, None)。
+def _extract_duration(text):
+    meta = _extract_watch_meta(text)
+    if not meta:
+        return None
+    return meta["duration_seconds"], meta["is_short"]
 
-    1. 首选 watch 页 https://www.youtube.com/watch?v=<id> 中的 "lengthSeconds"；
+
+def fetch_watch_meta(vid, timeout=8.0):
+    """返回 (vid, meta)；失败返回 (vid, None)。请求经 YouTube 全局节流。
+
+    1. 首选 watch 页 https://www.youtube.com/watch?v=<id>；
     2. 若 watch 页被重定向到反爬验证页，改读 https://www.youtube.com/live/<id>（同一份公开页面数据）；
     3. 若该页面对浏览器 UA 返回 LOGIN_REQUIRED，则用公开爬虫 UA 再读一次同一页面。
-    canonical 指向 /shorts/ 或时长 < 65 秒视为 Shorts。
     """
     attempts = []
     if not _watch_blocked.is_set():
@@ -964,43 +1181,77 @@ def fetch_duration(vid, timeout=8.0):
     attempts.append((f"https://www.youtube.com/live/{vid}", DURATION_FALLBACK_UA))
     for url, ua in attempts:
         try:
-            resp = http_get(url, timeout=timeout, retries=1, conditional=False, follow_redirects=False, ua=ua)
+            resp = _paced_get(url, timeout=timeout, retries=1, conditional=False, follow_redirects=False, ua=ua)
         except Exception:
             continue
         if resp["status"] != 200:
             if "watch?v=" in url and resp["status"] in (301, 302, 303, 307, 308):
                 _watch_blocked.set()
             continue
-        got = _extract_duration(resp["text"])
-        if got:
-            return vid, got[0], got[1]
-    return vid, None, None
+        meta = _extract_watch_meta(resp["text"])
+        if meta:
+            return vid, meta
+    return vid, None
 
 
-def enrich_durations(videos, cache, enabled=True, workers=6, timeout=8.0):
-    ids = sorted({v["video_id"] for v in videos})
-    todo = [v for v in ids if v not in cache]
+def fetch_duration(vid, timeout=8.0):
+    vid, meta = fetch_watch_meta(vid, timeout)
+    if not meta:
+        return vid, None, None
+    return vid, meta["duration_seconds"], meta["is_short"]
+
+
+def _cache_complete(c, need_engagement):
+    if not c or c.get("duration_seconds") is None:
+        return False
+    if need_engagement and (c.get("views") is None or c.get("likes") is None or not c.get("published_utc")):
+        return False
+    return True
+
+
+def enrich_durations(videos, cache, enabled=True, workers=2, timeout=8.0):
+    """补全时长；对缺少播放量/点赞/发布时间的视频（如频道页回退所得）同时补全互动数据。"""
+    by_id = {}
+    for v in videos:
+        by_id.setdefault(v["video_id"], []).append(v)
+
+    def needs_eng(vid):
+        return any(x.get("views") is None or x.get("likes") is None or x.get("_published") is None
+                   for x in by_id[vid])
+
+    ids = sorted(by_id)
+    todo = [v for v in ids if not _cache_complete(cache.get(v), needs_eng(v))]
     fetched = 0
     if enabled and todo:
-        log(f"· 补全 YouTube 时长：{len(todo)} 个新视频待查询（缓存命中 {len(ids) - len(todo)}）")
-        with cf.ThreadPoolExecutor(max(1, workers)) as ex:
-            for vid, secs, short in ex.map(lambda v: fetch_duration(v, timeout), todo):
-                if secs is not None:
-                    cache[vid] = {"duration_seconds": secs, "is_short": bool(short)}
+        log(f"· 补全 YouTube 时长与互动数据：{len(todo)} 个视频待查询（缓存完整 {len(ids) - len(todo)}）")
+        with cf.ThreadPoolExecutor(max(1, min(YT_WORKERS, workers))) as ex:
+            for vid, meta in ex.map(lambda v: fetch_watch_meta(v, timeout), todo):
+                if meta:
+                    old = dict(cache.get(vid) or {})
+                    old.update(meta)
+                    cache[vid] = old
                     fetched += 1
     for v in videos:
-        c = cache.get(v["video_id"])
-        if c:
+        c = cache.get(v["video_id"]) or {}
+        if c.get("duration_seconds") is not None and v.get("duration_seconds") is None:
             v["duration_seconds"] = c.get("duration_seconds")
+        if c:
             v["is_short"] = bool(v.get("is_short")) or bool(c.get("is_short"))
-        if v.get("duration_seconds") is not None and v["duration_seconds"] < SHORTS_THRESHOLD:
+        if v.get("views") is None and c.get("views") is not None:
+            v["views"] = c["views"]
+        if v.get("likes") is None and c.get("likes") is not None:
+            v["likes"] = c["likes"]
+        if v.get("_published") is None and c.get("published_utc"):
+            d = parse_date(c["published_utc"])
+            if d:
+                v["_published"] = d
+        if c.get("is_live_or_upcoming"):
+            v["is_live_or_upcoming"] = True
+        if v.get("duration_seconds") is not None and v["duration_seconds"] <= SHORTS_THRESHOLD:
             v["is_short"] = True
     return fetched, len(todo)
 
 
-# ======================================================================
-# 输出
-# ======================================================================
 def public_item(it):
     out = {k: v for k, v in it.items() if not k.startswith("_")}
     if it.get("_clustered_into"):
@@ -1123,6 +1374,79 @@ def build_health(healths, now, elapsed, extra=None):
 
 
 # ======================================================================
+# YouTube 视频质量与播放量/点赞量审核（纯规则，阈值公开透明）
+# ======================================================================
+_YT_LOW_QUALITY_RE = re.compile(
+    r"(?:#shorts\b|\bshorts\b|\btrailer\b|\bteaser\b|\bclips?\b|\bhighlights\b|"
+    r"live\s*stream(?:ing)?\s+(?:soon|starting)|waiting\s+room|\bpremiere\b|"
+    r"\bunboxing\b|\bgiveaway\b|\bsweepstakes\b|\breaction\b|\breacts?\s+to\b|\breacting\s+to\b|"
+    r"开箱|開箱|抽奖|抽獎|预告片|預告片|直播预告|直播預告|即将直播|即將直播|"
+    r"震惊|震驚|不看后悔|不看後悔)",
+    re.I,
+)
+
+ENGAGEMENT_RULES = {
+    "fresh": {"max_age_hours": 24, "views": 1500, "likes": 40, "like_ratio": None},
+    "niche_hardcore": {"views": 5000, "likes": 150, "like_ratio": 0.012},
+    "broad": {"views": 15000, "likes": 400, "like_ratio": 0.015},
+}
+
+
+def is_youtube_low_quality(title: str) -> bool:
+    return is_youtube_gossip(title) or bool(_YT_LOW_QUALITY_RE.search(title or ""))
+
+
+def audit_video_engagement(v, now, tier="broad"):
+    """返回 None 表示通过，否则返回拒绝原因。
+
+    - 发布 ≤ 24h：views >= 1500 且 likes >= 40（点赞缺失时只看播放量，标记 views_only）
+    - 发布 > 24h，niche_hardcore：views >= 5000、likes >= 150、点赞率 >= 1.2%
+    - 发布 > 24h，broad：views >= 15000、likes >= 400、点赞率 >= 1.5%
+    - 播放量缺失：无法核验，拒绝（unverified）
+    - 点赞缺失但播放量达标：保留并标记 engagement_audit=views_only（点赞被隐藏的视频不误杀）
+    """
+    views = v.get("views")
+    likes = v.get("likes")
+    if views is None:
+        return "unverified"
+    pub = v.get("_published") or (parse_date(v.get("published_utc")) if v.get("published_utc") else None)
+    age_h = (now - pub).total_seconds() / 3600 if pub else 1e9
+    fresh = age_h <= 24
+    rule = ENGAGEMENT_RULES["fresh"] if fresh else ENGAGEMENT_RULES.get(tier, ENGAGEMENT_RULES["broad"])
+    if views < rule["views"]:
+        return "low_engagement"
+    if likes is None:
+        v["engagement_audit"] = "views_only"
+        return None
+    ratio = (likes / views) if views > 0 else 0.0
+    v["like_ratio"] = round(ratio, 4)
+    if likes < rule["likes"]:
+        return "low_engagement"
+    if rule["like_ratio"] is not None and ratio < rule["like_ratio"]:
+        return "low_engagement"
+    v["engagement_audit"] = "passed"
+    return None
+
+
+def classify_video(v, now, tier="broad"):
+    """返回 None 保留，或 shorts / low_quality / low_engagement。"""
+    url = v.get("url") or ""
+    dur = v.get("duration_seconds")
+    if v.get("is_short") or "/shorts/" in url or (dur is not None and dur <= SHORTS_THRESHOLD):
+        return "shorts"
+    if v.get("is_live_or_upcoming") or dur == 0:
+        return "low_quality"
+    if is_youtube_low_quality(v.get("title", "")):
+        return "low_quality"
+    if v.get("_published") is None and not v.get("published_utc"):
+        return "low_quality"
+    reason = audit_video_engagement(v, now, tier)
+    if reason:
+        return "low_engagement"
+    return None
+
+
+# ======================================================================
 # 主流程
 # ======================================================================
 def run(args, paths: Paths | None = None) -> dict:
@@ -1161,14 +1485,11 @@ def run(args, paths: Paths | None = None) -> dict:
     yts = [s for s in sources if s.get("type") == "youtube"]
 
     def fetch_youtube_all():
-        # YouTube RSS 间歇性 503：错峰微抖动并发 + 短间隔快速重试；仍失败则回退到 http_cache / 上次数据
-        def do_yt(pair):
-            idx, src = pair
-            if idx > 0:
-                time.sleep(random.uniform(0.08, 0.25))
+        # YouTube 单独低并发（最多 2 线程），请求由 YT_PACER 全局节流，避免机房 IP 突发触发 503
+        def do_yt(src):
             return do(src)
-        with cf.ThreadPoolExecutor(max(1, min(8, args.workers))) as ex:
-            for src, res in ex.map(do_yt, enumerate(yts)):
+        with cf.ThreadPoolExecutor(YT_WORKERS) as ex:
+            for src, res in ex.map(do_yt, yts):
                 results[src["id"]] = res
 
     # 新闻类信源与 YouTube 频道并行抓取，缩短整体耗时
@@ -1216,6 +1537,25 @@ def run(args, paths: Paths | None = None) -> dict:
             q["_weight"] = float(src_w)
             all_items.append(q)
 
+    # 频道页回退得到的视频没有精确发布时间：优先沿用上次数据或时长缓存中的真实发布时间与互动数
+    prev_by_vid = {p.get("video_id"): p for p in prev_items if p.get("kind") == "video" and p.get("video_id")}
+    for it in all_items:
+        if it.get("kind") != "video" or not it.get("needs_watch_meta"):
+            continue
+        old_v = prev_by_vid.get(it.get("video_id")) or {}
+        dc = duration_cache.get(it.get("video_id")) or {}
+        if it.get("_published") is None:
+            d = parse_date(old_v.get("published_utc")) if old_v.get("published_utc") else None
+            if d is None and dc.get("published_utc"):
+                d = parse_date(dc["published_utc"])
+            if d is not None:
+                it["_published"] = d
+        for fld in ("views", "likes"):
+            if it.get(fld) is None:
+                val = old_v.get(fld) if old_v.get(fld) is not None else dc.get(fld)
+                if val is not None:
+                    it[fld] = val
+
     fresh = []
     for it in all_items:
         p = it.get("_published")
@@ -1224,9 +1564,12 @@ def run(args, paths: Paths | None = None) -> dict:
         fresh.append(it)
 
     kept_fresh = []
+    video_filter_counts = {"filtered_shorts": 0, "filtered_low_quality": 0, "filtered_low_engagement": 0,
+                           "filtered_unverified_engagement": 0}
     for it in fresh:
         if it.get("kind") == "video":
-            if is_youtube_gossip(it.get("title", "")):
+            if is_youtube_gossip(it.get("title", "")) or is_youtube_low_quality(it.get("title", "")):
+                video_filter_counts["filtered_low_quality"] += 1
                 continue
         elif is_clickbait_or_reprint(it.get("title", "")):
             continue
@@ -1252,7 +1595,32 @@ def run(args, paths: Paths | None = None) -> dict:
 
     videos = [it for it in deduped if it.get("kind") == "video"]
     enrich_durations(videos, duration_cache, enabled=not args.skip_durations,
-                     workers=max(2, min(8, args.workers)), timeout=min(args.timeout, 8.0))
+                     workers=YT_WORKERS, timeout=min(args.timeout, 8.0))
+
+    tier_by_source = {s["id"]: s.get("engagement_tier", "broad") for s in cfg["sources"]}
+    rejected_ids = set()
+    for v in videos:
+        if v.get("_published") is not None:
+            v["published_utc"] = iso_utc(v["_published"])
+            v["published_shanghai"] = sh_str(v["_published"])
+            v["_sort_time"] = v["_published"]
+        if v.get("views") and v.get("likes") is not None:
+            v["like_ratio"] = round(v["likes"] / v["views"], 4)
+        verdict = classify_video(v, now, tier_by_source.get(v.get("source_id"), "broad"))
+        if verdict == "shorts":
+            video_filter_counts["filtered_shorts"] += 1
+        elif verdict == "low_quality":
+            video_filter_counts["filtered_low_quality"] += 1
+        elif verdict == "low_engagement":
+            if v.get("views") is None:
+                video_filter_counts["filtered_unverified_engagement"] += 1
+            video_filter_counts["filtered_low_engagement"] += 1
+        if verdict:
+            rejected_ids.add(v["id"])
+        v.pop("needs_watch_meta", None)
+    if rejected_ids:
+        videos = [v for v in videos if v["id"] not in rejected_ids]
+        deduped = [it for it in deduped if it["id"] not in rejected_ids]
 
     for it in deduped:
         kind = it.get("kind")
@@ -1333,6 +1701,9 @@ def run(args, paths: Paths | None = None) -> dict:
         "duration_known": dur_known,
         "duration_coverage": round(dur_known / len(videos), 4) if videos else 0,
         "shorts_count": sum(1 for v in videos if v.get("is_short")),
+        **video_filter_counts,
+        "videos_with_likes": sum(1 for v in videos if v.get("likes") is not None),
+        "videos_views_only": sum(1 for v in videos if v.get("engagement_audit") == "views_only"),
         "elapsed_seconds": round(time.monotonic() - t_start, 1),
     }
 
@@ -1363,7 +1734,11 @@ def run(args, paths: Paths | None = None) -> dict:
 
     health_doc = build_health(healths, now, time.monotonic() - t_start,
                               {"item_count": len(deduped), "video_count": len(videos),
-                               "duplicates_removed": removed, "duration_known": dur_known})
+                               "duplicates_removed": removed, "duration_known": dur_known,
+                               **video_filter_counts,
+                               "videos_with_likes": stats["videos_with_likes"],
+                               "youtube_via": {h["id"]: h.get("via", "rss") for h in healths
+                                               if h.get("type") == "youtube" and h["status"] in ("ok", "not_modified")}})
     brief_md, brief_total = build_morning_brief(data, deduped, now, hours=args.hours)
 
     if not args.dry_run:
