@@ -1,16 +1,29 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-28 05:21",
- "total_items_7d": 1119,
+ "updated_at_shanghai": "2026-12-28 08:11",
+ "total_items_7d": 1110,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 278,
+   "count_7d": 271,
    "items": [
+    {
+     "id": "4d1fe06858b57347",
+     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 1 位 · 890 分 · 403 条讨论。",
+     "published_shanghai": "2026-12-27 23:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 2.1871
+    },
     {
      "id": "308ef73869abfa21",
      "title": "AI debt insurance cost surges to record level",
@@ -18,7 +31,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 10 位 · 67 分 · 22 条讨论。",
+     "summary": "HN 热榜第 14 位 · 152 分 · 81 条讨论。",
      "published_shanghai": "2026-12-28 03:28",
      "cluster_count": 2,
      "related_links": [
@@ -28,20 +41,7 @@
        "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 2.3777
-    },
-    {
-     "id": "4d1fe06858b57347",
-     "title": "Pulling Up the Ladder, Locking Down the Future",
-     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 2 位 · 493 分 · 202 条讨论。",
-     "published_shanghai": "2026-12-27 23:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.9664
+     "weekly_score": 2.1833
     },
     {
      "id": "d00d272b2b99c11f",
@@ -50,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 1,925 stars today Give your AI agent eyes to see the entire internet.",
+     "summary": "Python · 1,913 stars today Give your AI agent eyes to see the entire internet.",
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1758
+     "weekly_score": 1.1133
     },
     {
      "id": "d88113a135e52979",
@@ -67,7 +67,7 @@
      "published_shanghai": "2026-12-28 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0791
+     "weekly_score": 1.0181
     },
     {
      "id": "30f28917bf328341",
@@ -80,7 +80,7 @@
      "published_shanghai": "2026-12-28 04:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0775
+     "weekly_score": 1.0166
     },
     {
      "id": "8abd18d318e8ccc5",
@@ -93,7 +93,7 @@
      "published_shanghai": "2026-12-28 02:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0209
+     "weekly_score": 0.9641
     }
    ]
   },
@@ -101,85 +101,96 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 225,
+   "count_7d": 224,
    "items": [
     {
      "id": "bc7183d48ed36e79",
-     "title": "White House Warns Chip Bill Makes Chinese Attack on Taiwan ‘Inevitable’",
+     "title": "Trump Won’t Veto Chip Export Bill but Refuses to Sign It",
      "url": "https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "The White House is warning Republican lawmakers that the chip export-control bill Congress passed unanimously makes a Chinese attack on Taiwan “inevitable,” Axios reported Sunday.",
+     "summary": "President Trump said Sunday he won’t veto the chip export-control bill Congress passed unanimously, but he won’t sign it either, calling it “so bad and dangerous for our Country.”",
      "published_shanghai": "2026-12-28 04:42",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.184
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+       "url": "https://france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+      },
+      {
+       "source_name": "Investing.com News",
+       "title": "Trump says he won’t sign China chip bill but will let it become law",
+       "url": "https://investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
+      }
+     ],
+     "weekly_score": 2.3837
     },
     {
-     "id": "054dc5fd3653b770",
-     "title": "Google Bars Gemini From Helping Break Encryption",
-     "url": "https://theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+     "id": "5778dd0874f64621",
+     "title": "Amazon’s Black Box",
+     "url": "https://theinformation.com/articles/amazons-black-box",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Google DeepMind said Sunday it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, meant to stop people from using them to break widely used forms of encryption software.",
-     "published_shanghai": "2026-12-28 04:40",
+     "summary": "Now that Christmas is over, the real bargain hunting can begin.",
+     "published_shanghai": "2026-12-28 07:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1833
+     "weekly_score": 1.1711
     },
     {
-     "id": "db561d06039e217b",
-     "title": "Elizabeth Holmes has a new legal team",
-     "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
-     "source_name": "TechCrunch",
+     "id": "e5d98fe48ce905de",
+     "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
+     "url": "https://servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look",
+     "source_name": "ServeTheHome",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-     "published_shanghai": "2026-12-28 04:46",
+     "summary": "Today we are looking at Dynatron's towering 4U J25 cooler for socket SP7 processors.",
+     "published_shanghai": "2026-12-28 06:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.988
+     "weekly_score": 1.1686
     },
     {
-     "id": "ee7dbe58634772cf",
-     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-     "source_name": "TechCrunch",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-     "published_shanghai": "2026-12-28 03:32",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9631
-    },
-    {
-     "id": "9c58f87fde98cc46",
-     "title": "明起上海⇌北京更快了，京沪高铁一站直达",
-     "url": "https://36kr.com/newsflashes/4130318584047108",
+     "id": "b21c72216a4eee81",
+     "title": "股债金联动增强，公募重塑组合“收益底盘”",
+     "url": "https://36kr.com/newsflashes/4131120301270534",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "12月28日零时起，全国铁路实施2027年一季度列车运行图。",
-     "published_shanghai": "2026-12-27 18:17",
+     "summary": "回顾2026年，从海外货币紧缩预期升温到流动性冲击，多类资产在部分时段同步承压。",
+     "published_shanghai": "2026-12-28 08:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8816
+     "weekly_score": 1.0996
     },
     {
-     "id": "09bf8a426e8f86b1",
-     "title": "看好中国资产，外资密集开展调研",
-     "url": "https://36kr.com/newsflashes/4130315779450368",
+     "id": "366f321211b61d9b",
+     "title": "韩国延世大学称遭黑客攻击，银行账户等个人信息泄露",
+     "url": "https://36kr.com/newsflashes/4131119604098564",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Wind数据显示，从7月1日至12月27日，下半年已有601家外资机构出现在A股上市公司调研名单中，累计调研A股公司4572次，覆盖849只股票，参与机构数量和调研频次均较上半年有所增加。",
-     "published_shanghai": "2026-12-27 18:14",
+     "summary": "韩国延世大学日前表示，已请求首尔警方调查一起数据泄露事件，泄露的信息包括居民登记号码、银行账户号码和兵役记录。",
+     "published_shanghai": "2026-12-28 08:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8808
+     "weekly_score": 1.0982
+    },
+    {
+     "id": "0104056583cb7add",
+     "title": "Tired of doomscrolling? Try these apps instead",
+     "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+     "source_name": "TechCrunch",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+     "published_shanghai": "2026-12-28 06:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9556
     }
    ]
   },
@@ -187,8 +198,37 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 228,
+   "count_7d": 226,
    "items": [
+    {
+     "id": "b7bcdd8c878dd753",
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://bbc.co.uk/news/articles/cv5yye85lrrro",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+     "published_shanghai": "2026-12-28 05:55",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+       "url": "https://nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+      },
+      {
+       "source_name": "The Guardian World",
+       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+       "url": "https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+       "url": "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+      }
+     ],
+     "weekly_score": 3.3849
+    },
     {
      "id": "214b8e7ab6f13b79",
      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -216,122 +256,88 @@
        "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
       }
      ],
-     "weekly_score": 3.3008
+     "weekly_score": 3.1175
     },
     {
-     "id": "24a4e6ba78f5f954",
-     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-     "url": "https://nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
-     "published_shanghai": "2026-12-28 05:06",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-       "url": "https://bbc.co.uk/news/articles/cv5yye85lrrro"
-      },
-      {
-       "source_name": "The Guardian World",
-       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-       "url": "https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-       "url": "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
-      }
-     ],
-     "weekly_score": 3.2355
-    },
-    {
-     "id": "8e89d002989b20f7",
-     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-     "url": "https://bbc.co.uk/news/articles/c50mmvep8xwzo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-     "published_shanghai": "2026-12-27 17:13",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-       "url": "https://cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Pro-Netanyahu supporters clash with police, set fires",
-       "url": "https://france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires"
-      }
-     ],
-     "weekly_score": 2.0117
-    },
-    {
-     "id": "ff7d2ce19d4947c1",
-     "title": "Tracking the US warship spotted off Cuba",
-     "url": "https://aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+     "id": "97950c27817f9fe8",
+     "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+     "url": "https://aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
      "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
-     "published_shanghai": "2026-12-27 22:02",
+     "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+     "published_shanghai": "2026-12-28 07:30",
      "cluster_count": 3,
      "related_links": [
       {
        "source_name": "France 24",
-       "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-       "url": "https://france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
+       "title": "Ex PM Hasina to return to Bangladesh",
+       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
       },
       {
-       "source_name": "CNBC Top News",
-       "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-       "url": "https://cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+       "source_name": "BBC World",
+       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+       "url": "https://bbc.co.uk/news/articles/cqrkk011ggjno"
       }
      ],
-     "weekly_score": 1.8398
+     "weekly_score": 2.1035
     },
     {
-     "id": "23a96989de5cad9f",
-     "title": "Serbia’s Saičić set to win presidential election, exit polls suggest",
-     "url": "https://theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "id": "483b25c7e7a786c1",
+     "title": "Trump says China export controls bill will become law without his signature",
+     "url": "https://ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US.",
+     "published_shanghai": "2026-12-28 07:35",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Trump says he will let export-control bill become law without his signature",
+       "url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      }
+     ],
+     "weekly_score": 1.7871
+    },
+    {
+     "id": "77d097b56e9b9130",
+     "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+     "url": "https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
+     "source_name": "WSJ World News",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.",
+     "published_shanghai": "2026-12-28 06:25",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "TechCrunch",
+       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+      }
+     ],
+     "weekly_score": 1.5988
+    },
+    {
+     "id": "6c6d3844521b81f7",
+     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+     "url": "https://theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
      "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Student-backed professor takes 83.7% of vote, according to preliminary data, in race boycotted by main opposition.",
-     "published_shanghai": "2026-12-28 05:02",
+     "summary": "Trump is reportedly angry after alleging.",
+     "published_shanghai": "2026-12-28 05:47",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "Serbia’s student-backed Saicic projected to win presidential election",
-       "url": "https://aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+       "source_name": "NPR World",
+       "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+       "url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
       }
      ],
-     "weekly_score": 1.6482
-    },
-    {
-     "id": "96e6d1d424f07cc6",
-     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-     "url": "https://aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-     "published_shanghai": "2026-12-28 03:20",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "Why are tensions high between the US and Cuba right now?",
-       "url": "https://bbc.co.uk/news/articles/c6vggln8l99do"
-      }
-     ],
-     "weekly_score": 1.4465
+     "weekly_score": 1.5785
     }
    ]
   },
@@ -339,7 +345,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 118,
+   "count_7d": 116,
    "items": [
     {
      "id": "0d9f0219c1648849",
@@ -359,37 +365,56 @@
       },
       {
        "source_name": "France 24",
-       "title": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
-       "url": "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+       "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
+       "url": "https://france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
       }
      ],
-     "weekly_score": 2.2614
+     "weekly_score": 2.1343
     },
     {
-     "id": "967a40170c3582cd",
-     "title": "Opinion | A Proxy Adviser Conflict Exposed",
-     "url": "https://wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main",
+     "id": "e782aab4682b849f",
+     "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+     "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "A new House report reveals how ISS exploits its market power.",
-     "published_shanghai": "2026-12-28 04:45",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.185
+     "summary": "A South Carolina state judge usurps the authority of a British company’s board.",
+     "published_shanghai": "2026-12-28 05:42",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+       "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.7187
     },
     {
-     "id": "3bacd9e24e4c5f5a",
-     "title": "Opinion | Rhode Island’s Pension Reform Success",
-     "url": "https://wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main",
+     "id": "7192f50596cc7594",
+     "title": "Opinion | How Founder CEOs Avoid Accountability",
+     "url": "https://wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Gina Raimondo dared to make changes that helped workers and taxpayers.",
-     "published_shanghai": "2026-12-28 04:40",
+     "summary": "Institutional investors can take three steps to assert the power of shareholders to govern companies.",
+     "published_shanghai": "2026-12-28 05:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1829
+     "weekly_score": 1.1381
+    },
+    {
+     "id": "756b417f64f0ba19",
+     "title": "Stock futures are little changed ahead of final trading week of 2026: Live updates",
+     "url": "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
+     "published_shanghai": "2026-12-28 08:10",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0997
     },
     {
      "id": "7bdb4d0bbac735f0",
@@ -402,39 +427,20 @@
      "published_shanghai": "2026-12-28 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.143
+     "weekly_score": 1.079
     },
     {
-     "id": "f13ad32afda19f22",
-     "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-     "url": "https://marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+     "id": "2eb4ddd63fd69a0d",
+     "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+     "url": "https://marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead.",
-     "published_shanghai": "2026-12-28 02:29",
+     "summary": "For decades, the paycheck got you out of bed.",
+     "published_shanghai": "2026-12-28 06:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0367
-    },
-    {
-     "id": "003a6c5763fd4dc2",
-     "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-     "url": "https://cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-     "published_shanghai": "2026-12-27 04:05",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-       "url": "https://nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-      }
-     ],
-     "weekly_score": 1.0314
+     "weekly_score": 1.0716
     }
    ]
   },
@@ -442,7 +448,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 226,
+   "count_7d": 228,
    "items": [
     {
      "id": "2c41cf5fb056faf3",
@@ -461,26 +467,20 @@
        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box"
       }
      ],
-     "weekly_score": 1.1915
+     "weekly_score": 1.1239
     },
     {
-     "id": "dc546664b049738e",
-     "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
-     "url": "https://engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think",
-     "source_name": "Engadget",
+     "id": "cf2a2bda4f81dae4",
+     "title": "Watching the Geminids By Radio",
+     "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio",
+     "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Don't procrastinate bringing in those gifts you want to return.",
-     "published_shanghai": "2026-12-28 01:45",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
-       "url": "https://macrumors.com/2026/12/25/apple-gift-return-january-8"
-      }
-     ],
-     "weekly_score": 1.1201
+     "summary": "Radio waves reflect off of a lot of things.",
+     "published_shanghai": "2026-12-28 08:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.996
     },
     {
      "id": "88ad444731e313c2",
@@ -493,7 +493,7 @@
      "published_shanghai": "2026-12-28 05:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9927
+     "weekly_score": 0.9364
     },
     {
      "id": "24eee985e0179bf8",
@@ -506,33 +506,33 @@
      "published_shanghai": "2026-12-28 05:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9926
+     "weekly_score": 0.9363
     },
     {
-     "id": "f326445803b8f213",
-     "title": "How Computers Align 3D Scans With Iterative Closest Point",
-     "url": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point",
-     "source_name": "Hackaday",
+     "id": "e54f139280d42599",
+     "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+     "url": "https://ifanr.com/1704750",
+     "source_name": "爱范儿",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other.",
-     "published_shanghai": "2026-12-28 02:00",
+     "summary": "我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版。",
+     "published_shanghai": "2026-12-28 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9333
+     "weekly_score": 0.8966
     },
     {
-     "id": "17cdf7ebfa24f47e",
-     "title": "2026 Winners and losers: Samsung",
-     "url": "https://gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
-     "source_name": "GSMArena",
+     "id": "3a3e4754ac8ae0c9",
+     "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+     "url": "https://tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "2026 was a tough year in the smartphone world.",
-     "published_shanghai": "2026-12-28 01:01",
+     "summary": "Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.",
+     "published_shanghai": "2026-12-28 07:20",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9148
+     "weekly_score": 0.8841
     }
    ]
   },
@@ -540,8 +540,34 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 44,
+   "count_7d": 45,
    "items": [
+    {
+     "id": "346356adbc3b34dd",
+     "title": "Looking Back at 2026",
+     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
+     "source_name": "Asianometry",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
+     "published_shanghai": "2026-12-28 07:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1708
+    },
+    {
+     "id": "b5d12443b1b6f650",
+     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
+     "published_shanghai": "2026-12-28 05:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0426
+    },
     {
      "id": "849f0db1f7b4c206",
      "title": "Five stories to watch in 2027 | The Economist",
@@ -553,7 +579,7 @@
      "published_shanghai": "2026-12-28 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0267
+     "weekly_score": 0.9697
     },
     {
      "id": "ea4dbfbdb339a4dc",
@@ -566,7 +592,7 @@
      "published_shanghai": "2026-12-27 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0136
+     "weekly_score": 0.9595
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -579,7 +605,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9661
+     "weekly_score": 0.9136
     },
     {
      "id": "499c75de5a38ac4a",
@@ -592,33 +618,7 @@
      "published_shanghai": "2026-12-27 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8769
-    },
-    {
-     "id": "e1a8edcee8682d8a",
-     "title": "科学不存在了？和毕导一起找出AI视频！",
-     "url": "https://www.youtube.com/watch?v=93CwRygfti4",
-     "source_name": "影视飓风 Mediastorm",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "现在 AI 生成的视频越来越离谱了，这次我们找来了一些看起来有点不科学的视频，还请来了做了10年科普的毕导！我们想和你一起挑战一下，究竟这些视频，哪些是实拍，哪些是 AI 生成的？如果你喜欢这期视频，也欢迎分享给你的朋友们一起挑战一下～ 我们的其他频道也在持续更新更多有趣的内容，欢迎订阅关注～⬇️ https://www.youtube.com/@One-In-a-Billion https://www.youtube.com/@STORMCREW-YSJF https://www.youtube.com/@MediaStorm_en…",
-     "published_shanghai": "2026-12-27 12:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7844
-    },
-    {
-     "id": "bd1b88eef50fe791",
-     "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-     "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
-     "source_name": "Latent Space",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "“Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe flagged the model’s activations.",
-     "published_shanghai": "2026-12-27 07:22",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6572
+     "weekly_score": 0.8313
     }
    ]
   }
