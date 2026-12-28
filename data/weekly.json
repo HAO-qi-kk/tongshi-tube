@@ -1,16 +1,29 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-28 11:44",
- "total_items_7d": 1113,
+ "updated_at_shanghai": "2026-12-28 14:52",
+ "total_items_7d": 1106,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 271,
+   "count_7d": 268,
    "items": [
+    {
+     "id": "5837efec41d73713",
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 5 位 · 905 分 · 251 条讨论。",
+     "published_shanghai": "2026-12-28 10:32",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 2.2803
+    },
     {
      "id": "4d1fe06858b57347",
      "title": "Pulling up the ladder, locking down the future",
@@ -18,24 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 1166 分 · 533 条讨论。",
+     "summary": "HN 热榜第 4 位 · 1330 分 · 584 条讨论。",
      "published_shanghai": "2026-12-27 23:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0911
-    },
-    {
-     "id": "9622b49c6e402cbb",
-     "title": "M4 Max on Linux: up to 2.8× the battery life",
-     "url": "https://axxzywastaken.github.io/aurora-feed",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 1 位 · 211 分 · 89 条讨论。",
-     "published_shanghai": "2026-12-28 08:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.8992
+     "weekly_score": 1.9157
     },
     {
      "id": "0f1ee0be9447fd03",
@@ -54,7 +54,7 @@
        "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
       }
      ],
-     "weekly_score": 1.5177
+     "weekly_score": 1.432
     },
     {
      "id": "d00d272b2b99c11f",
@@ -67,7 +67,7 @@
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0419
+     "weekly_score": 0.9844
     },
     {
      "id": "d88113a135e52979",
@@ -80,7 +80,7 @@
      "published_shanghai": "2026-12-28 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9484
+     "weekly_score": 0.8923
     },
     {
      "id": "30f28917bf328341",
@@ -93,7 +93,7 @@
      "published_shanghai": "2026-12-28 04:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9471
+     "weekly_score": 0.891
     }
    ]
   },
@@ -101,8 +101,34 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 224,
+   "count_7d": 222,
    "items": [
+    {
+     "id": "c613333c6fd00154",
+     "title": "中证500ETF嘉实天量成交",
+     "url": "https://36kr.com/newsflashes/4131528861673216",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "中证500ETF嘉实成交额超55亿，较上一交易日放量超20倍，创历史最高记录。",
+     "published_shanghai": "2026-12-28 14:48",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0984
+    },
+    {
+     "id": "529220a28cc1b344",
+     "title": "中国人民银行法修改拟明确宏观审慎管理目标",
+     "url": "https://36kr.com/newsflashes/4131528047126024",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "从十四届全国人大常委会第二十六次会议获悉，中国人民银行法修改拟增加宏观审慎管理目标的内容、完善中国人民银行的职责等。",
+     "published_shanghai": "2026-12-28 14:47",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0981
+    },
     {
      "id": "a3e75420acd22932",
      "title": "ByteDance Bets on Microdramas for Its Next Global Hit",
@@ -114,33 +140,7 @@
      "published_shanghai": "2026-12-28 09:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1343
-    },
-    {
-     "id": "172c7415f03ab96c",
-     "title": "截至12月初，2026年我国创新药对外授权潜在交易总金额达到1806亿美元",
-     "url": "https://36kr.com/newsflashes/4131319781418760",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "国家发改委数据显示，今年前三季度，我国创新药对外技术授权总额约1300亿美元，已接近2025年全年水平。",
-     "published_shanghai": "2026-12-28 11:40",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0985
-    },
-    {
-     "id": "859a4f150300385b",
-     "title": "国有资产法草案进一步体现企业国有资产在推动科技进步中的重要作用",
-     "url": "https://36kr.com/newsflashes/4131338761709065",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "国有资产法草案12月28日提请十四届全国人大常委会第二十六次会议三次审议。",
-     "published_shanghai": "2026-12-28 11:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0964
+     "weekly_score": 1.0647
     },
     {
      "id": "5778dd0874f64621",
@@ -153,7 +153,7 @@
      "published_shanghai": "2026-12-28 07:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0894
+     "weekly_score": 1.0236
     },
     {
      "id": "e5d98fe48ce905de",
@@ -166,7 +166,7 @@
      "published_shanghai": "2026-12-28 06:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0871
+     "weekly_score": 1.0215
     },
     {
      "id": "5ee72ff5c3af41d6",
@@ -179,7 +179,7 @@
      "published_shanghai": "2026-12-28 09:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9633
+     "weekly_score": 0.9038
     }
    ]
   },
@@ -187,8 +187,66 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 228,
+   "count_7d": 225,
    "items": [
+    {
+     "id": "920e4343a6f644d1",
+     "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "url": "https://ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China.",
+     "published_shanghai": "2026-12-28 13:54",
+     "cluster_count": 6,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+       "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+       "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+       "url": "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+       "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+      }
+     ],
+     "weekly_score": 6.6927
+    },
+    {
+     "id": "ee8c24e1479856c9",
+     "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
+     "url": "https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Former prime minister has vowed to go back despite having been sentenced to death in absentia.",
+     "published_shanghai": "2026-12-28 14:37",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+       "url": "https://aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Ousted Bangladesh PM Hasina arrives at India border ahead of risky return home",
+       "url": "https://france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home"
+      }
+     ],
+     "weekly_score": 3.5288
+    },
     {
      "id": "8659e06046d59407",
      "title": "Serbia's student-led movement declares victory in presidential election",
@@ -216,7 +274,7 @@
        "url": "https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
       }
      ],
-     "weekly_score": 3.5062
+     "weekly_score": 3.2877
     },
     {
      "id": "214b8e7ab6f13b79",
@@ -240,36 +298,17 @@
        "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
       }
      ],
-     "weekly_score": 2.0997
-    },
-    {
-     "id": "483b25c7e7a786c1",
-     "title": "Trump says China export controls bill will become law without his signature",
-     "url": "https://ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US.",
-     "published_shanghai": "2026-12-28 07:35",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Trump says he will let export-control bill become law without his signature",
-       "url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-      }
-     ],
-     "weekly_score": 1.662
+     "weekly_score": 1.9779
     },
     {
      "id": "77d097b56e9b9130",
-     "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+     "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
      "url": "https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
      "source_name": "WSJ World News",
      "category": "geopolitics",
      "kind": "article",
      "summary": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.",
-     "published_shanghai": "2026-12-28 08:10",
+     "published_shanghai": "2026-12-28 13:43",
      "cluster_count": 2,
      "related_links": [
       {
@@ -278,7 +317,7 @@
        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
       }
      ],
-     "weekly_score": 1.5412
+     "weekly_score": 1.6195
     },
     {
      "id": "6c6d3844521b81f7",
@@ -297,26 +336,7 @@
        "url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
       }
      ],
-     "weekly_score": 1.4693
-    },
-    {
-     "id": "c676a3e197c04ef4",
-     "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-     "url": "https://aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
-     "published_shanghai": "2026-12-28 10:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Ex PM Hasina to return to Bangladesh",
-       "url": "https://france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
-      }
-     ],
-     "weekly_score": 1.4549
+     "weekly_score": 1.3813
     }
    ]
   },
@@ -324,7 +344,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 115,
+   "count_7d": 116,
    "items": [
     {
      "id": "0d9f0219c1648849",
@@ -348,26 +368,45 @@
        "url": "https://france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
       }
      ],
-     "weekly_score": 1.9893
+     "weekly_score": 1.8723
     },
     {
      "id": "abeb9f82a47491e2",
-     "title": "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+     "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
      "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Asian equities declined, after President Trump said that he would allow proposed restrictions on the export of advanced chips to U.S. adversaries to become law.",
-     "published_shanghai": "2026-12-28 10:20",
+     "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.",
+     "published_shanghai": "2026-12-28 13:12",
      "cluster_count": 2,
      "related_links": [
       {
        "source_name": "WSJ World News",
-       "title": "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+       "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
        "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7575
+     "weekly_score": 1.748
+    },
+    {
+     "id": "089aab1f103a9517",
+     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+     "url": "https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump.",
+     "published_shanghai": "2026-12-28 10:29",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+       "url": "https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia"
+      }
+     ],
+     "weekly_score": 1.5158
     },
     {
      "id": "e782aab4682b849f",
@@ -386,46 +425,33 @@
        "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5999
+     "weekly_score": 1.5042
     },
     {
-     "id": "756b417f64f0ba19",
-     "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
-     "url": "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
-     "published_shanghai": "2026-12-28 10:59",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.083
-    },
-    {
-     "id": "7bdb4d0bbac735f0",
-     "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
-     "url": "https://ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+     "id": "a9dd4ac1865f67f6",
+     "title": "The silent epidemic unleashed by heat",
+     "url": "https://ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand.",
-     "published_shanghai": "2026-12-28 03:00",
+     "summary": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.",
+     "published_shanghai": "2026-12-28 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.006
+     "weekly_score": 1.1544
     },
     {
-     "id": "2eb4ddd63fd69a0d",
-     "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-     "url": "https://marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
+     "id": "26200b1caa06af27",
+     "title": "Why sleep is a leadership superpower",
+     "url": "https://ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "For decades, the paycheck got you out of bed.",
-     "published_shanghai": "2026-12-28 06:56",
+     "summary": "Expensive coaching and courses often overlook the simplest way to boost health and judgment: more rest.",
+     "published_shanghai": "2026-12-28 12:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9969
+     "weekly_score": 1.1309
     }
    ]
   },
@@ -435,6 +461,25 @@
    "short": "数码手机",
    "count_7d": 229,
    "items": [
+    {
+     "id": "d61fc0c358cd2104",
+     "title": "Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event",
+     "url": "https://androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015",
+     "source_name": "Android Authority",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Samsung's next flagship could have some delicious-sounding colors.",
+     "published_shanghai": "2026-12-28 12:41",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+       "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak"
+      }
+     ],
+     "weekly_score": 1.2972
+    },
     {
      "id": "2c41cf5fb056faf3",
      "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
@@ -452,72 +497,59 @@
        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box"
       }
      ],
-     "weekly_score": 1.0469
+     "weekly_score": 0.9847
     },
     {
-     "id": "616f759ec4142ab6",
-     "title": "My top 5 phones of 2026 - Kaloyan",
-     "url": "https://gsmarena.com/my_top_5_phones_of_2026__kaloyan-news-75996.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "What a year it was! If I had to describe it, I’d call it the Quiet Crisis.",
-     "published_shanghai": "2026-12-28 09:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9457
-    },
-    {
-     "id": "cf2a2bda4f81dae4",
-     "title": "Watching the Geminids By Radio",
-     "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio",
+     "id": "c77997723e8edf90",
+     "title": "Floptini: USB Floppy Controller on a Pico 2",
+     "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Radio waves reflect off of a lot of things.",
-     "published_shanghai": "2026-12-28 08:00",
+     "summary": "The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device.",
+     "published_shanghai": "2026-12-28 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.926
+     "weekly_score": 0.9822
     },
     {
-     "id": "534b9dd0ce738ce2",
-     "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-     "url": "https://sspai.com/post/121734",
+     "id": "81a5132434bc4f1e",
+     "title": "Top 10 most popular reviews of 2026 Q2",
+     "url": "https://gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers.",
+     "published_shanghai": "2026-12-28 13:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9623
+    },
+    {
+     "id": "ce0661eb18669588",
+     "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+     "url": "https://sspai.com/post/121230",
      "source_name": "少数派",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规。",
-     "published_shanghai": "2026-12-28 07:21",
+     "summary": "突破通用控制限制，让三指手势也能传递。",
+     "published_shanghai": "2026-12-28 11:33",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9139
+     "weekly_score": 0.9341
     },
     {
-     "id": "469e24be02e2a1d1",
-     "title": "Samsung’s code just gave us a clearer picture of the Galaxy Z Fold 9’s S Pen plans",
-     "url": "https://androidauthority.com/samsung-galaxy-z-fold-9-s-pen-support-samsung-notes-apk-teardown-3749995",
-     "source_name": "Android Authority",
+     "id": "25d032fa7a600912",
+     "title": "Hackaday Links: December 27, 2026",
+     "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026",
+     "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "We dug into Samsung Notes and found more signs that Samsung is preparing the app for pen input on its next foldables.",
-     "published_shanghai": "2026-12-28 11:41",
+     "summary": "If you’ve found yourself thinking that what they’re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves.",
+     "published_shanghai": "2026-12-28 11:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8992
-    },
-    {
-     "id": "1ce14f3b89216e06",
-     "title": "From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone",
-     "url": "https://androidauthority.com/google-pixel-internal-wallpapers-all-generations-3749988",
-     "source_name": "Android Authority",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Finally, a way to see your Pixel's insides without risking a cracked screen.",
-     "published_shanghai": "2026-12-28 10:49",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.883
+     "weekly_score": 0.9236
     }
    ]
   },
@@ -538,7 +570,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0891
+     "weekly_score": 1.0233
     },
     {
      "id": "6560cbe4223fed89",
@@ -551,7 +583,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0274
+     "weekly_score": 0.9647
     },
     {
      "id": "b5d12443b1b6f650",
@@ -564,7 +596,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9706
+     "weekly_score": 0.9126
     },
     {
      "id": "849f0db1f7b4c206",
@@ -577,7 +609,7 @@
      "published_shanghai": "2026-12-28 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9045
+     "weekly_score": 0.852
     },
     {
      "id": "ea4dbfbdb339a4dc",
@@ -590,7 +622,7 @@
      "published_shanghai": "2026-12-27 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8977
+     "weekly_score": 0.8478
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -603,7 +635,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8537
+     "weekly_score": 0.8055
     }
    ]
   }
