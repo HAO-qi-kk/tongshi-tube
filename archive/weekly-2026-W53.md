@@ -1,19 +1,19 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-28 17:29（上海时间 UTC+8）
+- 更新时间：2026-12-28 17:47（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 236 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 233 条）
 
 1. **Anthropic engineer confirms putting a trojan in Claude Desktop**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:32
-   - 摘要：HN 热榜第 7 位 · 1343 分 · 381 条讨论。
+   - 摘要：HN 热榜第 7 位 · 1398 分 · 394 条讨论。
    - 链接：https://twitter.com/addyosmani/status/2137276318526148657
-2. **Writing Leads to Thinking**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:59
-   - 摘要：HN 热榜第 1 位 · 362 分 · 87 条讨论。
-   - 链接：https://historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010
+2. **I'm Exhausted**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 15:38
+   - 摘要：HN 热榜第 1 位 · 263 分 · 112 条讨论。
+   - 链接：https://news.ycombinator.com/item?id=51083345
 3. **Dedicated cryptanalysis safeguards for Gemini** 【多源 · 2 家报道】
    - 来源：Google DeepMind Blog ｜ 时间：2026-12-27 22:50
    - 摘要：Dedicated cryptanalysis safeguards for Gemini.
@@ -21,16 +21,16 @@
    - 关联报道：[9to5Google](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards)
 4. **Panniantong/Agent-Reach**
    - 来源：GitHub Trending ｜ 时间：2026-12-27 20:26
-   - 摘要：Python · 127,734 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.
+   - 摘要：Python · 127,753 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.
    - 链接：https://github.com/Panniantong/Agent-Reach
-5. **香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench**
+5. **《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic**
+   - 来源：开源中国 OSChina ｜ 时间：2026-12-28 17:36
+   - 摘要：写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。
+   - 链接：https://oschina.net/news/504594/esr-osai-defense
+6. **香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench**
    - 来源：开源中国 OSChina ｜ 时间：2026-12-28 17:12
    - 摘要：给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？
    - 链接：https://oschina.net/doc/867
-6. **OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼**
-   - 来源：开源中国 OSChina ｜ 时间：2026-12-28 16:51
-   - 摘要：12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。
-   - 链接：https://oschina.net/news/504591/surprising-agent-behavior-in-eim1
 
 ## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 222 条）
 
@@ -55,15 +55,15 @@
    - 来源：Data Center Dynamics ｜ 时间：2026-12-28 16:01
    - 摘要：Yet to be deployed in live grid operations.
    - 链接：https://datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators
-6. **Anthropic CEO达里奥利用Claude辅助公司决策**
-   - 来源：36氪 ｜ 时间：2026-12-28 17:27
-   - 摘要：Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。
-   - 链接：https://36kr.com/newsflashes/4131685213644295
+6. **大唐发电：潮州三期机组全部建成投运**
+   - 来源：36氪 ｜ 时间：2026-12-28 17:46
+   - 摘要：大唐发电公告，公司控股子公司广东大唐国际潮州发电有限责任公司负责开发建设的潮州三期2×100万千瓦扩建工程项目6号机组已于近日顺利通过168小时满负荷试运行，投入商业运营。
+   - 链接：https://36kr.com/newsflashes/4131691978860292
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 219 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 215 条）
 
 1. **Trump says US has launched ‘precision strike’ on Cuba** 【多源 · 7 家报道】
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 17:16
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 17:44
    - 摘要：Cuban government says attack ‘violates international law’.
    - 链接：https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1
    - 关联报道：[NYT World](https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)；[CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html)；[NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike)；[Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)
@@ -77,39 +77,39 @@
    - 摘要：Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
    - 链接：https://bbc.co.uk/news/articles/cw2447qzr0vro
    - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest)；[France 24](https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite)
-4. **Funeral held for Hezbollah commander killed in Israeli strike** 【多源 · 3 家报道】
+4. **US strikes Cuba live: Trump announces Havana port attacks** 【多源 · 3 家报道】
+   - 来源：Al Jazeera ｜ 时间：2026-12-28 15:15
+   - 摘要：US President Donald Trump has said the United States launched a strike against Cuba.
+   - 链接：https://aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba
+   - 关联报道：[France 24](https://france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba)
+5. **Funeral held for Hezbollah commander killed in Israeli strike** 【多源 · 3 家报道】
    - 来源：BBC World ｜ 时间：2026-12-28 01:51
    - 摘要：It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
    - 链接：https://bbc.co.uk/news/articles/cw5yy4l24873o
    - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire)；[France 24](https://france24.com/en/hezbollah-commander-killed-near-beirut)
-5. **Taiwan Rejects Trump’s Claim that Island is Part of China** 【多源 · 2 家报道】
+6. **Taiwan Rejects Trump’s Claim that Island is Part of China** 【多源 · 2 家报道】
    - 来源：NYT World ｜ 时间：2026-12-28 16:31
    - 摘要：President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I.
    - 链接：https://nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
-   - 关联报道：[Investing.com News](https://investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249)
-6. **Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill** 【多源 · 2 家报道】
-   - 来源：WSJ World News ｜ 时间：2026-12-28 13:43
-   - 摘要：Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.
-   - 链接：https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews
-   - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable)
+   - 关联报道：[Al Jazeera](https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china)
 
 ## 二级市场与美股宏观（精选 6 条 / 近 7 天共 114 条）
 
-1. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom** 【多源 · 2 家报道】
+1. **Stock Futures Fall After Trump Says U.S. Struck Cuba** 【多源 · 3 家报道】
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 17:29
+   - 摘要：U.S. stock futures fell after Trump said the U.S. launched a strike against Cuba to eliminate its drone and missile program.
+   - 链接：https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main
+   - 关联报道：[WSJ World News](https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_worldnews)；[CNBC Top News](https://cnbc.com/2026/12/27/stock-market-today-live-updates.html)
+2. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-28 13:12
    - 摘要：Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.
    - 链接：https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews)
-2. **The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates** 【多源 · 2 家报道】
+3. **The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates** 【多源 · 2 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-28 10:29
    - 摘要："The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump.
    - 链接：https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
    - 关联报道：[Al Jazeera](https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia)
-3. **Opinion | A Judicial Power Grab Threatens Companies Everywhere** 【多源 · 2 家报道】
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 05:42
-   - 摘要：A South Carolina state judge usurps the authority of a British company’s board.
-   - 链接：https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main
-   - 关联报道：[WSJ World News](https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews)
 4. **Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander** 【多源 · 2 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-28 03:33
    - 摘要：Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
@@ -119,10 +119,10 @@
    - 来源：Financial Times ｜ 时间：2026-12-28 13:00
    - 摘要：With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.
    - 链接：https://ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1
-6. **OPEC Monthly Oil Market Report, December 2026**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-28 17:05
-   - 摘要：OPEC Monthly Oil Market Report, December 2026.
-   - 链接：https://seekingalpha.com/article/4980528-opec-monthly-oil-market-report-december-2026
+6. **Otter Tail: A Cheap Utility With An Expensive Complication**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-28 17:38
+   - 摘要：Otter Tail: A Cheap Utility With An Expensive Complication.
+   - 链接：https://seekingalpha.com/article/4980530-otter-tail-a-cheap-utility-with-an-expensive-complication
 
 ## 数码与手机圈（精选 6 条 / 近 7 天共 217 条）
 
@@ -140,18 +140,18 @@
    - 摘要：Apple will begin selling limited-edition AirTag cases in Japan on January 2, with each "blind box" containing one of six designs at random.
    - 链接：https://macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes
    - 关联报道：[9to5Mac](https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box)
-4. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
+4. **Reverse-Engineering an Ultra-Optimized Panel Voltage Meter**
+   - 来源：Hackaday ｜ 时间：2026-12-28 17:00
+   - 摘要：Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown.
+   - 链接：https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter
+5. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
    - 来源：GSMArena ｜ 时间：2026-12-28 15:41
    - 摘要：As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.
    - 链接：https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php
-5. **教育的新目标，绝不是换套题来做**
+6. **教育的新目标，绝不是换套题来做**
    - 来源：少数派 ｜ 时间：2026-12-28 14:14
    - 摘要：去感受另一种教育，去成就另一种人。
    - 链接：https://sspai.com/post/121710
-6. **Floptini: USB Floppy Controller on a Pico 2**
-   - 来源：Hackaday ｜ 时间：2026-12-28 14:00
-   - 摘要：The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device.
-   - 链接：https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 19 条）
 

@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-28 17:29",
- "total_items_7d": 1027,
+ "updated_at_shanghai": "2026-12-28 17:47",
+ "total_items_7d": 1020,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 236,
+   "count_7d": 233,
    "items": [
     {
      "id": "5837efec41d73713",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 7 位 · 1343 分 · 381 条讨论。",
+     "summary": "HN 热榜第 7 位 · 1398 分 · 394 条讨论。",
      "published_shanghai": "2026-12-28 10:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1675
+     "weekly_score": 2.1544
     },
     {
-     "id": "66013cdb0bb0e3ee",
-     "title": "Writing Leads to Thinking",
-     "url": "https://historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010",
+     "id": "d026d5f2b16fe363",
+     "title": "I'm Exhausted",
+     "url": "https://news.ycombinator.com/item?id=51083345",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 362 分 · 87 条讨论。",
-     "published_shanghai": "2026-12-28 10:59",
+     "summary": "HN 热榜第 1 位 · 263 分 · 112 条讨论。",
+     "published_shanghai": "2026-12-28 15:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8832
+     "weekly_score": 1.97
     },
     {
      "id": "0f1ee0be9447fd03",
@@ -54,7 +54,7 @@
        "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
       }
      ],
-     "weekly_score": 1.448
+     "weekly_score": 1.4401
     },
     {
      "id": "d00d272b2b99c11f",
@@ -63,11 +63,24 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 127,734 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.",
+     "summary": "Python · 127,753 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.",
      "published_shanghai": "2026-12-27 20:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9402
+     "weekly_score": 0.9352
+    },
+    {
+     "id": "c67b45327e912617",
+     "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
+     "url": "https://oschina.net/news/504594/esr-osai-defense",
+     "source_name": "开源中国 OSChina",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。",
+     "published_shanghai": "2026-12-28 17:36",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8966
     },
     {
      "id": "ef315bcd77c1b4ec",
@@ -80,20 +93,7 @@
      "published_shanghai": "2026-12-28 17:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8949
-    },
-    {
-     "id": "1a461f1345ae4b83",
-     "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
-     "url": "https://oschina.net/news/504591/surprising-agent-behavior-in-eim1",
-     "source_name": "开源中国 OSChina",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。",
-     "published_shanghai": "2026-12-28 16:51",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8883
+     "weekly_score": 0.8892
     }
    ]
   },
@@ -135,7 +135,7 @@
        "url": "https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
       }
      ],
-     "weekly_score": 5.9108
+     "weekly_score": 5.8744
     },
     {
      "id": "f8117834e09e36bc",
@@ -148,7 +148,7 @@
      "published_shanghai": "2026-12-28 17:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.294
+     "weekly_score": 1.2858
     },
     {
      "id": "5cfd9c024f17371c",
@@ -161,7 +161,7 @@
      "published_shanghai": "2026-12-28 16:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1684
+     "weekly_score": 1.161
     },
     {
      "id": "0ea858e84c0964ce",
@@ -174,7 +174,7 @@
      "published_shanghai": "2026-12-28 16:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1684
+     "weekly_score": 1.161
     },
     {
      "id": "15f14d804701c555",
@@ -187,20 +187,20 @@
      "published_shanghai": "2026-12-28 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1641
+     "weekly_score": 1.1568
     },
     {
-     "id": "b716f39bfa277858",
-     "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
-     "url": "https://36kr.com/newsflashes/4131685213644295",
+     "id": "7069d795cee78350",
+     "title": "大唐发电：潮州三期机组全部建成投运",
+     "url": "https://36kr.com/newsflashes/4131691978860292",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。",
-     "published_shanghai": "2026-12-28 17:27",
+     "summary": "大唐发电公告，公司控股子公司广东大唐国际潮州发电有限责任公司负责开发建设的潮州三期2×100万千瓦扩建工程项目6号机组已于近日顺利通过168小时满负荷试运行，投入商业运营。",
+     "published_shanghai": "2026-12-28 17:46",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0994
+     "weekly_score": 1.0996
     }
    ]
   },
@@ -208,7 +208,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 219,
+   "count_7d": 215,
    "items": [
     {
      "id": "acfbdd8b200089e4",
@@ -218,7 +218,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "Cuban government says attack ‘violates international law’.",
-     "published_shanghai": "2026-12-28 17:16",
+     "published_shanghai": "2026-12-28 17:44",
      "cluster_count": 7,
      "related_links": [
       {
@@ -242,7 +242,7 @@
        "url": "https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
       }
      ],
-     "weekly_score": 10.1198
+     "weekly_score": 10.1491
     },
     {
      "id": "ee8c24e1479856c9",
@@ -266,7 +266,7 @@
        "url": "https://france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
       }
      ],
-     "weekly_score": 3.8904
+     "weekly_score": 3.8655
     },
     {
      "id": "8659e06046d59407",
@@ -290,7 +290,26 @@
        "url": "https://france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
       }
      ],
-     "weekly_score": 2.5224
+     "weekly_score": 2.5072
+    },
+    {
+     "id": "24550c99246b79e2",
+     "title": "US strikes Cuba live: Trump announces Havana port attacks",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "US President Donald Trump has said the United States launched a strike against Cuba.",
+     "published_shanghai": "2026-12-28 15:15",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Havana port strikes: Trump talks of 'freeing Cuba'",
+       "url": "https://france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba"
+      }
+     ],
+     "weekly_score": 2.1474
     },
     {
      "id": "214b8e7ab6f13b79",
@@ -314,7 +333,7 @@
        "url": "https://france24.com/en/hezbollah-commander-killed-near-beirut"
       }
      ],
-     "weekly_score": 2.1105
+     "weekly_score": 2.0989
     },
     {
      "id": "52b83105d7e2f28d",
@@ -328,31 +347,12 @@
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Investing.com News",
-       "title": "Trump calls Taiwan part of China in social media post",
-       "url": "https://investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249"
+       "source_name": "Al Jazeera",
+       "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+       "url": "https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
       }
      ],
-     "weekly_score": 1.7235
-    },
-    {
-     "id": "77d097b56e9b9130",
-     "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
-     "url": "https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
-     "source_name": "WSJ World News",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.",
-     "published_shanghai": "2026-12-28 13:43",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "TechCrunch",
-       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
-      }
-     ],
-     "weekly_score": 1.6272
+     "weekly_score": 1.7127
     }
    ]
   },
@@ -362,6 +362,30 @@
    "short": "市场宏观",
    "count_7d": 114,
    "items": [
+    {
+     "id": "54503ea6bf437e89",
+     "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
+     "url": "https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "U.S. stock futures fell after Trump said the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
+     "published_shanghai": "2026-12-28 17:29",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
+       "url": "https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_worldnews"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
+       "url": "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+      }
+     ],
+     "weekly_score": 2.6974
+    },
     {
      "id": "abeb9f82a47491e2",
      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
@@ -379,7 +403,7 @@
        "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6573
+     "weekly_score": 1.6472
     },
     {
      "id": "089aab1f103a9517",
@@ -398,26 +422,7 @@
        "url": "https://aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia"
       }
      ],
-     "weekly_score": 1.5253
-    },
-    {
-     "id": "e782aab4682b849f",
-     "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
-     "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "A South Carolina state judge usurps the authority of a British company’s board.",
-     "published_shanghai": "2026-12-28 05:42",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
-       "url": "https://wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.4309
+     "weekly_score": 1.5161
     },
     {
      "id": "0d9f0219c1648849",
@@ -436,7 +441,7 @@
        "url": "https://wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.335
+     "weekly_score": 1.3275
     },
     {
      "id": "a9dd4ac1865f67f6",
@@ -449,20 +454,20 @@
      "published_shanghai": "2026-12-28 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0947
+     "weekly_score": 1.0879
     },
     {
-     "id": "943d6b4deb76d8db",
-     "title": "OPEC Monthly Oil Market Report, December 2026",
-     "url": "https://seekingalpha.com/article/4980528-opec-monthly-oil-market-report-december-2026",
+     "id": "8f6434c99d91cf67",
+     "title": "Otter Tail: A Cheap Utility With An Expensive Complication",
+     "url": "https://seekingalpha.com/article/4980530-otter-tail-a-cheap-utility-with-an-expensive-complication",
      "source_name": "Seeking Alpha",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "OPEC Monthly Oil Market Report, December 2026.",
-     "published_shanghai": "2026-12-28 17:05",
+     "summary": "Otter Tail: A Cheap Utility With An Expensive Complication.",
+     "published_shanghai": "2026-12-28 17:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8925
+     "weekly_score": 0.8974
     }
    ]
   },
@@ -489,7 +494,7 @@
        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak"
       }
      ],
-     "weekly_score": 1.304
+     "weekly_score": 1.296
     },
     {
      "id": "695964b4106e3bbd",
@@ -502,7 +507,7 @@
      "published_shanghai": "2026-12-28 17:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9959
+     "weekly_score": 0.9895
     },
     {
      "id": "2c41cf5fb056faf3",
@@ -521,7 +526,20 @@
        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box"
       }
      ],
-     "weekly_score": 0.9933
+     "weekly_score": 0.9876
+    },
+    {
+     "id": "70c7dbec882ade10",
+     "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+     "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown.",
+     "published_shanghai": "2026-12-28 17:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9839
     },
     {
      "id": "51f80ef144a1758e",
@@ -534,7 +552,7 @@
      "published_shanghai": "2026-12-28 15:41",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9634
+     "weekly_score": 0.9574
     },
     {
      "id": "8ce686e827662bdb",
@@ -547,20 +565,7 @@
      "published_shanghai": "2026-12-28 14:14",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9353
-    },
-    {
-     "id": "c77997723e8edf90",
-     "title": "Floptini: USB Floppy Controller on a Pico 2",
-     "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device.",
-     "published_shanghai": "2026-12-28 14:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.931
+     "weekly_score": 0.9295
     }
    ]
   },
@@ -581,7 +586,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9728
+     "weekly_score": 0.9671
     },
     {
      "id": "6560cbe4223fed89",
@@ -594,7 +599,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9165
+     "weekly_score": 0.9111
     },
     {
      "id": "b5d12443b1b6f650",
@@ -607,7 +612,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8681
+     "weekly_score": 0.863
     },
     {
      "id": "849f0db1f7b4c206",
@@ -620,7 +625,7 @@
      "published_shanghai": "2026-12-28 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8117
+     "weekly_score": 0.8071
     },
     {
      "id": "ea4dbfbdb339a4dc",
@@ -633,7 +638,7 @@
      "published_shanghai": "2026-12-27 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8096
+     "weekly_score": 0.8052
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -646,7 +651,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7684
+     "weekly_score": 0.7642
     }
    ]
   }

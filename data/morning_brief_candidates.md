@@ -1,19 +1,19 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-28 17:28（上海时间 UTC+8）
-- 数据更新：2026-12-28 17:28（上海时间 UTC+8）
+- 生成时间：2026-12-28 17:47（上海时间 UTC+8）
+- 数据更新：2026-12-28 17:47（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 70 条）
 
 1. **Anthropic engineer confirms putting a trojan in Claude Desktop**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:32
-   - 摘要：HN 热榜第 7 位 · 1343 分 · 381 条讨论。
+   - 摘要：HN 热榜第 7 位 · 1398 分 · 394 条讨论。
    - 链接：https://twitter.com/addyosmani/status/2137276318526148657 ｜ 讨论：https://news.ycombinator.com/item?id=51080837
-2. **Writing Leads to Thinking**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 10:59
-   - 摘要：HN 热榜第 1 位 · 362 分 · 87 条讨论。
-   - 链接：https://historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010 ｜ 讨论：https://news.ycombinator.com/item?id=51081074
+2. **I'm Exhausted**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 15:38
+   - 摘要：HN 热榜第 1 位 · 263 分 · 112 条讨论。
+   - 链接：https://news.ycombinator.com/item?id=51083345
 3. **为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环**
    - 来源：InfoQ 中文 ｜ 时间：2026-12-28 19:15
    - 链接：https://infoq.cn/article/0Kmu6KXktcZZIVoP1p9E
@@ -26,10 +26,10 @@
    - 相关报道（共 2 源）：[9to5Google](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards)
 6. **Panniantong/Agent-Reach**
    - 来源：GitHub Trending ｜ 时间：2026-12-27 20:26 首次收录
-   - 摘要：Python · 127,734 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.
+   - 摘要：Python · 127,753 stars · 1,913 stars today Give your AI agent eyes to see the entire internet.
    - 链接：https://github.com/Panniantong/Agent-Reach
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 69 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 68 条）
 
 1. **Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips**
    - 来源：The Information ｜ 时间：2026-12-28 16:07
@@ -52,15 +52,15 @@
    - 来源：Data Center Dynamics ｜ 时间：2026-12-28 16:01
    - 摘要：Yet to be deployed in live grid operations.
    - 链接：https://datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators
-6. **Anthropic CEO达里奥利用Claude辅助公司决策**
-   - 来源：36氪 ｜ 时间：2026-12-28 17:27
-   - 摘要：Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。
-   - 链接：https://36kr.com/newsflashes/4131685213644295
+6. **大唐发电：潮州三期机组全部建成投运**
+   - 来源：36氪 ｜ 时间：2026-12-28 17:46
+   - 摘要：大唐发电公告，公司控股子公司广东大唐国际潮州发电有限责任公司负责开发建设的潮州三期2×100万千瓦扩建工程项目6号机组已于近日顺利通过168小时满负荷试运行，投入商业运营。
+   - 链接：https://36kr.com/newsflashes/4131691978860292
 
-## 国际政治与地缘局势（6 条 / 24h 内共 118 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 117 条）
 
 1. **Trump says US has launched ‘precision strike’ on Cuba**
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 17:16
+   - 来源：Financial Times · World ｜ 时间：2026-12-28 17:44
    - 摘要：Cuban government says attack ‘violates international law’.
    - 链接：https://ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1
    - 相关报道（共 7 源）：[NYT World](https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) · [CNBC Top News](https://cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html) · [NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike) · [Al Jazeera](https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba)
@@ -83,24 +83,24 @@
    - 来源：NYT World ｜ 时间：2026-12-28 16:31
    - 摘要：President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I.
    - 链接：https://nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
-   - 相关报道（共 2 源）：[Investing.com News](https://investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249)
-6. **Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill**
-   - 来源：WSJ World News ｜ 时间：2026-12-28 13:43
-   - 摘要：Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law.
-   - 链接：https://wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews
-   - 相关报道（共 2 源）：[TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable)
+   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china)
+6. **US strikes Cuba live: Trump announces Havana port attacks**
+   - 来源：Al Jazeera ｜ 时间：2026-12-28 15:15
+   - 摘要：US President Donald Trump has said the United States launched a strike against Cuba.
+   - 链接：https://aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba
+   - 相关报道（共 3 源）：[France 24](https://france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba)
 
-## 二级市场与美股宏观（6 条 / 24h 内共 69 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 71 条）
 
-1. **U.S. Cruise Stocks Fall in Early Extended Hours After Cuba Strike**
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 17:02
-   - 摘要：Cruise stocks slumped in early extended-hours trading after Trump said the U.S.
+1. **Stock Futures Fall After Trump Says U.S. Struck Cuba**
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 17:29
+   - 摘要：U.S.
+   - 链接：https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main
+   - 相关报道（共 3 源）：[WSJ World News](https://wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_worldnews) · [CNBC Top News](https://cnbc.com/2026/12/27/stock-market-today-live-updates.html)
+2. **Hotel Stocks Mostly Up After Cuba Strikes**
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 17:40
+   - 摘要：Cruise and airline stocks fell in early extended hours, but some hotel stocks—even those with large operations in the Caribbean—remained resilient…
    - 链接：https://wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main
-2. **Asian Stocks Fall as U.S. Chip-Export Curbs Loom**
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 13:12
-   - 摘要：Asian equities fell Monday morning amid renewed concerns over U.S.
-   - 链接：https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main
-   - 相关报道（共 2 源）：[WSJ World News](https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews)
 3. **The silent epidemic unleashed by heat**
    - 来源：Financial Times ｜ 时间：2026-12-28 13:00
    - 摘要：With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.
@@ -114,9 +114,9 @@
    - 来源：CNBC Top News ｜ 时间：2026-12-28 14:00
    - 摘要：The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.
    - 链接：https://cnbc.com/2026/12/28/billionaire-investing-2027.html
-6. **OPEC Monthly Oil Market Report, December 2026**
-   - 来源：Seeking Alpha ｜ 时间：2026-12-28 17:05
-   - 链接：https://seekingalpha.com/article/4980528-opec-monthly-oil-market-report-december-2026
+6. **Otter Tail: A Cheap Utility With An Expensive Complication**
+   - 来源：Seeking Alpha ｜ 时间：2026-12-28 17:38
+   - 链接：https://seekingalpha.com/article/4980530-otter-tail-a-cheap-utility-with-an-expensive-complication
 
 ## 数码与手机圈（6 条 / 24h 内共 99 条）
 
@@ -124,27 +124,27 @@
    - 来源：GSMArena ｜ 时间：2026-12-28 17:17
    - 摘要：Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which we initially thought would be part of the Y600 lineup.
    - 链接：https://gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php
-2. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
+2. **Reverse-Engineering an Ultra-Optimized Panel Voltage Meter**
+   - 来源：Hackaday ｜ 时间：2026-12-28 17:00
+   - 摘要：Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently…
+   - 链接：https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter
+3. **Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery**
    - 来源：GSMArena ｜ 时间：2026-12-28 15:41
    - 摘要：As promised, Nothing has announced the Phone (4c) in India as the most affordable model in the lineup.
    - 链接：https://gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php
-3. **教育的新目标，绝不是换套题来做**
+4. **教育的新目标，绝不是换套题来做**
    - 来源：少数派 ｜ 时间：2026-12-28 14:14
    - 摘要：去感受另一种教育，去成就另一种人。
    - 链接：https://sspai.com/post/121710
-4. **Floptini: USB Floppy Controller on a Pico 2**
+5. **Floptini: USB Floppy Controller on a Pico 2**
    - 来源：Hackaday ｜ 时间：2026-12-28 14:00
    - 摘要：The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a…
    - 链接：https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2
-5. **Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event**
+6. **Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event**
    - 来源：Android Authority ｜ 时间：2026-12-28 12:41
    - 摘要：Samsung's next flagship could have some delicious-sounding colors.
    - 链接：https://androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015
    - 相关报道（共 2 源）：[9to5Google](https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak)
-6. **Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports**
-   - 来源：Android Authority ｜ 时间：2026-12-28 17:22
-   - 摘要：Over 500 Switch games can now be converted to run natively on Android.
-   - 链接：https://androidauthority.com/peanuts-native-update-514-switch-games-3750095
 
 ## 精选 YouTube 硬核频道（6 条 / 24h 内共 6 条）
 
