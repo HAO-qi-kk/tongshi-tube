@@ -1,58 +1,47 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-30 02:34",
- "total_items_7d": 1017,
+ "updated_at_shanghai": "2026-12-30 05:29",
+ "total_items_7d": 1013,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 219,
+   "count_7d": 216,
    "items": [
     {
+     "id": "6f243d75f71e6f8a",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 36 位 · 610 分 · 237 条讨论。",
+     "published_shanghai": "2026-12-29 19:12",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+       "url": "https://macrumors.com/2026/12/29/anthropic-removes-claude-spyware"
+      }
+     ],
+     "weekly_score": 2.3322
+    },
+    {
      "id": "d67f36dfc85e86ff",
-     "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+     "title": "Unauthorized exfiltration from a testing environment",
      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 948 分 · 533 条讨论。",
+     "summary": "HN 热榜第 2 位 · 1320 分 · 701 条讨论。",
      "published_shanghai": "2026-12-29 22:16",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
-      },
-      {
-       "source_name": "Solidot",
-       "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-       "url": "https://solidot.org/story?sid=86291"
-      }
-     ],
-     "weekly_score": 5.8712
-    },
-    {
-     "id": "02098b1a61cb41f2",
-     "title": "Removing a fraud prevention test from Claude",
-     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 12 位 · 1037 分 · 727 条讨论。",
-     "published_shanghai": "2026-12-29 09:18",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Financial Times · World",
-       "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-       "url": "https://ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1"
-      }
-     ],
-     "weekly_score": 2.6277
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 2.3251
     },
     {
      "id": "76608378b6647553",
@@ -61,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Shell · 360,522 stars · 1,073 stars today Skills for Real Engineers.",
+     "summary": "Shell · 360,645 stars · 1,073 stars today Skills for Real Engineers.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1171
+     "weekly_score": 1.055
     },
     {
      "id": "fa4361846156ed46",
@@ -74,11 +63,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Rust · 132,787 stars · 528 stars today The design vocabulary for your coding agent.",
+     "summary": "Rust · 132,902 stars · 528 stars today The design vocabulary for your coding agent.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0911
+     "weekly_score": 1.0304
     },
     {
      "id": "8226824eac57f0ec",
@@ -91,7 +80,7 @@
      "published_shanghai": "2026-12-30 01:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0851
+     "weekly_score": 1.0223
     },
     {
      "id": "508ed804d7c1e083",
@@ -104,7 +93,7 @@
      "published_shanghai": "2026-12-30 01:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0703
+     "weekly_score": 1.0086
     }
    ]
   },
@@ -112,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 206,
+   "count_7d": 203,
    "items": [
     {
      "id": "5adde4ac32c74854",
@@ -141,31 +130,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 3.4634
-    },
-    {
-     "id": "fb8887fe0745c5fc",
-     "title": "Hackers Steal Code from Google’s Gemini Models",
-     "url": "https://theinformation.com/briefings/hackers-steal-code-googles-gemini-models",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Google said hackers posing as an employee have stolen the code belonging to two of its Gemini models, including its most powerful Gemini 4 Carbon model that it debuted in October.",
-     "published_shanghai": "2026-12-29 23:39",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-       "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "Google says a hacker stole code from two of its Gemini AI models",
-       "url": "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models"
-      }
-     ],
-     "weekly_score": 2.7005
+     "weekly_score": 3.2693
     },
     {
      "id": "f20b71199771d488",
@@ -184,7 +149,46 @@
        "url": "https://eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai"
       }
      ],
-     "weekly_score": 1.4343
+     "weekly_score": 1.3602
+    },
+    {
+     "id": "ce86d0e99cc8be9f",
+     "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
+     "url": "https://eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee",
+     "source_name": "EE Times",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions.",
+     "published_shanghai": "2026-12-30 04:37",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2773
+    },
+    {
+     "id": "63a67ddca8714867",
+     "title": "Enabling Next-Generation Industrial Robotics",
+     "url": "https://eetimes.com/enabling-next-generation-industrial-robotics",
+     "source_name": "EE Times",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management.",
+     "published_shanghai": "2026-12-30 04:15",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2674
+    },
+    {
+     "id": "ee54ed57a1066db2",
+     "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing",
+     "url": "https://theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Executives from five of the leading AI companies will appear before a House of Representatives committee in February, incoming House Energy & Commerce chair Frank Pallone (D-N.J.)",
+     "published_shanghai": "2026-12-30 04:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1649
     },
     {
      "id": "e262c2eab1076e5c",
@@ -197,33 +201,7 @@
      "published_shanghai": "2026-12-30 01:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1621
-    },
-    {
-     "id": "de3369f562c54f61",
-     "title": "Newcomer’s ‘Envy’ List of Great Stories from Other Outlets",
-     "url": "https://newcomer.co/p/newcomers-envy-list-of-great-stories",
-     "source_name": "Newcomer",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "2026 Year in Review: Unprecedented startup wins, shocking scandals, and AI upending the world provided plenty of fodder for great journalism.",
-     "published_shanghai": "2026-12-30 00:19",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1454
-    },
-    {
-     "id": "6bcfb31bcead7521",
-     "title": "Semiconductor Engineering’s Top Tech Videos",
-     "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026",
-     "source_name": "Semiconductor Engineering",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test.",
-     "published_shanghai": "2026-12-29 16:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1331
+     "weekly_score": 1.0953
     }
    ]
   },
@@ -234,28 +212,104 @@
    "count_7d": 238,
    "items": [
     {
-     "id": "c42d5ed54b9bef1f",
-     "title": "Protests erupt across US against attack on Cuba",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba",
-     "source_name": "Al Jazeera",
+     "id": "978b3950a52fa269",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "url": "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Protests erupt across US against attack on Cuba.",
-     "published_shanghai": "2026-12-29 23:07",
-     "cluster_count": 3,
+     "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+     "published_shanghai": "2026-12-30 04:40",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "Financial Times · World",
+       "title": "Russia and China condemn US strikes on Cuba",
+       "url": "https://ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting"
+      }
+     ],
+     "weekly_score": 3.9081
+    },
+    {
+     "id": "fb6340286f4d1baf",
+     "title": "US isolated as UN security council members condemn attack on Cuba",
+     "url": "https://theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Allies and other world powers at emergency meeting denounce.",
+     "published_shanghai": "2026-12-30 04:52",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "UN Security Council members spar over US strike on Cuba, international law",
+       "url": "https://aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+      }
+     ],
+     "weekly_score": 1.7368
+    },
+    {
+     "id": "44c9769240915bf4",
+     "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+     "url": "https://nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+     "published_shanghai": "2026-12-30 04:32",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+       "url": "https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+      }
+     ],
+     "weekly_score": 1.7242
+    },
+    {
+     "id": "b6c45ad8bfc5c59b",
+     "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+     "url": "https://nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
+     "published_shanghai": "2026-12-30 04:01",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Foreign Policy",
+       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
+       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
+      }
+     ],
+     "weekly_score": 1.7064
+    },
+    {
+     "id": "ac8f2e7bc4a99739",
+     "title": "What Trump’s Cuba Attack Means for 2027",
+     "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027",
+     "source_name": "Foreign Policy",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Regional leaders are likely to diversify security partnerships away from the United States.",
+     "published_shanghai": "2026-12-30 03:45",
+     "cluster_count": 2,
      "related_links": [
       {
        "source_name": "France 24",
-       "title": "Cuba : Protests against US strikes held around the world",
-       "url": "https://france24.com/en/cuba-protests-against-us-strikes-held-around-the-world"
-      },
-      {
-       "source_name": "NYT World",
-       "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-       "url": "https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
+       "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+       "url": "https://france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions"
       }
      ],
-     "weekly_score": 2.2262
+     "weekly_score": 1.6966
     },
     {
      "id": "802abad22da14255",
@@ -274,77 +328,7 @@
        "url": "https://wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main"
       }
      ],
-     "weekly_score": 1.7465
-    },
-    {
-     "id": "80f7164983d4532d",
-     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-     "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
-     "published_shanghai": "2026-12-30 00:47",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Information",
-       "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
-       "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
-      }
-     ],
-     "weekly_score": 1.6949
-    },
-    {
-     "id": "b6c45ad8bfc5c59b",
-     "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-     "url": "https://nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
-     "published_shanghai": "2026-12-29 23:53",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Foreign Policy",
-       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
-       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
-      }
-     ],
-     "weekly_score": 1.6639
-    },
-    {
-     "id": "582aa0211f4c646e",
-     "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-     "url": "https://theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates.",
-     "published_shanghai": "2026-12-29 21:28",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Financial Times · World",
-       "title": "Why did the US really attack Cuba?",
-       "url": "https://ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1"
-      }
-     ],
-     "weekly_score": 1.5841
-    },
-    {
-     "id": "80634261c376051c",
-     "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-     "url": "https://bbc.co.uk/news/articles/cmeqqj05qlj4o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-     "published_shanghai": "2026-12-30 02:33",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1998
+     "weekly_score": 1.6482
     }
    ]
   },
@@ -352,26 +336,31 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 116,
+   "count_7d": 119,
    "items": [
     {
-     "id": "16f15bca92747341",
-     "title": "U.S. Stocks Slip as Treasury Yields Rise",
-     "url": "https://wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
+     "id": "c60e6ba6748f108e",
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. stocks slipped as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia.",
-     "published_shanghai": "2026-12-30 01:22",
-     "cluster_count": 2,
+     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+     "published_shanghai": "2026-12-30 05:08",
+     "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "CNBC Top News",
-       "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
-       "url": "https://cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+       "source_name": "The Information",
+       "title": "Hackers Steal Code from Google’s Gemini Models",
+       "url": "https://theinformation.com/briefings/hackers-steal-code-googles-gemini-models"
+      },
+      {
+       "source_name": "Engadget",
+       "title": "Google says a hacker stole code from two of its Gemini AI models",
+       "url": "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models"
       }
      ],
-     "weekly_score": 1.8706
+     "weekly_score": 2.611
     },
     {
      "id": "288569c509581e63",
@@ -390,7 +379,7 @@
        "url": "https://bbc.co.uk/news/articles/c6d99q3lgje4o"
       }
      ],
-     "weekly_score": 1.5754
+     "weekly_score": 1.4874
     },
     {
      "id": "79a85d1eac5d9833",
@@ -409,52 +398,46 @@
        "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5531
+     "weekly_score": 1.4677
     },
     {
-     "id": "7fa9647dd5860077",
-     "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-     "url": "https://cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-     "source_name": "CNBC Top News",
+     "id": "e58dbf765c31e2f0",
+     "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+     "source_name": "美联储新闻稿",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. strikes on Cuba disrupted flights on Monday.",
-     "published_shanghai": "2026-12-29 18:23",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
-       "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
-      }
-     ],
-     "weekly_score": 1.4905
+     "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations.",
+     "published_shanghai": "2026-12-30 03:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2351
     },
     {
-     "id": "cef46df2a72d2b55",
-     "title": "US strike on Cuba prompts official clampdown on dissidents",
-     "url": "https://ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+     "id": "e5a5fe633cdb712f",
+     "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
+     "url": "https://wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Treasury yields rose along with their European counterparts after fresh Middle East attacks and U.S. strikes in Cuba revived geopolitical concerns.",
+     "published_shanghai": "2026-12-30 05:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1889
+    },
+    {
+     "id": "3b3c14ae9946f34e",
+     "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+     "url": "https://ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength.",
-     "published_shanghai": "2026-12-30 02:23",
+     "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers.",
+     "published_shanghai": "2026-12-30 03:28",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1953
-    },
-    {
-     "id": "46ccdb597ebb94f2",
-     "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-     "url": "https://marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death.",
-     "published_shanghai": "2026-12-30 02:05",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0888
+     "weekly_score": 1.1512
     }
    ]
   },
@@ -465,23 +448,36 @@
    "count_7d": 223,
    "items": [
     {
-     "id": "18678ee094a24ce2",
-     "title": "Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess",
-     "url": "https://androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496",
-     "source_name": "Android Authority",
+     "id": "ba075541ea4db31d",
+     "title": "Another leak says the iPhone 18e could gain Camera Control",
+     "url": "https://gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
+     "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "The Galaxy S27 Ultra might use aggressive overprocessing on 3x crops in lieu of a dedicated 3x camera.",
-     "published_shanghai": "2026-12-29 15:05",
+     "summary": "A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a well-known tipster has backed up that claim.",
+     "published_shanghai": "2026-12-30 04:31",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "GSMArena",
-       "title": "Samsung Galaxy S27 Ultra colors leak",
-       "url": "https://gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php"
+       "source_name": "MacRumors",
+       "title": "iPhone 18e Rumored to Feature Camera Control",
+       "url": "https://macrumors.com/2026/12/29/iphone-18e-camera-control-rumor"
       }
      ],
-     "weekly_score": 1.1439
+     "weekly_score": 1.5669
+    },
+    {
+     "id": "756dfa12d63995c2",
+     "title": "Politics overrules personal experience: partisanship and antidepressants",
+     "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+     "published_shanghai": "2026-12-30 04:41",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0822
     },
     {
      "id": "5459a7d425fc0f91",
@@ -500,7 +496,7 @@
        "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case"
       }
      ],
-     "weekly_score": 1.1142
+     "weekly_score": 1.0524
     },
     {
      "id": "0c5099981d850270",
@@ -513,7 +509,20 @@
      "published_shanghai": "2026-12-30 02:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0907
+     "weekly_score": 1.0275
+    },
+    {
+     "id": "a4bea5ceb78fefa5",
+     "title": "How To Detect Microwave Popcorn Pops Reliably",
+     "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating.",
+     "published_shanghai": "2026-12-30 05:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9901
     },
     {
      "id": "d19361fce4bf3420",
@@ -526,33 +535,7 @@
      "published_shanghai": "2026-12-30 00:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0448
-    },
-    {
-     "id": "7ce70a9d047d8639",
-     "title": "A new app tries to redefine your relationship with phone calls",
-     "url": "https://theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might.",
-     "published_shanghai": "2026-12-29 22:44",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0168
-    },
-    {
-     "id": "37e16c0bb8b1f32d",
-     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-     "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-     "published_shanghai": "2026-12-29 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9818
+     "weekly_score": 0.9851
     }
    ]
   },
@@ -560,8 +543,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 15,
+   "count_7d": 14,
    "items": [
+    {
+     "id": "a6288964721bdac5",
+     "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
+     "url": "https://www.youtube.com/watch?v=dXMw4_hcWpQ",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.",
+     "published_shanghai": "2026-12-30 03:57",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0657
+    },
     {
      "id": "932224b1fd260ca0",
      "title": "The World’s New Longest Flight",
@@ -573,7 +569,7 @@
      "published_shanghai": "2026-12-30 00:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9484
+     "weekly_score": 0.8942
     },
     {
      "id": "7ff74272ddf89696",
@@ -586,7 +582,7 @@
      "published_shanghai": "2026-12-29 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9292
+     "weekly_score": 0.8765
     },
     {
      "id": "a996674f4381bd4d",
@@ -599,7 +595,7 @@
      "published_shanghai": "2026-12-29 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8373
+     "weekly_score": 0.7957
     },
     {
      "id": "346356adbc3b34dd",
@@ -612,7 +608,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5683
+     "weekly_score": 0.5475
     },
     {
      "id": "6560cbe4223fed89",
@@ -625,20 +621,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5309
-    },
-    {
-     "id": "b5d12443b1b6f650",
-     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
-     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
-     "published_shanghai": "2026-12-28 05:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.5115
+     "weekly_score": 0.511
     }
    ]
   }

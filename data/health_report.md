@@ -1,12 +1,12 @@
 # 通事资讯站 · 信源体检报告
 
-- 体检时间：2026-12-30 02:34（上海时间 UTC+8）
-- 累计记录运行次数：61（单源保留最近 24 次）
+- 体检时间：2026-12-30 05:28（上海时间 UTC+8）
+- 累计记录运行次数：62（单源保留最近 24 次）
 - 本次健康度：**136/138** 正常，缓存兜底 0 个，需关注连续异常 **2** 个
 
 ## 持续异常信源（触发告警阈值）
 
 | 信源 | 分类 | 当前状态 | 异常说明 |
 |---|---|---|---|
-| ChinAI Newsletter (`chinai`) | vc_hardtech | cached_fallback | 连续 14 次回退缓存（HTTP 403） |
+| ChinAI Newsletter (`chinai`) | vc_hardtech | cached_fallback | 连续 15 次回退缓存（HTTP 403） |
 | 雷峰网 (`leiphone`) | vc_hardtech | cached_fallback | 连续 24 次回退缓存（HTTP 403） |
