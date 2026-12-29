@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-29 05:28",
- "total_items_7d": 1000,
+ "updated_at_shanghai": "2026-12-29 08:26",
+ "total_items_7d": 996,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 219,
+   "count_7d": 216,
    "items": [
     {
      "id": "174b930821be25d1",
@@ -18,9 +18,9 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 25 位 · 699 分 · 1717 条讨论。",
+     "summary": "HN 热榜第 27 位 · 853 分 · 1952 条讨论。",
      "published_shanghai": "2026-12-28 15:39",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "The Guardian World",
@@ -28,30 +28,25 @@
        "url": "https://theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
       },
       {
-       "source_name": "Al Jazeera",
-       "title": "US launches strike on Cuba: What we know",
-       "url": "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
-      },
-      {
        "source_name": "France 24",
        "title": "Cuba: Trump issues stark warning after US airstrikes",
        "url": "https://france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes"
       }
      ],
-     "weekly_score": 4.6577
+     "weekly_score": 3.1943
     },
     {
-     "id": "e462367be38adbf9",
-     "title": "Linux man-pages are no longer maintained due to lack of funding",
-     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+     "id": "4534ed39f70b8563",
+     "title": "Time to DeClaude",
+     "url": "https://de-claude.net/",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 224 分 · 107 条讨论。",
-     "published_shanghai": "2026-12-29 04:16",
+     "summary": "HN 热榜第 1 位 · 979 分 · 212 条讨论。",
+     "published_shanghai": "2026-12-29 04:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9743
+     "weekly_score": 2.5055
     },
     {
      "id": "8abd18d318e8ccc5",
@@ -60,11 +55,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 1,625 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+     "summary": "Python · 1,680 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
      "published_shanghai": "2026-12-29 05:28",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2609
+     "weekly_score": 1.1861
     },
     {
      "id": "0f1ee0be9447fd03",
@@ -83,7 +78,7 @@
        "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
       }
      ],
-     "weekly_score": 1.1852
+     "weekly_score": 1.1324
     },
     {
      "id": "f1d229086fa491ea",
@@ -92,11 +87,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Rust · 3,398 stars · 873 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.",
+     "summary": "Rust · 3,499 stars · 841 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.",
      "published_shanghai": "2026-12-28 20:39",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1782
+     "weekly_score": 1.1129
     },
     {
      "id": "e4f45ab82befa314",
@@ -109,7 +104,7 @@
      "published_shanghai": "2026-12-28 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1397
+     "weekly_score": 1.0752
     }
    ]
   },
@@ -117,7 +112,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 214,
+   "count_7d": 212,
    "items": [
     {
      "id": "fbd289a0fb7b0d60",
@@ -141,7 +136,7 @@
        "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
       }
      ],
-     "weekly_score": 2.2017
+     "weekly_score": 2.0847
     },
     {
      "id": "15e1f21d48627367",
@@ -160,7 +155,33 @@
        "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
       }
      ],
-     "weekly_score": 1.5048
+     "weekly_score": 1.4206
+    },
+    {
+     "id": "859442395a3d9486",
+     "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+     "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al",
+     "source_name": "Semiconductor Engineering",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue.",
+     "published_shanghai": "2026-12-29 06:41",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.3504
+    },
+    {
+     "id": "588eb9c91502a656",
+     "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+     "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis",
+     "source_name": "Semiconductor Engineering",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis.",
+     "published_shanghai": "2026-12-29 06:32",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.3461
     },
     {
      "id": "e054ae81d12b9cd9",
@@ -173,46 +194,20 @@
      "published_shanghai": "2026-12-29 01:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2885
+     "weekly_score": 1.2143
     },
     {
-     "id": "0431699cc13fcfc4",
-     "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-     "url": "https://eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india",
-     "source_name": "EE Times",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
-     "published_shanghai": "2026-12-29 00:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1626
-    },
-    {
-     "id": "c1b31ba01eaae8be",
-     "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
-     "url": "https://theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks",
+     "id": "a56d724d69abaadf",
+     "title": "$300 million TikTok Settlement Payment Routed Through Commerce Department to Fund Trump Projects",
+     "url": "https://theinformation.com/briefings/300-million-tiktok-settlement-payment-routed-commerce-department-fund-trump-projects",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Anthropic’s decision to hobble its latest model for what it says are safety reasons is alienating even some of the very safety-focused researchers who one might expect to be most sympathetic to its arguments.",
-     "published_shanghai": "2026-12-28 23:01",
+     "summary": "Democratic senators revealed on Monday that a $300 million settlement from TikTok was routed through the Commerce Department to fund President Trump’s Washington, D.C., makeover projects.",
+     "published_shanghai": "2026-12-29 07:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0525
-    },
-    {
-     "id": "f8117834e09e36bc",
-     "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-     "url": "https://eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement",
-     "source_name": "EE Times",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.",
-     "published_shanghai": "2026-12-28 17:15",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0196
+     "weekly_score": 1.1712
     }
    ]
   },
@@ -220,8 +215,42 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 217,
+   "count_7d": 219,
    "items": [
+    {
+     "id": "11900cc0ef834fc9",
+     "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
+     "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
+     "published_shanghai": "2026-12-29 07:45",
+     "cluster_count": 5,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Live Q&A: Ask Us Your Biggest Questions About U.S. Strikes on Cuba",
+       "url": "https://wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+       "url": "https://cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+      },
+      {
+       "source_name": "Foreign Policy",
+       "title": "U.S. Strikes Cuba, Targeting Alleged Drone and Missile Program",
+       "url": "https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+       "url": "https://npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
+      }
+     ],
+     "weekly_score": 5.495
+    },
     {
      "id": "bf38e394f29f7996",
      "title": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
@@ -231,49 +260,39 @@
      "kind": "article",
      "summary": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks.",
      "published_shanghai": "2026-12-29 02:48",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "France 24",
        "title": "Trump gives shifting justifications for Cuba strikes",
        "url": "https://france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-       "url": "https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
       }
      ],
-     "weekly_score": 3.7614
+     "weekly_score": 2.4202
     },
     {
-     "id": "947ef169e0cf9978",
-     "title": "The Cuban drones that the US claimed were a threat",
-     "url": "https://ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+     "id": "ee8c24e1479856c9",
+     "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+     "url": "https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited.",
-     "published_shanghai": "2026-12-28 23:46",
-     "cluster_count": 4,
+     "summary": "Former prime minister vows to try again next month despite facing death sentence.",
+     "published_shanghai": "2026-12-28 19:58",
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "NYT World",
-       "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-       "url": "https://nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
-      },
-      {
-       "source_name": "The Guardian World",
-       "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-       "url": "https://theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+       "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+       "url": "https://nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
       },
       {
        "source_name": "Al Jazeera",
-       "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-       "url": "https://aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us"
+       "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+       "url": "https://aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india"
       }
      ],
-     "weekly_score": 3.7264
+     "weekly_score": 2.239
     },
     {
      "id": "ba66154dff793df1",
@@ -284,82 +303,53 @@
      "kind": "article",
      "summary": "A conversation with Ricardo Zuniga.",
      "published_shanghai": "2026-12-29 01:05",
-     "cluster_count": 3,
+     "cluster_count": 2,
      "related_links": [
       {
        "source_name": "France 24",
        "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
        "url": "https://france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Opinion | Does Trump Have a Plan for Cuba?",
-       "url": "https://wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 2.8401
+     "weekly_score": 1.7902
     },
     {
-     "id": "1d4e1397dfc37ef6",
-     "title": "US Congress reacts to Trump’s military attack on Cuba",
-     "url": "https://aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
-     "source_name": "Al Jazeera",
+     "id": "55db28e9c5fecf8a",
+     "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+     "url": "https://wsj.com/world/trump-calls-cuba-strike-phase-one-as-officials-question-the-drone-rationale-1ccc78e8?mod=rss_worldnews",
+     "source_name": "WSJ World News",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
-     "published_shanghai": "2026-12-29 00:39",
-     "cluster_count": 3,
+     "summary": "Plus, Iran rebuffed Washington’s latest effort to end the war, and municipal bonds are offering stock-like returns at a fraction of the risk.",
+     "published_shanghai": "2026-12-29 07:14",
+     "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
-       "url": "https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-       "url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+       "source_name": "Al Jazeera",
+       "title": "Why did Trump strike Cuba now?",
+       "url": "https://aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now"
       }
      ],
-     "weekly_score": 2.1658
+     "weekly_score": 1.7149
     },
     {
-     "id": "cbb0600e07504767",
-     "title": "What Trump Wants in Cuba",
-     "url": "https://nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+     "id": "b287a1309529bfb7",
+     "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+     "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
      "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-     "published_shanghai": "2026-12-29 04:52",
+     "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country.",
+     "published_shanghai": "2026-12-29 06:42",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Foreign Policy",
-       "title": "What Trump Really Wants From Cuba",
-       "url": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana"
+       "source_name": "NPR World",
+       "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+       "url": "https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
       }
      ],
-     "weekly_score": 1.7367
-    },
-    {
-     "id": "de9ee0e470beab9e",
-     "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-     "url": "https://theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack.",
-     "published_shanghai": "2026-12-29 02:20",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
-       "url": "https://france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba"
-      }
-     ],
-     "weekly_score": 1.6486
+     "weekly_score": 1.6968
     }
    ]
   },
@@ -396,17 +386,41 @@
        "url": "https://tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
       }
      ],
-     "weekly_score": 3.5215
+     "weekly_score": 3.3187
     },
     {
-     "id": "b05b65eb2a4961aa",
-     "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
-     "url": "https://wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+     "id": "1d3d2c6196ebc8af",
+     "title": "Trump’s Military Attack on Cuba",
+     "url": "https://wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Treasury yields were little changed as investors avoided riskier trades following a strike on a Cuban military facility.",
-     "published_shanghai": "2026-12-29 05:14",
+     "summary": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill.",
+     "published_shanghai": "2026-12-28 19:01",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "US Congress reacts to Trump’s military attack on Cuba",
+       "url": "https://aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba"
+      },
+      {
+       "source_name": "France 24",
+       "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+       "url": "https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+      }
+     ],
+     "weekly_score": 2.1989
+    },
+    {
+     "id": "7f873d63b6ec5542",
+     "title": "U.S. Stocks Decline Slightly After Cuba Strike",
+     "url": "https://wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict.",
+     "published_shanghai": "2026-12-29 05:39",
      "cluster_count": 2,
      "related_links": [
       {
@@ -415,7 +429,7 @@
        "url": "https://wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.8008
+     "weekly_score": 1.7085
     },
     {
      "id": "288569c509581e63",
@@ -425,7 +439,7 @@
      "category": "markets_macro",
      "kind": "article",
      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "published_shanghai": "2026-12-29 02:11",
+     "published_shanghai": "2026-12-29 06:49",
      "cluster_count": 2,
      "related_links": [
       {
@@ -434,26 +448,7 @@
        "url": "https://aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our"
       }
      ],
-     "weekly_score": 1.6437
-    },
-    {
-     "id": "abeb9f82a47491e2",
-     "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
-     "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China.",
-     "published_shanghai": "2026-12-28 13:12",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
-       "url": "https://wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.3162
+     "weekly_score": 1.7008
     },
     {
      "id": "b6a068b1fd2a4ef8",
@@ -466,7 +461,7 @@
      "published_shanghai": "2026-12-29 01:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1062
+     "weekly_score": 1.0425
     },
     {
      "id": "877d8f9e7b4d2778",
@@ -479,7 +474,7 @@
      "published_shanghai": "2026-12-29 04:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.089
+     "weekly_score": 1.0246
     }
    ]
   },
@@ -487,7 +482,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 220,
+   "count_7d": 219,
    "items": [
     {
      "id": "f6468e3514a28a3a",
@@ -511,7 +506,7 @@
        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak"
       }
      ],
-     "weekly_score": 1.9585
+     "weekly_score": 1.851
     },
     {
      "id": "26b6689313e85952",
@@ -530,7 +525,7 @@
        "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it"
       }
      ],
-     "weekly_score": 1.6133
+     "weekly_score": 1.5202
     },
     {
      "id": "f6634ed4709851d4",
@@ -549,7 +544,7 @@
        "url": "https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
       }
      ],
-     "weekly_score": 1.548
+     "weekly_score": 1.4604
     },
     {
      "id": "96d22f173d77ec41",
@@ -568,7 +563,7 @@
        "url": "https://androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092"
       }
      ],
-     "weekly_score": 1.4011
+     "weekly_score": 1.3188
     },
     {
      "id": "20c50e81baa09656",
@@ -587,7 +582,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160"
       }
      ],
-     "weekly_score": 1.3241
+     "weekly_score": 1.2479
     },
     {
      "id": "1d959f648758863e",
@@ -600,7 +595,7 @@
      "published_shanghai": "2026-12-29 05:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0916
+     "weekly_score": 1.027
     }
    ]
   },
@@ -621,7 +616,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7823
+     "weekly_score": 0.7441
     },
     {
      "id": "6560cbe4223fed89",
@@ -634,7 +629,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7349
+     "weekly_score": 0.6985
     },
     {
      "id": "b5d12443b1b6f650",
@@ -647,7 +642,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7001
+     "weekly_score": 0.6665
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -660,7 +655,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6287
+     "weekly_score": 0.6007
     },
     {
      "id": "282bb301c6660eeb",
@@ -673,7 +668,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3986
+     "weekly_score": 0.3888
     },
     {
      "id": "88ea5b94b66b2f0c",
@@ -686,7 +681,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3609
+     "weekly_score": 0.3561
     }
    ]
   }
