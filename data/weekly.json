@@ -1,28 +1,28 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-29 20:39",
- "total_items_7d": 1016,
+ "updated_at_shanghai": "2026-12-29 23:38",
+ "total_items_7d": 1018,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 224,
+   "count_7d": 218,
    "items": [
     {
-     "id": "02098b1a61cb41f2",
-     "title": "Removing a fraud prevention test from Claude",
-     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "id": "d67f36dfc85e86ff",
+     "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 791 分 · 578 条讨论。",
-     "published_shanghai": "2026-12-29 09:18",
+     "summary": "HN 热榜第 1 位 · 382 分 · 221 条讨论。",
+     "published_shanghai": "2026-12-29 22:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9674
+     "weekly_score": 2.1077
     },
     {
      "id": "275a1740d585090f",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 112 分 · 53 条讨论。",
+     "summary": "HN 热榜第 2 位 · 397 分 · 223 条讨论。",
      "published_shanghai": "2026-12-29 19:37",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8816
+     "weekly_score": 1.9806
     },
     {
      "id": "76608378b6647553",
@@ -44,11 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Shell · 360,089 stars · 1,073 stars today Skills for Real Engineers.",
+     "summary": "Shell · 360,361 stars · 1,073 stars today Skills for Real Engineers.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2605
+     "weekly_score": 1.1855
     },
     {
      "id": "fa4361846156ed46",
@@ -57,37 +57,37 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Rust · 132,505 stars · 528 stars today The design vocabulary for your coding agent.",
+     "summary": "Rust · 132,659 stars · 528 stars today The design vocabulary for your coding agent.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2312
+     "weekly_score": 1.1579
     },
     {
-     "id": "0e6434cdd77029ca",
-     "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
-     "url": "https://infoq.cn/article/UdNAhSydKP6rOIIKSIFW",
+     "id": "f0c19ab3d6be78f7",
+     "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+     "url": "https://infoq.cn/article/yIiMslWt5Y9XUolt2NpW",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线。",
-     "published_shanghai": "2026-12-29 21:08",
+     "summary": "速度与失真：如何控制语义漂移 ｜ 技术实践。",
+     "published_shanghai": "2026-12-29 22:48",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1
+     "weekly_score": 1.0816
     },
     {
-     "id": "4719533e43a452ad",
-     "title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
-     "url": "https://infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7",
+     "id": "74dfb76d7ac53e62",
+     "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
+     "url": "https://infoq.cn/article/DVf6s4DPKmewjz8S6sDN",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移。",
-     "published_shanghai": "2026-12-29 21:00",
+     "summary": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践。",
+     "published_shanghai": "2026-12-29 22:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1
+     "weekly_score": 1.0673
     }
    ]
   },
@@ -98,6 +98,49 @@
    "count_7d": 210,
    "items": [
     {
+     "id": "5adde4ac32c74854",
+     "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
+     "url": "https://datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case",
+     "source_name": "Data Center Knowledge",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips.",
+     "published_shanghai": "2026-12-29 21:33",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "The Information",
+       "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips",
+       "url": "https://theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+       "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 2.5196
+    },
+    {
+     "id": "1f504e4f32ad9a4f",
+     "title": "Anthropic’s Loss Could Be OpenAI’s Win",
+     "url": "https://theinformation.com/articles/anthropics-loss-openais-win",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "OpenAI and Anthropic had a big year, but 2027 is going to be even more important for the two AI developers.",
+     "published_shanghai": "2026-12-29 23:00",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Tom's Hardware",
+       "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+       "url": "https://tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
+      }
+     ],
+     "weekly_score": 1.8937
+    },
+    {
      "id": "f20b71199771d488",
      "title": "SK hynix Starts Mass Production of 8-High HBM4E",
      "url": "https://servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e",
@@ -106,20 +149,15 @@
      "kind": "article",
      "summary": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks.",
      "published_shanghai": "2026-12-29 11:48",
-     "cluster_count": 3,
+     "cluster_count": 2,
      "related_links": [
       {
        "source_name": "EE News Europe",
        "title": "SK hynix accelerates HBM4E mass production for AI",
        "url": "https://eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai"
-      },
-      {
-       "source_name": "Tom's Hardware",
-       "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
-       "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
       }
      ],
-     "weekly_score": 2.4005
+     "weekly_score": 1.5158
     },
     {
      "id": "6bcfb31bcead7521",
@@ -132,65 +170,33 @@
      "published_shanghai": "2026-12-29 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2732
+     "weekly_score": 1.1999
     },
     {
-     "id": "71414157b8c6502d",
-     "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
-     "url": "https://eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months",
-     "source_name": "EE Times",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers.",
-     "published_shanghai": "2026-12-29 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.206
-    },
-    {
-     "id": "fbd289a0fb7b0d60",
-     "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips",
-     "url": "https://theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips",
+     "id": "c0a96a4159ae9742",
+     "title": "An Abandoned Drug, a Thiel Protege and a Happy Marriage of Tech and Science",
+     "url": "https://theinformation.com/articles/abandoned-drug-thiel-protege-happy-marriage-tech-science",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Singapore has charged Megaspeed, the Singapore-incorporated company at the center of an Nvidia chip smuggling scandal, for conspiring to transfer 576 servers containing Nvidia chips worth $161.84 million.",
-     "published_shanghai": "2026-12-28 16:07",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-       "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.1309
-    },
-    {
-     "id": "b0f4fb7bc7852077",
-     "title": "兴源环境：股票收盘价低于1元，存在可能被终止上市风险",
-     "url": "https://36kr.com/newsflashes/4133234599077385",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "兴源环境公告，公司股票2026年12月29日收盘价为0.95元/股，低于1元。",
-     "published_shanghai": "2026-12-29 20:35",
+     "summary": "Jason Camm, a Peter Thiel protege who has helped the billionaire identify promising biotech and science investments for more than a decade.",
+     "published_shanghai": "2026-12-29 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0987
+     "weekly_score": 1.1606
     },
     {
-     "id": "38cc0b5e83fd4bfc",
-     "title": "6部门联合印发《全国城市基础设施建设“十五五”规划》",
-     "url": "https://36kr.com/newsflashes/4133283000870408",
-     "source_name": "36氪",
+     "id": "12b957d58dd0ff65",
+     "title": "High-Current Motor Drives in Compact Humanoid Joints",
+     "url": "https://powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints",
+     "source_name": "Power Electronics News (SiC/GaN)",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "从住房城乡建设部获悉，住房城乡建设部、国家发展改革委、工业和信息化部、交通运输部、国家广播电视总局、国家能源局6部门近日联合印发《全国城市基础设施建设“十五五”规划》。",
-     "published_shanghai": "2026-12-29 20:32",
+     "summary": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat.",
+     "published_shanghai": "2026-12-29 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0977
+     "weekly_score": 1.1367
     }
    ]
   },
@@ -198,7 +204,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 232,
+   "count_7d": 234,
    "items": [
     {
      "id": "aae0faf3f1cbda7a",
@@ -207,8 +213,8 @@
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "UK foreign secretary Ed Miliband says Britain has not seen evidence to ‘justify this military action in international law’.",
-     "published_shanghai": "2026-12-29 20:07",
+     "summary": "British Prime Minister Andy Burnham says London ‘can’t support’ attack.",
+     "published_shanghai": "2026-12-29 23:15",
      "cluster_count": 2,
      "related_links": [
       {
@@ -217,7 +223,26 @@
        "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
       }
      ],
-     "weekly_score": 1.8972
+     "weekly_score": 1.9034
+    },
+    {
+     "id": "802abad22da14255",
+     "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+     "url": "https://ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn.",
+     "published_shanghai": "2026-12-29 22:00",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ Markets",
+       "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+       "url": "https://wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main"
+      }
+     ],
+     "weekly_score": 1.8545
     },
     {
      "id": "abd3d87d5afc7948",
@@ -236,83 +261,64 @@
        "url": "https://france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition"
       }
      ],
-     "weekly_score": 1.8664
+     "weekly_score": 1.7565
     },
     {
-     "id": "ecf3dc4323f658e4",
-     "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
-     "url": "https://ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "582aa0211f4c646e",
+     "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+     "url": "https://theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+     "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Also in today’s newsletter: Shell’s court challenges.",
-     "published_shanghai": "2026-12-29 17:57",
+     "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates.",
+     "published_shanghai": "2026-12-29 21:28",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Why has the US launched an attack on Cuba?",
+       "url": "https://bbc.co.uk/news/videos/ckr553070prvo"
+      }
+     ],
+     "weekly_score": 1.682
+    },
+    {
+     "id": "ec8c2a2e716e3451",
+     "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+     "url": "https://theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what.",
+     "published_shanghai": "2026-12-29 21:00",
      "cluster_count": 2,
      "related_links": [
       {
        "source_name": "Financial Times",
-       "title": "The Cuban drones that the US claimed were a threat",
-       "url": "https://ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1"
-      }
-     ],
-     "weekly_score": 1.7119
-    },
-    {
-     "id": "b287a1309529bfb7",
-     "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
-     "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country.",
-     "published_shanghai": "2026-12-29 17:18",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Financial Times · World",
        "title": "Trump set for showdown with Congress over Cuba strikes",
        "url": "https://ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 1.6415
+     "weekly_score": 1.6661
     },
     {
-     "id": "24313b36783affe0",
-     "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-     "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+     "id": "80f7164983d4532d",
+     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+     "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
      "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
-     "published_shanghai": "2026-12-29 15:33",
+     "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+     "published_shanghai": "2026-12-29 19:55",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "US strikes on Cuba divide Latin America",
-       "url": "https://france24.com/en/video/20261229-us-strikes-on-cuba-divide-latin-america"
+       "source_name": "The Information",
+       "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
+       "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
       }
      ],
-     "weekly_score": 1.5843
-    },
-    {
-     "id": "0c39cfe29533f005",
-     "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-     "url": "https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-     "source_name": "NPR World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
-     "published_shanghai": "2026-12-29 19:20",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ Markets",
-       "title": "Trump’s Military Attack on Cuba",
-       "url": "https://wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main"
-      }
-     ],
-     "weekly_score": 1.5558
+     "weekly_score": 1.6295
     }
    ]
   },
@@ -320,32 +326,8 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 113,
+   "count_7d": 115,
    "items": [
-    {
-     "id": "0f6a8ff921d32048",
-     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-     "url": "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-     "published_shanghai": "2026-12-29 01:16",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "TechCrunch",
-       "title": "Megaspeed now faces criminal charges in Singapore",
-       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
-      },
-      {
-       "source_name": "Tom's Hardware",
-       "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
-       "url": "https://tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
-      }
-     ],
-     "weekly_score": 1.8088
-    },
     {
      "id": "79a85d1eac5d9833",
      "title": "How Trump Landed on a Warning Shot for Cuba",
@@ -355,7 +337,7 @@
      "kind": "article",
      "summary": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
      "published_shanghai": "2026-12-29 19:02",
-     "cluster_count": 2,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "WSJ World News",
@@ -363,7 +345,26 @@
        "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.75
+     "weekly_score": 2.3309
+    },
+    {
+     "id": "288569c509581e63",
+     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+     "url": "https://cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+     "published_shanghai": "2026-12-29 21:11",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+       "url": "https://bbc.co.uk/news/articles/c6d99q3lgje4o"
+      }
+     ],
+     "weekly_score": 1.6723
     },
     {
      "id": "7fa9647dd5860077",
@@ -382,46 +383,46 @@
        "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
       }
      ],
-     "weekly_score": 1.6784
+     "weekly_score": 1.5801
     },
     {
-     "id": "7426adb0b99033c0",
-     "title": "Wall Street Puts Megacap Tech Stocks Back on Top",
-     "url": "https://wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main",
+     "id": "16f15bca92747341",
+     "title": "Dow Opens Flat as Treasury Yields Rise",
+     "url": "https://wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-     "published_shanghai": "2026-12-29 19:50",
+     "summary": "U.S. stocks were broadly flat as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia.",
+     "published_shanghai": "2026-12-29 22:54",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1798
+     "weekly_score": 1.182
     },
     {
-     "id": "878c0f29768e78b9",
-     "title": "US takes record share of private capital fundraising despite Trump turbulence",
-     "url": "https://ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+     "id": "9a679628a2e5c1eb",
+     "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
+     "url": "https://ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026.",
-     "published_shanghai": "2026-12-29 19:00",
+     "summary": "Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped.",
+     "published_shanghai": "2026-12-29 21:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1597
+     "weekly_score": 1.1441
     },
     {
-     "id": "994350021f0af931",
-     "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-     "url": "https://marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+     "id": "b4510fabf9805586",
+     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures.",
-     "published_shanghai": "2026-12-29 20:36",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "published_shanghai": "2026-12-29 23:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0989
+     "weekly_score": 1.0914
     }
    ]
   },
@@ -429,7 +430,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 221,
+   "count_7d": 225,
    "items": [
     {
      "id": "18678ee094a24ce2",
@@ -448,7 +449,7 @@
        "url": "https://gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php"
       }
      ],
-     "weekly_score": 1.284
+     "weekly_score": 1.2107
     },
     {
      "id": "5459a7d425fc0f91",
@@ -467,7 +468,7 @@
        "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case"
       }
      ],
-     "weekly_score": 1.256
+     "weekly_score": 1.1817
     },
     {
      "id": "26b6689313e85952",
@@ -486,7 +487,7 @@
        "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it"
       }
      ],
-     "weekly_score": 1.2093
+     "weekly_score": 1.1481
     },
     {
      "id": "f6634ed4709851d4",
@@ -505,7 +506,20 @@
        "url": "https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
       }
      ],
-     "weekly_score": 1.1667
+     "weekly_score": 1.1091
+    },
+    {
+     "id": "37e16c0bb8b1f32d",
+     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+     "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+     "published_shanghai": "2026-12-29 21:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.042
     },
     {
      "id": "308fcb4e453804db",
@@ -518,26 +532,7 @@
      "published_shanghai": "2026-12-29 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0853
-    },
-    {
-     "id": "20c50e81baa09656",
-     "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-     "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design",
-     "source_name": "9to5Google",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side.",
-     "published_shanghai": "2026-12-29 01:25",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Android Authority",
-       "title": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
-       "url": "https://androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160"
-      }
-     ],
-     "weekly_score": 0.9922
+     "weekly_score": 1.021
     }
    ]
   },
@@ -558,7 +553,7 @@
      "published_shanghai": "2026-12-29 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9334
+     "weekly_score": 0.8832
     },
     {
      "id": "346356adbc3b34dd",
@@ -571,7 +566,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6163
+     "weekly_score": 0.5912
     },
     {
      "id": "6560cbe4223fed89",
@@ -584,7 +579,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5766
+     "weekly_score": 0.5527
     },
     {
      "id": "b5d12443b1b6f650",
@@ -597,7 +592,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5538
+     "weekly_score": 0.5317
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -610,7 +605,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.507
+     "weekly_score": 0.4886
     },
     {
      "id": "282bb301c6660eeb",
@@ -623,7 +618,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3561
+     "weekly_score": 0.3496
     }
    ]
   }
