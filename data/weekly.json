@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-29 23:38",
- "total_items_7d": 1018,
+ "updated_at_shanghai": "2026-12-30 02:34",
+ "total_items_7d": 1017,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 218,
+   "count_7d": 219,
    "items": [
     {
      "id": "d67f36dfc85e86ff",
@@ -18,24 +18,41 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 382 分 · 221 条讨论。",
+     "summary": "HN 热榜第 1 位 · 948 分 · 533 条讨论。",
      "published_shanghai": "2026-12-29 22:16",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.1077
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+      },
+      {
+       "source_name": "Solidot",
+       "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+       "url": "https://solidot.org/story?sid=86291"
+      }
+     ],
+     "weekly_score": 5.8712
     },
     {
-     "id": "275a1740d585090f",
-     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-     "url": "https://notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+     "id": "02098b1a61cb41f2",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 397 分 · 223 条讨论。",
-     "published_shanghai": "2026-12-29 19:37",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.9806
+     "summary": "HN 热榜第 12 位 · 1037 分 · 727 条讨论。",
+     "published_shanghai": "2026-12-29 09:18",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Financial Times · World",
+       "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+       "url": "https://ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1"
+      }
+     ],
+     "weekly_score": 2.6277
     },
     {
      "id": "76608378b6647553",
@@ -44,11 +61,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Shell · 360,361 stars · 1,073 stars today Skills for Real Engineers.",
+     "summary": "Shell · 360,522 stars · 1,073 stars today Skills for Real Engineers.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1855
+     "weekly_score": 1.1171
     },
     {
      "id": "fa4361846156ed46",
@@ -57,37 +74,37 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Rust · 132,659 stars · 528 stars today The design vocabulary for your coding agent.",
+     "summary": "Rust · 132,787 stars · 528 stars today The design vocabulary for your coding agent.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1579
+     "weekly_score": 1.0911
     },
     {
-     "id": "f0c19ab3d6be78f7",
-     "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
-     "url": "https://infoq.cn/article/yIiMslWt5Y9XUolt2NpW",
+     "id": "8226824eac57f0ec",
+     "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+     "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
+     "source_name": "PyTorch Blog",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X).",
+     "published_shanghai": "2026-12-30 01:55",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0851
+    },
+    {
+     "id": "508ed804d7c1e083",
+     "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
+     "url": "https://infoq.cn/article/XjxtEp1VcL8ZPosMduTD",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "速度与失真：如何控制语义漂移 ｜ 技术实践。",
-     "published_shanghai": "2026-12-29 22:48",
+     "summary": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓。",
+     "published_shanghai": "2026-12-30 01:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0816
-    },
-    {
-     "id": "74dfb76d7ac53e62",
-     "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
-     "url": "https://infoq.cn/article/DVf6s4DPKmewjz8S6sDN",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践。",
-     "published_shanghai": "2026-12-29 22:10",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0673
+     "weekly_score": 1.0703
     }
    ]
   },
@@ -95,7 +112,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 210,
+   "count_7d": 206,
    "items": [
     {
      "id": "5adde4ac32c74854",
@@ -106,8 +123,13 @@
      "kind": "article",
      "summary": "Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips.",
      "published_shanghai": "2026-12-29 21:33",
-     "cluster_count": 3,
+     "cluster_count": 4,
      "related_links": [
+      {
+       "source_name": "TechCrunch",
+       "title": "Megaspeed now faces criminal charges in Singapore",
+       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
+      },
       {
        "source_name": "The Information",
        "title": "Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips",
@@ -119,26 +141,31 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 2.5196
+     "weekly_score": 3.4634
     },
     {
-     "id": "1f504e4f32ad9a4f",
-     "title": "Anthropic’s Loss Could Be OpenAI’s Win",
-     "url": "https://theinformation.com/articles/anthropics-loss-openais-win",
+     "id": "fb8887fe0745c5fc",
+     "title": "Hackers Steal Code from Google’s Gemini Models",
+     "url": "https://theinformation.com/briefings/hackers-steal-code-googles-gemini-models",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "OpenAI and Anthropic had a big year, but 2027 is going to be even more important for the two AI developers.",
-     "published_shanghai": "2026-12-29 23:00",
-     "cluster_count": 2,
+     "summary": "Google said hackers posing as an employee have stolen the code belonging to two of its Gemini models, including its most powerful Gemini 4 Carbon model that it debuted in October.",
+     "published_shanghai": "2026-12-29 23:39",
+     "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "Tom's Hardware",
-       "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
-       "url": "https://tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
+       "source_name": "CNBC Top News",
+       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+       "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+      },
+      {
+       "source_name": "Engadget",
+       "title": "Google says a hacker stole code from two of its Gemini AI models",
+       "url": "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models"
       }
      ],
-     "weekly_score": 1.8937
+     "weekly_score": 2.7005
     },
     {
      "id": "f20b71199771d488",
@@ -157,7 +184,33 @@
        "url": "https://eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai"
       }
      ],
-     "weekly_score": 1.5158
+     "weekly_score": 1.4343
+    },
+    {
+     "id": "e262c2eab1076e5c",
+     "title": "12 Charts That Explain 2026",
+     "url": "https://theinformation.com/articles/12-charts-explain-2026",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "As the AI revolution ratcheted up, a growing sense of unease defined 2026.",
+     "published_shanghai": "2026-12-30 01:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1621
+    },
+    {
+     "id": "de3369f562c54f61",
+     "title": "Newcomer’s ‘Envy’ List of Great Stories from Other Outlets",
+     "url": "https://newcomer.co/p/newcomers-envy-list-of-great-stories",
+     "source_name": "Newcomer",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "2026 Year in Review: Unprecedented startup wins, shocking scandals, and AI upending the world provided plenty of fodder for great journalism.",
+     "published_shanghai": "2026-12-30 00:19",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1454
     },
     {
      "id": "6bcfb31bcead7521",
@@ -170,33 +223,7 @@
      "published_shanghai": "2026-12-29 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1999
-    },
-    {
-     "id": "c0a96a4159ae9742",
-     "title": "An Abandoned Drug, a Thiel Protege and a Happy Marriage of Tech and Science",
-     "url": "https://theinformation.com/articles/abandoned-drug-thiel-protege-happy-marriage-tech-science",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Jason Camm, a Peter Thiel protege who has helped the billionaire identify promising biotech and science investments for more than a decade.",
-     "published_shanghai": "2026-12-29 22:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1606
-    },
-    {
-     "id": "12b957d58dd0ff65",
-     "title": "High-Current Motor Drives in Compact Humanoid Joints",
-     "url": "https://powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints",
-     "source_name": "Power Electronics News (SiC/GaN)",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat.",
-     "published_shanghai": "2026-12-29 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1367
+     "weekly_score": 1.1331
     }
    ]
   },
@@ -204,26 +231,31 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 234,
+   "count_7d": 238,
    "items": [
     {
-     "id": "aae0faf3f1cbda7a",
-     "title": "World leaders intensify condemnation of US strikes on Cuba",
-     "url": "https://ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "c42d5ed54b9bef1f",
+     "title": "Protests erupt across US against attack on Cuba",
+     "url": "https://aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "British Prime Minister Andy Burnham says London ‘can’t support’ attack.",
-     "published_shanghai": "2026-12-29 23:15",
-     "cluster_count": 2,
+     "summary": "Protests erupt across US against attack on Cuba.",
+     "published_shanghai": "2026-12-29 23:07",
+     "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "Foreign Policy",
-       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
-       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
+       "source_name": "France 24",
+       "title": "Cuba : Protests against US strikes held around the world",
+       "url": "https://france24.com/en/cuba-protests-against-us-strikes-held-around-the-world"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+       "url": "https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
       }
      ],
-     "weekly_score": 1.9034
+     "weekly_score": 2.2262
     },
     {
      "id": "802abad22da14255",
@@ -242,26 +274,45 @@
        "url": "https://wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main"
       }
      ],
-     "weekly_score": 1.8545
+     "weekly_score": 1.7465
     },
     {
-     "id": "abd3d87d5afc7948",
-     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-     "url": "https://bbc.co.uk/news/articles/cq7778nxlre4o",
-     "source_name": "BBC World",
+     "id": "80f7164983d4532d",
+     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+     "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-     "published_shanghai": "2026-12-29 19:19",
+     "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+     "published_shanghai": "2026-12-30 00:47",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
-       "url": "https://france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition"
+       "source_name": "The Information",
+       "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
+       "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
       }
      ],
-     "weekly_score": 1.7565
+     "weekly_score": 1.6949
+    },
+    {
+     "id": "b6c45ad8bfc5c59b",
+     "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+     "url": "https://nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
+     "published_shanghai": "2026-12-29 23:53",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Foreign Policy",
+       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
+       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
+      }
+     ],
+     "weekly_score": 1.6639
     },
     {
      "id": "582aa0211f4c646e",
@@ -275,50 +326,25 @@
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "BBC World",
-       "title": "Why has the US launched an attack on Cuba?",
-       "url": "https://bbc.co.uk/news/videos/ckr553070prvo"
+       "source_name": "Financial Times · World",
+       "title": "Why did the US really attack Cuba?",
+       "url": "https://ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1"
       }
      ],
-     "weekly_score": 1.682
+     "weekly_score": 1.5841
     },
     {
-     "id": "ec8c2a2e716e3451",
-     "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-     "url": "https://theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-     "source_name": "The Guardian World",
+     "id": "80634261c376051c",
+     "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+     "url": "https://bbc.co.uk/news/articles/cmeqqj05qlj4o",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what.",
-     "published_shanghai": "2026-12-29 21:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Financial Times",
-       "title": "Trump set for showdown with Congress over Cuba strikes",
-       "url": "https://ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
-      }
-     ],
-     "weekly_score": 1.6661
-    },
-    {
-     "id": "80f7164983d4532d",
-     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-     "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
-     "published_shanghai": "2026-12-29 19:55",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Information",
-       "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
-       "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
-      }
-     ],
-     "weekly_score": 1.6295
+     "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+     "published_shanghai": "2026-12-30 02:33",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1998
     }
    ]
   },
@@ -326,26 +352,26 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 115,
+   "count_7d": 116,
    "items": [
     {
-     "id": "79a85d1eac5d9833",
-     "title": "How Trump Landed on a Warning Shot for Cuba",
-     "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
+     "id": "16f15bca92747341",
+     "title": "U.S. Stocks Slip as Treasury Yields Rise",
+     "url": "https://wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
-     "published_shanghai": "2026-12-29 19:02",
-     "cluster_count": 3,
+     "summary": "U.S. stocks slipped as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia.",
+     "published_shanghai": "2026-12-30 01:22",
+     "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "How Trump Landed on a Warning Shot for Cuba",
-       "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews"
+       "source_name": "CNBC Top News",
+       "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+       "url": "https://cnbc.com/2026/12/28/stock-market-today-live-updates.html"
       }
      ],
-     "weekly_score": 2.3309
+     "weekly_score": 1.8706
     },
     {
      "id": "288569c509581e63",
@@ -364,7 +390,26 @@
        "url": "https://bbc.co.uk/news/articles/c6d99q3lgje4o"
       }
      ],
-     "weekly_score": 1.6723
+     "weekly_score": 1.5754
+    },
+    {
+     "id": "79a85d1eac5d9833",
+     "title": "How Trump Landed on a Warning Shot for Cuba",
+     "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
+     "published_shanghai": "2026-12-29 19:02",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "How Trump Landed on a Warning Shot for Cuba",
+       "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.5531
     },
     {
      "id": "7fa9647dd5860077",
@@ -383,46 +428,33 @@
        "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
       }
      ],
-     "weekly_score": 1.5801
+     "weekly_score": 1.4905
     },
     {
-     "id": "16f15bca92747341",
-     "title": "Dow Opens Flat as Treasury Yields Rise",
-     "url": "https://wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "U.S. stocks were broadly flat as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia.",
-     "published_shanghai": "2026-12-29 22:54",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.182
-    },
-    {
-     "id": "9a679628a2e5c1eb",
-     "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
-     "url": "https://ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
+     "id": "cef46df2a72d2b55",
+     "title": "US strike on Cuba prompts official clampdown on dissidents",
+     "url": "https://ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped.",
-     "published_shanghai": "2026-12-29 21:19",
+     "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength.",
+     "published_shanghai": "2026-12-30 02:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1441
+     "weekly_score": 1.1953
     },
     {
-     "id": "b4510fabf9805586",
-     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "id": "46ccdb597ebb94f2",
+     "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+     "url": "https://marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "published_shanghai": "2026-12-29 23:15",
+     "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death.",
+     "published_shanghai": "2026-12-30 02:05",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0914
+     "weekly_score": 1.0888
     }
    ]
   },
@@ -430,7 +462,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 225,
+   "count_7d": 223,
    "items": [
     {
      "id": "18678ee094a24ce2",
@@ -449,7 +481,7 @@
        "url": "https://gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php"
       }
      ],
-     "weekly_score": 1.2107
+     "weekly_score": 1.1439
     },
     {
      "id": "5459a7d425fc0f91",
@@ -468,45 +500,46 @@
        "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case"
       }
      ],
-     "weekly_score": 1.1817
+     "weekly_score": 1.1142
     },
     {
-     "id": "26b6689313e85952",
-     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-     "url": "https://theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+     "id": "0c5099981d850270",
+     "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+     "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+     "published_shanghai": "2026-12-30 02:10",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0907
+    },
+    {
+     "id": "d19361fce4bf3420",
+     "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+     "url": "https://theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
      "source_name": "The Verge",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year.",
-     "published_shanghai": "2026-12-29 01:16",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Mac",
-       "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-       "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it"
-      }
-     ],
-     "weekly_score": 1.1481
+     "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago.",
+     "published_shanghai": "2026-12-30 00:04",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0448
     },
     {
-     "id": "f6634ed4709851d4",
-     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-     "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "id": "7ce70a9d047d8639",
+     "title": "A new app tries to redefine your relationship with phone calls",
+     "url": "https://theverge.com/tech/1062735/catch-app-phone-calls-clicks",
      "source_name": "The Verge",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
-     "published_shanghai": "2026-12-28 23:13",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Information",
-       "title": "Trump Won’t Veto Chip Export Bill but Refuses to Sign It",
-       "url": "https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
-      }
-     ],
-     "weekly_score": 1.1091
+     "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might.",
+     "published_shanghai": "2026-12-29 22:44",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0168
     },
     {
      "id": "37e16c0bb8b1f32d",
@@ -519,20 +552,7 @@
      "published_shanghai": "2026-12-29 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.042
-    },
-    {
-     "id": "308fcb4e453804db",
-     "title": "Film Technica: Our top picks for the best films of 2026",
-     "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror.",
-     "published_shanghai": "2026-12-29 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.021
+     "weekly_score": 0.9818
     }
    ]
   },
@@ -540,8 +560,34 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 16,
+   "count_7d": 15,
    "items": [
+    {
+     "id": "932224b1fd260ca0",
+     "title": "The World’s New Longest Flight",
+     "url": "https://www.youtube.com/watch?v=CuWzr9_h_6E",
+     "source_name": "Wendover Productions",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Click this link https://boot.dev/?promo=WENDOVER and use my code WENDOVER to get 25% off your first payment for boot.dev Instagram: http://Instagram.com/sam.from.wendover Twitter: http://www.Twitter.com/WendoverPro Sponsorship Enquiries: wendover@standard.tv Other emails: sam@wendover.productions Reddit…",
+     "published_shanghai": "2026-12-30 00:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9484
+    },
+    {
+     "id": "7ff74272ddf89696",
+     "title": "3 Founder Journeys From Taipei To Silicon Valley",
+     "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+     "source_name": "Y Combinator",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "At Startup School Taipei, YC General Partner Jon Xu sat down with Adeel and Al Yang and Jeff Chang to talk about the three founder's paths that led them to go through Y Combinator and create successful businesses.",
+     "published_shanghai": "2026-12-29 23:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9292
+    },
     {
      "id": "a996674f4381bd4d",
      "title": "当EDA巨头造出超级智能体，人类工程师还能干什么？对话Cadence副总裁Michael Jackson【造芯者说】",
@@ -553,7 +599,7 @@
      "published_shanghai": "2026-12-29 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8832
+     "weekly_score": 0.8373
     },
     {
      "id": "346356adbc3b34dd",
@@ -566,7 +612,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5912
+     "weekly_score": 0.5683
     },
     {
      "id": "6560cbe4223fed89",
@@ -579,7 +625,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5527
+     "weekly_score": 0.5309
     },
     {
      "id": "b5d12443b1b6f650",
@@ -592,33 +638,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5317
-    },
-    {
-     "id": "bf6b6eae77a9f7e4",
-     "title": "Everything Is a Slot Machine Now",
-     "url": "https://www.youtube.com/watch?v=F--eCydir4E",
-     "source_name": "Patrick Boyle",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Download the FREE Upside App here https://yt.link/y6aCrsV and use code PB25 to get an extra 25 cents back per gallon on your first tank of gas! Thank you Upside for sponsoring this video! Why does everything feel like gambling now?",
-     "published_shanghai": "2026-12-27 22:58",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.4886
-    },
-    {
-     "id": "282bb301c6660eeb",
-     "title": "Best PC Cases of 2026: $60 to $280 Airflow, Thermals, Cable Management, & Budget",
-     "url": "https://www.youtube.com/watch?v=FutvZ-_Mem0",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Sponsor: Arctic MX-7 Thermal Paste on Amazon https://geni.us/WbHJ The Best Cases round-up is back for 2026! This collection of our benchmarks and reviews for 2026 looks at its best PC gaming cases, high-airflow cases, and just uniquely engineered marvels.",
-     "published_shanghai": "2026-12-26 09:07",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3496
+     "weekly_score": 0.5115
     }
    ]
   }
