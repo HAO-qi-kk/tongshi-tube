@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-29 13:08",
- "total_items_7d": 987,
+ "updated_at_shanghai": "2026-12-29 15:04",
+ "total_items_7d": 1000,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 213,
+   "count_7d": 216,
    "items": [
     {
      "id": "174b930821be25d1",
@@ -18,35 +18,30 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 31 位 · 960 分 · 2086 条讨论。",
+     "summary": "HN 热榜第 27 位 · 993 分 · 2133 条讨论。",
      "published_shanghai": "2026-12-28 15:39",
-     "cluster_count": 3,
+     "cluster_count": 2,
      "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-       "url": "https://theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
-      },
       {
        "source_name": "France 24",
        "title": "Cuba: Trump issues stark warning after US airstrikes",
        "url": "https://france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes"
       }
      ],
-     "weekly_score": 3.0615
+     "weekly_score": 1.9972
     },
     {
-     "id": "4534ed39f70b8563",
-     "title": "Time to DeClaude",
-     "url": "https://de-claude.net/",
+     "id": "02098b1a61cb41f2",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 10 位 · 1434 分 · 321 条讨论。",
-     "published_shanghai": "2026-12-29 04:36",
+     "summary": "HN 热榜第 1 位 · 387 分 · 262 条讨论。",
+     "published_shanghai": "2026-12-29 09:18",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0118
+     "weekly_score": 1.9343
     },
     {
      "id": "8abd18d318e8ccc5",
@@ -55,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 1,814 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+     "summary": "Python · 1,876 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
      "published_shanghai": "2026-12-29 05:28",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0846
+     "weekly_score": 1.041
     },
     {
      "id": "0f1ee0be9447fd03",
@@ -78,7 +73,7 @@
        "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
       }
      ],
-     "weekly_score": 1.0611
+     "weekly_score": 1.0304
     },
     {
      "id": "f1d229086fa491ea",
@@ -87,11 +82,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Rust · 4,049 stars · 841 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.",
+     "summary": "Rust · 4,282 stars · 841 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.",
      "published_shanghai": "2026-12-28 20:39",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0242
+     "weekly_score": 0.9861
     },
     {
      "id": "e4f45ab82befa314",
@@ -104,7 +99,7 @@
      "published_shanghai": "2026-12-28 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9878
+     "weekly_score": 0.9502
     }
    ]
   },
@@ -112,7 +107,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 210,
+   "count_7d": 209,
    "items": [
     {
      "id": "f20b71199771d488",
@@ -136,26 +131,7 @@
        "url": "https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
       }
      ],
-     "weekly_score": 2.8044
-    },
-    {
-     "id": "1f18789b83fb996c",
-     "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
-     "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Greetings! The year is ending on an uncertain note for islands next door to superpowers.",
-     "published_shanghai": "2026-12-29 09:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Why did Trump strike Cuba now?",
-       "url": "https://aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now"
-      }
-     ],
-     "weekly_score": 1.7709
+     "weekly_score": 2.6864
     },
     {
      "id": "fbd289a0fb7b0d60",
@@ -174,7 +150,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2875
+     "weekly_score": 1.2418
     },
     {
      "id": "859442395a3d9486",
@@ -187,7 +163,7 @@
      "published_shanghai": "2026-12-29 06:41",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2338
+     "weekly_score": 1.1837
     },
     {
      "id": "588eb9c91502a656",
@@ -200,20 +176,33 @@
      "published_shanghai": "2026-12-29 06:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.23
+     "weekly_score": 1.1801
     },
     {
-     "id": "e054ae81d12b9cd9",
-     "title": "Optics for Semis People, Part 1: The Fiber",
-     "url": "https://newsletter.chipstrat.com/p/optics-for-semis-people-part-1-the",
-     "source_name": "Chipstrat",
+     "id": "17216e10df013996",
+     "title": "高盛预计：明年AI投资支出达1.4万亿美元",
+     "url": "https://36kr.com/newsflashes/4132940792948228",
+     "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "What fiber is made of, how light stays in, how it gets in, and how tiny the core is.",
-     "published_shanghai": "2026-12-29 01:25",
+     "summary": "高盛最新发布的研究报告预计，即使美国各地社区正在组织反对数据中心建设，但到明年年底，美国AI年化支出仍将达到1.4万亿美元，这意味着投资规模将较今年再增加5000亿美元。",
+     "published_shanghai": "2026-12-29 14:53",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1135
+     "weekly_score": 1.0977
+    },
+    {
+     "id": "0ddf3d49e0a3f194",
+     "title": "刘强东内部启动“涅槃计划”：在AI、机器人浪潮下力保京东一线员工岗位",
+     "url": "https://36kr.com/newsflashes/4132948742694405",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。",
+     "published_shanghai": "2026-12-29 14:52",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0973
     }
    ]
   },
@@ -221,28 +210,23 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 218,
+   "count_7d": 224,
    "items": [
     {
-     "id": "0de32d4dcd6f4cfc",
-     "title": "Trump set for showdown with Congress over Cuba strikes",
-     "url": "https://ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+     "id": "ecf3dc4323f658e4",
+     "title": "FirstFT: Trump set for showdown with US Congress over Cuba strikes",
+     "url": "https://ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers.",
-     "published_shanghai": "2026-12-29 08:52",
-     "cluster_count": 10,
+     "summary": "Also in today’s newsletter: European IPOs and Shell’s court cases.",
+     "published_shanghai": "2026-12-29 13:31",
+     "cluster_count": 7,
      "related_links": [
       {
        "source_name": "The Guardian World",
        "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
        "url": "https://theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-      },
-      {
-       "source_name": "NYT World",
-       "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-       "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
       },
       {
        "source_name": "Foreign Policy",
@@ -253,9 +237,14 @@
        "source_name": "Al Jazeera",
        "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
        "url": "https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba"
+      },
+      {
+       "source_name": "France 24",
+       "title": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
+       "url": "https://france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba"
       }
      ],
-     "weekly_score": 16.1687
+     "weekly_score": 9.8566
     },
     {
      "id": "11900cc0ef834fc9",
@@ -266,7 +255,7 @@
      "kind": "article",
      "summary": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
      "published_shanghai": "2026-12-29 07:45",
-     "cluster_count": 7,
+     "cluster_count": 5,
      "related_links": [
       {
        "source_name": "CNBC Top News",
@@ -282,14 +271,66 @@
        "source_name": "Foreign Policy",
        "title": "U.S. Strikes Cuba, Targeting Alleged Drone and Missile Program",
        "url": "https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know"
-      },
-      {
-       "source_name": "Investing.com News",
-       "title": "China’s Wang Yi opposes U.S. strikes on Cuba, cites international law",
-       "url": "https://investing.com/news/stock-market-news/chinas-wang-yi-opposes-us-strikes-on-cuba-cites-international-law-93CH-5105736"
       }
      ],
-     "weekly_score": 8.3857
+     "weekly_score": 4.5791
+    },
+    {
+     "id": "38843b2d662e547b",
+     "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
+     "url": "https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government.",
+     "published_shanghai": "2026-12-29 14:07",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+       "url": "https://bbc.co.uk/news/articles/c6d99q3lgje4o"
+      }
+     ],
+     "weekly_score": 1.7268
+    },
+    {
+     "id": "1b8c50d97afcb050",
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "url": "https://bbc.co.uk/news/articles/cwe99ne5gngdo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+     "published_shanghai": "2026-12-29 09:41",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Financial Times · World",
+       "title": "Trump set for showdown with Congress over Cuba strikes",
+       "url": "https://ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
+      }
+     ],
+     "weekly_score": 1.721
+    },
+    {
+     "id": "b2066b32f3f78729",
+     "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+     "url": "https://theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks.",
+     "published_shanghai": "2026-12-29 13:34",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Why did Trump strike Cuba now?",
+       "url": "https://aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now"
+      }
+     ],
+     "weekly_score": 1.7071
     },
     {
      "id": "d0755172d15c617f",
@@ -300,82 +341,15 @@
      "kind": "article",
      "summary": "The move is a legal win for the Chinese memory maker even as the U.S. tightens restrictions on exports of advanced chips.",
      "published_shanghai": "2026-12-29 12:18",
-     "cluster_count": 3,
+     "cluster_count": 2,
      "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
-       "url": "https://investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739"
-      },
       {
        "source_name": "Engadget",
        "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
        "url": "https://engadget.com/2358525/pentagon-removes-cxmt-blacklist"
       }
      ],
-     "weekly_score": 2.5967
-    },
-    {
-     "id": "ee8c24e1479856c9",
-     "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
-     "url": "https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Former prime minister vows to try again next month despite facing death sentence.",
-     "published_shanghai": "2026-12-28 19:58",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-       "url": "https://nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-       "url": "https://aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india"
-      }
-     ],
-     "weekly_score": 2.0617
-    },
-    {
-     "id": "ba66154dff793df1",
-     "title": "Trump Has No Plan for Cuba",
-     "url": "https://foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga",
-     "source_name": "Foreign Affairs",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "A conversation with Ricardo Zuniga.",
-     "published_shanghai": "2026-12-29 01:05",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
-       "url": "https://france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states"
-      }
-     ],
-     "weekly_score": 1.642
-    },
-    {
-     "id": "d532a2393efe01d3",
-     "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-     "url": "https://aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-     "published_shanghai": "2026-12-29 11:57",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "UK watchdog warns against sharing bank passwords with AI agents",
-       "url": "https://investing.com/news/stock-market-news/uk-watchdog-warns-against-sharing-bank-passwords-with-ai-agents-93CH-5105735"
-      }
-     ],
-     "weekly_score": 1.5674
+     "weekly_score": 1.6631
     }
    ]
   },
@@ -383,7 +357,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 110,
+   "count_7d": 114,
    "items": [
     {
      "id": "0f6a8ff921d32048",
@@ -394,7 +368,7 @@
      "kind": "article",
      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
      "published_shanghai": "2026-12-29 01:16",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "TechCrunch",
@@ -402,17 +376,12 @@
        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
       },
       {
-       "source_name": "Financial Times · World",
-       "title": "Singapore charges Megaspeed over Nvidia chip transfers",
-       "url": "https://ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1"
-      },
-      {
        "source_name": "Tom's Hardware",
        "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
        "url": "https://tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
       }
      ],
-     "weekly_score": 3.0433
+     "weekly_score": 2.0043
     },
     {
      "id": "1d3d2c6196ebc8af",
@@ -431,33 +400,33 @@
        "url": "https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
       }
      ],
-     "weekly_score": 1.355
+     "weekly_score": 1.3056
     },
     {
-     "id": "6ea426d9d0a19dad",
-     "title": "Emerging Market Equities Poised to Gain From Earnings Growth, Attractive Valuations",
-     "url": "https://wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
+     "id": "dae66d639e6a7c65",
+     "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
+     "url": "https://wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Emerging market equities could benefit from attractive valuations relative to U.S. stocks, earnings growth and the potential for a sustained reallocation of global capital heading into 2027, William Blair said.",
-     "published_shanghai": "2026-12-29 12:10",
+     "summary": "Equities rose Tuesday amid hopes that the U.S. attack on Cuba won’t escalate into a broader conflict.",
+     "published_shanghai": "2026-12-29 13:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1819
+     "weekly_score": 1.1633
     },
     {
-     "id": "08806d65fd754ab9",
-     "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-     "url": "https://cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+     "id": "5b17797e9c3f8423",
+     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+     "url": "https://cnbc.com/2026/12/29/global-markets-year-in-charts.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-     "published_shanghai": "2026-12-29 12:42",
+     "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+     "published_shanghai": "2026-12-29 14:20",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0957
+     "weekly_score": 1.0852
     },
     {
      "id": "b4510fabf9805586",
@@ -470,7 +439,7 @@
      "published_shanghai": "2026-12-29 09:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0257
+     "weekly_score": 0.9832
     },
     {
      "id": "f82768b8b2e00694",
@@ -483,7 +452,7 @@
      "published_shanghai": "2026-12-29 08:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0119
+     "weekly_score": 0.9702
     }
    ]
   },
@@ -491,7 +460,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 220,
+   "count_7d": 221,
    "items": [
     {
      "id": "26b6689313e85952",
@@ -510,7 +479,7 @@
        "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it"
       }
      ],
-     "weekly_score": 1.3943
+     "weekly_score": 1.3401
     },
     {
      "id": "f6634ed4709851d4",
@@ -529,26 +498,7 @@
        "url": "https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
       }
      ],
-     "weekly_score": 1.3415
-    },
-    {
-     "id": "96d22f173d77ec41",
-     "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
-     "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra",
-     "source_name": "9to5Google",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The Samsung ISOCELL HPU introduces 0.7µm pixels, 360FPS video capture, and a massive 1/1.1-inch size.",
-     "published_shanghai": "2026-12-29 04:11",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Android Authority",
-       "title": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
-       "url": "https://androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092"
-      }
-     ],
-     "weekly_score": 1.2068
+     "weekly_score": 1.2905
     },
     {
      "id": "20c50e81baa09656",
@@ -567,7 +517,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160"
       }
      ],
-     "weekly_score": 1.1443
+     "weekly_score": 1.0998
     },
     {
      "id": "f6468e3514a28a3a",
@@ -586,20 +536,33 @@
        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak"
       }
      ],
-     "weekly_score": 1.14
+     "weekly_score": 1.0982
     },
     {
-     "id": "9507be01e2241f43",
-     "title": "vivo Pad FE shows up in the Google Play Console revealing its main specs",
-     "url": "https://gsmarena.com/vivo_pad_fe_shows_up_in_the_google_play_console_revealing_its_main_specs-news-76088.php",
+     "id": "ff2449ead172c128",
+     "title": "Samsung Galaxy A18 5G certifications point to satellite support in more markets",
+     "url": "https://gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php",
      "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "vivo's tablets have so far mostly stayed in China, but the unannounced Pad FE looks set to change that in the near future.",
-     "published_shanghai": "2026-12-29 12:11",
+     "summary": "Samsung's Galaxy A18 5G is still unannounced, but it keeps collecting certifications, and today a new round of listings has revealed more about its connectivity.",
+     "published_shanghai": "2026-12-29 14:17",
      "cluster_count": 1,
      "related_links": [],
      "weekly_score": 0.9853
+    },
+    {
+     "id": "3488fabecacd2dc2",
+     "title": "DIY Drone Blaster from Microwave Oven Parts",
+     "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational.",
+     "published_shanghai": "2026-12-29 14:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9798
     }
    ]
   },
@@ -620,7 +583,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5885
+     "weekly_score": 0.5696
     },
     {
      "id": "bf6b6eae77a9f7e4",
@@ -633,7 +596,7 @@
      "published_shanghai": "2026-12-27 22:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5627
+     "weekly_score": 0.5465
     },
     {
      "id": "6560cbe4223fed89",
@@ -646,7 +609,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5517
+     "weekly_score": 0.5337
     },
     {
      "id": "b5d12443b1b6f650",
@@ -659,7 +622,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5277
+     "weekly_score": 0.5111
     },
     {
      "id": "282bb301c6660eeb",
@@ -672,7 +635,7 @@
      "published_shanghai": "2026-12-26 09:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3192
+     "weekly_score": 0.3143
     },
     {
      "id": "88ea5b94b66b2f0c",
@@ -685,7 +648,7 @@
      "published_shanghai": "2026-12-25 04:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.2972
+     "weekly_score": 0.2948
     }
    ]
   }
