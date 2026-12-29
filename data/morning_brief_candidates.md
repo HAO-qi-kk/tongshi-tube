@@ -1,26 +1,26 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-29 08:26（上海时间 UTC+8）
-- 数据更新：2026-12-29 08:26（上海时间 UTC+8）
+- 生成时间：2026-12-29 08:55（上海时间 UTC+8）
+- 数据更新：2026-12-29 08:55（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 72 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 68 条）
 
 1. **Time to DeClaude**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-29 04:36
-   - 摘要：HN 热榜第 1 位 · 979 分 · 212 条讨论。
+   - 摘要：HN 热榜第 1 位 · 1063 分 · 230 条讨论。
    - 链接：https://de-claude.net/ ｜ 讨论：https://news.ycombinator.com/item?id=51093837
 2. **Check if Claude's trojan ran on your device**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-29 04:36
-   - 摘要：HN 热榜第 3 位 · 561 分 · 174 条讨论。
+   - 摘要：HN 热榜第 3 位 · 611 分 · 190 条讨论。
    - 链接：https://github.com/LayoutXML/Umber-Finch-check ｜ 讨论：https://news.ycombinator.com/item?id=51093851
 3. **yushui2022/Moltskin-Browser**
    - 来源：GitHub Trending ｜ 时间：2026-12-29 05:28 首次收录
-   - 摘要：Python · 1,680 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local…
+   - 摘要：Python · 1,701 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local…
    - 链接：https://github.com/yushui2022/Moltskin-Browser
 4. **thisnick/agent-wechat**
    - 来源：GitHub Trending ｜ 时间：2026-12-28 20:39 首次收录
-   - 摘要：Rust · 3,499 stars · 841 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.
+   - 摘要：Rust · 3,541 stars · 841 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.
    - 链接：https://github.com/thisnick/agent-wechat
 5. **Brain-Like Computing Is Coming to Consumers in 2027**
    - 来源：IEEE Spectrum ｜ 时间：2026-12-28 23:00
@@ -52,28 +52,28 @@
    - 来源：The Information ｜ 时间：2026-12-29 06:59
    - 摘要：Anthropic’s Claude Desktop app gathered data from some users as part of a test that aimed to catch people who resell access to the company’s AI in…
    - 链接：https://theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling
-6. **电动两轮车企业年底密集上新，电摩补能配套成新竞争赛道**
-   - 来源：36氪 ｜ 时间：2026-12-29 08:25
-   - 摘要：临近年底，多家电动两轮车企业密集上新，电动摩托车成为重点发力方向。
-   - 链接：https://36kr.com/newsflashes/4132568345142788
+6. **中信证券：看好2027年上半年硅片板块主升行情**
+   - 来源：36氪 ｜ 时间：2026-12-29 08:53
+   - 摘要：中信证券研报称，复盘历史，硅片公司股价表现最好的时候往往是在季度业绩出现拐点的前后，本轮周期行业性拐点仍需要看2027年，2026年二季度硅片板块的股价表现更多是全球资本市场交易AI浪潮背景下的一次“抢跑”。
+   - 链接：https://36kr.com/newsflashes/4132595415279364
 
-## 国际政治与地缘局势（6 条 / 24h 内共 145 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 140 条）
 
-1. **Amid U.S. Strikes, Cuba Has No Good Choices**
+1. **Trump set for showdown with Congress over Cuba strikes**
+   - 来源：Financial Times · World ｜ 时间：2026-12-29 08:52
+   - 摘要：Incoming House speaker promises a motion to curtail military force, setting up a clash over the US president’s powers.
+   - 链接：https://ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1
+   - 相关报道（共 9 源）：[The Guardian World](https://theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike) · [NYT World](https://nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html) · [Foreign Policy](https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia) · [Al Jazeera](https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba)
+2. **Amid U.S. Strikes, Cuba Has No Good Choices**
    - 来源：NYT World ｜ 时间：2026-12-29 07:45
    - 摘要：After the U.S.
    - 链接：https://nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
-   - 相关报道（共 5 源）：[WSJ World News](https://wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews) · [CNBC Top News](https://cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html) · [Foreign Policy](https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know) · [NPR World](https://npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba)
-2. **Trump gives Cuba a ‘short’ window to negotiate after US strikes**
+   - 相关报道（共 7 源）：[WSJ World News](https://wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews) · [CNBC Top News](https://cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html) · [NPR World](https://npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes) · [Foreign Policy](https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know)
+3. **Trump gives Cuba a ‘short’ window to negotiate after US strikes**
    - 来源：Financial Times · World ｜ 时间：2026-12-29 02:48
    - 摘要：President declines to set out his demands but says he will order further military action if Havana does not agree to talks.
    - 链接：https://ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1
-   - 相关报道（共 3 源）：[France 24](https://france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes)
-3. **FirstFT: How Trump’s strikes against Cuba unfolded**
-   - 来源：Financial Times · World ｜ 时间：2026-12-29 05:28
-   - 摘要：Also in today’s newsletter: Singapore brings criminal charges against Megaspeed and China puts brakes on infrastructure spending splurge.
-   - 链接：https://ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1
-   - 相关报道（共 2 源）：[Foreign Policy](https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia)
+   - 相关报道（共 3 源）：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba) · [France 24](https://france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes)
 4. **Trump Has No Plan for Cuba**
    - 来源：Foreign Affairs ｜ 时间：2026-12-29 01:05
    - 摘要：A conversation with Ricardo Zuniga.
@@ -88,7 +88,7 @@
    - 摘要：Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
    - 链接：https://bbc.co.uk/news/articles/c68jj8vmkvpko
 
-## 二级市场与美股宏观（6 条 / 24h 内共 88 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 87 条）
 
 1. **Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds**
    - 来源：CNBC Top News ｜ 时间：2026-12-29 01:16
@@ -105,21 +105,20 @@
    - 摘要：Trump called the strike on Cuba a "complete success," but suggested that further U.S.
    - 链接：https://cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html
    - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our)
-4. **Trump’s Military Attack on Cuba**
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 19:01
-   - 摘要：Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill.
-   - 链接：https://wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main
-   - 相关报道（共 3 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba) · [France 24](https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces)
-5. **LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts**
+4. **U.S. Treasury Yields Steady Amid U.S. Strike on Cuba**
+   - 来源：WSJ Markets ｜ 时间：2026-12-29 05:14
+   - 摘要：Treasury yields were little changed as investors avoided riskier trades following a strike on a Cuban military facility.
+   - 链接：https://wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main
+5. **Sound smart this holiday season with these conversation starters around AI, wealth and more**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-29 08:50
+   - 摘要：Worried about awkward silence?
+   - 链接：https://marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories
+6. **LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts**
    - 来源：Financial Times ｜ 时间：2026-12-29 01:30
    - 摘要：Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown.
    - 链接：https://ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1
-6. **Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-29 04:59
-   - 摘要：President Donald Trump says the biggest danger to the U.S.
-   - 链接：https://marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories
 
-## 数码与手机圈（6 条 / 24h 内共 140 条）
+## 数码与手机圈（6 条 / 24h 内共 142 条）
 
 1. **The Apple Watch Series 12 is back to its best price ahead of the new year**
    - 来源：The Verge ｜ 时间：2026-12-29 01:16
@@ -135,19 +134,18 @@
    - 摘要：President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as…
    - 链接：https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
    - 相关报道（共 2 源）：[The Information](https://theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable)
-4. **Scientists turned fish cells into lasers**
+4. **Samsung ISOCELL HPU brings a nearly 1-inch format to its 200MP sensors**
+   - 来源：GSMArena ｜ 时间：2026-12-29 08:23
+   - 摘要：Samsung has unveiled the ISOCELL HPU, its largest mobile image sensor yet.
+   - 链接：https://gsmarena.com/samsung_isocell_hpu_brings_a_nearly_1inch_format_to_its_200mp_sensors-news-76087.php
+5. **Scientists turned fish cells into lasers**
    - 来源：Ars Technica ｜ 时间：2026-12-29 03:35
    - 摘要：No word on whether the fish were ill-tempered, before or after the lasers.
    - 链接：https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers
-5. **40c3: Liberating Distance Measurement on the ESP32-C3**
+6. **40c3: Liberating Distance Measurement on the ESP32-C3**
    - 来源：Hackaday ｜ 时间：2026-12-29 08:00
    - 摘要：The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in.
    - 链接：https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3
-6. **Samsung Galaxy S27 Ultra colors leak**
-   - 来源：GSMArena ｜ 时间：2026-12-28 19:33
-   - 摘要：There's been some confusion about when Samsung plans on announcing the Galaxy S27 series, with different reports claiming different months.
-   - 链接：https://gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php
-   - 相关报道（共 3 源）：[Android Authority](https://androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015) · [9to5Google](https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak)
 
 ## 精选 YouTube 硬核频道（0 条 / 24h 内共 0 条）
 

@@ -1,23 +1,23 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-29 08:26（上海时间 UTC+8）
+- 更新时间：2026-12-29 08:55（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 216 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 214 条）
 
 1. **US launches airstrikes on Cuba** 【多源 · 3 家报道】
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-28 15:39
-   - 摘要：HN 热榜第 27 位 · 853 分 · 1952 条讨论。
+   - 摘要：HN 热榜第 30 位 · 869 分 · 1973 条讨论。
    - 链接：https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1
    - 关联报道：[The Guardian World](https://theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference)；[France 24](https://france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes)
 2. **Time to DeClaude**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-29 04:36
-   - 摘要：HN 热榜第 1 位 · 979 分 · 212 条讨论。
+   - 摘要：HN 热榜第 1 位 · 1063 分 · 230 条讨论。
    - 链接：https://de-claude.net/
 3. **yushui2022/Moltskin-Browser**
    - 来源：GitHub Trending ｜ 时间：2026-12-29 05:28
-   - 摘要：Python · 1,680 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+   - 摘要：Python · 1,701 stars · 532 stars today Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
    - 链接：https://github.com/yushui2022/Moltskin-Browser
 4. **Dedicated cryptanalysis safeguards for Gemini** 【多源 · 2 家报道】
    - 来源：Google DeepMind Blog ｜ 时间：2026-12-27 22:50
@@ -26,7 +26,7 @@
    - 关联报道：[9to5Google](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards)
 5. **thisnick/agent-wechat**
    - 来源：GitHub Trending ｜ 时间：2026-12-28 20:39
-   - 摘要：Rust · 3,499 stars · 841 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.
+   - 摘要：Rust · 3,541 stars · 841 stars today Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端.
    - 链接：https://github.com/thisnick/agent-wechat
 6. **Brain-Like Computing Is Coming to Consumers in 2027**
    - 来源：IEEE Spectrum ｜ 时间：2026-12-28 23:00
@@ -35,16 +35,16 @@
 
 ## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 212 条）
 
-1. **Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips** 【多源 · 3 家报道】
-   - 来源：The Information ｜ 时间：2026-12-28 16:07
-   - 摘要：Singapore has charged Megaspeed, the Singapore-incorporated company at the center of an Nvidia chip smuggling scandal, for conspiring to transfer 576 servers containing Nvidia chips worth $161.84 million.
-   - 链接：https://theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips
-   - 关联报道：[WSJ World News](https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips)
-2. **SK hynix accelerates HBM4E mass production for AI** 【多源 · 2 家报道】
+1. **SK hynix accelerates HBM4E mass production for AI** 【多源 · 2 家报道】
    - 来源：EE News Europe ｜ 时间：2026-12-28 21:46
    - 摘要：SK hynix has completed development and started mass production of HBM4E, its next-generation high-bandwidth memory for AI applications.
    - 链接：https://eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai
    - 关联报道：[Tom's Hardware](https://tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply)
+2. **Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips** 【多源 · 2 家报道】
+   - 来源：The Information ｜ 时间：2026-12-28 16:07
+   - 摘要：Singapore has charged Megaspeed, the Singapore-incorporated company at the center of an Nvidia chip smuggling scandal, for conspiring to transfer 576 servers containing Nvidia chips worth $161.84 million.
+   - 链接：https://theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips
+   - 关联报道：[WSJ World News](https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews)
 3. **AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)**
    - 来源：Semiconductor Engineering ｜ 时间：2026-12-29 06:41
    - 摘要：A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue.
@@ -62,23 +62,23 @@
    - 摘要：Democratic senators revealed on Monday that a $300 million settlement from TikTok was routed through the Commerce Department to fund President Trump’s Washington, D.C., makeover projects.
    - 链接：https://theinformation.com/briefings/300-million-tiktok-settlement-payment-routed-commerce-department-fund-trump-projects
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 219 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 213 条）
 
-1. **Amid U.S. Strikes, Cuba Has No Good Choices** 【多源 · 5 家报道】
+1. **Trump set for showdown with Congress over Cuba strikes** 【多源 · 9 家报道】
+   - 来源：Financial Times · World ｜ 时间：2026-12-29 08:52
+   - 摘要：Incoming House speaker promises a motion to curtail military force, setting up a clash over the US president’s powers.
+   - 链接：https://ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1
+   - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike)；[NYT World](https://nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html)；[Foreign Policy](https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia)；[Al Jazeera](https://aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba)
+2. **Amid U.S. Strikes, Cuba Has No Good Choices** 【多源 · 7 家报道】
    - 来源：NYT World ｜ 时间：2026-12-29 07:45
    - 摘要：After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.
    - 链接：https://nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
-   - 关联报道：[WSJ World News](https://wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews)；[CNBC Top News](https://cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html)；[Foreign Policy](https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know)；[NPR World](https://npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba)
-2. **Trump gives Cuba a ‘short’ window to negotiate after US strikes** 【多源 · 3 家报道】
+   - 关联报道：[WSJ World News](https://wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews)；[CNBC Top News](https://cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html)；[NPR World](https://npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes)；[Foreign Policy](https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know)
+3. **Trump gives Cuba a ‘short’ window to negotiate after US strikes** 【多源 · 3 家报道】
    - 来源：Financial Times · World ｜ 时间：2026-12-29 02:48
    - 摘要：President declines to set out his demands but says he will order further military action if Havana does not agree to talks.
    - 链接：https://ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1
-   - 关联报道：[France 24](https://france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes)
-3. **Bangladesh’s Sheikh Hasina blocked after attempting return from India** 【多源 · 3 家报道】
-   - 来源：Financial Times · World ｜ 时间：2026-12-28 19:58
-   - 摘要：Former prime minister vows to try again next month despite facing death sentence.
-   - 链接：https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1
-   - 关联报道：[NYT World](https://nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html)；[Al Jazeera](https://aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india)
+   - 关联报道：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba)；[France 24](https://france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes)
 4. **Trump Has No Plan for Cuba** 【多源 · 2 家报道】
    - 来源：Foreign Affairs ｜ 时间：2026-12-29 01:05
    - 摘要：A conversation with Ricardo Zuniga.
@@ -89,42 +89,42 @@
    - 摘要：Plus, Iran rebuffed Washington’s latest effort to end the war, and municipal bonds are offering stock-like returns at a fraction of the risk.
    - 链接：https://wsj.com/world/trump-calls-cuba-strike-phase-one-as-officials-question-the-drone-rationale-1ccc78e8?mod=rss_worldnews
    - 关联报道：[Al Jazeera](https://aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now)
-6. **After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’** 【多源 · 2 家报道】
-   - 来源：NYT World ｜ 时间：2026-12-29 06:42
-   - 摘要：The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country.
-   - 链接：https://nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
-   - 关联报道：[NPR World](https://npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike)
+6. **Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat** 【多源 · 2 家报道】
+   - 来源：NYT World ｜ 时间：2026-12-29 06:30
+   - 摘要：Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.
+   - 链接：https://nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html
+   - 关联报道：[Financial Times · World](https://ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 115 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 114 条）
 
 1. **Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds** 【多源 · 4 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-29 01:16
    - 摘要：Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.
    - 链接：https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
    - 关联报道：[TechCrunch](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore)；[Financial Times · World](https://ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1)；[Tom's Hardware](https://tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds)
-2. **Trump’s Military Attack on Cuba** 【多源 · 3 家报道】
-   - 来源：WSJ Markets ｜ 时间：2026-12-28 19:01
-   - 摘要：Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill.
-   - 链接：https://wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main
-   - 关联报道：[Al Jazeera](https://aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba)；[France 24](https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces)
-3. **U.S. Stocks Decline Slightly After Cuba Strike** 【多源 · 2 家报道】
+2. **U.S. Stocks Decline Slightly After Cuba Strike** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-29 05:39
    - 摘要：U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict.
    - 链接：https://wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_worldnews)
-4. **Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island** 【多源 · 2 家报道】
+3. **Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island** 【多源 · 2 家报道】
    - 来源：CNBC Top News ｜ 时间：2026-12-29 06:49
    - 摘要：Trump called the strike on Cuba a "complete success," but suggested that further U.S. military action was still on the table.
    - 链接：https://cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html
    - 关联报道：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our)
-5. **LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts**
+4. **Trump’s Military Attack on Cuba** 【多源 · 2 家报道】
+   - 来源：WSJ Markets ｜ 时间：2026-12-28 19:01
+   - 摘要：Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill.
+   - 链接：https://wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main
+   - 关联报道：[France 24](https://france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces)
+5. **Sound smart this holiday season with these conversation starters around AI, wealth and more**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-29 08:50
+   - 摘要：Worried about awkward silence? Make small talk with the best of MarketWatch.
+   - 链接：https://marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories
+6. **LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts**
    - 来源：Financial Times ｜ 时间：2026-12-29 01:30
    - 摘要：Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown.
    - 链接：https://ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1
-6. **Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-29 04:59
-   - 摘要：President Donald Trump says the biggest danger to the U.S. is the Federal Reserve.
-   - 链接：https://marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories
 
 ## 数码与手机圈（精选 6 条 / 近 7 天共 219 条）
 

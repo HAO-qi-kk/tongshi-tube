@@ -1,8 +1,8 @@
 # 通事资讯站 · 信源体检报告
 
-- 体检时间：2026-12-29 08:26（上海时间 UTC+8）
-- 累计记录运行次数：54（单源保留最近 24 次）
-- 本次健康度：**133/138** 正常，缓存兜底 0 个，需关注连续异常 **5** 个
+- 体检时间：2026-12-29 08:55（上海时间 UTC+8）
+- 累计记录运行次数：55（单源保留最近 24 次）
+- 本次健康度：**132/138** 正常，缓存兜底 1 个，需关注连续异常 **5** 个
 
 ## 持续异常信源（触发告警阈值）
 
@@ -11,5 +11,9 @@
 | arXiv cs.AI (`arxiv_cs_ai`) | tech_ai | cached_fallback | 连续 24 次回退缓存（ValueError: feed 中没有条目） |
 | arXiv cs.AR (`arxiv_cs_ar`) | tech_ai | cached_fallback | 连续 24 次回退缓存（ValueError: feed 中没有条目） |
 | arXiv cs.LG (`arxiv_cs_lg`) | tech_ai | cached_fallback | 连续 24 次回退缓存（ValueError: feed 中没有条目） |
-| ChinAI Newsletter (`chinai`) | vc_hardtech | cached_fallback | 连续 7 次回退缓存（HTTP 403） |
+| ChinAI Newsletter (`chinai`) | vc_hardtech | cached_fallback | 连续 8 次回退缓存（HTTP 403） |
 | 雷峰网 (`leiphone`) | vc_hardtech | cached_fallback | 连续 24 次回退缓存（HTTP 403） |
+
+## 临时缓存兜底（未达连续告警阈值）
+
+- The Next Platform [`vc_hardtech`]：连续 1 次缓存兜底（ParseError: not well-formed (invalid token): line 7, column 22）
