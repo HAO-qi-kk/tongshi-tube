@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-30 08:29",
- "total_items_7d": 1009,
+ "updated_at_shanghai": "2026-12-30 11:45",
+ "total_items_7d": 1006,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 213,
+   "count_7d": 219,
    "items": [
     {
      "id": "8aff43deddcae3a8",
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 622 分 · 226 条讨论。",
+     "summary": "HN 热榜第 1 位 · 832 分 · 332 条讨论。",
      "published_shanghai": "2026-12-30 04:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1773
+     "weekly_score": 2.2065
     },
     {
      "id": "d67f36dfc85e86ff",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 4 位 · 1495 分 · 744 条讨论。",
+     "summary": "HN 热榜第 4 位 · 1567 分 · 787 条讨论。",
      "published_shanghai": "2026-12-29 22:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1289
+     "weekly_score": 2.0035
     },
     {
      "id": "d4a64f601ffd52ef",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-30 05:40",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3208
+     "weekly_score": 1.2383
     },
     {
      "id": "7134212832579ddf",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-30 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1621
+     "weekly_score": 1.0909
     },
     {
      "id": "76608378b6647553",
@@ -70,11 +70,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Shell · 360,785 stars · 1,134 stars today Skills for Real Engineers.",
+     "summary": "Shell · 361,057 stars · 1,134 stars today Skills for Real Engineers.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9956
+     "weekly_score": 0.9378
     },
     {
      "id": "fa4361846156ed46",
@@ -83,11 +83,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Rust · 133,000 stars · 561 stars today The design vocabulary for your coding agent.",
+     "summary": "Rust · 133,156 stars · 561 stars today The design vocabulary for your coding agent.",
      "published_shanghai": "2026-12-29 20:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9724
+     "weekly_score": 0.9159
     }
    ]
   },
@@ -97,6 +97,25 @@
    "short": "商业硬科技",
    "count_7d": 203,
    "items": [
+    {
+     "id": "1aadeff92a61959f",
+     "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
+     "url": "https://theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI ’s custom-designed data center chips in the first such financing arrangement for the AI developer.",
+     "published_shanghai": "2026-12-30 10:39",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Investing.com News",
+       "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+       "url": "https://investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
+      }
+     ],
+     "weekly_score": 2.657
+    },
     {
      "id": "5adde4ac32c74854",
      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
@@ -119,7 +138,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 2.1132
+     "weekly_score": 1.9893
     },
     {
      "id": "f20b71199771d488",
@@ -138,7 +157,20 @@
        "url": "https://eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai"
       }
      ],
-     "weekly_score": 1.2896
+     "weekly_score": 1.2208
+    },
+    {
+     "id": "fb7a495c2a59dc55",
+     "title": "SpaceX Seeks FCC Approval for 605-Satellite Moon Network",
+     "url": "https://theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "SpaceX has asked the Federal Communications Commission for permission to launch and operate Lunarlink, a network of 605 satellites meant to serve as what it called the “communications backbone for the lunar surface.”",
+     "published_shanghai": "2026-12-30 10:27",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1696
     },
     {
      "id": "ce86d0e99cc8be9f",
@@ -151,7 +183,7 @@
      "published_shanghai": "2026-12-30 04:37",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2009
+     "weekly_score": 1.1264
     },
     {
      "id": "63a67ddca8714867",
@@ -164,33 +196,7 @@
      "published_shanghai": "2026-12-30 04:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1918
-    },
-    {
-     "id": "4284a76a871d6c48",
-     "title": "Anthropic’s New Data Policy for Opus Model Sparks Backlash",
-     "url": "https://theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Anthropic is already under fire from some users over limits it introduced with its newest AI model.",
-     "published_shanghai": "2026-12-30 06:48",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.159
-    },
-    {
-     "id": "0ca269e262299c63",
-     "title": "U.S. Court Halts Single-Stock Derivatives Trading on Kalshi, Coinbase",
-     "url": "https://theinformation.com/briefings/u-s-court-halts-single-stock-derivatives-trading-kalshi-coinbase",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "A federal court ordered U.S. regulators to temporarily halt single-stock perpetual futures trading on Kalshi, Coinbase and Kraken-owned Bitnomial.",
-     "published_shanghai": "2026-12-30 05:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1386
+     "weekly_score": 1.1181
     }
    ]
   },
@@ -198,156 +204,38 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 240,
+   "count_7d": 238,
    "items": [
     {
-     "id": "8ae335ccf2c92b93",
-     "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
-     "url": "https://ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "978b3950a52fa269",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "url": "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test.",
-     "published_shanghai": "2026-12-30 06:00",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-       "url": "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo"
-      },
-      {
-       "source_name": "Foreign Policy",
-       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
-       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
-      }
-     ],
-     "weekly_score": 2.7246
-    },
-    {
-     "id": "fb6340286f4d1baf",
-     "title": "US isolated as UN security council members condemn attack on Cuba",
-     "url": "https://theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Allies and other world powers at emergency meeting denounce.",
-     "published_shanghai": "2026-12-30 05:44",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "UN Security Council members spar over US strike on Cuba, international law",
-       "url": "https://aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
-      },
-      {
-       "source_name": "Financial Times · World",
-       "title": "Why did the US really attack Cuba?",
-       "url": "https://ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1"
-      }
-     ],
-     "weekly_score": 2.4843
-    },
-    {
-     "id": "44c9769240915bf4",
-     "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-     "url": "https://nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
-     "published_shanghai": "2026-12-30 08:24",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NPR World",
-       "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-       "url": "https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-      }
-     ],
-     "weekly_score": 1.7552
-    },
-    {
-     "id": "b4932b8b99f6b301",
-     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-     "url": "https://theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling.",
-     "published_shanghai": "2026-12-30 05:03",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Astronauts complete spacewalk to repair ISS cooling system",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system"
-      }
-     ],
-     "weekly_score": 1.6385
-    },
-    {
-     "id": "802abad22da14255",
-     "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
-     "url": "https://ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn.",
-     "published_shanghai": "2026-12-29 22:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ Markets",
-       "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
-       "url": "https://wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main"
-      }
-     ],
-     "weekly_score": 1.5545
-    },
-    {
-     "id": "65f15cc4cf1bf967",
-     "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
-     "published_shanghai": "2026-12-30 04:01",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Cuba: Protests against US strikes held around the world",
-       "url": "https://france24.com/en/cuba-protests-against-us-strikes-held-around-the-world"
-      }
-     ],
-     "weekly_score": 1.4586
-    }
-   ]
-  },
-  {
-   "id": "markets_macro",
-   "name": "二级市场与美股宏观",
-   "short": "市场宏观",
-   "count_7d": 119,
-   "items": [
-    {
-     "id": "062fc851942a5069",
-     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-     "url": "https://cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-     "published_shanghai": "2026-12-30 05:31",
+     "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+     "published_shanghai": "2026-12-30 09:21",
      "cluster_count": 4,
      "related_links": [
       {
-       "source_name": "Foreign Policy",
-       "title": "Trump’s Cuba Strike Raises Taiwan Fears",
-       "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china"
-      },
+       "source_name": "Financial Times · World",
+       "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+       "url": "https://ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
+      }
+     ],
+     "weekly_score": 3.5833
+    },
+    {
+     "id": "ec34d75224d8a3cb",
+     "title": "Trump’s Cuba Strike Raises Taiwan Fears",
+     "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china",
+     "source_name": "Foreign Policy",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The attack comes at a delicate moment.",
+     "published_shanghai": "2026-12-30 05:26",
+     "cluster_count": 3,
+     "related_links": [
       {
        "source_name": "NYT World",
        "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
@@ -359,8 +247,92 @@
        "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
       }
      ],
-     "weekly_score": 3.6101
+     "weekly_score": 2.315
     },
+    {
+     "id": "8da341c0a0812737",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+     "published_shanghai": "2026-12-30 11:24",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+      }
+     ],
+     "weekly_score": 1.9069
+    },
+    {
+     "id": "e914b8fda500ca4d",
+     "title": "Trump says US in ‘extremely good talks’ with Cuba",
+     "url": "https://ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes.",
+     "published_shanghai": "2026-12-30 10:07",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226"
+      }
+     ],
+     "weekly_score": 1.8572
+    },
+    {
+     "id": "44c9769240915bf4",
+     "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+     "url": "https://nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country.",
+     "published_shanghai": "2026-12-30 11:15",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+       "url": "https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+      }
+     ],
+     "weekly_score": 1.7425
+    },
+    {
+     "id": "67016435dfd0dcf0",
+     "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+     "url": "https://nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat.",
+     "published_shanghai": "2026-12-30 10:59",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Foreign Policy",
+       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
+       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
+      }
+     ],
+     "weekly_score": 1.7328
+    }
+   ]
+  },
+  {
+   "id": "markets_macro",
+   "name": "二级市场与美股宏观",
+   "short": "市场宏观",
+   "count_7d": 114,
+   "items": [
     {
      "id": "c60e6ba6748f108e",
      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -370,7 +342,7 @@
      "kind": "article",
      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
      "published_shanghai": "2026-12-30 05:08",
-     "cluster_count": 3,
+     "cluster_count": 4,
      "related_links": [
       {
        "source_name": "The Information",
@@ -378,44 +350,62 @@
        "url": "https://theinformation.com/briefings/hackers-steal-code-googles-gemini-models"
       },
       {
+       "source_name": "MacRumors",
+       "title": "Hacker Stole Google Gemini AI Code",
+       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
+      },
+      {
        "source_name": "Engadget",
        "title": "Google says a hacker stole code from two of its Gemini AI models",
        "url": "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models"
       }
      ],
-     "weekly_score": 2.4542
+     "weekly_score": 3.3589
     },
     {
-     "id": "79a85d1eac5d9833",
-     "title": "How Trump Landed on a Warning Shot for Cuba",
-     "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
+     "id": "01f2a930c16fdeba",
+     "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
+     "url": "https://cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
-     "published_shanghai": "2026-12-29 19:02",
+     "summary": "President Trump received information from Israeli intelligence that indicated Iran had delivered drones to Cuba, which they could use to attack the U.S.",
+     "published_shanghai": "2026-12-30 06:58",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "How Trump Landed on a Warning Shot for Cuba",
-       "url": "https://wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews"
+       "source_name": "BBC World",
+       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+       "url": "https://bbc.co.uk/news/articles/c6d99q3lgje4o"
       }
      ],
-     "weekly_score": 1.3863
+     "weekly_score": 1.5963
     },
     {
-     "id": "171f5c3f01f9dda9",
-     "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
-     "url": "https://ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "eab4c1009b9a9377",
+     "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+     "url": "https://wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law.",
-     "published_shanghai": "2026-12-30 07:02",
+     "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move.",
+     "published_shanghai": "2026-12-30 10:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1647
+     "weekly_score": 1.1635
+    },
+    {
+     "id": "0dc560f56af1e9f8",
+     "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+     "url": "https://wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele.",
+     "published_shanghai": "2026-12-30 10:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1588
     },
     {
      "id": "e58dbf765c31e2f0",
@@ -428,20 +418,20 @@
      "published_shanghai": "2026-12-30 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1621
+     "weekly_score": 1.0909
     },
     {
-     "id": "cc09b33ac5a35b5c",
-     "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-     "url": "https://wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
+     "id": "24274d8b26680340",
+     "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+     "url": "https://marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.",
-     "published_shanghai": "2026-12-30 05:35",
+     "summary": "The ‘death cross’ is more often than not a lagging indicator.",
+     "published_shanghai": "2026-12-30 09:33",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1302
+     "weekly_score": 1.0524
     }
    ]
   },
@@ -449,7 +439,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 221,
+   "count_7d": 219,
    "items": [
     {
      "id": "5290b11f2773dcba",
@@ -468,7 +458,7 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 1.7065
+     "weekly_score": 1.5988
     },
     {
      "id": "ba075541ea4db31d",
@@ -487,7 +477,7 @@
        "url": "https://macrumors.com/2026/12/29/iphone-18e-camera-control-rumor"
       }
      ],
-     "weekly_score": 1.4732
+     "weekly_score": 1.3818
     },
     {
      "id": "e0a2641891855768",
@@ -506,7 +496,7 @@
        "url": "https://macrumors.com/2026/12/28/airpods-pro-3-storage-bug"
       }
      ],
-     "weekly_score": 1.4004
+     "weekly_score": 1.312
     },
     {
      "id": "48b5ad272ccceaca",
@@ -525,7 +515,7 @@
        "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach"
       }
      ],
-     "weekly_score": 1.3665
+     "weekly_score": 1.2811
     },
     {
      "id": "70471e2c641ab249",
@@ -544,7 +534,7 @@
        "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support"
       }
      ],
-     "weekly_score": 1.3073
+     "weekly_score": 1.2268
     },
     {
      "id": "b141b313971f2c97",
@@ -557,7 +547,7 @@
      "published_shanghai": "2026-12-30 07:24",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0757
+     "weekly_score": 1.0076
     }
    ]
   },
@@ -574,11 +564,11 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.",
+     "summary": "",
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0022
+     "weekly_score": 0.7993
     },
     {
      "id": "932224b1fd260ca0",
@@ -587,11 +577,11 @@
      "source_name": "Wendover Productions",
      "category": "youtube",
      "kind": "video",
-     "summary": "Click this link https://boot.dev/?promo=WENDOVER and use my code WENDOVER to get 25% off your first payment for boot.dev Instagram: http://Instagram.com/sam.from.wendover Twitter: http://www.Twitter.com/WendoverPro Sponsorship Enquiries: wendover@standard.tv Other emails: sam@wendover.productions Reddit…",
+     "summary": "",
      "published_shanghai": "2026-12-30 00:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8425
+     "weekly_score": 0.6734
     },
     {
      "id": "7ff74272ddf89696",
@@ -600,11 +590,11 @@
      "source_name": "Y Combinator",
      "category": "youtube",
      "kind": "video",
-     "summary": "At Startup School Taipei, YC General Partner Jon Xu sat down with Adeel and Al Yang and Jeff Chang to talk about the three founder's paths that led them to go through Y Combinator and create successful businesses.",
+     "summary": "",
      "published_shanghai": "2026-12-29 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8262
+     "weekly_score": 0.6606
     },
     {
      "id": "346356adbc3b34dd",
@@ -613,24 +603,24 @@
      "source_name": "Asianometry",
      "category": "youtube",
      "kind": "video",
-     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
+     "summary": "",
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5277
+     "weekly_score": 0.4321
     },
     {
      "id": "6560cbe4223fed89",
-     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
+     "title": "How do AI Chips Connect into a Single AI Cluster?",
      "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
      "source_name": "Branch Education",
      "category": "youtube",
      "kind": "video",
-     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
+     "summary": "",
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4921
+     "weekly_score": 0.4026
     },
     {
      "id": "b5d12443b1b6f650",
@@ -639,11 +629,11 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
+     "summary": "",
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4757
+     "weekly_score": 0.3898
     }
    ]
   }
