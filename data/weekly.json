@@ -1,41 +1,41 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-30 23:45",
- "total_items_7d": 989,
+ "updated_at_shanghai": "2026-12-31 02:31",
+ "total_items_7d": 972,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 217,
+   "count_7d": 215,
    "items": [
     {
-     "id": "5d15ba3af1200e9f",
-     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+     "id": "b612e2aaf432ab3e",
+     "title": "Ladybird is now available for Windows",
+     "url": "https://ladybird.org/posts/windows-alpha",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 11 位 · 969 分 · 417 条讨论。",
-     "published_shanghai": "2026-12-30 12:39",
+     "summary": "HN 热榜第 1 位 · 371 分 · 140 条讨论。",
+     "published_shanghai": "2026-12-31 00:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8551
+     "weekly_score": 2.0836
     },
     {
-     "id": "77c32af28723fafd",
-     "title": "Show HN: Websites that closed for the holidays for security reasons",
-     "url": "https://adriankrebs.ch/blog/holiday-shutdowns",
+     "id": "2621724d6d3f1b1a",
+     "title": "How LLMs work, an intuitive and visual guide",
+     "url": "https://jonathanlhuang.com/llms",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 217 分 · 128 条讨论。",
-     "published_shanghai": "2026-12-30 18:37",
+     "summary": "HN 热榜第 2 位 · 214 分 · 28 条讨论。",
+     "published_shanghai": "2026-12-31 00:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.7907
+     "weekly_score": 1.9101
     },
     {
      "id": "1fb256ce62b78d40",
@@ -44,11 +44,24 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 32,048 stars · 2,631 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 32,339 stars · 2,631 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3721
+     "weekly_score": 1.2977
+    },
+    {
+     "id": "ec69a2bf50504db9",
+     "title": "Creating your own luck in the tech industry with swyx",
+     "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+     "source_name": "The Pragmatic Engineer",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+     "published_shanghai": "2026-12-31 00:11",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2389
     },
     {
      "id": "0d88eaa1830b5f51",
@@ -57,11 +70,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 46,459 stars · 487 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "summary": "Python · 46,551 stars · 487 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2825
+     "weekly_score": 1.213
     },
     {
      "id": "0a14f87064776ad0",
@@ -74,20 +87,7 @@
      "published_shanghai": "2026-12-30 21:51",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.25
-    },
-    {
-     "id": "bd0b322ef20109f5",
-     "title": "AI 时代，我们该如何守住人类的主体性",
-     "url": "https://infoq.cn/article/LJ8pa7o89F4YcSil6Yh8",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "AI 时代，我们该如何守住人类的主体性。",
-     "published_shanghai": "2026-12-30 22:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0608
+     "weekly_score": 1.1816
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 188,
+   "count_7d": 186,
    "items": [
     {
      "id": "6f68f5d339cdd3fb",
@@ -114,7 +114,7 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.6826
+     "weekly_score": 1.5906
     },
     {
      "id": "5adde4ac32c74854",
@@ -138,7 +138,20 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6099
+     "weekly_score": 1.5396
+    },
+    {
+     "id": "e8a0a1e4935dcbca",
+     "title": "Predictions 2027: Google Will Buy Instinct",
+     "url": "https://theinformation.com/articles/predictions-2027-google-will-buy-instinct",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Google may have gotten its AI groove back a little with the latest Gemini 4 models, but there’s still an obvious hole in the company’s AI portfolio: a standalone AI agent app that can compete with the helpful.",
+     "published_shanghai": "2026-12-31 00:14",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1449
     },
     {
      "id": "764379d7f64c7a03",
@@ -151,7 +164,7 @@
      "published_shanghai": "2026-12-30 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.197
+     "weekly_score": 1.1344
     },
     {
      "id": "4b44534b6be56b53",
@@ -164,20 +177,7 @@
      "published_shanghai": "2026-12-30 23:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.194
-    },
-    {
-     "id": "9ccfdfce210bf66e",
-     "title": "The Google Model Hack Should Spur Better Security, Experts Say",
-     "url": "https://theinformation.com/articles/google-model-hack-spur-better-security-experts-say",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Google’s startling disclosure Tuesday that attackers had obtained copies of code from Google’s Gemini 4 Hydrogen and Gemini 4 Carbon models appears to mark the first time a major AI developer had disclosed such a theft.",
-     "published_shanghai": "2026-12-30 23:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1818
+     "weekly_score": 1.1278
     },
     {
      "id": "064a8895720880e1",
@@ -190,7 +190,7 @@
      "published_shanghai": "2026-12-30 19:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1808
+     "weekly_score": 1.1174
     }
    ]
   },
@@ -198,31 +198,84 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 241,
+   "count_7d": 235,
    "items": [
     {
-     "id": "86041d331056e013",
-     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-     "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-     "source_name": "NPR World",
+     "id": "f125990c7f055bc2",
+     "title": "Trump Can Still Strike a Deal With Cuba",
+     "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states",
+     "source_name": "Foreign Policy",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-     "published_shanghai": "2026-12-30 20:02",
+     "summary": "But only if he’s willing to give up on toppling the government.",
+     "published_shanghai": "2026-12-31 00:23",
+     "cluster_count": 10,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+       "url": "https://nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
+      },
+      {
+       "source_name": "Financial Times · World",
+       "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
+       "url": "https://ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
+       "url": "https://wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+       "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+      }
+     ],
+     "weekly_score": 15.4027
+    },
+    {
+     "id": "5a62b4d20b6c47a8",
+     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "url": "https://bbc.co.uk/news/articles/cm4gg0113lwwo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+     "published_shanghai": "2026-12-31 01:46",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
-       "url": "https://france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
+       "source_name": "Al Jazeera",
+       "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire"
       },
       {
-       "source_name": "NYT World",
-       "title": "Law Experts Condemn Strike on Cuba",
-       "url": "https://nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
+       "source_name": "France 24",
+       "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+       "url": "https://france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
       }
      ],
-     "weekly_score": 2.2148
+     "weekly_score": 2.8242
+    },
+    {
+     "id": "3dc61393d2397a4d",
+     "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+     "url": "https://ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands.",
+     "published_shanghai": "2026-12-31 01:46",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+       "url": "https://bbc.co.uk/news/articles/c5y448l1mv9ko"
+      }
+     ],
+     "weekly_score": 1.8888
     },
     {
      "id": "e6d63f4928f517bd",
@@ -241,45 +294,26 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 1.9095
+     "weekly_score": 1.8037
     },
     {
-     "id": "b22f47440eb5e35d",
-     "title": "UAE to try Flydubai co-pilot for terrorism",
-     "url": "https://ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "c09cd16139839e5c",
+     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+     "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Aviator who is accused of trying to crash Israel-bound flight in September prepared videos to promote al-Qaeda ideology, investigators say.",
-     "published_shanghai": "2026-12-30 22:11",
+     "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models.",
+     "published_shanghai": "2026-12-31 01:58",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-       "url": "https://aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking"
+       "source_name": "Foreign Policy",
+       "title": "What Trump’s Cuba Attack Means for 2027",
+       "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027"
       }
      ],
-     "weekly_score": 1.8569
-    },
-    {
-     "id": "5a62b4d20b6c47a8",
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "url": "https://bbc.co.uk/news/articles/cm4gg0113lwwo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-     "published_shanghai": "2026-12-30 21:14",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-       "url": "https://france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
-      }
-     ],
-     "weekly_score": 1.8211
+     "weekly_score": 1.7386
     },
     {
      "id": "2df9a34f34040170",
@@ -298,26 +332,7 @@
        "url": "https://wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
       }
      ],
-     "weekly_score": 1.7889
-    },
-    {
-     "id": "c09cd16139839e5c",
-     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-     "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models.",
-     "published_shanghai": "2026-12-30 23:15",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Foreign Policy",
-       "title": "What Trump’s Cuba Attack Means for 2027",
-       "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027"
-      }
-     ],
-     "weekly_score": 1.74
+     "weekly_score": 1.6919
     }
    ]
   },
@@ -325,45 +340,82 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 112,
+   "count_7d": 109,
    "items": [
     {
-     "id": "7d42b8514393e493",
-     "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-     "url": "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "id": "e5aa72f3be4a1cfa",
+     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+     "url": "https://cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported.",
-     "published_shanghai": "2026-12-30 21:33",
-     "cluster_count": 2,
+     "summary": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
+     "published_shanghai": "2026-12-31 00:18",
+     "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "The Information",
-       "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
-       "url": "https://theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+       "source_name": "France 24",
+       "title": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+       "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
+      },
+      {
+       "source_name": "Investing.com News",
+       "title": "Kering CEO de Meo apologises after calling Gucci’s top clients ’crazies’",
+       "url": "https://investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121"
       }
      ],
-     "weekly_score": 1.6803
+     "weekly_score": 2.5112
     },
     {
-     "id": "062fc851942a5069",
-     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-     "url": "https://cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-     "source_name": "CNBC Top News",
+     "id": "5ea4a2cf2c4391b3",
+     "title": "Financial Services Roundup: Market Talk",
+     "url": "https://wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-     "published_shanghai": "2026-12-30 05:31",
+     "summary": "Gain insight on U.S. starter-home sales, bitcoin and more in the latest Market Talks covering financial services.",
+     "published_shanghai": "2026-12-31 01:34",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Foreign Policy",
-       "title": "Trump’s Cuba Strike Raises Taiwan Fears",
-       "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china"
+       "source_name": "WSJ World News",
+       "title": "Energy & Utilities Roundup: Market Talk",
+       "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2345
+     "weekly_score": 1.7741
+    },
+    {
+     "id": "2273493f6f77069f",
+     "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+     "url": "https://cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+     "published_shanghai": "2026-12-31 00:35",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+       "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
+      }
+     ],
+     "weekly_score": 1.6897
+    },
+    {
+     "id": "60e0cef6b6c41d82",
+     "title": "How the Democrats Plan to Level Their Sights on Wall Street",
+     "url": "https://wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
+     "published_shanghai": "2026-12-31 00:29",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1504
     },
     {
      "id": "d3c63c076d0b9c19",
@@ -372,11 +424,11 @@
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Luca de Meo releases video saying he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’.",
-     "published_shanghai": "2026-12-30 22:46",
+     "summary": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’.",
+     "published_shanghai": "2026-12-30 23:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1758
+     "weekly_score": 1.13
     },
     {
      "id": "fea57763b19cd19e",
@@ -389,33 +441,7 @@
      "published_shanghai": "2026-12-30 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1572
-    },
-    {
-     "id": "f5e12fbd31b33f74",
-     "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
-     "url": "https://wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-     "published_shanghai": "2026-12-30 19:31",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1001
-    },
-    {
-     "id": "eed9eab46125bb4f",
-     "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-     "url": "https://marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-     "published_shanghai": "2026-12-30 23:33",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0953
+     "weekly_score": 1.0938
     }
    ]
   },
@@ -423,7 +449,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 218,
+   "count_7d": 215,
    "items": [
     {
      "id": "c4e853704fb4e415",
@@ -434,13 +460,8 @@
      "kind": "article",
      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
      "published_shanghai": "2026-12-30 22:28",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Hacker copied code for two Gemini AI models, Google says",
-       "url": "https://france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
-      },
       {
        "source_name": "CNBC Top News",
        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -452,7 +473,7 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 3.7372
+     "weekly_score": 2.4198
     },
     {
      "id": "5301fe912a7748ca",
@@ -476,7 +497,26 @@
        "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
       }
      ],
-     "weekly_score": 1.9517
+     "weekly_score": 1.8468
+    },
+    {
+     "id": "f00382291574e53e",
+     "title": "Apple's titanium iPhone 20 Pro special edition could shrink a bit",
+     "url": "https://gsmarena.com/apples_titanium_iphone_20_pro_special_edition_could_shrink_a_bit-news-76121.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Apple dropped titanium from its Pro iPhones with the 17 Pro generation and stuck with aluminum for the iPhone 18 Pro and iPhone 18 Pro Max, but the material keeps coming up for next year's anniversary models.",
+     "published_shanghai": "2026-12-31 01:31",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+       "url": "https://macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller"
+      }
+     ],
+     "weekly_score": 1.5654
     },
     {
      "id": "6f5feca4c3e522a9",
@@ -495,7 +535,26 @@
        "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california"
       }
      ],
-     "weekly_score": 1.565
+     "weekly_score": 1.4787
+    },
+    {
+     "id": "15a6fe8cfd839a20",
+     "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
+     "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report",
+     "source_name": "9to5Google",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "With a downgrade set to be followed by another downgrade, Samsung is rumored to finally improve its telephoto camera on the Galaxy S28 Ultra.",
+     "published_shanghai": "2026-12-31 00:35",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Android Authority",
+       "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
+       "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
+      }
+     ],
+     "weekly_score": 1.3821
     },
     {
      "id": "6fd7b356ce3eb2ce",
@@ -514,45 +573,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
       }
      ],
-     "weekly_score": 1.4284
-    },
-    {
-     "id": "ab71ee5031ebadc0",
-     "title": "Apple reportedly working on an improved under-display camera for future iPhones",
-     "url": "https://gsmarena.com/apple_reportedly_working_on_an_improved_underdisplay_camera_for_future_iphones-news-76108.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple's first foldable, the iPhone Duo, became the first iPhone to feature an under-display selfie camera.",
-     "published_shanghai": "2026-12-30 15:41",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Apple Working on Better Under-Display Camera for iPhone",
-       "url": "https://macrumors.com/2026/12/29/apple-working-on-better-under-display-camera"
-      }
-     ],
-     "weekly_score": 1.3578
-    },
-    {
-     "id": "3762f78ad2e3b2ea",
-     "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
-     "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912",
-     "source_name": "Android Authority",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Samsung could finally offer a 200MP tele camera in 2028, several years after rival Android brands first embraced the tech.",
-     "published_shanghai": "2026-12-30 18:57",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
-       "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra"
-      }
-     ],
-     "weekly_score": 1.3038
+     "weekly_score": 1.3494
     }
    ]
   },
@@ -560,7 +581,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 13,
+   "count_7d": 12,
    "items": [
     {
      "id": "a6288964721bdac5",
@@ -573,7 +594,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7509
+     "weekly_score": 0.7157
     },
     {
      "id": "bb9ad0313bb54201",
@@ -586,20 +607,7 @@
      "published_shanghai": "2026-12-30 05:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7074
-    },
-    {
-     "id": "932224b1fd260ca0",
-     "title": "The World’s New Longest Flight",
-     "url": "https://www.youtube.com/watch?v=CuWzr9_h_6E",
-     "source_name": "Wendover Productions",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Click this link https://boot.dev/?promo=WENDOVER and use my code WENDOVER to get 25% off your first payment for boot.dev Instagram: http://Instagram.com/sam.from.wendover Twitter: http://www.Twitter.com/WendoverPro Sponsorship Enquiries: wendover@standard.tv Other emails: sam@wendover.productions Reddit…",
-     "published_shanghai": "2026-12-30 00:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6378
+     "weekly_score": 0.6735
     },
     {
      "id": "346356adbc3b34dd",
@@ -612,7 +620,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.449
+     "weekly_score": 0.438
     },
     {
      "id": "6560cbe4223fed89",
@@ -625,7 +633,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4171
+     "weekly_score": 0.4066
     },
     {
      "id": "b5d12443b1b6f650",
@@ -638,7 +646,20 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4063
+     "weekly_score": 0.3966
+    },
+    {
+     "id": "88ea5b94b66b2f0c",
+     "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
+     "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
+     "source_name": "SemiAnalysis",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is \"yeah, that's a given.\" Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to…",
+     "published_shanghai": "2026-12-25 04:31",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3174
     }
    ]
   }
