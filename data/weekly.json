@@ -1,16 +1,35 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-30 17:39",
- "total_items_7d": 994,
+ "updated_at_shanghai": "2026-12-30 20:33",
+ "total_items_7d": 1001,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 211,
+   "count_7d": 217,
    "items": [
+    {
+     "id": "1738f965722066ab",
+     "title": "Beating Super Mario Bros. In Under 1 Minute",
+     "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 16 位 · 63 分 · 30 条讨论。",
+     "published_shanghai": "2026-12-30 13:06",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Tom's Hardware",
+       "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
+       "url": "https://tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram"
+      }
+     ],
+     "weekly_score": 2.0278
+    },
     {
      "id": "8aff43deddcae3a8",
      "title": "A 26-year-old glibc bug that gives you root without a password",
@@ -18,82 +37,63 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 1113 分 · 471 条讨论。",
+     "summary": "HN 热榜第 3 位 · 1184 分 · 515 条讨论。",
      "published_shanghai": "2026-12-30 04:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0253
+     "weekly_score": 1.92
     },
     {
-     "id": "618d0472d9d5e227",
-     "title": "France's National Assembly website defaced",
-     "url": "https://assemblee-nationale.fr/",
-     "source_name": "Hacker News 热榜",
+     "id": "1fb256ce62b78d40",
+     "title": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins",
+     "source_name": "GitHub Trending",
      "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 38 位 · 140 分 · 27 条讨论。",
-     "published_shanghai": "2026-12-30 12:01",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "France's National Assembly website down after cyberattack",
-       "url": "https://france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack"
-      }
-     ],
-     "weekly_score": 1.9821
-    },
-    {
-     "id": "d4a64f601ffd52ef",
-     "title": "2026 Interconnects year in review",
-     "url": "https://interconnects.ai/p/2026-interconnects-year-in-review",
-     "source_name": "Interconnects (Nathan Lambert)",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "Four years writing every week about AI.",
-     "published_shanghai": "2026-12-30 05:40",
+     "kind": "repo",
+     "summary": "TypeScript · 31,658 stars · 2,631 stars today Cursor plugin specification and official plugins.",
+     "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1027
+     "weekly_score": 1.4658
     },
     {
-     "id": "72a0c3da1962e83d",
-     "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
-     "url": "https://infoq.cn/article/eUWaqIfApBLcBNB44exF",
+     "id": "0d88eaa1830b5f51",
+     "title": "OpenBMB/VoxCPM",
+     "url": "https://github.com/OpenBMB/VoxCPM",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "Python · 46,363 stars · 864 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "published_shanghai": "2026-12-30 20:32",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.3779
+    },
+    {
+     "id": "b12dd6e469a4a39d",
+     "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+     "url": "https://infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构。",
-     "published_shanghai": "2026-12-30 18:00",
+     "summary": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本。",
+     "published_shanghai": "2026-12-30 21:00",
      "cluster_count": 1,
      "related_links": [],
      "weekly_score": 1.1
     },
     {
-     "id": "7134212832579ddf",
-     "title": "Teen Mentors Open the Door to STEM Research",
-     "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
-     "source_name": "IEEE Spectrum",
+     "id": "772af0385e449c1d",
+     "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+     "url": "https://infoq.cn/article/YrjlVQZS8Esh5rDwIa7b",
+     "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology.",
-     "published_shanghai": "2026-12-30 03:00",
+     "summary": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升。",
+     "published_shanghai": "2026-12-30 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9741
-    },
-    {
-     "id": "86b12a1329d23ca1",
-     "title": "一张照片、一段声音，YiMu v1 让数字人实时响应文字指令",
-     "url": "https://oschina.net/doc/882",
-     "source_name": "开源中国 OSChina",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "数字人说话时需要拿起桌上的物品，听对方讲话时又要停下并保持自然姿态。",
-     "published_shanghai": "2026-12-30 17:04",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8894
+     "weekly_score": 1.0876
     }
    ]
   },
@@ -101,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 199,
+   "count_7d": 198,
    "items": [
     {
      "id": "5adde4ac32c74854",
@@ -125,7 +125,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.786
+     "weekly_score": 1.6986
     },
     {
      "id": "1aadeff92a61959f",
@@ -144,7 +144,7 @@
        "url": "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
       }
      ],
-     "weekly_score": 1.6642
+     "weekly_score": 1.5727
     },
     {
      "id": "764379d7f64c7a03",
@@ -157,52 +157,46 @@
      "published_shanghai": "2026-12-30 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3536
+     "weekly_score": 1.276
     },
     {
-     "id": "a62d9597af77694e",
-     "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
-     "url": "https://datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant",
+     "id": "064a8895720880e1",
+     "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
+     "url": "https://eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers",
+     "source_name": "EE Times",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline.",
+     "published_shanghai": "2026-12-30 19:03",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2605
+    },
+    {
+     "id": "1e9b7fa2034cfb21",
+     "title": "From coal and Bitcoins to sandwiches and AI",
+     "url": "https://datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai",
      "source_name": "Data Center Dynamics",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Environmental groups voice concern over turbines' portable status.",
-     "published_shanghai": "2026-12-30 16:00",
+     "summary": "DCD visits TeraWulf’s Lake Mariner campus in Buffalo, New York.",
+     "published_shanghai": "2026-12-30 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.16
+     "weekly_score": 1.1867
     },
     {
-     "id": "71d9261f11c9deff",
-     "title": "Anthropic Pulls Controversial Feature that Secretly Collected User Device Data",
-     "url": "https://theinformation.com/briefings/anthropic-pulls-controversial-feature-secretly-collected-user-device-data",
-     "source_name": "The Information",
+     "id": "2c610cede3fe593b",
+     "title": "Sharon AI获9.2亿美元GPU订单",
+     "url": "https://36kr.com/newsflashes/4134695343957511",
+     "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Anthropic withdrew a feature that collected details about some users’ devices, including hardware, system and network settings, and apologized for shipping the feature without notifying customers beforehand.",
-     "published_shanghai": "2026-12-30 14:39",
+     "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。",
+     "published_shanghai": "2026-12-30 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1283
-    },
-    {
-     "id": "f20b71199771d488",
-     "title": "SK hynix Starts Mass Production of 8-High HBM4E",
-     "url": "https://servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e",
-     "source_name": "ServeTheHome",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks.",
-     "published_shanghai": "2026-12-29 11:48",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "EE News Europe",
-       "title": "SK hynix accelerates HBM4E mass production for AI",
-       "url": "https://eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai"
-      }
-     ],
-     "weekly_score": 1.1075
+     "weekly_score": 1.0988
     }
    ]
   },
@@ -210,86 +204,23 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 236,
+   "count_7d": 241,
    "items": [
     {
-     "id": "2955e5ce12be6ed5",
-     "title": "Google says hackers stole code from Gemini AI models",
-     "url": "https://aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
-     "source_name": "Al Jazeera",
+     "id": "c09cd16139839e5c",
+     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+     "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
-     "published_shanghai": "2026-12-30 14:03",
-     "cluster_count": 6,
+     "summary": "US president gave no more details of talks as he hosted.",
+     "published_shanghai": "2026-12-30 20:12",
+     "cluster_count": 5,
      "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Hacker copied code for two Gemini AI models, Google says",
-       "url": "https://france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
-      },
       {
        "source_name": "CNBC Top News",
-       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-       "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-      },
-      {
-       "source_name": "The Information",
-       "title": "Hackers Steal Code from Google’s Gemini Models",
-       "url": "https://theinformation.com/briefings/hackers-steal-code-googles-gemini-models"
-      },
-      {
-       "source_name": "MacRumors",
-       "title": "Hacker Stole Google Gemini AI Code",
-       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
-      }
-     ],
-     "weekly_score": 6.5556
-    },
-    {
-     "id": "06c19b8819a2c0a0",
-     "title": "China warns Mongolia over 11-year-old’s elevation as Buddhist leader",
-     "url": "https://ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "American-born child was recognised by Dalai Lama in 2023 as 10th reincarnation in Tibetan spiritual tradition.",
-     "published_shanghai": "2026-12-30 12:32",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-       "url": "https://bbc.co.uk/news/articles/cm0rrz0pxwe2o"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-       "url": "https://npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-      }
-     ],
-     "weekly_score": 3.7701
-    },
-    {
-     "id": "8ae335ccf2c92b93",
-     "title": "FirstFT: US in ‘extremely good talks’ with Cuba, Trump says",
-     "url": "https://ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Also in today’s newsletter: banner year for hedge funds and Europe’s attempts at Russia dialogue.",
-     "published_shanghai": "2026-12-30 13:31",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-       "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+       "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+       "url": "https://cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
       },
       {
        "source_name": "Financial Times",
@@ -298,27 +229,8 @@
       },
       {
        "source_name": "France 24",
-       "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-       "url": "https://france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
-      }
-     ],
-     "weekly_score": 3.65
-    },
-    {
-     "id": "978b3950a52fa269",
-     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-     "url": "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
-     "published_shanghai": "2026-12-30 15:34",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-       "url": "https://aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+       "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+       "url": "https://france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks"
       },
       {
        "source_name": "Foreign Policy",
@@ -326,31 +238,88 @@
        "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
       }
      ],
-     "weekly_score": 2.7476
+     "weekly_score": 5.5345
     },
     {
-     "id": "ec34d75224d8a3cb",
-     "title": "Trump’s Cuba Strike Raises Taiwan Fears",
-     "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china",
-     "source_name": "Foreign Policy",
+     "id": "86041d331056e013",
+     "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+     "source_name": "NPR World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The attack comes at a delicate moment.",
-     "published_shanghai": "2026-12-30 05:26",
+     "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+     "published_shanghai": "2026-12-30 20:02",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "NYT World",
-       "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-       "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+       "source_name": "France 24",
+       "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
+       "url": "https://france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
       },
       {
-       "source_name": "The Information",
-       "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
-       "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
+       "source_name": "NYT World",
+       "title": "Law Experts Condemn Strike on Cuba",
+       "url": "https://nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
       }
      ],
-     "weekly_score": 2.0621
+     "weekly_score": 2.3655
+    },
+    {
+     "id": "8da341c0a0812737",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+     "published_shanghai": "2026-12-30 18:47",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+      }
+     ],
+     "weekly_score": 1.8498
+    },
+    {
+     "id": "f1be0b6a00ccdc95",
+     "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
+     "url": "https://ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Leader points to possible thaw even as he criticises strike on fellow communist country Cuba.",
+     "published_shanghai": "2026-12-30 13:39",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
+       "url": "https://wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.6676
+    },
+    {
+     "id": "c0fb95115a8cff8c",
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+     "published_shanghai": "2026-12-30 10:07",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader"
+      }
+     ],
+     "weekly_score": 1.5564
     },
     {
      "id": "b31d173789eaf06d",
@@ -369,7 +338,7 @@
        "url": "https://aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row"
       }
      ],
-     "weekly_score": 1.6207
+     "weekly_score": 1.5293
     }
    ]
   },
@@ -377,8 +346,37 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 116,
+   "count_7d": 114,
    "items": [
+    {
+     "id": "062fc851942a5069",
+     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+     "url": "https://cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+     "published_shanghai": "2026-12-30 05:31",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "Foreign Policy",
+       "title": "Trump’s Cuba Strike Raises Taiwan Fears",
+       "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+       "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+      },
+      {
+       "source_name": "The Information",
+       "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
+       "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
+      }
+     ],
+     "weekly_score": 2.8553
+    },
     {
      "id": "ca3b6e93f638db92",
      "title": "Stock Futures Steady as Investors Look to Fed Minutes",
@@ -387,29 +385,58 @@
      "category": "markets_macro",
      "kind": "article",
      "summary": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
-     "published_shanghai": "2026-12-30 17:36",
-     "cluster_count": 2,
+     "published_shanghai": "2026-12-30 20:17",
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "CNBC Top News",
-       "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+       "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
        "url": "https://cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+      },
+      {
+       "source_name": "Investing.com News",
+       "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+       "url": "https://investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
       }
      ],
-     "weekly_score": 1.916
+     "weekly_score": 2.8523
     },
     {
-     "id": "e258a260c8056b31",
-     "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-     "url": "https://wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+     "id": "c60e6ba6748f108e",
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+     "published_shanghai": "2026-12-30 05:08",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Hacker Stole Google Gemini AI Code",
+       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
+      },
+      {
+       "source_name": "Engadget",
+       "title": "Google says a hacker stole code from two of its Gemini AI models",
+       "url": "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models"
+      }
+     ],
+     "weekly_score": 1.9429
+    },
+    {
+     "id": "f5e12fbd31b33f74",
+     "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
+     "url": "https://wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
-     "published_shanghai": "2026-12-30 17:31",
+     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+     "published_shanghai": "2026-12-30 19:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1967
+     "weekly_score": 1.1746
     },
     {
      "id": "3b3c14ae9946f34e",
@@ -422,46 +449,20 @@
      "published_shanghai": "2026-12-30 17:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1929
+     "weekly_score": 1.1239
     },
     {
-     "id": "25bb6657b2e4b1f1",
-     "title": "Biggest hedge funds thrive in banner fundraising year for sector",
-     "url": "https://ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "e1ccc6b917259fb6",
+     "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+     "url": "https://marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions.",
-     "published_shanghai": "2026-12-30 13:00",
+     "summary": "January can be a good time for investors to get healthy discounts on quality stocks.",
+     "published_shanghai": "2026-12-30 20:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.091
-    },
-    {
-     "id": "c3ed7dd8a5a333eb",
-     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-     "url": "https://cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers.",
-     "published_shanghai": "2026-12-30 15:50",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0595
-    },
-    {
-     "id": "58819ea8c94a4df2",
-     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-     "url": "https://cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-     "published_shanghai": "2026-12-30 15:49",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0593
+     "weekly_score": 1.0989
     }
    ]
   },
@@ -469,31 +470,36 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 218,
+   "count_7d": 217,
    "items": [
     {
-     "id": "f362635c5315f883",
-     "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
-     "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838",
-     "source_name": "Android Authority",
+     "id": "5301fe912a7748ca",
+     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+     "url": "https://tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "The company says that no user data was accessed.",
-     "published_shanghai": "2026-12-30 14:38",
-     "cluster_count": 3,
+     "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential.",
+     "published_shanghai": "2026-12-30 19:00",
+     "cluster_count": 4,
      "related_links": [
       {
-       "source_name": "9to5Google",
-       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+       "source_name": "France 24",
+       "title": "Hacker copied code for two Gemini AI models, Google says",
+       "url": "https://france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
       },
       {
-       "source_name": "Solidot",
-       "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-       "url": "https://solidot.org/story?sid=86291"
+       "source_name": "The Information",
+       "title": "Hackers Steal Code from Google’s Gemini Models",
+       "url": "https://theinformation.com/briefings/hackers-steal-code-googles-gemini-models"
+      },
+      {
+       "source_name": "Android Authority",
+       "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+       "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
       }
      ],
-     "weekly_score": 2.022
+     "weekly_score": 3.0407
     },
     {
      "id": "ab71ee5031ebadc0",
@@ -512,7 +518,26 @@
        "url": "https://macrumors.com/2026/12/29/apple-working-on-better-under-display-camera"
       }
      ],
-     "weekly_score": 1.5347
+     "weekly_score": 1.447
+    },
+    {
+     "id": "3762f78ad2e3b2ea",
+     "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
+     "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912",
+     "source_name": "Android Authority",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Samsung could finally offer a 200MP tele camera in 2028, several years after rival Android brands first embraced the tech.",
+     "published_shanghai": "2026-12-30 18:57",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+       "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra"
+      }
+     ],
+     "weekly_score": 1.3917
     },
     {
      "id": "5290b11f2773dcba",
@@ -531,7 +556,7 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 1.4219
+     "weekly_score": 1.3459
     },
     {
      "id": "ba075541ea4db31d",
@@ -550,7 +575,7 @@
        "url": "https://macrumors.com/2026/12/29/iphone-18e-camera-control-rumor"
       }
      ],
-     "weekly_score": 1.2321
+     "weekly_score": 1.1677
     },
     {
      "id": "e0a2641891855768",
@@ -569,26 +594,7 @@
        "url": "https://macrumors.com/2026/12/28/airpods-pro-3-storage-bug"
       }
      ],
-     "weekly_score": 1.1665
-    },
-    {
-     "id": "48b5ad272ccceaca",
-     "title": "Google is killing Camera Coach on Pixel phones because not enough people used it",
-     "url": "https://androidauthority.com/google-killing-camera-coach-pixel-phones-3750531",
-     "source_name": "Android Authority",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Camera Coach was introduced alongside the Pixel 10 series, but Google has now decided to ditch it.",
-     "published_shanghai": "2026-12-30 06:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
-       "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach"
-      }
-     ],
-     "weekly_score": 1.1403
+     "weekly_score": 1.1042
     }
    ]
   },
@@ -609,7 +615,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8389
+     "weekly_score": 0.7953
     },
     {
      "id": "bb9ad0313bb54201",
@@ -622,7 +628,7 @@
      "published_shanghai": "2026-12-30 05:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7919
+     "weekly_score": 0.75
     },
     {
      "id": "932224b1fd260ca0",
@@ -635,7 +641,7 @@
      "published_shanghai": "2026-12-30 00:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7094
+     "weekly_score": 0.6739
     },
     {
      "id": "7ff74272ddf89696",
@@ -648,7 +654,7 @@
      "published_shanghai": "2026-12-29 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6968
+     "weekly_score": 0.6622
     },
     {
      "id": "346356adbc3b34dd",
@@ -661,7 +667,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4765
+     "weekly_score": 0.4629
     },
     {
      "id": "6560cbe4223fed89",
@@ -674,7 +680,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4433
+     "weekly_score": 0.4303
     }
    ]
   }
