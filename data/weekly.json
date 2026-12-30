@@ -1,16 +1,35 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 02:31",
- "total_items_7d": 972,
+ "updated_at_shanghai": "2026-12-31 05:28",
+ "total_items_7d": 975,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 215,
+   "count_7d": 213,
    "items": [
+    {
+     "id": "49c312667cd9e4e3",
+     "title": "SpaceX used Anthropic AI to train Grok",
+     "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 7 位 · 324 分 · 221 条讨论。",
+     "published_shanghai": "2026-12-31 02:09",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Engadget",
+       "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+       "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
+      }
+     ],
+     "weekly_score": 2.8874
+    },
     {
      "id": "b612e2aaf432ab3e",
      "title": "Ladybird is now available for Windows",
@@ -18,24 +37,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 371 分 · 140 条讨论。",
+     "summary": "HN 热榜第 1 位 · 677 分 · 314 条讨论。",
      "published_shanghai": "2026-12-31 00:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0836
-    },
-    {
-     "id": "2621724d6d3f1b1a",
-     "title": "How LLMs work, an intuitive and visual guide",
-     "url": "https://jonathanlhuang.com/llms",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 2 位 · 214 分 · 28 条讨论。",
-     "published_shanghai": "2026-12-31 00:38",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.9101
+     "weekly_score": 2.2156
     },
     {
      "id": "1fb256ce62b78d40",
@@ -44,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 32,339 stars · 2,631 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 32,491 stars · 2,631 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2977
+     "weekly_score": 1.2246
     },
     {
      "id": "ec69a2bf50504db9",
@@ -61,7 +67,7 @@
      "published_shanghai": "2026-12-31 00:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2389
+     "weekly_score": 1.1672
     },
     {
      "id": "0d88eaa1830b5f51",
@@ -70,24 +76,24 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 46,551 stars · 487 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "summary": "Python · 46,619 stars · 487 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.213
+     "weekly_score": 1.1446
     },
     {
-     "id": "0a14f87064776ad0",
-     "title": "Top Tech 2027",
-     "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
+     "id": "1d9594aaa21ea4a4",
+     "title": "11 Engineering Milestones to Expect in 2027",
+     "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
      "source_name": "IEEE Spectrum",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "2026 will go down as one of the weirder years in tech.",
-     "published_shanghai": "2026-12-30 21:51",
+     "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades.",
+     "published_shanghai": "2026-12-30 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1816
+     "weekly_score": 1.1397
     }
    ]
   },
@@ -95,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 186,
+   "count_7d": 185,
    "items": [
     {
      "id": "6f68f5d339cdd3fb",
@@ -114,7 +120,7 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.5906
+     "weekly_score": 1.5002
     },
     {
      "id": "5adde4ac32c74854",
@@ -138,20 +144,33 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5396
+     "weekly_score": 1.4702
     },
     {
-     "id": "e8a0a1e4935dcbca",
-     "title": "Predictions 2027: Google Will Buy Instinct",
-     "url": "https://theinformation.com/articles/predictions-2027-google-will-buy-instinct",
+     "id": "d6fc9cae08356277",
+     "title": "I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy",
+     "url": "https://theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Google may have gotten its AI groove back a little with the latest Gemini 4 models, but there’s still an obvious hole in the company’s AI portfolio: a standalone AI agent app that can compete with the helpful.",
-     "published_shanghai": "2026-12-31 00:14",
+     "summary": "I hope your holidays, whatever they may be, were festive and spent with family and friends.",
+     "published_shanghai": "2026-12-31 04:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1449
+     "weekly_score": 1.1841
+    },
+    {
+     "id": "8e469ddbb630854d",
+     "title": "SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation",
+     "url": "https://theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "SpaceX and Tesla shut off employee access to Anthropic’s Claude last month after Anthropic complained about SpaceX engineers covertly distilling Claude to train SpaceX’s Grok model, The New York Times reported.",
+     "published_shanghai": "2026-12-31 02:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1311
     },
     {
      "id": "764379d7f64c7a03",
@@ -164,7 +183,7 @@
      "published_shanghai": "2026-12-30 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1344
+     "weekly_score": 1.0728
     },
     {
      "id": "4b44534b6be56b53",
@@ -177,20 +196,7 @@
      "published_shanghai": "2026-12-30 23:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1278
-    },
-    {
-     "id": "064a8895720880e1",
-     "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
-     "url": "https://eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers",
-     "source_name": "EE Times",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline.",
-     "published_shanghai": "2026-12-30 19:03",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1174
+     "weekly_score": 1.0628
     }
    ]
   },
@@ -198,7 +204,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 235,
+   "count_7d": 238,
    "items": [
     {
      "id": "f125990c7f055bc2",
@@ -209,7 +215,7 @@
      "kind": "article",
      "summary": "But only if he’s willing to give up on toppling the government.",
      "published_shanghai": "2026-12-31 00:23",
-     "cluster_count": 10,
+     "cluster_count": 9,
      "related_links": [
       {
        "source_name": "NYT World",
@@ -232,31 +238,31 @@
        "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
       }
      ],
-     "weekly_score": 15.4027
+     "weekly_score": 12.0903
     },
     {
-     "id": "5a62b4d20b6c47a8",
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "url": "https://bbc.co.uk/news/articles/cm4gg0113lwwo",
+     "id": "e6d63f4928f517bd",
+     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "url": "https://bbc.co.uk/news/articles/c6877pgrel7jo",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-     "published_shanghai": "2026-12-31 01:46",
+     "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+     "published_shanghai": "2026-12-30 23:32",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire"
+       "source_name": "MacRumors",
+       "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
+       "url": "https://macrumors.com/2026/12/30/meta-ai-chief-ai-comments"
       },
       {
-       "source_name": "France 24",
-       "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-       "url": "https://france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
+       "source_name": "Engadget",
+       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+       "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 2.8242
+     "weekly_score": 2.5416
     },
     {
      "id": "3dc61393d2397a4d",
@@ -275,45 +281,26 @@
        "url": "https://bbc.co.uk/news/articles/c5y448l1mv9ko"
       }
      ],
-     "weekly_score": 1.8888
+     "weekly_score": 1.7781
     },
     {
-     "id": "e6d63f4928f517bd",
-     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-     "url": "https://bbc.co.uk/news/articles/c6877pgrel7jo",
-     "source_name": "BBC World",
+     "id": "8b515ec42594c35a",
+     "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
+     "url": "https://nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-     "published_shanghai": "2026-12-30 23:32",
+     "summary": "President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.",
+     "published_shanghai": "2026-12-31 05:21",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Engadget",
-       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-       "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
+       "source_name": "Al Jazeera",
+       "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia"
       }
      ],
-     "weekly_score": 1.8037
-    },
-    {
-     "id": "c09cd16139839e5c",
-     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-     "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models.",
-     "published_shanghai": "2026-12-31 01:58",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Foreign Policy",
-       "title": "What Trump’s Cuba Attack Means for 2027",
-       "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027"
-      }
-     ],
-     "weekly_score": 1.7386
+     "weekly_score": 1.7542
     },
     {
      "id": "2df9a34f34040170",
@@ -332,7 +319,26 @@
        "url": "https://wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
       }
      ],
-     "weekly_score": 1.6919
+     "weekly_score": 1.5967
+    },
+    {
+     "id": "8da341c0a0812737",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+     "published_shanghai": "2026-12-30 18:47",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+      }
+     ],
+     "weekly_score": 1.5492
     }
    ]
   },
@@ -340,32 +346,8 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 109,
+   "count_7d": 113,
    "items": [
-    {
-     "id": "e5aa72f3be4a1cfa",
-     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
-     "url": "https://cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
-     "published_shanghai": "2026-12-31 00:18",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
-       "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
-      },
-      {
-       "source_name": "Investing.com News",
-       "title": "Kering CEO de Meo apologises after calling Gucci’s top clients ’crazies’",
-       "url": "https://investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121"
-      }
-     ],
-     "weekly_score": 2.5112
-    },
     {
      "id": "5ea4a2cf2c4391b3",
      "title": "Financial Services Roundup: Market Talk",
@@ -383,7 +365,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7741
+     "weekly_score": 1.6703
     },
     {
      "id": "2273493f6f77069f",
@@ -402,46 +384,65 @@
        "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
       }
      ],
-     "weekly_score": 1.6897
+     "weekly_score": 1.5914
     },
     {
-     "id": "60e0cef6b6c41d82",
-     "title": "How the Democrats Plan to Level Their Sights on Wall Street",
-     "url": "https://wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+     "id": "e5aa72f3be4a1cfa",
+     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+     "url": "https://cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
+     "published_shanghai": "2026-12-31 00:18",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+       "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
+      }
+     ],
+     "weekly_score": 1.5822
+    },
+    {
+     "id": "52425f7e7b29876c",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+     "source_name": "美联储新闻稿",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026.",
+     "published_shanghai": "2026-12-31 03:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2354
+    },
+    {
+     "id": "575aa9d2f7bff5ff",
+     "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+     "url": "https://wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
-     "published_shanghai": "2026-12-31 00:29",
+     "summary": "U.S. stocks fell sharply after the Federal Reserve’s latest meeting minutes confirmed expectations of more interest rate hikes in the new year.",
+     "published_shanghai": "2026-12-31 05:23",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1504
+     "weekly_score": 1.1979
     },
     {
-     "id": "d3c63c076d0b9c19",
-     "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
-     "url": "https://ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "897b604baedc9016",
+     "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+     "url": "https://marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’.",
-     "published_shanghai": "2026-12-30 23:36",
+     "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain.",
+     "published_shanghai": "2026-12-31 04:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.13
-    },
-    {
-     "id": "fea57763b19cd19e",
-     "title": "Documentaries in 2026: you can see everything and still learn nothing",
-     "url": "https://ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve.",
-     "published_shanghai": "2026-12-30 22:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0938
+     "weekly_score": 1.0748
     }
    ]
   },
@@ -449,7 +450,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 215,
+   "count_7d": 213,
    "items": [
     {
      "id": "c4e853704fb4e415",
@@ -473,7 +474,31 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 2.4198
+     "weekly_score": 2.2815
+    },
+    {
+     "id": "51e32ad56f3b1e35",
+     "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera",
+     "url": "https://gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Recent leaks suggest the upcoming Galaxy S27 Ultra could drop its 3x telephoto while offering only a small improvement to the 5x zoom camera.",
+     "published_shanghai": "2026-12-31 03:09",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
+       "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report"
+      },
+      {
+       "source_name": "Android Authority",
+       "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
+       "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
+      }
+     ],
+     "weekly_score": 2.2785
     },
     {
      "id": "5301fe912a7748ca",
@@ -497,7 +522,7 @@
        "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
       }
      ],
-     "weekly_score": 1.8468
+     "weekly_score": 1.7442
     },
     {
      "id": "f00382291574e53e",
@@ -516,45 +541,7 @@
        "url": "https://macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller"
       }
      ],
-     "weekly_score": 1.5654
-    },
-    {
-     "id": "6f5feca4c3e522a9",
-     "title": "New Apple Accounts in California now come with age checks",
-     "url": "https://gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple already added age verification in the UK earlier this year, and now a similar system is arriving in California.",
-     "published_shanghai": "2026-12-30 22:44",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Mac",
-       "title": "Apple rolls out age confirmation for new Apple Accounts in California",
-       "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california"
-      }
-     ],
-     "weekly_score": 1.4787
-    },
-    {
-     "id": "15a6fe8cfd839a20",
-     "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
-     "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report",
-     "source_name": "9to5Google",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "With a downgrade set to be followed by another downgrade, Samsung is rumored to finally improve its telephoto camera on the Galaxy S28 Ultra.",
-     "published_shanghai": "2026-12-31 00:35",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Android Authority",
-       "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
-       "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
-      }
-     ],
-     "weekly_score": 1.3821
+     "weekly_score": 1.4739
     },
     {
      "id": "6fd7b356ce3eb2ce",
@@ -573,7 +560,20 @@
        "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
       }
      ],
-     "weekly_score": 1.3494
+     "weekly_score": 1.2715
+    },
+    {
+     "id": "2405ae9b1c6fa789",
+     "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+     "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+     "published_shanghai": "2026-12-31 05:07",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0924
     }
    ]
   },
@@ -581,8 +581,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 12,
+   "count_7d": 13,
    "items": [
+    {
+     "id": "4247675b4111c1c2",
+     "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+     "url": "https://www.youtube.com/watch?v=jCzAQb0EQgE",
+     "source_name": "All-In Podcast",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…",
+     "published_shanghai": "2026-12-31 04:26",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9791
+    },
     {
      "id": "a6288964721bdac5",
      "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
@@ -594,7 +607,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7157
+     "weekly_score": 0.6811
     },
     {
      "id": "bb9ad0313bb54201",
@@ -607,7 +620,7 @@
      "published_shanghai": "2026-12-30 05:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6735
+     "weekly_score": 0.6403
     },
     {
      "id": "346356adbc3b34dd",
@@ -620,7 +633,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.438
+     "weekly_score": 0.4271
     },
     {
      "id": "6560cbe4223fed89",
@@ -633,7 +646,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4066
+     "weekly_score": 0.3962
     },
     {
      "id": "b5d12443b1b6f650",
@@ -646,20 +659,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3966
-    },
-    {
-     "id": "88ea5b94b66b2f0c",
-     "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
-     "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
-     "source_name": "SemiAnalysis",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is \"yeah, that's a given.\" Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to…",
-     "published_shanghai": "2026-12-25 04:31",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3174
+     "weekly_score": 0.3871
     }
    ]
   }
