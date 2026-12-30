@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-30 14:47",
- "total_items_7d": 1006,
+ "updated_at_shanghai": "2026-12-30 17:39",
+ "total_items_7d": 994,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 214,
+   "count_7d": 211,
    "items": [
     {
      "id": "8aff43deddcae3a8",
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 976 分 · 399 条讨论。",
+     "summary": "HN 热榜第 3 位 · 1113 分 · 471 条讨论。",
      "published_shanghai": "2026-12-30 04:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.1849
+     "weekly_score": 2.0253
     },
     {
      "id": "618d0472d9d5e227",
@@ -31,11 +31,17 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 94 分 · 18 条讨论。",
+     "summary": "HN 热榜第 38 位 · 140 分 · 27 条讨论。",
      "published_shanghai": "2026-12-30 12:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.7754
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "France's National Assembly website down after cyberattack",
+       "url": "https://france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack"
+      }
+     ],
+     "weekly_score": 1.9821
     },
     {
      "id": "d4a64f601ffd52ef",
@@ -48,7 +54,20 @@
      "published_shanghai": "2026-12-30 05:40",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1659
+     "weekly_score": 1.1027
+    },
+    {
+     "id": "72a0c3da1962e83d",
+     "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
+     "url": "https://infoq.cn/article/eUWaqIfApBLcBNB44exF",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构。",
+     "published_shanghai": "2026-12-30 18:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1
     },
     {
      "id": "7134212832579ddf",
@@ -61,33 +80,20 @@
      "published_shanghai": "2026-12-30 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0285
+     "weekly_score": 0.9741
     },
     {
-     "id": "76608378b6647553",
-     "title": "mattpocock/skills",
-     "url": "https://github.com/mattpocock/skills",
-     "source_name": "GitHub Trending",
+     "id": "86b12a1329d23ca1",
+     "title": "一张照片、一段声音，YiMu v1 让数字人实时响应文字指令",
+     "url": "https://oschina.net/doc/882",
+     "source_name": "开源中国 OSChina",
      "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Shell · 361,281 stars · 1,134 stars today Skills for Real Engineers.",
-     "published_shanghai": "2026-12-29 20:38",
+     "kind": "article",
+     "summary": "数字人说话时需要拿起桌上的物品，听对方讲话时又要停下并保持自然姿态。",
+     "published_shanghai": "2026-12-30 17:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.887
-    },
-    {
-     "id": "bc813d5f7a8ce83f",
-     "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-     "url": "https://arxiv.org/abs/2612.45468",
-     "source_name": "arXiv cs.AI",
-     "category": "tech_ai",
-     "kind": "paper",
-     "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions.",
-     "published_shanghai": "2026-12-30 13:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.868
+     "weekly_score": 0.8894
     }
    ]
   },
@@ -95,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 203,
+   "count_7d": 199,
    "items": [
     {
      "id": "5adde4ac32c74854",
@@ -119,7 +125,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.8808
+     "weekly_score": 1.786
     },
     {
      "id": "1aadeff92a61959f",
@@ -138,7 +144,33 @@
        "url": "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
       }
      ],
-     "weekly_score": 1.7633
+     "weekly_score": 1.6642
+    },
+    {
+     "id": "764379d7f64c7a03",
+     "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+     "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed",
+     "source_name": "Semiconductor Engineering",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027.",
+     "published_shanghai": "2026-12-30 16:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.3536
+    },
+    {
+     "id": "a62d9597af77694e",
+     "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+     "url": "https://datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant",
+     "source_name": "Data Center Dynamics",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Environmental groups voice concern over turbines' portable status.",
+     "published_shanghai": "2026-12-30 16:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.16
     },
     {
      "id": "71d9261f11c9deff",
@@ -151,7 +183,7 @@
      "published_shanghai": "2026-12-30 14:39",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1978
+     "weekly_score": 1.1283
     },
     {
      "id": "f20b71199771d488",
@@ -170,33 +202,7 @@
        "url": "https://eenewseurope.com/en/sk-hynix-accelerates-hbm4e-mass-production-for-ai"
       }
      ],
-     "weekly_score": 1.1603
-    },
-    {
-     "id": "4c1ae1b22b38412e",
-     "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
-     "url": "https://servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node",
-     "source_name": "ServeTheHome",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node.",
-     "published_shanghai": "2026-12-30 12:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1559
-    },
-    {
-     "id": "94fd555cdeb5e89b",
-     "title": "纬钛发布全球首款视触觉数采手套",
-     "url": "https://36kr.com/newsflashes/4134355891267337",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "12月30日，纬钛机器人正式发布全球首款视触觉数据采集手套 VT-TacGlove，搭载全球��薄的可穿戴指尖视触觉传感器。",
-     "published_shanghai": "2026-12-30 14:44",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0997
+     "weekly_score": 1.1075
     }
    ]
   },
@@ -204,7 +210,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 241,
+   "count_7d": 236,
    "items": [
     {
      "id": "2955e5ce12be6ed5",
@@ -215,8 +221,13 @@
      "kind": "article",
      "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
      "published_shanghai": "2026-12-30 14:03",
-     "cluster_count": 5,
+     "cluster_count": 6,
      "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Hacker copied code for two Gemini AI models, Google says",
+       "url": "https://france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
+      },
       {
        "source_name": "CNBC Top News",
        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -231,14 +242,38 @@
        "source_name": "MacRumors",
        "title": "Hacker Stole Google Gemini AI Code",
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "Google says a hacker stole code from two of its Gemini AI models",
-       "url": "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models"
       }
      ],
-     "weekly_score": 4.9949
+     "weekly_score": 6.5556
+    },
+    {
+     "id": "06c19b8819a2c0a0",
+     "title": "China warns Mongolia over 11-year-old’s elevation as Buddhist leader",
+     "url": "https://ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "American-born child was recognised by Dalai Lama in 2023 as 10th reincarnation in Tibetan spiritual tradition.",
+     "published_shanghai": "2026-12-30 12:32",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+       "url": "https://bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+       "url": "https://npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+      }
+     ],
+     "weekly_score": 3.7701
     },
     {
      "id": "8ae335ccf2c92b93",
@@ -252,9 +287,14 @@
      "cluster_count": 4,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-       "url": "https://aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+       "source_name": "The Guardian World",
+       "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+       "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+      },
+      {
+       "source_name": "Financial Times",
+       "title": "Trump says US in ‘extremely good talks’ with Cuba",
+       "url": "https://ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1"
       },
       {
        "source_name": "France 24",
@@ -262,31 +302,31 @@
        "url": "https://france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
       }
      ],
-     "weekly_score": 3.873
+     "weekly_score": 3.65
     },
     {
-     "id": "06c19b8819a2c0a0",
-     "title": "China warns Mongolia over 11-year-old’s elevation as Buddhist leader",
-     "url": "https://ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "978b3950a52fa269",
+     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+     "url": "https://bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "American-born child was recognised by Dalai Lama in 2023 as 10th reincarnation in Tibetan spiritual tradition.",
-     "published_shanghai": "2026-12-30 12:32",
+     "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+     "published_shanghai": "2026-12-30 15:34",
      "cluster_count": 3,
      "related_links": [
       {
-       "source_name": "BBC World",
-       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-       "url": "https://bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+       "source_name": "Al Jazeera",
+       "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+       "url": "https://aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
       },
       {
-       "source_name": "NPR World",
-       "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-       "url": "https://npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+       "source_name": "Foreign Policy",
+       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
+       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
       }
      ],
-     "weekly_score": 2.74
+     "weekly_score": 2.7476
     },
     {
      "id": "ec34d75224d8a3cb",
@@ -310,45 +350,26 @@
        "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
       }
      ],
-     "weekly_score": 2.1799
+     "weekly_score": 2.0621
     },
     {
-     "id": "67016435dfd0dcf0",
-     "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-     "url": "https://nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-     "source_name": "NYT World",
+     "id": "b31d173789eaf06d",
+     "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+     "url": "https://theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+     "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat.",
-     "published_shanghai": "2026-12-30 10:59",
+     "summary": "Early screenings cancelled after a costume designer cited the.",
+     "published_shanghai": "2026-12-30 13:40",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Foreign Policy",
-       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
-       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
+       "source_name": "Al Jazeera",
+       "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+       "url": "https://aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row"
       }
      ],
-     "weekly_score": 1.6273
-    },
-    {
-     "id": "5fb2ca2a969bd92a",
-     "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
-     "url": "https://wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
-     "source_name": "WSJ World News",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The U.S. attack is the latest and most significant challenge to unlocking a deal with the island’s communist leadership.",
-     "published_shanghai": "2026-12-30 10:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Foreign Policy",
-       "title": "What Trump Really Wants From Cuba",
-       "url": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana"
-      }
-     ],
-     "weekly_score": 1.5953
+     "weekly_score": 1.6207
     }
    ]
   },
@@ -359,36 +380,49 @@
    "count_7d": 116,
    "items": [
     {
-     "id": "01676fe1ac8baf8a",
-     "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-     "url": "https://cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-     "published_shanghai": "2026-12-30 13:31",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "U.S. stock futures tick higher ahead of Fed minutes",
-       "url": "https://investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
-      }
-     ],
-     "weekly_score": 1.7143
-    },
-    {
-     "id": "eab4c1009b9a9377",
-     "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
-     "url": "https://wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+     "id": "ca3b6e93f638db92",
+     "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+     "url": "https://wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Asian stocks were mixed in holiday-thinned trade as investors await the Federal Reserve’s latest meeting minutes for hints about its next move.",
-     "published_shanghai": "2026-12-30 14:09",
+     "summary": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
+     "published_shanghai": "2026-12-30 17:36",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+       "url": "https://cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+      }
+     ],
+     "weekly_score": 1.916
+    },
+    {
+     "id": "e258a260c8056b31",
+     "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+     "url": "https://wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
+     "published_shanghai": "2026-12-30 17:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1851
+     "weekly_score": 1.1967
+    },
+    {
+     "id": "3b3c14ae9946f34e",
+     "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+     "url": "https://ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers.",
+     "published_shanghai": "2026-12-30 17:21",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1929
     },
     {
      "id": "25bb6657b2e4b1f1",
@@ -401,46 +435,33 @@
      "published_shanghai": "2026-12-30 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1574
+     "weekly_score": 1.091
     },
     {
-     "id": "f5495c0170bf432e",
-     "title": "Data centres are the Mundaneums of the modern age",
-     "url": "https://ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Then as now, cataloguing the world’s knowledge requires consent from local communities.",
-     "published_shanghai": "2026-12-30 13:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1573
-    },
-    {
-     "id": "a74e2c13e3ca4aa9",
-     "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-     "url": "https://cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+     "id": "c3ed7dd8a5a333eb",
+     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+     "url": "https://cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-     "published_shanghai": "2026-12-30 14:44",
+     "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers.",
+     "published_shanghai": "2026-12-30 15:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0998
+     "weekly_score": 1.0595
     },
     {
-     "id": "0dc560f56af1e9f8",
-     "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
-     "url": "https://wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
+     "id": "58819ea8c94a4df2",
+     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+     "url": "https://cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele.",
-     "published_shanghai": "2026-12-30 10:00",
+     "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+     "published_shanghai": "2026-12-30 15:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0888
+     "weekly_score": 1.0593
     }
    ]
   },
@@ -448,7 +469,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 219,
+   "count_7d": 218,
    "items": [
     {
      "id": "f362635c5315f883",
@@ -472,7 +493,26 @@
        "url": "https://solidot.org/story?sid=86291"
       }
      ],
-     "weekly_score": 2.1464
+     "weekly_score": 2.022
+    },
+    {
+     "id": "ab71ee5031ebadc0",
+     "title": "Apple reportedly working on an improved under-display camera for future iPhones",
+     "url": "https://gsmarena.com/apple_reportedly_working_on_an_improved_underdisplay_camera_for_future_iphones-news-76108.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Apple's first foldable, the iPhone Duo, became the first iPhone to feature an under-display selfie camera.",
+     "published_shanghai": "2026-12-30 15:41",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Apple Working on Better Under-Display Camera for iPhone",
+       "url": "https://macrumors.com/2026/12/29/apple-working-on-better-under-display-camera"
+      }
+     ],
+     "weekly_score": 1.5347
     },
     {
      "id": "5290b11f2773dcba",
@@ -491,7 +531,7 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 1.5042
+     "weekly_score": 1.4219
     },
     {
      "id": "ba075541ea4db31d",
@@ -510,7 +550,7 @@
        "url": "https://macrumors.com/2026/12/29/iphone-18e-camera-control-rumor"
       }
      ],
-     "weekly_score": 1.3018
+     "weekly_score": 1.2321
     },
     {
      "id": "e0a2641891855768",
@@ -529,7 +569,7 @@
        "url": "https://macrumors.com/2026/12/28/airpods-pro-3-storage-bug"
       }
      ],
-     "weekly_score": 1.2344
+     "weekly_score": 1.1665
     },
     {
      "id": "48b5ad272ccceaca",
@@ -548,20 +588,7 @@
        "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach"
       }
      ],
-     "weekly_score": 1.206
-    },
-    {
-     "id": "0b6a5e0fceba2bb7",
-     "title": "Read Hackaday on RetroCampus BBS",
-     "url": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "This isn’t new but possibly overlooked and just plain retro fun — Hackaday appears as one of the options under the “International News” section of the RetroCampus BBS.",
-     "published_shanghai": "2026-12-30 14:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9847
+     "weekly_score": 1.1403
     }
    ]
   },
@@ -569,7 +596,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 13,
+   "count_7d": 14,
    "items": [
     {
      "id": "a6288964721bdac5",
@@ -578,11 +605,37 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.",
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7533
+     "weekly_score": 0.8389
+    },
+    {
+     "id": "bb9ad0313bb54201",
+     "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+     "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+     "source_name": "Latent Space",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "A voice agent says goodbye. You say goodbye. Who hangs up? That tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hultman Kramer (@kwindla), Daily cofounder, Pipecat creator and Head of Open Source at Deepgram, joins swyx to explain how he tests a whole phone call, what…",
+     "published_shanghai": "2026-12-30 05:56",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.7919
+    },
+    {
+     "id": "932224b1fd260ca0",
+     "title": "The World’s New Longest Flight",
+     "url": "https://www.youtube.com/watch?v=CuWzr9_h_6E",
+     "source_name": "Wendover Productions",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Click this link https://boot.dev/?promo=WENDOVER and use my code WENDOVER to get 25% off your first payment for boot.dev Instagram: http://Instagram.com/sam.from.wendover Twitter: http://www.Twitter.com/WendoverPro Sponsorship Enquiries: wendover@standard.tv Other emails: sam@wendover.productions Reddit…",
+     "published_shanghai": "2026-12-30 00:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.7094
     },
     {
      "id": "7ff74272ddf89696",
@@ -595,20 +648,20 @@
      "published_shanghai": "2026-12-29 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7343
+     "weekly_score": 0.6968
     },
     {
-     "id": "932224b1fd260ca0",
-     "title": "The World’s New Longest Flight",
-     "url": "https://www.youtube.com/watch?v=CuWzr9_h_6E",
-     "source_name": "Wendover Productions",
+     "id": "346356adbc3b34dd",
+     "title": "Looking Back at 2026",
+     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
+     "source_name": "Asianometry",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
-     "published_shanghai": "2026-12-30 00:00",
+     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
+     "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6358
+     "weekly_score": 0.4765
     },
     {
      "id": "6560cbe4223fed89",
@@ -621,33 +674,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4574
-    },
-    {
-     "id": "346356adbc3b34dd",
-     "title": "Looking Back at 2026",
-     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
-     "source_name": "Asianometry",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "",
-     "published_shanghai": "2026-12-28 07:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.4176
-    },
-    {
-     "id": "b5d12443b1b6f650",
-     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
-     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "",
-     "published_shanghai": "2026-12-28 05:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3771
+     "weekly_score": 0.4433
     }
    ]
   }

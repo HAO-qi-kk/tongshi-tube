@@ -1,30 +1,30 @@
 {
- "generated_at_utc": "2026-12-30T06:44:59Z",
- "generated_at_shanghai": "2026-12-30 14:44",
+ "generated_at_utc": "2026-12-30T09:39:00Z",
+ "generated_at_shanghai": "2026-12-30 17:39",
  "timezone": "Asia/Shanghai (UTC+8)",
  "summary": {
   "source_count": 138,
-  "ok": 102,
-  "not_modified": 34,
-  "cached_fallback": 2,
+  "ok": 100,
+  "not_modified": 35,
+  "cached_fallback": 3,
   "error": 0,
-  "healthy": 136,
-  "success_rate": 0.9855,
-  "avg_latency_ms": 1905,
-  "elapsed_seconds": 148.8,
+  "healthy": 135,
+  "success_rate": 0.9783,
+  "avg_latency_ms": 752,
+  "elapsed_seconds": 28.1,
   "by_category": {
    "tech_ai": {
     "total": 31,
-    "ok": 21,
-    "not_modified": 10,
+    "ok": 19,
+    "not_modified": 12,
     "cached_fallback": 0,
     "error": 0
    },
    "vc_hardtech": {
     "total": 29,
-    "ok": 17,
-    "not_modified": 10,
-    "cached_fallback": 2,
+    "ok": 15,
+    "not_modified": 11,
+    "cached_fallback": 3,
     "error": 0
    },
    "geopolitics": {
@@ -36,15 +36,15 @@
    },
    "markets_macro": {
     "total": 17,
-    "ok": 10,
-    "not_modified": 7,
+    "ok": 11,
+    "not_modified": 6,
     "cached_fallback": 0,
     "error": 0
    },
    "gadgets_mobile": {
     "total": 13,
-    "ok": 8,
-    "not_modified": 5,
+    "ok": 9,
+    "not_modified": 4,
     "cached_fallback": 0,
     "error": 0
    },
@@ -57,6 +57,13 @@
    }
   },
   "problem_sources": [
+   {
+    "id": "tmtpost",
+    "name": "钛媒体",
+    "status": "cached_fallback",
+    "http_status": 200,
+    "error": "ValueError: feed 中没有条目"
+   },
    {
     "id": "leiphone",
     "name": "雷峰网",
@@ -72,21 +79,21 @@
     "error": "HTTP 403"
    }
   ],
-  "item_count": 1552,
-  "video_count": 70,
+  "item_count": 1541,
+  "video_count": 57,
   "duplicates_removed": 14,
-  "duration_known": 70,
-  "filtered_shorts": 14,
-  "filtered_low_quality": 2,
-  "filtered_low_engagement": 83,
+  "duration_known": 57,
+  "filtered_shorts": 94,
+  "filtered_low_quality": 3,
+  "filtered_low_engagement": 77,
   "filtered_unverified_engagement": 0,
-  "filtered_low_engagement_articles": 38,
+  "filtered_low_engagement_articles": 39,
   "filtered_deals_promo": 9,
   "filtered_low_quality_articles": 1,
-  "filtered_low_engagement_hn": 7,
+  "filtered_low_engagement_hn": 8,
   "filtered_low_engagement_github": 0,
   "filtered_low_engagement_hf": 31,
-  "corroborated_multi_source": 26,
+  "corroborated_multi_source": 30,
   "engagement_rules": {
    "hn": {
     "score_min": 80,
@@ -105,44 +112,44 @@
     "fresh_upvotes_min": 5
    }
   },
-  "videos_with_likes": 58,
+  "videos_with_likes": 57,
   "youtube_via": {
-   "yt_UCbfYPyITQ-7l4upoX8nvctg": "channel_page",
-   "yt_UCZHmQk67mSJgfCCTn7xBfew": "channel_page",
-   "yt_UCYO_jab_esuFRV4b17AJtAw": "channel_page",
-   "yt_UCNJ1Ymd5yFuUPtn21xtRbbw": "channel_page",
-   "yt_UCMLtBahI5DMrt0NPvDSoIRQ": "channel_page",
-   "yt_UCxBcwypKK-W3GHd_RZ9FZrQ": "channel_page",
-   "yt_UCXl4i9dYBrFOabk0xGmbkRA": "channel_page",
-   "yt_UC1LpsuAUaKoMzzJSEt5WImw": "channel_page",
+   "yt_UCbfYPyITQ-7l4upoX8nvctg": "rss",
+   "yt_UCZHmQk67mSJgfCCTn7xBfew": "rss",
+   "yt_UCYO_jab_esuFRV4b17AJtAw": "rss",
+   "yt_UCNJ1Ymd5yFuUPtn21xtRbbw": "rss",
+   "yt_UCMLtBahI5DMrt0NPvDSoIRQ": "rss",
+   "yt_UCxBcwypKK-W3GHd_RZ9FZrQ": "rss",
+   "yt_UCXl4i9dYBrFOabk0xGmbkRA": "rss",
+   "yt_UC1LpsuAUaKoMzzJSEt5WImw": "rss",
    "yt_UCdp4_l1vPmpN-gDbUwhaRUQ": "rss",
    "yt_UCR1IuLEqb6UEA_zQ81kwXfg": "rss",
-   "yt_UCORX3Cl7ByidjEgzSCgv9Yw": "channel_page",
-   "yt_UCmMwHbw2j8LfvTKVh3O7Vdw": "channel_page",
-   "yt_UCf_KhBXw5TIV0A7butjgFhg": "channel_page",
+   "yt_UCORX3Cl7ByidjEgzSCgv9Yw": "rss",
+   "yt_UCmMwHbw2j8LfvTKVh3O7Vdw": "rss",
+   "yt_UCf_KhBXw5TIV0A7butjgFhg": "rss",
    "yt_UCASM0cgfkJxQ1ICmRilfHLw": "rss",
-   "yt_UCFCEuCsyWP0YkP3CZ3Mr01Q": "channel_page",
-   "yt_UCDXTQ8nWmx_EhZ2v-kp7QxA": "channel_page",
-   "yt_UCESLZhusAkFfsNsApnjF_Cg": "channel_page",
-   "yt_UCyFqFYfTW2VoIQKylJ04Rtw": "channel_page",
-   "yt_UC9cn0TuPq4dnbTY-CBsm8XA": "channel_page",
+   "yt_UCFCEuCsyWP0YkP3CZ3Mr01Q": "rss",
+   "yt_UCDXTQ8nWmx_EhZ2v-kp7QxA": "rss",
+   "yt_UCESLZhusAkFfsNsApnjF_Cg": "rss",
+   "yt_UCyFqFYfTW2VoIQKylJ04Rtw": "rss",
+   "yt_UC9cn0TuPq4dnbTY-CBsm8XA": "rss",
    "yt_UCcefcZRL2oaA_uBNeo5UOWg": "rss",
-   "yt_UChIs72whgZI9w6d6FhwGGHA": "channel_page",
-   "yt_UCR-DXc1voovS8nhAvccRZhg": "channel_page",
-   "yt_UC2DjFE7Xf11URZqWBigcVOQ": "channel_page",
-   "yt_UCS0N5baNlQWJCUrhCEo8WlA": "channel_page",
-   "yt_UC6mIxFTvXkWQVEHPsEdflzQ": "channel_page",
-   "yt_UCwnKziETDbHJtx78nIkfYug": "channel_page",
-   "yt_UC9RM-iSvTu1uPJb8X5yp3EQ": "channel_page",
-   "yt_UC0p5jTq6Xx_DosDFxVXnWaQ": "channel_page",
+   "yt_UChIs72whgZI9w6d6FhwGGHA": "rss",
+   "yt_UCR-DXc1voovS8nhAvccRZhg": "rss",
+   "yt_UC2DjFE7Xf11URZqWBigcVOQ": "rss",
+   "yt_UCS0N5baNlQWJCUrhCEo8WlA": "rss",
+   "yt_UC6mIxFTvXkWQVEHPsEdflzQ": "rss",
+   "yt_UCwnKziETDbHJtx78nIkfYug": "rss",
+   "yt_UC9RM-iSvTu1uPJb8X5yp3EQ": "rss",
+   "yt_UC0p5jTq6Xx_DosDFxVXnWaQ": "rss",
    "yt_UCmGSJVG3mCRXVOP4yZrU1Dw": "rss",
-   "yt_UCC3ehuUksTyQ7bbjGntmx3Q": "channel_page",
-   "yt_UCBr2W3nb0jPSnommNbbpMAw": "channel_page",
-   "yt_UC4dtpugIYK56S_7btf5a-iQ": "channel_page",
-   "yt_UC5mVFJf71Ax6TJZcbmTnilw": "channel_page",
-   "yt_UC-waTmT_lw0oPDAJtlL_KXA": "channel_page",
-   "yt_UCilwQlk62k1z7aUEZPOB6yw": "channel_page",
-   "yt_UCeUJO1H3TEXu2syfAAPjYKQ": "channel_page"
+   "yt_UCC3ehuUksTyQ7bbjGntmx3Q": "rss",
+   "yt_UCBr2W3nb0jPSnommNbbpMAw": "rss",
+   "yt_UC4dtpugIYK56S_7btf5a-iQ": "rss",
+   "yt_UC5mVFJf71Ax6TJZcbmTnilw": "rss",
+   "yt_UC-waTmT_lw0oPDAJtlL_KXA": "rss",
+   "yt_UCilwQlk62k1z7aUEZPOB6yw": "rss",
+   "yt_UCeUJO1H3TEXu2syfAAPjYKQ": "rss"
   }
  },
  "sources": [
@@ -154,7 +161,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 141,
+   "latency_ms": 156,
    "item_count": 25,
    "attempts": 1,
    "from_cache": true
@@ -167,7 +174,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 136,
+   "latency_ms": 147,
    "item_count": 25,
    "attempts": 1,
    "from_cache": true
@@ -180,7 +187,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 92,
+   "latency_ms": 81,
    "item_count": 25,
    "attempts": 1,
    "from_cache": false
@@ -193,7 +200,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 102,
+   "latency_ms": 106,
    "item_count": 20,
    "attempts": 1,
    "from_cache": true
@@ -206,7 +213,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 112,
+   "latency_ms": 110,
    "item_count": 20,
    "attempts": 1,
    "from_cache": true
@@ -219,7 +226,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 1117,
+   "latency_ms": 1146,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -232,7 +239,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 133,
+   "latency_ms": 152,
    "item_count": 7,
    "attempts": 1,
    "from_cache": false
@@ -245,7 +252,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 88,
+   "latency_ms": 99,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -255,13 +262,13 @@
    "name": "The Verge",
    "category": "gadgets_mobile",
    "type": "rss",
-   "status": "not_modified",
-   "http_status": 304,
+   "status": "ok",
+   "http_status": 200,
    "error": null,
-   "latency_ms": 86,
+   "latency_ms": 117,
    "item_count": 10,
    "attempts": 1,
-   "from_cache": true
+   "from_cache": false
   },
   {
    "id": "tomshardware",
@@ -271,7 +278,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 172,
+   "latency_ms": 210,
    "item_count": 25,
    "attempts": 1,
    "from_cache": false
@@ -284,7 +291,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 425,
+   "latency_ms": 360,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -297,7 +304,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 933,
+   "latency_ms": 968,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -310,7 +317,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 1032,
+   "latency_ms": 1048,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -323,7 +330,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 187,
+   "latency_ms": 190,
    "item_count": 25,
    "attempts": 1,
    "from_cache": false
@@ -336,7 +343,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 236,
+   "latency_ms": 127,
    "item_count": 28,
    "attempts": 1,
    "from_cache": false
@@ -349,7 +356,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 367,
+   "latency_ms": 347,
    "item_count": 25,
    "attempts": 1,
    "from_cache": false
@@ -362,7 +369,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 93,
+   "latency_ms": 112,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -375,7 +382,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 98,
+   "latency_ms": 89,
    "item_count": 20,
    "attempts": 1,
    "from_cache": true
@@ -388,7 +395,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 246,
+   "latency_ms": 57,
    "item_count": 24,
    "attempts": 1,
    "from_cache": false
@@ -401,7 +408,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 110,
+   "latency_ms": 124,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -414,7 +421,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 190,
+   "latency_ms": 89,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -427,7 +434,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 64,
+   "latency_ms": 153,
    "item_count": 20,
    "attempts": 1,
    "from_cache": true
@@ -440,7 +447,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 41,
+   "latency_ms": 89,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -453,7 +460,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 83,
+   "latency_ms": 84,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -466,7 +473,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 242,
+   "latency_ms": 565,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -479,7 +486,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 185,
+   "latency_ms": 201,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -492,7 +499,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 383,
+   "latency_ms": 1752,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -505,8 +512,8 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 742,
-   "item_count": 9,
+   "latency_ms": 710,
+   "item_count": 10,
    "attempts": 1,
    "from_cache": false
   },
@@ -518,7 +525,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 145,
+   "latency_ms": 144,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -531,7 +538,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 32,
+   "latency_ms": 81,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -544,7 +551,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 113,
+   "latency_ms": 112,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -557,7 +564,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 71,
+   "latency_ms": 101,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -570,7 +577,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 32,
+   "latency_ms": 66,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -580,13 +587,13 @@
    "name": "国际清算银行 BIS 央行讲话",
    "category": "markets_macro",
    "type": "rss",
-   "status": "not_modified",
-   "http_status": 304,
+   "status": "ok",
+   "http_status": 200,
    "error": null,
-   "latency_ms": 2486,
+   "latency_ms": 491,
    "item_count": 15,
    "attempts": 1,
-   "from_cache": true
+   "from_cache": false
   },
   {
    "id": "ecb_press",
@@ -596,7 +603,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 689,
+   "latency_ms": 537,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -609,7 +616,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 188,
+   "latency_ms": 220,
    "item_count": 15,
    "attempts": 1,
    "from_cache": true
@@ -622,7 +629,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 105,
+   "latency_ms": 265,
    "item_count": 12,
    "attempts": 1,
    "from_cache": true
@@ -635,7 +642,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 96,
+   "latency_ms": 219,
    "item_count": 12,
    "attempts": 1,
    "from_cache": true
@@ -648,7 +655,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 301,
+   "latency_ms": 340,
    "item_count": 20,
    "attempts": 1,
    "from_cache": true
@@ -661,7 +668,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 71,
+   "latency_ms": 123,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -674,7 +681,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 52,
+   "latency_ms": 77,
    "item_count": 15,
    "attempts": 1,
    "from_cache": true
@@ -687,7 +694,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 60,
+   "latency_ms": 79,
    "item_count": 20,
    "attempts": 1,
    "from_cache": true
@@ -700,7 +707,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 133,
+   "latency_ms": 166,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -713,7 +720,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 22,
+   "latency_ms": 26,
    "item_count": 15,
    "attempts": 1,
    "from_cache": true
@@ -726,7 +733,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 21,
+   "latency_ms": 82,
    "item_count": 15,
    "attempts": 1,
    "from_cache": true
@@ -739,7 +746,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 141,
+   "latency_ms": 61,
    "item_count": 10,
    "attempts": 1,
    "from_cache": true
@@ -749,39 +756,39 @@
    "name": "arXiv cs.AI",
    "category": "tech_ai",
    "type": "rss",
-   "status": "ok",
-   "http_status": 200,
+   "status": "not_modified",
+   "http_status": 304,
    "error": null,
-   "latency_ms": 295,
+   "latency_ms": 138,
    "item_count": 30,
    "attempts": 1,
-   "from_cache": false
+   "from_cache": true
   },
   {
    "id": "arxiv_cs_ar",
    "name": "arXiv cs.AR",
    "category": "tech_ai",
    "type": "rss",
-   "status": "ok",
-   "http_status": 200,
+   "status": "not_modified",
+   "http_status": 304,
    "error": null,
-   "latency_ms": 200,
+   "latency_ms": 133,
    "item_count": 11,
    "attempts": 1,
-   "from_cache": false
+   "from_cache": true
   },
   {
    "id": "arxiv_cs_lg",
    "name": "arXiv cs.LG",
    "category": "tech_ai",
    "type": "rss",
-   "status": "ok",
-   "http_status": 200,
+   "status": "not_modified",
+   "http_status": 304,
    "error": null,
-   "latency_ms": 249,
+   "latency_ms": 115,
    "item_count": 30,
    "attempts": 1,
-   "from_cache": false
+   "from_cache": true
   },
   {
    "id": "bair_blog",
@@ -791,7 +798,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 350,
+   "latency_ms": 228,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -804,7 +811,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 91,
+   "latency_ms": 83,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -817,7 +824,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 161,
+   "latency_ms": 151,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -830,7 +837,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 1086,
+   "latency_ms": 1111,
    "item_count": 11,
    "attempts": 1,
    "from_cache": false
@@ -843,7 +850,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 257,
+   "latency_ms": 304,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -856,7 +863,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 244,
+   "latency_ms": 209,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -869,7 +876,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 931,
+   "latency_ms": 806,
    "item_count": 40,
    "attempts": 1,
    "from_cache": false
@@ -882,7 +889,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 177,
+   "latency_ms": 137,
    "item_count": 15,
    "attempts": 1,
    "from_cache": true
@@ -895,7 +902,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 244,
+   "latency_ms": 206,
    "item_count": 40,
    "attempts": 1,
    "from_cache": false
@@ -908,7 +915,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 126,
+   "latency_ms": 132,
    "item_count": 20,
    "attempts": 1,
    "from_cache": true
@@ -921,7 +928,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 275,
+   "latency_ms": 307,
    "item_count": 10,
    "attempts": 2,
    "from_cache": true
@@ -934,7 +941,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 1342,
+   "latency_ms": 1096,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -947,7 +954,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 116,
+   "latency_ms": 114,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -960,7 +967,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 200,
+   "latency_ms": 153,
    "item_count": 9,
    "attempts": 1,
    "from_cache": true
@@ -973,7 +980,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 1326,
+   "latency_ms": 1151,
    "item_count": 10,
    "attempts": 1,
    "from_cache": true
@@ -986,7 +993,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 164,
+   "latency_ms": 107,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -999,7 +1006,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 145,
+   "latency_ms": 85,
    "item_count": 15,
    "attempts": 1,
    "from_cache": true
@@ -1012,7 +1019,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 142,
+   "latency_ms": 170,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1025,7 +1032,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 163,
+   "latency_ms": 138,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1038,7 +1045,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 1148,
+   "latency_ms": 1173,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -1051,7 +1058,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 1118,
+   "latency_ms": 1091,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -1064,7 +1071,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 134,
+   "latency_ms": 154,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1077,7 +1084,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 3287,
+   "latency_ms": 2269,
    "item_count": 20,
    "attempts": 1,
    "from_cache": false
@@ -1087,13 +1094,13 @@
    "name": "量子位",
    "category": "tech_ai",
    "type": "rss",
-   "status": "not_modified",
-   "http_status": 304,
+   "status": "ok",
+   "http_status": 200,
    "error": null,
-   "latency_ms": 1378,
+   "latency_ms": 1163,
    "item_count": 10,
    "attempts": 1,
-   "from_cache": true
+   "from_cache": false
   },
   {
    "id": "kr36",
@@ -1103,7 +1110,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 2665,
+   "latency_ms": 1444,
    "item_count": 30,
    "attempts": 1,
    "from_cache": false
@@ -1116,7 +1123,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 176,
+   "latency_ms": 146,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1129,7 +1136,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 103,
+   "latency_ms": 115,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -1142,7 +1149,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 563,
+   "latency_ms": 140,
    "item_count": 6,
    "attempts": 1,
    "from_cache": true
@@ -1168,7 +1175,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 417,
+   "latency_ms": 338,
    "item_count": 10,
    "attempts": 1,
    "from_cache": true
@@ -1181,7 +1188,7 @@
    "status": "cached_fallback",
    "http_status": 403,
    "error": "HTTP 403",
-   "latency_ms": 73,
+   "latency_ms": 91,
    "item_count": 15,
    "attempts": 0,
    "from_cache": true
@@ -1194,7 +1201,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 224,
+   "latency_ms": 205,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1207,7 +1214,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 101,
+   "latency_ms": 70,
    "item_count": 10,
    "attempts": 1,
    "from_cache": true
@@ -1217,13 +1224,13 @@
    "name": "Data Center Dynamics",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "not_modified",
-   "http_status": 304,
+   "status": "ok",
+   "http_status": 200,
    "error": null,
-   "latency_ms": 328,
+   "latency_ms": 370,
    "item_count": 20,
    "attempts": 1,
-   "from_cache": true
+   "from_cache": false
   },
   {
    "id": "datacenterknowledge",
@@ -1233,7 +1240,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 505,
+   "latency_ms": 1341,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1243,13 +1250,13 @@
    "name": "EE News Europe",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "not_modified",
-   "http_status": 304,
+   "status": "ok",
+   "http_status": 200,
    "error": null,
-   "latency_ms": 1303,
+   "latency_ms": 1489,
    "item_count": 10,
    "attempts": 1,
-   "from_cache": true
+   "from_cache": false
   },
   {
    "id": "eetimes",
@@ -1259,7 +1266,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 146,
+   "latency_ms": 215,
    "item_count": 10,
    "attempts": 1,
    "from_cache": true
@@ -1272,7 +1279,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 904,
+   "latency_ms": 988,
    "item_count": 10,
    "attempts": 1,
    "from_cache": false
@@ -1285,7 +1292,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 135,
+   "latency_ms": 124,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1298,7 +1305,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 206,
+   "latency_ms": 127,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1311,7 +1318,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 99,
+   "latency_ms": 101,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1324,7 +1331,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 241,
+   "latency_ms": 192,
    "item_count": 10,
    "attempts": 1,
    "from_cache": true
@@ -1337,7 +1344,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 183,
+   "latency_ms": 163,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1350,7 +1357,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 2507,
+   "latency_ms": 2138,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1360,26 +1367,26 @@
    "name": "Semiconductor Engineering",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "not_modified",
-   "http_status": 304,
+   "status": "ok",
+   "http_status": 200,
    "error": null,
-   "latency_ms": 1075,
+   "latency_ms": 1144,
    "item_count": 10,
    "attempts": 1,
-   "from_cache": true
+   "from_cache": false
   },
   {
    "id": "servethehome",
    "name": "ServeTheHome",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "ok",
-   "http_status": 200,
+   "status": "not_modified",
+   "http_status": 304,
    "error": null,
-   "latency_ms": 253,
+   "latency_ms": 265,
    "item_count": 6,
    "attempts": 1,
-   "from_cache": false
+   "from_cache": true
   },
   {
    "id": "stratechery",
@@ -1389,7 +1396,7 @@
    "status": "not_modified",
    "http_status": 304,
    "error": null,
-   "latency_ms": 479,
+   "latency_ms": 400,
    "item_count": 10,
    "attempts": 2,
    "from_cache": true
@@ -1399,39 +1406,39 @@
    "name": "TechCrunch",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "ok",
-   "http_status": 200,
+   "status": "not_modified",
+   "http_status": 304,
    "error": null,
-   "latency_ms": 123,
+   "latency_ms": 94,
    "item_count": 20,
    "attempts": 1,
-   "from_cache": false
+   "from_cache": true
   },
   {
    "id": "techcrunch_venture",
    "name": "TechCrunch Venture",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "ok",
-   "http_status": 200,
+   "status": "not_modified",
+   "http_status": 304,
    "error": null,
-   "latency_ms": 115,
+   "latency_ms": 48,
    "item_count": 15,
    "attempts": 1,
-   "from_cache": false
+   "from_cache": true
   },
   {
    "id": "the_information",
    "name": "The Information",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "ok",
-   "http_status": 200,
+   "status": "not_modified",
+   "http_status": 304,
    "error": null,
-   "latency_ms": 127,
+   "latency_ms": 121,
    "item_count": 15,
    "attempts": 1,
-   "from_cache": false
+   "from_cache": true
   },
   {
    "id": "nextplatform",
@@ -1441,7 +1448,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 617,
+   "latency_ms": 669,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1451,13 +1458,13 @@
    "name": "钛媒体",
    "category": "vc_hardtech",
    "type": "rss",
-   "status": "ok",
+   "status": "cached_fallback",
    "http_status": 200,
-   "error": null,
-   "latency_ms": 1653,
+   "error": "ValueError: feed 中没有条目",
+   "latency_ms": 12150,
    "item_count": 17,
-   "attempts": 1,
-   "from_cache": false
+   "attempts": 2,
+   "from_cache": true
   },
   {
    "id": "leiphone",
@@ -1467,7 +1474,7 @@
    "status": "cached_fallback",
    "http_status": 403,
    "error": "HTTP 403",
-   "latency_ms": 2610,
+   "latency_ms": 6097,
    "item_count": 20,
    "attempts": 0,
    "from_cache": true
@@ -1479,13 +1486,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 5913,
+   "error": null,
+   "latency_ms": 1352,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -1494,13 +1499,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6354,
+   "error": null,
+   "latency_ms": 1541,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCyFqFYfTW2VoIQKylJ04Rtw",
@@ -1509,13 +1512,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6979,
+   "error": null,
+   "latency_ms": 1311,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -1524,13 +1525,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 7419,
+   "error": null,
+   "latency_ms": 1223,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCESLZhusAkFfsNsApnjF_Cg",
@@ -1539,13 +1538,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6020,
+   "error": null,
+   "latency_ms": 1076,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCORX3Cl7ByidjEgzSCgv9Yw",
@@ -1554,13 +1551,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 7151,
+   "error": null,
+   "latency_ms": 1182,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC1LpsuAUaKoMzzJSEt5WImw",
@@ -1569,13 +1564,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 7471,
+   "error": null,
+   "latency_ms": 1551,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCS0N5baNlQWJCUrhCEo8WlA",
@@ -1584,13 +1577,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6478,
+   "error": null,
+   "latency_ms": 1489,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCDXTQ8nWmx_EhZ2v-kp7QxA",
@@ -1599,13 +1590,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6536,
+   "error": null,
+   "latency_ms": 1508,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCdp4_l1vPmpN-gDbUwhaRUQ",
@@ -1615,9 +1604,9 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 2546,
+   "latency_ms": 1805,
    "item_count": 15,
-   "attempts": 2,
+   "attempts": 1,
    "from_cache": false
   },
   {
@@ -1627,13 +1616,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 7200,
+   "error": null,
+   "latency_ms": 1099,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCXl4i9dYBrFOabk0xGmbkRA",
@@ -1642,13 +1629,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 7848,
+   "error": null,
+   "latency_ms": 1335,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCBr2W3nb0jPSnommNbbpMAw",
@@ -1657,13 +1642,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6573,
+   "error": null,
+   "latency_ms": 1815,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC2DjFE7Xf11URZqWBigcVOQ",
@@ -1672,13 +1655,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6146,
+   "error": null,
+   "latency_ms": 1540,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UChIs72whgZI9w6d6FhwGGHA",
@@ -1687,13 +1668,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6762,
+   "error": null,
+   "latency_ms": 1363,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC6mIxFTvXkWQVEHPsEdflzQ",
@@ -1702,13 +1681,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6415,
+   "error": null,
+   "latency_ms": 1312,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCmMwHbw2j8LfvTKVh3O7Vdw",
@@ -1717,13 +1694,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6122,
+   "error": null,
+   "latency_ms": 1455,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCR-DXc1voovS8nhAvccRZhg",
@@ -1732,13 +1707,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6414,
+   "error": null,
+   "latency_ms": 1524,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCmGSJVG3mCRXVOP4yZrU1Dw",
@@ -1748,9 +1721,9 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 2163,
+   "latency_ms": 1355,
    "item_count": 15,
-   "attempts": 2,
+   "attempts": 1,
    "from_cache": false
   },
   {
@@ -1760,13 +1733,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 7080,
+   "error": null,
+   "latency_ms": 1241,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCMLtBahI5DMrt0NPvDSoIRQ",
@@ -1775,13 +1746,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6702,
+   "error": null,
+   "latency_ms": 1399,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCASM0cgfkJxQ1ICmRilfHLw",
@@ -1791,7 +1760,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 394,
+   "latency_ms": 1217,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1803,13 +1772,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6285,
+   "error": null,
+   "latency_ms": 1605,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCR1IuLEqb6UEA_zQ81kwXfg",
@@ -1819,9 +1786,9 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 6004,
+   "latency_ms": 1390,
    "item_count": 15,
-   "attempts": 3,
+   "attempts": 1,
    "from_cache": false
   },
   {
@@ -1831,13 +1798,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6873,
+   "error": null,
+   "latency_ms": 1196,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1846,13 +1811,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6734,
+   "error": null,
+   "latency_ms": 1244,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCFCEuCsyWP0YkP3CZ3Mr01Q",
@@ -1861,13 +1824,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6049,
+   "error": null,
+   "latency_ms": 1566,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCbfYPyITQ-7l4upoX8nvctg",
@@ -1876,13 +1837,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6894,
+   "error": null,
+   "latency_ms": 65,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC9RM-iSvTu1uPJb8X5yp3EQ",
@@ -1891,13 +1850,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6420,
+   "error": null,
+   "latency_ms": 1146,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCcefcZRL2oaA_uBNeo5UOWg",
@@ -1907,7 +1864,7 @@
    "status": "ok",
    "http_status": 200,
    "error": null,
-   "latency_ms": 105,
+   "latency_ms": 1328,
    "item_count": 15,
    "attempts": 1,
    "from_cache": false
@@ -1919,13 +1876,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6777,
+   "error": null,
+   "latency_ms": 929,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCilwQlk62k1z7aUEZPOB6yw",
@@ -1934,13 +1889,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6672,
+   "error": null,
+   "latency_ms": 1336,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC-waTmT_lw0oPDAJtlL_KXA",
@@ -1949,13 +1902,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6925,
+   "error": null,
+   "latency_ms": 1595,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UCeUJO1H3TEXu2syfAAPjYKQ",
@@ -1964,13 +1915,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6052,
+   "error": null,
+   "latency_ms": 1127,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC4dtpugIYK56S_7btf5a-iQ",
@@ -1979,13 +1928,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6139,
+   "error": null,
+   "latency_ms": 1289,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   },
   {
    "id": "yt_UC5mVFJf71Ax6TJZcbmTnilw",
@@ -1994,13 +1941,11 @@
    "type": "youtube",
    "status": "ok",
    "http_status": 200,
-   "error": "HTTP 503；已改用channel_page回退",
-   "latency_ms": 6323,
+   "error": null,
+   "latency_ms": 881,
    "item_count": 15,
-   "attempts": 0,
-   "from_cache": false,
-   "via": "channel_page",
-   "rss_http_status": 503
+   "attempts": 1,
+   "from_cache": false
   }
  ]
 }
