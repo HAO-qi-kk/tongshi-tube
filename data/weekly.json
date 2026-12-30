@@ -1,8 +1,8 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-30 20:33",
- "total_items_7d": 1001,
+ "updated_at_shanghai": "2026-12-30 23:45",
+ "total_items_7d": 989,
  "total_selected": 36,
  "categories": [
   {
@@ -12,36 +12,30 @@
    "count_7d": 217,
    "items": [
     {
-     "id": "1738f965722066ab",
-     "title": "Beating Super Mario Bros. In Under 1 Minute",
-     "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros",
+     "id": "5d15ba3af1200e9f",
+     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 16 位 · 63 分 · 30 条讨论。",
-     "published_shanghai": "2026-12-30 13:06",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Tom's Hardware",
-       "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
-       "url": "https://tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram"
-      }
-     ],
-     "weekly_score": 2.0278
-    },
-    {
-     "id": "8aff43deddcae3a8",
-     "title": "A 26-year-old glibc bug that gives you root without a password",
-     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 3 位 · 1184 分 · 515 条讨论。",
-     "published_shanghai": "2026-12-30 04:01",
+     "summary": "HN 热榜第 11 位 · 969 分 · 417 条讨论。",
+     "published_shanghai": "2026-12-30 12:39",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.92
+     "weekly_score": 1.8551
+    },
+    {
+     "id": "77c32af28723fafd",
+     "title": "Show HN: Websites that closed for the holidays for security reasons",
+     "url": "https://adriankrebs.ch/blog/holiday-shutdowns",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 2 位 · 217 分 · 128 条讨论。",
+     "published_shanghai": "2026-12-30 18:37",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.7907
     },
     {
      "id": "1fb256ce62b78d40",
@@ -50,11 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 31,658 stars · 2,631 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 32,048 stars · 2,631 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.4658
+     "weekly_score": 1.3721
     },
     {
      "id": "0d88eaa1830b5f51",
@@ -63,37 +57,37 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 46,363 stars · 864 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "summary": "Python · 46,459 stars · 487 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3779
+     "weekly_score": 1.2825
     },
     {
-     "id": "b12dd6e469a4a39d",
-     "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
-     "url": "https://infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh",
+     "id": "0a14f87064776ad0",
+     "title": "Top Tech 2027",
+     "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
+     "source_name": "IEEE Spectrum",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "2026 will go down as one of the weirder years in tech.",
+     "published_shanghai": "2026-12-30 21:51",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.25
+    },
+    {
+     "id": "bd0b322ef20109f5",
+     "title": "AI 时代，我们该如何守住人类的主体性",
+     "url": "https://infoq.cn/article/LJ8pa7o89F4YcSil6Yh8",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本。",
-     "published_shanghai": "2026-12-30 21:00",
+     "summary": "AI 时代，我们该如何守住人类的主体性。",
+     "published_shanghai": "2026-12-30 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1
-    },
-    {
-     "id": "772af0385e449c1d",
-     "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
-     "url": "https://infoq.cn/article/YrjlVQZS8Esh5rDwIa7b",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升。",
-     "published_shanghai": "2026-12-30 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0876
+     "weekly_score": 1.0608
     }
    ]
   },
@@ -101,8 +95,27 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 198,
+   "count_7d": 188,
    "items": [
+    {
+     "id": "6f68f5d339cdd3fb",
+     "title": "2027 is a crunch year for AI data centers",
+     "url": "https://eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers",
+     "source_name": "EE News Europe",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "2027 is a crunch year for AI data center development.",
+     "published_shanghai": "2026-12-30 21:37",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Data Center Knowledge",
+       "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
+       "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
+      }
+     ],
+     "weekly_score": 1.6826
+    },
     {
      "id": "5adde4ac32c74854",
      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
@@ -125,26 +138,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6986
-    },
-    {
-     "id": "1aadeff92a61959f",
-     "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
-     "url": "https://theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI ’s custom-designed data center chips in the first such financing arrangement for the AI developer.",
-     "published_shanghai": "2026-12-30 10:39",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-       "url": "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-      }
-     ],
-     "weekly_score": 1.5727
+     "weekly_score": 1.6099
     },
     {
      "id": "764379d7f64c7a03",
@@ -157,7 +151,33 @@
      "published_shanghai": "2026-12-30 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.276
+     "weekly_score": 1.197
+    },
+    {
+     "id": "4b44534b6be56b53",
+     "title": "The AI boom is creating a new opportunity in urban mining",
+     "url": "https://datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining",
+     "source_name": "Data Center Dynamics",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "A product's useful life is not necessarily the end of its value.",
+     "published_shanghai": "2026-12-30 23:30",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.194
+    },
+    {
+     "id": "9ccfdfce210bf66e",
+     "title": "The Google Model Hack Should Spur Better Security, Experts Say",
+     "url": "https://theinformation.com/articles/google-model-hack-spur-better-security-experts-say",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Google’s startling disclosure Tuesday that attackers had obtained copies of code from Google’s Gemini 4 Hydrogen and Gemini 4 Carbon models appears to mark the first time a major AI developer had disclosed such a theft.",
+     "published_shanghai": "2026-12-30 23:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1818
     },
     {
      "id": "064a8895720880e1",
@@ -170,33 +190,7 @@
      "published_shanghai": "2026-12-30 19:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2605
-    },
-    {
-     "id": "1e9b7fa2034cfb21",
-     "title": "From coal and Bitcoins to sandwiches and AI",
-     "url": "https://datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai",
-     "source_name": "Data Center Dynamics",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "DCD visits TeraWulf’s Lake Mariner campus in Buffalo, New York.",
-     "published_shanghai": "2026-12-30 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1867
-    },
-    {
-     "id": "2c610cede3fe593b",
-     "title": "Sharon AI获9.2亿美元GPU订单",
-     "url": "https://36kr.com/newsflashes/4134695343957511",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。",
-     "published_shanghai": "2026-12-30 20:29",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0988
+     "weekly_score": 1.1808
     }
    ]
   },
@@ -206,40 +200,6 @@
    "short": "国际地缘",
    "count_7d": 241,
    "items": [
-    {
-     "id": "c09cd16139839e5c",
-     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-     "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "source_name": "The Guardian World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "US president gave no more details of talks as he hosted.",
-     "published_shanghai": "2026-12-30 20:12",
-     "cluster_count": 5,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-       "url": "https://cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
-      },
-      {
-       "source_name": "Financial Times",
-       "title": "Trump says US in ‘extremely good talks’ with Cuba",
-       "url": "https://ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-       "url": "https://france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks"
-      },
-      {
-       "source_name": "Foreign Policy",
-       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
-       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
-      }
-     ],
-     "weekly_score": 5.5345
-    },
     {
      "id": "86041d331056e013",
      "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
@@ -262,83 +222,102 @@
        "url": "https://nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
       }
      ],
-     "weekly_score": 2.3655
+     "weekly_score": 2.2148
     },
     {
-     "id": "8da341c0a0812737",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo",
+     "id": "e6d63f4928f517bd",
+     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "url": "https://bbc.co.uk/news/articles/c6877pgrel7jo",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-     "published_shanghai": "2026-12-30 18:47",
+     "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+     "published_shanghai": "2026-12-30 23:32",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "9to5Google",
-       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+       "source_name": "Engadget",
+       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+       "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 1.8498
+     "weekly_score": 1.9095
     },
     {
-     "id": "f1be0b6a00ccdc95",
-     "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
-     "url": "https://ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1",
+     "id": "b22f47440eb5e35d",
+     "title": "UAE to try Flydubai co-pilot for terrorism",
+     "url": "https://ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Leader points to possible thaw even as he criticises strike on fellow communist country Cuba.",
-     "published_shanghai": "2026-12-30 13:39",
+     "summary": "Aviator who is accused of trying to crash Israel-bound flight in September prepared videos to promote al-Qaeda ideology, investigators say.",
+     "published_shanghai": "2026-12-30 22:11",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
-       "url": "https://wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews"
+       "source_name": "Al Jazeera",
+       "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+       "url": "https://aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking"
       }
      ],
-     "weekly_score": 1.6676
+     "weekly_score": 1.8569
     },
     {
-     "id": "c0fb95115a8cff8c",
-     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-     "url": "https://bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+     "id": "5a62b4d20b6c47a8",
+     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "url": "https://bbc.co.uk/news/articles/cm4gg0113lwwo",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-     "published_shanghai": "2026-12-30 10:07",
+     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+     "published_shanghai": "2026-12-30 21:14",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader"
+       "source_name": "France 24",
+       "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+       "url": "https://france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
       }
      ],
-     "weekly_score": 1.5564
+     "weekly_score": 1.8211
     },
     {
-     "id": "b31d173789eaf06d",
-     "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
-     "url": "https://theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+     "id": "2df9a34f34040170",
+     "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+     "url": "https://ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%.",
+     "published_shanghai": "2026-12-30 20:21",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ Markets",
+       "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+       "url": "https://wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
+      }
+     ],
+     "weekly_score": 1.7889
+    },
+    {
+     "id": "c09cd16139839e5c",
+     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+     "url": "https://theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
      "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Early screenings cancelled after a costume designer cited the.",
-     "published_shanghai": "2026-12-30 13:40",
+     "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models.",
+     "published_shanghai": "2026-12-30 23:15",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Al Jazeera",
-       "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-       "url": "https://aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row"
+       "source_name": "Foreign Policy",
+       "title": "What Trump’s Cuba Attack Means for 2027",
+       "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027"
       }
      ],
-     "weekly_score": 1.5293
+     "weekly_score": 1.74
     }
    ]
   },
@@ -346,8 +325,27 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 114,
+   "count_7d": 112,
    "items": [
+    {
+     "id": "7d42b8514393e493",
+     "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+     "url": "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported.",
+     "published_shanghai": "2026-12-30 21:33",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "The Information",
+       "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
+       "url": "https://theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+      }
+     ],
+     "weekly_score": 1.6803
+    },
     {
      "id": "062fc851942a5069",
      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
@@ -357,73 +355,41 @@
      "kind": "article",
      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
      "published_shanghai": "2026-12-30 05:31",
-     "cluster_count": 4,
+     "cluster_count": 2,
      "related_links": [
       {
        "source_name": "Foreign Policy",
        "title": "Trump’s Cuba Strike Raises Taiwan Fears",
        "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china"
-      },
-      {
-       "source_name": "NYT World",
-       "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-       "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
-      },
-      {
-       "source_name": "The Information",
-       "title": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears",
-       "url": "https://theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears"
       }
      ],
-     "weekly_score": 2.8553
+     "weekly_score": 1.2345
     },
     {
-     "id": "ca3b6e93f638db92",
-     "title": "Stock Futures Steady as Investors Look to Fed Minutes",
-     "url": "https://wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
+     "id": "d3c63c076d0b9c19",
+     "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+     "url": "https://ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
-     "published_shanghai": "2026-12-30 20:17",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-       "url": "https://cnbc.com/2026/12/29/stock-market-today-live-updates.html"
-      },
-      {
-       "source_name": "Investing.com News",
-       "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
-       "url": "https://investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
-      }
-     ],
-     "weekly_score": 2.8523
+     "summary": "Luca de Meo releases video saying he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’.",
+     "published_shanghai": "2026-12-30 22:46",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1758
     },
     {
-     "id": "c60e6ba6748f108e",
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "source_name": "CNBC Top News",
+     "id": "fea57763b19cd19e",
+     "title": "Documentaries in 2026: you can see everything and still learn nothing",
+     "url": "https://ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-     "published_shanghai": "2026-12-30 05:08",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Hacker Stole Google Gemini AI Code",
-       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "Google says a hacker stole code from two of its Gemini AI models",
-       "url": "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models"
-      }
-     ],
-     "weekly_score": 1.9429
+     "summary": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve.",
+     "published_shanghai": "2026-12-30 22:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1572
     },
     {
      "id": "f5e12fbd31b33f74",
@@ -436,33 +402,20 @@
      "published_shanghai": "2026-12-30 19:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1746
+     "weekly_score": 1.1001
     },
     {
-     "id": "3b3c14ae9946f34e",
-     "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-     "url": "https://ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers.",
-     "published_shanghai": "2026-12-30 17:21",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1239
-    },
-    {
-     "id": "e1ccc6b917259fb6",
-     "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-     "url": "https://marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+     "id": "eed9eab46125bb4f",
+     "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+     "url": "https://marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "January can be a good time for investors to get healthy discounts on quality stocks.",
-     "published_shanghai": "2026-12-30 20:30",
+     "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+     "published_shanghai": "2026-12-30 23:33",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0989
+     "weekly_score": 1.0953
     }
    ]
   },
@@ -470,17 +423,17 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 217,
+   "count_7d": 218,
    "items": [
     {
-     "id": "5301fe912a7748ca",
-     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
-     "url": "https://tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
-     "source_name": "Tom's Hardware",
+     "id": "c4e853704fb4e415",
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "source_name": "The Verge",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential.",
-     "published_shanghai": "2026-12-30 19:00",
+     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+     "published_shanghai": "2026-12-30 22:28",
      "cluster_count": 4,
      "related_links": [
       {
@@ -488,6 +441,30 @@
        "title": "Hacker copied code for two Gemini AI models, Google says",
        "url": "https://france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
       },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+       "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+      },
+      {
+       "source_name": "MacRumors",
+       "title": "Hacker Stole Google Gemini AI Code",
+       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
+      }
+     ],
+     "weekly_score": 3.7372
+    },
+    {
+     "id": "5301fe912a7748ca",
+     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+     "url": "https://tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+     "source_name": "Tom's Hardware",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential.",
+     "published_shanghai": "2026-12-30 19:00",
+     "cluster_count": 3,
+     "related_links": [
       {
        "source_name": "The Information",
        "title": "Hackers Steal Code from Google’s Gemini Models",
@@ -499,7 +476,45 @@
        "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
       }
      ],
-     "weekly_score": 3.0407
+     "weekly_score": 1.9517
+    },
+    {
+     "id": "6f5feca4c3e522a9",
+     "title": "New Apple Accounts in California now come with age checks",
+     "url": "https://gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Apple already added age verification in the UK earlier this year, and now a similar system is arriving in California.",
+     "published_shanghai": "2026-12-30 22:44",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Mac",
+       "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+       "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california"
+      }
+     ],
+     "weekly_score": 1.565
+    },
+    {
+     "id": "6fd7b356ce3eb2ce",
+     "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+     "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests",
+     "source_name": "9to5Google",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning.",
+     "published_shanghai": "2026-12-30 23:24",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Android Authority",
+       "title": "Galaxy S27 launch date leak points to February Unpacked event with four flagship phones",
+       "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
+      }
+     ],
+     "weekly_score": 1.4284
     },
     {
      "id": "ab71ee5031ebadc0",
@@ -518,7 +533,7 @@
        "url": "https://macrumors.com/2026/12/29/apple-working-on-better-under-display-camera"
       }
      ],
-     "weekly_score": 1.447
+     "weekly_score": 1.3578
     },
     {
      "id": "3762f78ad2e3b2ea",
@@ -537,64 +552,7 @@
        "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra"
       }
      ],
-     "weekly_score": 1.3917
-    },
-    {
-     "id": "5290b11f2773dcba",
-     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-     "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point.",
-     "published_shanghai": "2026-12-30 07:02",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Engadget",
-       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-       "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
-      }
-     ],
-     "weekly_score": 1.3459
-    },
-    {
-     "id": "ba075541ea4db31d",
-     "title": "Another leak says the iPhone 18e could gain Camera Control",
-     "url": "https://gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a well-known tipster has backed up that claim.",
-     "published_shanghai": "2026-12-30 04:31",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "iPhone 18e Rumored to Feature Camera Control",
-       "url": "https://macrumors.com/2026/12/29/iphone-18e-camera-control-rumor"
-      }
-     ],
-     "weekly_score": 1.1677
-    },
-    {
-     "id": "e0a2641891855768",
-     "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
-     "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
-     "source_name": "9to5Mac",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.",
-     "published_shanghai": "2026-12-30 07:11",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
-       "url": "https://macrumors.com/2026/12/28/airpods-pro-3-storage-bug"
-      }
-     ],
-     "weekly_score": 1.1042
+     "weekly_score": 1.3038
     }
    ]
   },
@@ -602,7 +560,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 14,
+   "count_7d": 13,
    "items": [
     {
      "id": "a6288964721bdac5",
@@ -615,7 +573,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7953
+     "weekly_score": 0.7509
     },
     {
      "id": "bb9ad0313bb54201",
@@ -628,7 +586,7 @@
      "published_shanghai": "2026-12-30 05:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.75
+     "weekly_score": 0.7074
     },
     {
      "id": "932224b1fd260ca0",
@@ -641,20 +599,7 @@
      "published_shanghai": "2026-12-30 00:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6739
-    },
-    {
-     "id": "7ff74272ddf89696",
-     "title": "3 Founder Journeys From Taipei To Silicon Valley",
-     "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
-     "source_name": "Y Combinator",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "At Startup School Taipei, YC General Partner Jon Xu sat down with Adeel and Al Yang and Jeff Chang to talk about the three founder's paths that led them to go through Y Combinator and create successful businesses.",
-     "published_shanghai": "2026-12-29 23:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6622
+     "weekly_score": 0.6378
     },
     {
      "id": "346356adbc3b34dd",
@@ -667,7 +612,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4629
+     "weekly_score": 0.449
     },
     {
      "id": "6560cbe4223fed89",
@@ -680,7 +625,20 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4303
+     "weekly_score": 0.4171
+    },
+    {
+     "id": "b5d12443b1b6f650",
+     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
+     "published_shanghai": "2026-12-28 05:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.4063
     }
    ]
   }

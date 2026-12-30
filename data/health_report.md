@@ -1,7 +1,7 @@
 # 通事资讯站 · 信源体检报告
 
-- 体检时间：2026-12-30 20:32（上海时间 UTC+8）
-- 累计记录运行次数：68（单源保留最近 24 次）
+- 体检时间：2026-12-30 23:45（上海时间 UTC+8）
+- 累计记录运行次数：69（单源保留最近 24 次）
 - 本次健康度：**135/138** 正常，缓存兜底 2 个，需关注连续异常 **1** 个
 
 ## 持续异常信源（触发告警阈值）
@@ -12,5 +12,5 @@
 
 ## 临时缓存兜底（未达连续告警阈值）
 
-- ChinAI Newsletter [`vc_hardtech`]：连续 4 次缓存兜底（HTTP 403）
-- 钛媒体 [`vc_hardtech`]：连续 2 次缓存兜底（TimeoutError: The read operation timed out）
+- ChinAI Newsletter [`vc_hardtech`]：连续 5 次缓存兜底（HTTP 403）
+- The Next Platform [`vc_hardtech`]：连续 1 次缓存兜底（ParseError: not well-formed (invalid token): line 7, column 22）
