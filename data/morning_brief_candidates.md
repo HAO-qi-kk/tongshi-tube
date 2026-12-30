@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-30 08:13（上海时间 UTC+8）
-- 数据更新：2026-12-30 08:13（上海时间 UTC+8）
+- 生成时间：2026-12-30 08:29（上海时间 UTC+8）
+- 数据更新：2026-12-30 08:29（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 158 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 159 条）
 
 1. **A 26-year-old glibc bug that gives you root without a password**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-30 04:01
-   - 摘要：HN 热榜第 1 位 · 592 分 · 224 条讨论。
+   - 摘要：HN 热榜第 1 位 · 622 分 · 226 条讨论。
    - 链接：https://wakefield.co/research/glibc-local-privilege-escalation ｜ 讨论：https://news.ycombinator.com/item?id=51109070
 2. **Unauthorized exfiltration from a testing environment**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-29 22:16
-   - 摘要：HN 热榜第 4 位 · 1482 分 · 743 条讨论。
+   - 摘要：HN 热榜第 4 位 · 1495 分 · 744 条讨论。
    - 链接：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment ｜ 讨论：https://news.ycombinator.com/item?id=51104011
 3. **2026 Interconnects year in review**
    - 来源：Interconnects (Nathan Lambert) ｜ 时间：2026-12-30 05:40
@@ -24,11 +24,11 @@
    - 链接：https://spectrum.ieee.org/teen-mentors-stem-research
 5. **mattpocock/skills**
    - 来源：GitHub Trending ｜ 时间：2026-12-29 20:38 首次收录
-   - 摘要：Shell · 360,765 stars · 1,134 stars today Skills for Real Engineers.
+   - 摘要：Shell · 360,785 stars · 1,134 stars today Skills for Real Engineers.
    - 链接：https://github.com/mattpocock/skills
 6. **pbakaus/impeccable**
    - 来源：GitHub Trending ｜ 时间：2026-12-29 20:38 首次收录
-   - 摘要：Rust · 132,993 stars · 561 stars today The design vocabulary for your coding agent.
+   - 摘要：Rust · 133,000 stars · 561 stars today The design vocabulary for your coding agent.
    - 链接：https://github.com/pbakaus/impeccable
 
 ## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 83 条）
@@ -54,12 +54,12 @@
    - 摘要：Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips.
    - 链接：https://datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case
    - 相关报道（共 3 源）：[TechCrunch](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore) · [WSJ World News](https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews)
-6. **美国法官称售卖特朗普帖文访问权限可能违法**
-   - 来源：36氪 ｜ 时间：2026-12-30 08:11
-   - 摘要：纽约一名联邦法官表示，一项售卖美国总统唐纳德·特朗普“真实社交”（Truth Social）帖文预览的项目，可能违反了美国宪法中关于平等获取政府信息的规定。
-   - 链接：https://36kr.com/newsflashes/4133943575406086
+6. **陆金所：预期截至12月31日止年度将录得介乎169.88亿元至196.88亿元的净亏损**
+   - 来源：36氪 ｜ 时间：2026-12-30 08:28
+   - 摘要：陆金所控股有限公司港交所公告，根据其对集团未经审计管理账目及董事会目前可得资料的初步评估，本集团预期截至2026年12月31日止三个月将录得介乎人民币14800百万元至人民币17500百万元的净亏损。
+   - 链接：https://36kr.com/newsflashes/4133968353142534
 
-## 国际政治与地缘局势（6 条 / 24h 内共 161 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 160 条）
 
 1. **FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting**
    - 来源：Financial Times · World ｜ 时间：2026-12-30 06:00
@@ -72,7 +72,7 @@
    - 链接：https://theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump
    - 相关报道（共 3 源）：[Al Jazeera](https://aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law) · [Financial Times · World](https://ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1)
 3. **Live Updates: U.S. and Cuba Spar at U.N. Meeting**
-   - 来源：NYT World ｜ 时间：2026-12-30 07:55
+   - 来源：NYT World ｜ 时间：2026-12-30 08:24
    - 摘要：The U.S.
    - 链接：https://nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
    - 相关报道（共 2 源）：[NPR World](https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack)
@@ -117,7 +117,7 @@
    - 摘要：Treasury yields rose along with their European counterparts after fresh Middle East attacks and the U.S.
    - 链接：https://wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main
 
-## 数码与手机圈（6 条 / 24h 内共 140 条）
+## 数码与手机圈（6 条 / 24h 内共 141 条）
 
 1. **Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work**
    - 来源：The Verge ｜ 时间：2026-12-30 07:02

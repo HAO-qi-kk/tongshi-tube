@@ -1,18 +1,18 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-30 08:13（上海时间 UTC+8）
+- 更新时间：2026-12-30 08:29（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 212 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 213 条）
 
 1. **A 26-year-old glibc bug that gives you root without a password**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-30 04:01
-   - 摘要：HN 热榜第 1 位 · 592 分 · 224 条讨论。
+   - 摘要：HN 热榜第 1 位 · 622 分 · 226 条讨论。
    - 链接：https://wakefield.co/research/glibc-local-privilege-escalation
 2. **Unauthorized exfiltration from a testing environment**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-29 22:16
-   - 摘要：HN 热榜第 4 位 · 1482 分 · 743 条讨论。
+   - 摘要：HN 热榜第 4 位 · 1495 分 · 744 条讨论。
    - 链接：https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment
 3. **2026 Interconnects year in review**
    - 来源：Interconnects (Nathan Lambert) ｜ 时间：2026-12-30 05:40
@@ -24,11 +24,11 @@
    - 链接：https://spectrum.ieee.org/teen-mentors-stem-research
 5. **mattpocock/skills**
    - 来源：GitHub Trending ｜ 时间：2026-12-29 20:38
-   - 摘要：Shell · 360,765 stars · 1,134 stars today Skills for Real Engineers.
+   - 摘要：Shell · 360,785 stars · 1,134 stars today Skills for Real Engineers.
    - 链接：https://github.com/mattpocock/skills
 6. **pbakaus/impeccable**
    - 来源：GitHub Trending ｜ 时间：2026-12-29 20:38
-   - 摘要：Rust · 132,993 stars · 561 stars today The design vocabulary for your coding agent.
+   - 摘要：Rust · 133,000 stars · 561 stars today The design vocabulary for your coding agent.
    - 链接：https://github.com/pbakaus/impeccable
 
 ## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 203 条）
@@ -60,7 +60,7 @@
    - 摘要：A federal court ordered U.S. regulators to temporarily halt single-stock perpetual futures trading on Kalshi, Coinbase and Kraken-owned Bitnomial.
    - 链接：https://theinformation.com/briefings/u-s-court-halts-single-stock-derivatives-trading-kalshi-coinbase
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 241 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 240 条）
 
 1. **FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting** 【多源 · 3 家报道】
    - 来源：Financial Times · World ｜ 时间：2026-12-30 06:00
@@ -73,24 +73,25 @@
    - 链接：https://theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump
    - 关联报道：[Al Jazeera](https://aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law)；[Financial Times · World](https://ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1)
 3. **Live Updates: U.S. and Cuba Spar at U.N. Meeting** 【多源 · 2 家报道】
-   - 来源：NYT World ｜ 时间：2026-12-30 07:55
+   - 来源：NYT World ｜ 时间：2026-12-30 08:24
    - 摘要：The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.
    - 链接：https://nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump
    - 关联报道：[NPR World](https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack)
-4. **Wall Street banks shrug off IPO trading weakness with fee bonanza** 【多源 · 2 家报道】
+4. **Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system** 【多源 · 2 家报道】
+   - 来源：The Guardian World ｜ 时间：2026-12-30 05:03
+   - 摘要：American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling.
+   - 链接：https://theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk
+   - 关联报道：[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system)
+5. **Wall Street banks shrug off IPO trading weakness with fee bonanza** 【多源 · 2 家报道】
    - 来源：Financial Times · World ｜ 时间：2026-12-29 22:00
    - 摘要：Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn.
    - 链接：https://ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1
    - 关联报道：[WSJ Markets](https://wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main)
-5. **‘Hands off Cuba’: Protests continue over US air strikes** 【多源 · 2 家报道】
+6. **‘Hands off Cuba’: Protests continue over US air strikes** 【多源 · 2 家报道】
    - 来源：Al Jazeera ｜ 时间：2026-12-30 04:01
    - 摘要：From Japan to Canada, protesters have rallied against US air strikes on Cuba.
    - 链接：https://aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes
    - 关联报道：[France 24](https://france24.com/en/cuba-protests-against-us-strikes-held-around-the-world)
-6. **Four dead after storms in US northeast as West Coast braces for more severe weather**
-   - 来源：BBC World ｜ 时间：2026-12-30 07:46
-   - 摘要：After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.
-   - 链接：https://bbc.co.uk/news/articles/cmeqqj05qlj4o
 
 ## 二级市场与美股宏观（精选 6 条 / 近 7 天共 119 条）
 
@@ -122,7 +123,7 @@
    - 摘要：U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.
    - 链接：https://wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 219 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 221 条）
 
 1. **Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work** 【多源 · 2 家报道】
    - 来源：The Verge ｜ 时间：2026-12-30 07:02
