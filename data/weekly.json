@@ -1,16 +1,29 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 08:29",
- "total_items_7d": 968,
+ "updated_at_shanghai": "2026-12-31 11:41",
+ "total_items_7d": 965,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 212,
+   "count_7d": 214,
    "items": [
+    {
+     "id": "b612e2aaf432ab3e",
+     "title": "Ladybird is now available for Windows",
+     "url": "https://ladybird.org/posts/windows-alpha",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 2 位 · 978 分 · 466 条讨论。",
+     "published_shanghai": "2026-12-31 00:50",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 2.151
+    },
     {
      "id": "49c312667cd9e4e3",
      "title": "SpaceX used Anthropic AI to train Grok",
@@ -18,7 +31,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 24 位 · 429 分 · 366 条讨论。",
+     "summary": "HN 热榜第 31 位 · 471 分 · 393 条讨论。",
      "published_shanghai": "2026-12-31 02:09",
      "cluster_count": 2,
      "related_links": [
@@ -28,20 +41,7 @@
        "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
       }
      ],
-     "weekly_score": 2.2188
-    },
-    {
-     "id": "b612e2aaf432ab3e",
-     "title": "Ladybird is now available for Windows",
-     "url": "https://ladybird.org/posts/windows-alpha",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 2 位 · 864 分 · 437 条讨论。",
-     "published_shanghai": "2026-12-31 00:50",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.2004
+     "weekly_score": 2.1208
     },
     {
      "id": "1fb256ce62b78d40",
@@ -50,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 32,651 stars · 2,574 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 32,984 stars · 2,574 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1556
+     "weekly_score": 1.0889
     },
     {
      "id": "ec69a2bf50504db9",
@@ -67,7 +67,7 @@
      "published_shanghai": "2026-12-31 00:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0995
+     "weekly_score": 1.034
     },
     {
      "id": "0d88eaa1830b5f51",
@@ -76,11 +76,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 46,695 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "summary": "Python · 46,835 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0839
+     "weekly_score": 1.0214
     },
     {
      "id": "1d9594aaa21ea4a4",
@@ -93,7 +93,7 @@
      "published_shanghai": "2026-12-30 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0742
+     "weekly_score": 1.0109
     }
    ]
   },
@@ -101,27 +101,8 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 182,
+   "count_7d": 178,
    "items": [
-    {
-     "id": "6f68f5d339cdd3fb",
-     "title": "2027 is a crunch year for AI data centers",
-     "url": "https://eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers",
-     "source_name": "EE News Europe",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "2027 is a crunch year for AI data center development.",
-     "published_shanghai": "2026-12-30 21:37",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Data Center Knowledge",
-       "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
-       "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
-      }
-     ],
-     "weekly_score": 1.4149
-    },
     {
      "id": "5adde4ac32c74854",
      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
@@ -144,59 +125,78 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4049
+     "weekly_score": 1.3418
     },
     {
-     "id": "15f5f6c2c85491c8",
-     "title": "Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss",
-     "url": "https://theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss",
+     "id": "6f68f5d339cdd3fb",
+     "title": "2027 is a crunch year for AI data centers",
+     "url": "https://eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers",
+     "source_name": "EE News Europe",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "2027 is a crunch year for AI data center development.",
+     "published_shanghai": "2026-12-30 21:37",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Data Center Knowledge",
+       "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
+       "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
+      }
+     ],
+     "weekly_score": 1.3324
+    },
+    {
+     "id": "4a5e86f350823140",
+     "title": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
+     "url": "https://theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Coinbase said an attacker on Christmas Day used a flaw in how the company processes Solana transactions, allowing the attacker to withdraw money they never truly deposited with the crypto firm.",
-     "published_shanghai": "2026-12-31 06:44",
+     "summary": "The National Security Agency and other agencies on Wednesday advised companies with increased urgency to transition away from using specific encryption methods it said were particularly threatened by AI cryptography.",
+     "published_shanghai": "2026-12-31 10:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1573
+     "weekly_score": 1.1612
     },
     {
-     "id": "d6fc9cae08356277",
-     "title": "I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy",
-     "url": "https://theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy",
+     "id": "80f2697ebac97f83",
+     "title": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
+     "url": "https://theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei",
      "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "I hope your holidays, whatever they may be, were festive and spent with family and friends.",
-     "published_shanghai": "2026-12-31 04:49",
+     "summary": "“Anthropic is making security its top priority in the new year,” wrote CEO Dario Amodei in a social media post Wednesday.",
+     "published_shanghai": "2026-12-31 09:10",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.113
+     "weekly_score": 1.14
     },
     {
-     "id": "9e50acb27210dda5",
-     "title": "英国被敦促放宽财政规则，以150亿英镑投资支持人工智能",
-     "url": "https://36kr.com/newsflashes/4135385580889859",
+     "id": "f10489d65d0748e6",
+     "title": "A股三大指数午间休盘集体上涨，网络安全概念爆发",
+     "url": "https://36kr.com/newsflashes/4135583619130883",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "公共政策研究所（IPPR）智库表示，英国政府应放宽借贷限制，以便释放150亿英镑（约合190亿美元）的资金用于人工智能领域的投资。",
-     "published_shanghai": "2026-12-31 08:28",
+     "summary": "A股三大指数午间休盘集体上涨，沪指涨0.15%，深成指涨0.96%，创业板指涨0.47%；网络安全概念爆发，奇安信、格尔软件、中新赛克等多股涨停；AI短剧概念走强，奥飞娱乐、慈文传媒涨停；银行、油气板块跌幅居前。",
+     "published_shanghai": "2026-12-31 11:33",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0999
+     "weekly_score": 1.0975
     },
     {
-     "id": "daa68e34b6ab1e83",
-     "title": "中信建投：稀土管理罚则公布，战略价值继续强化",
-     "url": "https://36kr.com/newsflashes/4135384866743815",
+     "id": "83e90c4471dfca46",
+     "title": "美国将从1月1日起对精炼铜征收15%关税",
+     "url": "https://36kr.com/newsflashes/4135569203308293",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "中信建投研报称，近日工信部公布《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》，第一次对六类违规行为的罚则细节公布了可计算的处罚标准，是稀土行业管控限严的进一步细化。",
-     "published_shanghai": "2026-12-31 08:26",
+     "summary": "白宫表示，特朗普签署公告，调整美国铜进口政策，将从2027年1月1日起对精炼铜征收15%的关税。",
+     "published_shanghai": "2026-12-31 11:18",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.099
+     "weekly_score": 1.0919
     }
    ]
   },
@@ -204,7 +204,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 235,
+   "count_7d": 234,
    "items": [
     {
      "id": "f125990c7f055bc2",
@@ -215,17 +215,12 @@
      "kind": "article",
      "summary": "But only if he’s willing to give up on toppling the government.",
      "published_shanghai": "2026-12-31 00:23",
-     "cluster_count": 9,
+     "cluster_count": 7,
      "related_links": [
       {
        "source_name": "NYT World",
        "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
        "url": "https://nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
-      },
-      {
-       "source_name": "Financial Times · World",
-       "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
-       "url": "https://ft.com/content/423e79a3-53aa-46c4-bd8a-68420f36de39?syn-25a6b1a6=1"
       },
       {
        "source_name": "WSJ World News",
@@ -236,9 +231,14 @@
        "source_name": "NPR World",
        "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
        "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
+       "url": "https://france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
       }
      ],
-     "weekly_score": 11.3887
+     "weekly_score": 7.437
     },
     {
      "id": "a52d8d25310c0d4b",
@@ -249,7 +249,7 @@
      "kind": "article",
      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
      "published_shanghai": "2026-12-31 03:59",
-     "cluster_count": 4,
+     "cluster_count": 5,
      "related_links": [
       {
        "source_name": "Financial Times · World",
@@ -258,11 +258,11 @@
       },
       {
        "source_name": "France 24",
-       "title": "Legal experts say US strikes on Cuba may be unconstitutional",
-       "url": "https://france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional"
+       "title": "South Africans voice solidarity after US strikes on Cuba",
+       "url": "https://france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
       }
      ],
-     "weekly_score": 3.6232
+     "weekly_score": 4.7004
     },
     {
      "id": "e6d63f4928f517bd",
@@ -286,7 +286,26 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 2.3951
+     "weekly_score": 2.2532
+    },
+    {
+     "id": "ede437ab45ae1fb8",
+     "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
+     "url": "https://wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
+     "source_name": "WSJ World News",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Rubio has been in the spotlight over the strike.",
+     "published_shanghai": "2026-12-31 11:03",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+       "url": "https://bbc.co.uk/news/articles/c9gkkg7pr32no"
+      }
+     ],
+     "weekly_score": 1.7361
     },
     {
      "id": "7fbfa77bb838c481",
@@ -305,7 +324,7 @@
        "url": "https://france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
       }
      ],
-     "weekly_score": 1.6784
+     "weekly_score": 1.5737
     },
     {
      "id": "2df9a34f34040170",
@@ -324,26 +343,7 @@
        "url": "https://wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
       }
      ],
-     "weekly_score": 1.5068
-    },
-    {
-     "id": "8ae335ccf2c92b93",
-     "title": "FirstFT: 2028 campaign impact of Trump’s Cuba strikes",
-     "url": "https://ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Also in today’s newsletter: big year for large hedge funds.",
-     "published_shanghai": "2026-12-30 17:51",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Foreign Policy",
-       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
-       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
-      }
-     ],
-     "weekly_score": 1.4378
+     "weekly_score": 1.42
     }
    ]
   },
@@ -370,7 +370,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7185
+     "weekly_score": 1.6115
     },
     {
      "id": "2273493f6f77069f",
@@ -389,7 +389,7 @@
        "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
       }
      ],
-     "weekly_score": 1.4989
+     "weekly_score": 1.4094
     },
     {
      "id": "e5aa72f3be4a1cfa",
@@ -408,7 +408,20 @@
        "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
       }
      ],
-     "weekly_score": 1.4905
+     "weekly_score": 1.4016
+    },
+    {
+     "id": "9f95a67de210f4e1",
+     "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+     "url": "https://wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth.",
+     "published_shanghai": "2026-12-31 10:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1594
     },
     {
      "id": "52425f7e7b29876c",
@@ -421,20 +434,7 @@
      "published_shanghai": "2026-12-31 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1623
-    },
-    {
-     "id": "6108b53064f3aa54",
-     "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
-     "url": "https://wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Draft legislation would give public pension funds more power to force left-wing shareholder votes.",
-     "published_shanghai": "2026-12-31 06:26",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1502
+     "weekly_score": 1.0915
     },
     {
      "id": "16728b973a652480",
@@ -447,7 +447,7 @@
      "published_shanghai": "2026-12-31 08:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0973
+     "weekly_score": 1.0278
     }
    ]
   },
@@ -479,31 +479,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.3678
-    },
-    {
-     "id": "c4e853704fb4e415",
-     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-     "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
-     "published_shanghai": "2026-12-30 22:28",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-       "url": "https://cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-      },
-      {
-       "source_name": "MacRumors",
-       "title": "Hacker Stole Google Gemini AI Code",
-       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
-      }
-     ],
-     "weekly_score": 2.151
+     "weekly_score": 2.2182
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -527,7 +503,26 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 2.1436
+     "weekly_score": 2.0129
+    },
+    {
+     "id": "c4e853704fb4e415",
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+     "published_shanghai": "2026-12-30 22:28",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "MacRumors",
+       "title": "Hacker Stole Google Gemini AI Code",
+       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
+      }
+     ],
+     "weekly_score": 1.354
     },
     {
      "id": "6fd7b356ce3eb2ce",
@@ -546,7 +541,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
       }
      ],
-     "weekly_score": 1.1983
+     "weekly_score": 1.1274
     },
     {
      "id": "5301fe912a7748ca",
@@ -565,7 +560,7 @@
        "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
       }
      ],
-     "weekly_score": 1.1016
+     "weekly_score": 1.0389
     },
     {
      "id": "ff3f8826e91c8ff7",
@@ -578,7 +573,7 @@
      "published_shanghai": "2026-12-31 06:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0664
+     "weekly_score": 0.9995
     }
    ]
   },
@@ -595,11 +590,11 @@
      "source_name": "SemiAnalysis",
      "category": "youtube",
      "kind": "video",
-     "summary": "Anthropic ends 2026 worth over $2 trillion. Tell New York that in January and it would have been \"very shocking,\" says Joey Brookhart. Now, \"it's just one more double.\" Jordan Nanos (@JordanNanos) sits down with Andrew Megalaa, Joey Brookhart (@SaasquatchC) and Sagar Kumathe to explain why cyber is the next staircase…",
+     "summary": "",
      "published_shanghai": "2026-12-31 04:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1002
+     "weekly_score": 0.8777
     },
     {
      "id": "4247675b4111c1c2",
@@ -608,11 +603,11 @@
      "source_name": "All-In Podcast",
      "category": "youtube",
      "kind": "video",
-     "summary": "(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…",
+     "summary": "",
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9205
+     "weekly_score": 0.7342
     },
     {
      "id": "a6288964721bdac5",
@@ -625,20 +620,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6485
-    },
-    {
-     "id": "346356adbc3b34dd",
-     "title": "Looking Back at 2026",
-     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
-     "source_name": "Asianometry",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
-     "published_shanghai": "2026-12-28 07:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.4169
+     "weekly_score": 0.6169
     },
     {
      "id": "6560cbe4223fed89",
@@ -651,7 +633,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3865
+     "weekly_score": 0.3771
     },
     {
      "id": "b5d12443b1b6f650",
@@ -664,7 +646,20 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3781
+     "weekly_score": 0.3693
+    },
+    {
+     "id": "346356adbc3b34dd",
+     "title": "Looking Back at 2026",
+     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
+     "source_name": "Asianometry",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "",
+     "published_shanghai": "2026-12-28 07:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3459
     }
    ]
   }
