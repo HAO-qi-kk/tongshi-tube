@@ -1,99 +1,99 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 17:41",
- "total_items_7d": 967,
+ "updated_at_shanghai": "2026-12-31 20:37",
+ "total_items_7d": 964,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 227,
+   "count_7d": 220,
    "items": [
     {
-     "id": "b612e2aaf432ab3e",
-     "title": "Ladybird is now available for Windows",
-     "url": "https://ladybird.org/posts/windows-alpha",
+     "id": "30ad3e9051d1066c",
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 1142 分 · 528 条讨论。",
-     "published_shanghai": "2026-12-31 00:50",
+     "summary": "HN 热榜第 1 位 · 491 分 · 183 条讨论。",
+     "published_shanghai": "2026-12-31 16:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9369
+     "weekly_score": 2.098
     },
     {
-     "id": "49c312667cd9e4e3",
-     "title": "SpaceX used Anthropic AI to train Grok",
-     "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "id": "b261d60ae7cdc20c",
+     "title": "Tell HN: Happy New Year",
+     "url": "https://news.ycombinator.com/item?id=51130763",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 35 位 · 518 分 · 418 条讨论。",
-     "published_shanghai": "2026-12-31 02:09",
+     "summary": "HN 热榜第 2 位 · 184 分 · 64 条讨论。",
+     "published_shanghai": "2026-12-31 18:11",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.8635
+    },
+    {
+     "id": "ea2319d768610080",
+     "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+     "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+     "source_name": "Ahead of AI (Sebastian Raschka)",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027.",
+     "published_shanghai": "2026-12-31 20:06",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.3853
+    },
+    {
+     "id": "6e0cd561a54e9035",
+     "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+     "url": "https://oschina.net/news/504694/ladybird-windows-alpha",
+     "source_name": "开源中国 OSChina",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。",
+     "published_shanghai": "2026-12-31 18:35",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Engadget",
-       "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-       "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
+       "source_name": "Solidot",
+       "title": "新浏览器 Ladybird 释出首个 Windows 版本",
+       "url": "https://solidot.org/story?sid=86302"
       }
      ],
-     "weekly_score": 1.9291
+     "weekly_score": 1.3798
     },
     {
-     "id": "d0a81b67be95e66f",
-     "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
-     "url": "https://infoq.cn/article/jykKeNfwExF3imqZfjEM",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付。",
-     "published_shanghai": "2026-12-31 18:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1
-    },
-    {
-     "id": "c4ddfd6952159efe",
-     "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
-     "url": "https://infoq.cn/article/sO7irahYBCZD4916Q8iB",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "邀您参与：2026 WorkBuddy企业版年度评选！",
-     "published_shanghai": "2026-12-31 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0846
-    },
-    {
-     "id": "1fb256ce62b78d40",
-     "title": "cursor/plugins",
-     "url": "https://github.com/cursor/plugins",
+     "id": "8b9c66e00bd03bc2",
+     "title": "shinyobjectz/raea",
+     "url": "https://github.com/shinyobjectz/raea",
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 33,532 stars · 2,574 stars today Cursor plugin specification and official plugins.",
-     "published_shanghai": "2026-12-30 20:32",
+     "summary": "TypeScript · 9,002 stars · 1,489 stars today Render Anything Engine: tell your AI what to make.",
+     "published_shanghai": "2026-12-31 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9777
+     "weekly_score": 1.29
     },
     {
-     "id": "ec69a2bf50504db9",
-     "title": "Creating your own luck in the tech industry with swyx",
-     "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
-     "source_name": "The Pragmatic Engineer",
+     "id": "1a01afe6b15e252e",
+     "title": "KeygraphHQ/shannon",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "source_name": "GitHub Trending",
      "category": "tech_ai",
-     "kind": "article",
-     "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
-     "published_shanghai": "2026-12-31 00:11",
+     "kind": "repo",
+     "summary": "TypeScript · 55,770 stars · 178 stars today Shannon is an AI pentester for web applications and APIs.",
+     "published_shanghai": "2026-12-31 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9249
+     "weekly_score": 1.1699
     }
    ]
   },
@@ -101,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 171,
+   "count_7d": 164,
    "items": [
     {
      "id": "164bb65831e422eb",
@@ -114,7 +114,7 @@
      "published_shanghai": "2026-12-31 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3529
+     "weekly_score": 1.2745
     },
     {
      "id": "1d8035e72de463f7",
@@ -127,7 +127,7 @@
      "published_shanghai": "2026-12-31 17:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2951
+     "weekly_score": 1.2193
     },
     {
      "id": "5adde4ac32c74854",
@@ -151,7 +151,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2361
+     "weekly_score": 1.1911
     },
     {
      "id": "6f68f5d339cdd3fb",
@@ -170,33 +170,33 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.1951
+     "weekly_score": 1.1359
     },
     {
-     "id": "c40fe60ee13c23ee",
-     "title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
-     "url": "https://datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network",
-     "source_name": "Data Center Dynamics",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "$3.2m pre-seed ODC startup taps flight-proven manufacturer for tricky engineering challenges.",
-     "published_shanghai": "2026-12-31 16:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1593
-    },
-    {
-     "id": "2b2637d21af0d910",
-     "title": "财政部：1-11月全国国有及国有控股企业利润总额同比增长1.4%",
-     "url": "https://36kr.com/newsflashes/4135942569715461",
+     "id": "06a43e1e698a753f",
+     "title": "超图软件：2026年新签涉AI技术/产品订单1.7亿元",
+     "url": "https://36kr.com/newsflashes/4136113803404803",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "据财政部，1-11月，全国国有及国有控股企业（以下称国有企业）营业总收入同比下降3.3%，利润总额同比增长1.4%。",
-     "published_shanghai": "2026-12-31 17:38",
+     "summary": "超图软件公告，截至披露日，公司2026年新签涉AI技术/产品订单1.7亿元，同比增长47.5%，相关订单涉及公司自然资源、住建、水利、能源、机场等业务领域，涉及国内以及海外市场。",
+     "published_shanghai": "2026-12-31 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0991
+     "weekly_score": 1.0984
+    },
+    {
+     "id": "5d9b3f568107be74",
+     "title": "国产商用飞机C909和C919载客超5000万人次",
+     "url": "https://36kr.com/newsflashes/4136109678241287",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "2026年，我国国产商用飞机迎来多个重要里程碑。",
+     "published_shanghai": "2026-12-31 20:28",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0968
     }
    ]
   },
@@ -204,7 +204,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 231,
+   "count_7d": 239,
    "items": [
     {
      "id": "f125990c7f055bc2",
@@ -215,13 +215,8 @@
      "kind": "article",
      "summary": "But only if he’s willing to give up on toppling the government.",
      "published_shanghai": "2026-12-31 00:23",
-     "cluster_count": 6,
+     "cluster_count": 5,
      "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-       "url": "https://nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
-      },
       {
        "source_name": "WSJ World News",
        "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
@@ -231,24 +226,29 @@
        "source_name": "NPR World",
        "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
        "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+       "url": "https://nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
       }
      ],
-     "weekly_score": 5.2731
+     "weekly_score": 3.5938
     },
     {
-     "id": "57bff6ed8859a224",
+     "id": "9a4b7f43ca41a5c7",
      "title": "Oil rises as Trump considers new strikes on Iran",
-     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "US president is weighing major military strikes but has yet to make a final decision.",
-     "published_shanghai": "2026-12-31 16:45",
+     "summary": "US president is weighing military action but has yet to make a final decision.",
+     "published_shanghai": "2026-12-31 20:02",
      "cluster_count": 3,
      "related_links": [
       {
        "source_name": "CNBC Top News",
-       "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+       "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
        "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       },
       {
@@ -257,26 +257,55 @@
        "url": "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
       }
      ],
-     "weekly_score": 2.8143
+     "weekly_score": 2.8344
     },
     {
      "id": "1f39b1eec35a3f32",
-     "title": "Dozens feared dead after avalanche buries Kashmir village",
+     "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
      "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-     "published_shanghai": "2026-12-31 17:34",
+     "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+     "published_shanghai": "2026-12-31 19:19",
      "cluster_count": 3,
      "related_links": [
       {
+       "source_name": "NYT World",
+       "title": "Deadly Avalanche Smothers Village in Kashmir",
+       "url": "https://nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+      },
+      {
        "source_name": "Al Jazeera",
-       "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-       "url": "https://aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
+       "title": "At least 65 dead as avalanche hits village in India-administered Kashmir",
+       "url": "https://aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
       }
      ],
-     "weekly_score": 2.7083
+     "weekly_score": 2.7924
+    },
+    {
+     "id": "6c1c397f52d7b28b",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "url": "https://bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+     "published_shanghai": "2026-12-31 18:52",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "NYT World",
+       "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+       "url": "https://nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike"
+      }
+     ],
+     "weekly_score": 2.767
     },
     {
      "id": "5d23b5726963ec22",
@@ -300,26 +329,7 @@
        "url": "https://aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25"
       }
      ],
-     "weekly_score": 2.6039
-    },
-    {
-     "id": "a52d8d25310c0d4b",
-     "title": "Watch: On the ground in Cuba after US strikes",
-     "url": "https://bbc.co.uk/news/videos/c83vv9ry3v1ro",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-     "published_shanghai": "2026-12-31 03:59",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "South Africans voice solidarity after US strikes on Cuba",
-       "url": "https://france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
-      }
-     ],
-     "weekly_score": 2.0702
+     "weekly_score": 2.4518
     },
     {
      "id": "efbfd80569902eba",
@@ -329,16 +339,16 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "15% levy on refined metal to take effect in January.",
-     "published_shanghai": "2026-12-31 14:15",
+     "published_shanghai": "2026-12-31 17:49",
      "cluster_count": 2,
      "related_links": [
       {
        "source_name": "Investing.com News",
-       "title": "Trump imposes 15% import duty on refined copper from January 1",
-       "url": "https://investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+       "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+       "url": "https://investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446"
       }
      ],
-     "weekly_score": 1.7874
+     "weekly_score": 1.8111
     }
    ]
   },
@@ -346,8 +356,27 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 116,
+   "count_7d": 115,
    "items": [
+    {
+     "id": "538479cc29939ee3",
+     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+     "url": "https://cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
+     "published_shanghai": "2026-12-31 18:33",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Engadget",
+       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+       "url": "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids"
+      }
+     ],
+     "weekly_score": 1.685
+    },
     {
      "id": "5ea4a2cf2c4391b3",
      "title": "Financial Services Roundup: Market Talk",
@@ -365,84 +394,59 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.433
+     "weekly_score": 1.3565
     },
     {
-     "id": "2273493f6f77069f",
-     "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-     "url": "https://cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
-     "published_shanghai": "2026-12-31 00:35",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
-       "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
-      }
-     ],
-     "weekly_score": 1.26
-    },
-    {
-     "id": "e5aa72f3be4a1cfa",
-     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
-     "url": "https://cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
-     "published_shanghai": "2026-12-31 00:18",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
-       "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
-      }
-     ],
-     "weekly_score": 1.2535
-    },
-    {
-     "id": "2f5811100762c415",
-     "title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
-     "url": "https://wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+     "id": "4825e10cbafc0728",
+     "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+     "url": "https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Treasury yields rose sharply in holiday-thinned trade as higher oil prices added to inflationary pressures.",
-     "published_shanghai": "2026-12-31 16:39",
+     "summary": "U.S. stocks look set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices.",
+     "published_shanghai": "2026-12-31 20:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1746
+     "weekly_score": 1.1968
     },
     {
-     "id": "6d475f1fbf6e56b6",
-     "title": "Offshore wind developers threaten to cancel or delay European projects",
-     "url": "https://ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "e444265551de77e3",
+     "title": "Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
+     "url": "https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs.",
-     "published_shanghai": "2026-12-31 13:00",
+     "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+     "published_shanghai": "2026-12-31 20:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0904
+     "weekly_score": 1.098
     },
     {
-     "id": "c3e24389975ccb09",
-     "title": "Regulatory perspectives on agentic banking, commerce and the new payments stack",
-     "url": "https://bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack",
-     "source_name": "国际清算银行 BIS 央行讲话",
+     "id": "6762a82ef807f0ab",
+     "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+     "url": "https://marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Opening remarks by Mr Brian Langrin, Governor of the Bank of Jamaica, for the panel at the TBRX 2026, Green Island, 4 December 2026.",
-     "published_shanghai": "2026-12-31 08:00",
+     "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading.",
+     "published_shanghai": "2026-12-31 20:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9878
+     "weekly_score": 1.0978
+    },
+    {
+     "id": "40e686649b2e7910",
+     "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+     "url": "https://marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Two questions to take into the new year: How did stocks get cheaper without falling?",
+     "published_shanghai": "2026-12-31 20:31",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0978
     }
    ]
   },
@@ -450,7 +454,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 210,
+   "count_7d": 212,
    "items": [
     {
      "id": "b00e763bf1c8c7b4",
@@ -474,7 +478,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 4.508
+     "weekly_score": 4.2445
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -498,7 +502,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.7947
+     "weekly_score": 1.7013
     },
     {
      "id": "07bac6b79bb3d639",
@@ -517,7 +521,7 @@
        "url": "https://engadget.com/2360764/trump-signs-death-bets-act"
       }
      ],
-     "weekly_score": 1.3028
+     "weekly_score": 1.2353
     },
     {
      "id": "c4e853704fb4e415",
@@ -536,39 +540,33 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 1.2134
+     "weekly_score": 1.1526
     },
     {
-     "id": "6fd7b356ce3eb2ce",
-     "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
-     "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests",
-     "source_name": "9to5Google",
+     "id": "5af119e19b120e2d",
+     "title": "The best cars Ars Technica drove in 2026",
+     "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026",
+     "source_name": "Ars Technica",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning.",
-     "published_shanghai": "2026-12-30 23:24",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Android Authority",
-       "title": "Galaxy S27 launch date leak points to February Unpacked event with four flagship phones",
-       "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
-      }
-     ],
-     "weekly_score": 1.0093
+     "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+     "published_shanghai": "2026-12-31 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0861
     },
     {
-     "id": "b8f5b06332b0394d",
-     "title": "The Morris Worm Source Code Surfaces",
-     "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces",
+     "id": "b5afab1d04afbd46",
+     "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+     "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "These days, a malicious piece of software isn’t earth-shattering news.",
-     "published_shanghai": "2026-12-31 17:00",
+     "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk].",
+     "published_shanghai": "2026-12-31 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.986
+     "weekly_score": 0.9874
     }
    ]
   },
@@ -576,8 +574,34 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 12,
+   "count_7d": 14,
    "items": [
+    {
+     "id": "1a58c86108cfd65c",
+     "title": "What Is Claude Doing On Your Computer?",
+     "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+     "source_name": "Two Minute Papers",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md…",
+     "published_shanghai": "2026-12-31 18:15",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9524
+    },
+    {
+     "id": "c9f4c45a8fd275e4",
+     "title": "eevBLAB 145 - The Monty Hall Problem EXPLAINED",
+     "url": "https://www.youtube.com/watch?v=4yEXrWGgl80",
+     "source_name": "EEVblog",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "I posted an explainer on X and still a lot of people don't understand the classic Monty Hall Problem, so I did this video. Let me explain and play some demos to show you that your odds are not 50/50.",
+     "published_shanghai": "2026-12-31 14:50",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8888
+    },
     {
      "id": "b421839652c607a3",
      "title": "2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)",
@@ -589,7 +613,7 @@
      "published_shanghai": "2026-12-31 04:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9198
+     "weekly_score": 0.8713
     },
     {
      "id": "4247675b4111c1c2",
@@ -602,7 +626,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7693
+     "weekly_score": 0.7287
     },
     {
      "id": "a6288964721bdac5",
@@ -615,7 +639,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5643
+     "weekly_score": 0.5416
     },
     {
      "id": "346356adbc3b34dd",
@@ -628,33 +652,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3906
-    },
-    {
-     "id": "6560cbe4223fed89",
-     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
-     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
-     "source_name": "Branch Education",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
-     "published_shanghai": "2026-12-28 08:25",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3613
-    },
-    {
-     "id": "b5d12443b1b6f650",
-     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
-     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
-     "published_shanghai": "2026-12-28 05:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3548
+     "weekly_score": 0.3835
     }
    ]
   }

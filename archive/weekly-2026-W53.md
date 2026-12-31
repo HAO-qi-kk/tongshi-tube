@@ -1,38 +1,38 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-31 17:41（上海时间 UTC+8）
+- 更新时间：2026-12-31 20:37（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 227 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 220 条）
 
-1. **Ladybird is now available for Windows**
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 00:50
-   - 摘要：HN 热榜第 2 位 · 1142 分 · 528 条讨论。
-   - 链接：https://ladybird.org/posts/windows-alpha
-2. **SpaceX used Anthropic AI to train Grok** 【多源 · 2 家报道】
-   - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 02:09
-   - 摘要：HN 热榜第 35 位 · 518 分 · 418 条讨论。
-   - 链接：https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
-   - 关联报道：[Engadget](https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok)
-3. **Kiro Crew 保障软件工厂每周千条 PR 稳定交付**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-31 18:00
-   - 摘要：Kiro Crew 保障软件工厂每周千条 PR 稳定交付。
-   - 链接：https://infoq.cn/article/jykKeNfwExF3imqZfjEM
-4. **邀您参与：2026 WorkBuddy企业版年度评选！**
-   - 来源：InfoQ 中文 ｜ 时间：2026-12-31 17:00
-   - 摘要：邀您参与：2026 WorkBuddy企业版年度评选！
-   - 链接：https://infoq.cn/article/sO7irahYBCZD4916Q8iB
-5. **cursor/plugins**
-   - 来源：GitHub Trending ｜ 时间：2026-12-30 20:32
-   - 摘要：TypeScript · 33,532 stars · 2,574 stars today Cursor plugin specification and official plugins.
-   - 链接：https://github.com/cursor/plugins
-6. **Creating your own luck in the tech industry with swyx**
-   - 来源：The Pragmatic Engineer ｜ 时间：2026-12-31 00:11
-   - 摘要：Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.
-   - 链接：https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech
+1. **Claude Sift Beacon Evidence**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 16:50
+   - 摘要：HN 热榜第 1 位 · 491 分 · 183 条讨论。
+   - 链接：https://github.com/DavidBellamy/claude-sift-beacon-evidence
+2. **Tell HN: Happy New Year**
+   - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 18:11
+   - 摘要：HN 热榜第 2 位 · 184 分 · 64 条讨论。
+   - 链接：https://news.ycombinator.com/item?id=51130763
+3. **The State of LLMs 2026: What Changed, What Worked, and What’s Next**
+   - 来源：Ahead of AI (Sebastian Raschka) ｜ 时间：2026-12-31 20:06
+   - 摘要：A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027.
+   - 链接：https://magazine.sebastianraschka.com/p/the-state-of-llms-2026
+4. **独立开源浏览器 Ladybird 发布 Windows 版本** 【多源 · 2 家报道】
+   - 来源：开源中国 OSChina ｜ 时间：2026-12-31 18:35
+   - 摘要：Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。
+   - 链接：https://oschina.net/news/504694/ladybird-windows-alpha
+   - 关联报道：[Solidot](https://solidot.org/story?sid=86302)
+5. **shinyobjectz/raea**
+   - 来源：GitHub Trending ｜ 时间：2026-12-31 20:36
+   - 摘要：TypeScript · 9,002 stars · 1,489 stars today Render Anything Engine: tell your AI what to make.
+   - 链接：https://github.com/shinyobjectz/raea
+6. **KeygraphHQ/shannon**
+   - 来源：GitHub Trending ｜ 时间：2026-12-31 20:36
+   - 摘要：TypeScript · 55,770 stars · 178 stars today Shannon is an AI pentester for web applications and APIs.
+   - 链接：https://github.com/KeygraphHQ/shannon
 
-## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 171 条）
+## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 164 条）
 
 1. **Chip Industry Two Weeks In Review**
    - 来源：Semiconductor Engineering ｜ 时间：2026-12-31 16:01
@@ -52,79 +52,78 @@
    - 摘要：2027 is a crunch year for AI data center development.
    - 链接：https://eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers
    - 关联报道：[Data Center Knowledge](https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers)
-5. **NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network**
-   - 来源：Data Center Dynamics ｜ 时间：2026-12-31 16:00
-   - 摘要：$3.2m pre-seed ODC startup taps flight-proven manufacturer for tricky engineering challenges.
-   - 链接：https://datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network
-6. **财政部：1-11月全国国有及国有控股企业利润总额同比增长1.4%**
-   - 来源：36氪 ｜ 时间：2026-12-31 17:38
-   - 摘要：据财政部，1-11月，全国国有及国有控股企业（以下称国有企业）营业总收入同比下降3.3%，利润总额同比增长1.4%。
-   - 链接：https://36kr.com/newsflashes/4135942569715461
+5. **超图软件：2026年新签涉AI技术/产品订单1.7亿元**
+   - 来源：36氪 ｜ 时间：2026-12-31 20:32
+   - 摘要：超图软件公告，截至披露日，公司2026年新签涉AI技术/产品订单1.7亿元，同比增长47.5%，相关订单涉及公司自然资源、住建、水利、能源、机场等业务领域，涉及国内以及海外市场。
+   - 链接：https://36kr.com/newsflashes/4136113803404803
+6. **国产商用飞机C909和C919载客超5000万人次**
+   - 来源：36氪 ｜ 时间：2026-12-31 20:28
+   - 摘要：2026年，我国国产商用飞机迎来多个重要里程碑。
+   - 链接：https://36kr.com/newsflashes/4136109678241287
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 231 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 239 条）
 
-1. **Trump Can Still Strike a Deal With Cuba** 【多源 · 6 家报道】
+1. **Trump Can Still Strike a Deal With Cuba** 【多源 · 5 家报道】
    - 来源：Foreign Policy ｜ 时间：2026-12-31 00:23
    - 摘要：But only if he’s willing to give up on toppling the government.
    - 链接：https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states
-   - 关联报道：[NYT World](https://nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html)；[WSJ World News](https://wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike)
+   - 关联报道：[WSJ World News](https://wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike)；[NYT World](https://nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html)
 2. **Oil rises as Trump considers new strikes on Iran** 【多源 · 3 家报道】
-   - 来源：Financial Times · World ｜ 时间：2026-12-31 16:45
-   - 摘要：US president is weighing major military strikes but has yet to make a final decision.
-   - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893
+   - 来源：Financial Times · World ｜ 时间：2026-12-31 20:02
+   - 摘要：US president is weighing military action but has yet to make a final decision.
+   - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)；[Al Jazeera](https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran)
-3. **Dozens feared dead after avalanche buries Kashmir village** 【多源 · 3 家报道】
-   - 来源：BBC World ｜ 时间：2026-12-31 17:34
-   - 摘要：Rescue teams are trying to reach the area and the death toll has not yet been confirmed.
+3. **At least 28 dead and dozens missing after avalanche buries Kashmir village** 【多源 · 3 家报道】
+   - 来源：BBC World ｜ 时间：2026-12-31 19:19
+   - 摘要：At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.
    - 链接：https://bbc.co.uk/news/articles/cwlyy8dexke3o
-   - 关联报道：[Al Jazeera](https://aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir)
-4. **Tour Bus Crash in Turkey Kills at Least 23** 【多源 · 3 家报道】
+   - 关联报道：[NYT World](https://nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html)；[Al Jazeera](https://aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir)
+4. **Al Jazeera cameraman killed in drone strike on hotel in Sudan** 【多源 · 3 家报道】
+   - 来源：BBC World ｜ 时间：2026-12-31 18:52
+   - 摘要：Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
+   - 链接：https://bbc.co.uk/news/articles/cw0kkx3gdgz4o
+   - 关联报道：[NYT World](https://nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html)；[Al Jazeera](https://aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike)
+5. **Tour Bus Crash in Turkey Kills at Least 23** 【多源 · 3 家报道】
    - 来源：NYT World ｜ 时间：2026-12-31 17:13
    - 摘要：In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.
    - 链接：https://nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
    - 关联报道：[The Guardian World](https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed)；[Al Jazeera](https://aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25)
-5. **Watch: On the ground in Cuba after US strikes** 【多源 · 3 家报道】
-   - 来源：BBC World ｜ 时间：2026-12-31 03:59
-   - 摘要：The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an "attack drone" facility.
-   - 链接：https://bbc.co.uk/news/videos/c83vv9ry3v1ro
-   - 关联报道：[France 24](https://france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba)
 6. **Copper surges after Trump imposes new tariff** 【多源 · 2 家报道】
-   - 来源：Financial Times · World ｜ 时间：2026-12-31 14:15
+   - 来源：Financial Times · World ｜ 时间：2026-12-31 17:49
    - 摘要：15% levy on refined metal to take effect in January.
    - 链接：https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1
-   - 关联报道：[Investing.com News](https://investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443)
+   - 关联报道：[Investing.com News](https://investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 116 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 115 条）
 
-1. **Financial Services Roundup: Market Talk** 【多源 · 2 家报道】
+1. **Judge rejects Google, Meta, TikTok bid to block California youth social media law** 【多源 · 2 家报道】
+   - 来源：CNBC Top News ｜ 时间：2026-12-31 18:33
+   - 摘要：A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.
+   - 链接：https://cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html
+   - 关联报道：[Engadget](https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids)
+2. **Financial Services Roundup: Market Talk** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2026-12-31 05:59
    - 摘要：Find insight on the Bank of Korea, bitcoin and more in the latest Market Talks covering financial services.
    - 链接：https://wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews)
-2. **How Trump is wielding Venezuela's oil to push for regime change in Cuba** 【多源 · 2 家报道】
-   - 来源：CNBC Top News ｜ 时间：2026-12-31 00:35
-   - 摘要：Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.
-   - 链接：https://cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html
-   - 关联报道：[France 24](https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move)
-3. **Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'** 【多源 · 2 家报道】
-   - 来源：CNBC Top News ｜ 时间：2026-12-31 00:18
-   - 摘要：Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients "crazies" one could "milk like cows."
-   - 链接：https://cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html
-   - 关联报道：[France 24](https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows)
-4. **Treasury, Gilt Yields Jump in Shortened Trading Day**
-   - 来源：WSJ Markets ｜ 时间：2026-12-31 16:39
-   - 摘要：Treasury yields rose sharply in holiday-thinned trade as higher oil prices added to inflationary pressures.
-   - 链接：https://wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main
-5. **Offshore wind developers threaten to cancel or delay European projects**
-   - 来源：Financial Times ｜ 时间：2026-12-31 13:00
-   - 摘要：Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs.
-   - 链接：https://ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1
-6. **Regulatory perspectives on agentic banking, commerce and the new payments stack**
-   - 来源：国际清算银行 BIS 央行讲话 ｜ 时间：2026-12-31 08:00
-   - 摘要：Opening remarks by Mr Brian Langrin, Governor of the Bank of Jamaica, for the panel at the TBRX 2026, Green Island, 4 December 2026.
-   - 链接：https://bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack
+3. **Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026**
+   - 来源：WSJ Markets ｜ 时间：2026-12-31 20:29
+   - 摘要：U.S. stocks look set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices.
+   - 链接：https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main
+4. **Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more**
+   - 来源：CNBC Top News ｜ 时间：2026-12-31 20:31
+   - 摘要：Follow along as CNBC highlights the biggest moves of the day.
+   - 链接：https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html
+5. **Forget the ‘death cross.’ The stock market just flashed a buy signal.**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-31 20:31
+   - 摘要：Why I’m buying overlooked companies that benefit from AI-powered trading.
+   - 链接：https://marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories
+6. **Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-31 20:31
+   - 摘要：Two questions to take into the new year: How did stocks get cheaper without falling?
+   - 链接：https://marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 210 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 212 条）
 
 1. **Motorola Razr 27 images leak** 【多源 · 5 家报道】
    - 来源：GSMArena ｜ 时间：2026-12-31 16:57
@@ -146,39 +145,38 @@
    - 摘要：The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.
    - 链接：https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
    - 关联报道：[MacRumors](https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code)
-5. **Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests** 【多源 · 2 家报道】
-   - 来源：9to5Google ｜ 时间：2026-12-30 23:24
-   - 摘要：The holiday season might be wrapping up, but that just means gadget season is only beginning.
-   - 链接：https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests
-   - 关联报道：[Android Authority](https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964)
-6. **The Morris Worm Source Code Surfaces**
-   - 来源：Hackaday ｜ 时间：2026-12-31 17:00
-   - 摘要：These days, a malicious piece of software isn’t earth-shattering news.
-   - 链接：https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces
+5. **The best cars Ars Technica drove in 2026**
+   - 来源：Ars Technica ｜ 时间：2026-12-31 20:00
+   - 摘要：Here are the vehicles that pushed our buttons this year—in a good way.
+   - 链接：https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026
+6. **Found on a CD: The Source For Microsoft Windows 3.1**
+   - 来源：Hackaday ｜ 时间：2026-12-31 20:00
+   - 摘要：Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk].
+   - 链接：https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1
 
-## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 12 条）
+## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 14 条）
 
-1. **2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)**
+1. **What Is Claude Doing On Your Computer?**
+   - 来源：Two Minute Papers ｜ 时间：2026-12-31 18:15
+   - 摘要：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md…
+   - 链接：https://www.youtube.com/watch?v=wcggb08BiX4
+2. **eevBLAB 145 - The Monty Hall Problem EXPLAINED**
+   - 来源：EEVblog ｜ 时间：2026-12-31 14:50
+   - 摘要：I posted an explainer on X and still a lot of people don't understand the classic Monty Hall Problem, so I did this video. Let me explain and play some demos to show you that your odds are not 50/50.
+   - 链接：https://www.youtube.com/watch?v=4yEXrWGgl80
+3. **2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)**
    - 来源：SemiAnalysis ｜ 时间：2026-12-31 04:15
    - 摘要：Anthropic ends 2026 worth over $2 trillion. Tell New York that in January and it would have been "very shocking," says Joey Brookhart. Now, "it's just one more double." Jordan Nanos (@JordanNanos) sits down with Andrew Megalaa, Joey Brookhart (@SaasquatchC) and Sagar Kumathe to explain why cyber is the next staircase…
    - 链接：https://www.youtube.com/watch?v=WWa8ItzqNO8
-2. **All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba**
+4. **All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba**
    - 来源：All-In Podcast ｜ 时间：2026-12-31 04:26
    - 摘要：(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…
    - 链接：https://www.youtube.com/watch?v=jCzAQb0EQgE
-3. **Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics**
+5. **Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics**
    - 来源：Gamers Nexus ｜ 时间：2026-12-30 03:57
    - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.
    - 链接：https://www.youtube.com/watch?v=dXMw4_hcWpQ
-4. **Looking Back at 2026**
+6. **Looking Back at 2026**
    - 来源：Asianometry ｜ 时间：2026-12-28 07:00
    - 摘要：Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…
    - 链接：https://www.youtube.com/watch?v=so5AeaU7srU
-5. **PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?**
-   - 来源：Branch Education ｜ 时间：2026-12-28 08:25
-   - 摘要：To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.
-   - 链接：https://www.youtube.com/watch?v=wXCV1rCd6rg
-6. **HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy**
-   - 来源：Gamers Nexus ｜ 时间：2026-12-28 05:35
-   - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…
-   - 链接：https://www.youtube.com/watch?v=dq1M4FwWnoA
