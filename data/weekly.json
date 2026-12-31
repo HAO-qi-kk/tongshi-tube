@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 20:37",
- "total_items_7d": 964,
+ "updated_at_shanghai": "2026-12-31 23:38",
+ "total_items_7d": 958,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 220,
+   "count_7d": 215,
    "items": [
     {
      "id": "30ad3e9051d1066c",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 491 分 · 183 条讨论。",
+     "summary": "HN 热榜第 2 位 · 931 分 · 352 条讨论。",
      "published_shanghai": "2026-12-31 16:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.098
+     "weekly_score": 2.2906
     },
     {
-     "id": "b261d60ae7cdc20c",
-     "title": "Tell HN: Happy New Year",
-     "url": "https://news.ycombinator.com/item?id=51130763",
+     "id": "4ec137916908a673",
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 184 分 · 64 条讨论。",
-     "published_shanghai": "2026-12-31 18:11",
+     "summary": "HN 热榜第 1 位 · 142 分 · 57 条讨论。",
+     "published_shanghai": "2026-12-31 23:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8635
+     "weekly_score": 1.9249
     },
     {
      "id": "ea2319d768610080",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-31 20:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3853
+     "weekly_score": 1.3021
     },
     {
      "id": "6e0cd561a54e9035",
@@ -67,7 +67,20 @@
        "url": "https://solidot.org/story?sid=86302"
       }
      ],
-     "weekly_score": 1.3798
+     "weekly_score": 1.2979
+    },
+    {
+     "id": "dbfc016a9cf576e7",
+     "title": "Here’s to a Year of Innovating Interestingly",
+     "url": "https://spectrum.ieee.org/weird-times-in-tech",
+     "source_name": "IEEE Spectrum",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "I’ve been seeing a lot of live comedy lately.",
+     "published_shanghai": "2026-12-31 22:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2569
     },
     {
      "id": "8b9c66e00bd03bc2",
@@ -76,24 +89,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 9,002 stars · 1,489 stars today Render Anything Engine: tell your AI what to make.",
+     "summary": "TypeScript · 9,153 stars · 430 stars today Render Anything Engine: tell your AI what to make.",
      "published_shanghai": "2026-12-31 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.29
-    },
-    {
-     "id": "1a01afe6b15e252e",
-     "title": "KeygraphHQ/shannon",
-     "url": "https://github.com/KeygraphHQ/shannon",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "TypeScript · 55,770 stars · 178 stars today Shannon is an AI pentester for web applications and APIs.",
-     "published_shanghai": "2026-12-31 20:36",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1699
+     "weekly_score": 1.1754
     }
    ]
   },
@@ -101,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 164,
+   "count_7d": 163,
    "items": [
     {
      "id": "164bb65831e422eb",
@@ -114,20 +114,20 @@
      "published_shanghai": "2026-12-31 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2745
+     "weekly_score": 1.2002
     },
     {
-     "id": "1d8035e72de463f7",
-     "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
-     "url": "https://eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
-     "source_name": "EE Times",
+     "id": "1e2aaf0030c6547c",
+     "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
+     "url": "https://theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
+     "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth.",
-     "published_shanghai": "2026-12-31 17:30",
+     "summary": "In July 2025, Elon Musk finally achieved his dream: His AI company, xAI, had built the “world’s smartest artificial intelligence,” as he put it in a post on X.",
+     "published_shanghai": "2026-12-31 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2193
+     "weekly_score": 1.1606
     },
     {
      "id": "5adde4ac32c74854",
@@ -151,7 +151,33 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1911
+     "weekly_score": 1.1484
+    },
+    {
+     "id": "1d8035e72de463f7",
+     "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+     "url": "https://eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
+     "source_name": "EE Times",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth.",
+     "published_shanghai": "2026-12-31 17:30",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1474
+    },
+    {
+     "id": "00ef330ca4454d8a",
+     "title": "Wide Bandgap Monthly Insights – December 2026",
+     "url": "https://powerelectronicsnews.com/wide-bandgap-monthly-insights-december-2026",
+     "source_name": "Power Electronics News (SiC/GaN)",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials!",
+     "published_shanghai": "2026-12-31 21:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1367
     },
     {
      "id": "6f68f5d339cdd3fb",
@@ -170,33 +196,7 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.1359
-    },
-    {
-     "id": "06a43e1e698a753f",
-     "title": "超图软件：2026年新签涉AI技术/产品订单1.7亿元",
-     "url": "https://36kr.com/newsflashes/4136113803404803",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "超图软件公告，截至披露日，公司2026年新签涉AI技术/产品订单1.7亿元，同比增长47.5%，相关订单涉及公司自然资源、住建、水利、能源、机场等业务领域，涉及国内以及海外市场。",
-     "published_shanghai": "2026-12-31 20:32",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0984
-    },
-    {
-     "id": "5d9b3f568107be74",
-     "title": "国产商用飞机C909和C919载客超5000万人次",
-     "url": "https://36kr.com/newsflashes/4136109678241287",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "2026年，我国国产商用飞机迎来多个重要里程碑。",
-     "published_shanghai": "2026-12-31 20:28",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0968
+     "weekly_score": 1.0801
     }
    ]
   },
@@ -206,6 +206,40 @@
    "short": "国际地缘",
    "count_7d": 239,
    "items": [
+    {
+     "id": "9a4b7f43ca41a5c7",
+     "title": "Oil rises as Trump considers new strikes on Iran",
+     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "US president is weighing military action but has yet to make a final decision.",
+     "published_shanghai": "2026-12-31 22:44",
+     "cluster_count": 6,
+     "related_links": [
+      {
+       "source_name": "WSJ Markets",
+       "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
+       "url": "https://wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+       "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+       "url": "https://nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Trump Is Considering New Strikes on Iran",
+       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 8.3132
+    },
     {
      "id": "f125990c7f055bc2",
      "title": "Trump Can Still Strike a Deal With Cuba",
@@ -233,79 +267,7 @@
        "url": "https://nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
       }
      ],
-     "weekly_score": 3.5938
-    },
-    {
-     "id": "9a4b7f43ca41a5c7",
-     "title": "Oil rises as Trump considers new strikes on Iran",
-     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "US president is weighing military action but has yet to make a final decision.",
-     "published_shanghai": "2026-12-31 20:02",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-       "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-       "url": "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
-      }
-     ],
-     "weekly_score": 2.8344
-    },
-    {
-     "id": "1f39b1eec35a3f32",
-     "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-     "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-     "published_shanghai": "2026-12-31 19:19",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Deadly Avalanche Smothers Village in Kashmir",
-       "url": "https://nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "At least 65 dead as avalanche hits village in India-administered Kashmir",
-       "url": "https://aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
-      }
-     ],
-     "weekly_score": 2.7924
-    },
-    {
-     "id": "6c1c397f52d7b28b",
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "url": "https://bbc.co.uk/news/articles/cw0kkx3gdgz4o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-     "published_shanghai": "2026-12-31 18:52",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "NYT World",
-       "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-       "url": "https://nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike"
-      }
-     ],
-     "weekly_score": 2.767
+     "weekly_score": 3.4118
     },
     {
      "id": "5d23b5726963ec22",
@@ -315,7 +277,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.",
-     "published_shanghai": "2026-12-31 17:13",
+     "published_shanghai": "2026-12-31 21:00",
      "cluster_count": 3,
      "related_links": [
       {
@@ -324,12 +286,50 @@
        "url": "https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
       },
       {
-       "source_name": "Al Jazeera",
-       "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-       "url": "https://aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25"
+       "source_name": "France 24",
+       "title": "Bus crash on highway in northeast Turkey kills 23 people",
+       "url": "https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
       }
      ],
-     "weekly_score": 2.4518
+     "weekly_score": 2.4909
+    },
+    {
+     "id": "2e3d31815c5109d2",
+     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+     "published_shanghai": "2026-12-31 22:55",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+       "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+      }
+     ],
+     "weekly_score": 1.8907
+    },
+    {
+     "id": "1f39b1eec35a3f32",
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+     "published_shanghai": "2026-12-31 21:29",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Dozens killed after avalanche buries village in Kashmir",
+       "url": "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir"
+      }
+     ],
+     "weekly_score": 1.8353
     },
     {
      "id": "efbfd80569902eba",
@@ -343,12 +343,12 @@
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Investing.com News",
-       "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-       "url": "https://investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446"
+       "source_name": "CNBC Top News",
+       "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+       "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
       }
      ],
-     "weekly_score": 1.8111
+     "weekly_score": 1.704
     }
    ]
   },
@@ -375,78 +375,72 @@
        "url": "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids"
       }
      ],
-     "weekly_score": 1.685
+     "weekly_score": 1.585
     },
     {
-     "id": "5ea4a2cf2c4391b3",
-     "title": "Financial Services Roundup: Market Talk",
-     "url": "https://wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main",
+     "id": "95086d5196fbead7",
+     "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
+     "url": "https://wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Find insight on the Bank of Korea, bitcoin and more in the latest Market Talks covering financial services.",
-     "published_shanghai": "2026-12-31 05:59",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "Energy & Utilities Roundup: Market Talk",
-       "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.3565
+     "summary": "Watch WSJ’s exclusive look inside how New York is overhauling America’s busiest international gateway with private money for new Terminals 1 and 6.",
+     "published_shanghai": "2026-12-31 23:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1853
     },
     {
      "id": "4825e10cbafc0728",
-     "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+     "title": "Trump Drives Markets With Oil and Copper Jump",
      "url": "https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. stocks look set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices.",
-     "published_shanghai": "2026-12-31 20:29",
+     "summary": "U.S. stocks slipped on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
+     "published_shanghai": "2026-12-31 23:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1968
+     "weekly_score": 1.1849
     },
     {
-     "id": "e444265551de77e3",
-     "title": "Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
-     "url": "https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+     "id": "c4437cb92bd4ba1e",
+     "title": "Happy families make better businesses",
+     "url": "https://ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together.",
+     "published_shanghai": "2026-12-31 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1138
+    },
+    {
+     "id": "16728b973a652480",
+     "title": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+     "url": "https://marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+     "published_shanghai": "2026-12-31 23:32",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0979
+    },
+    {
+     "id": "3a6e9bbbb99ec18d",
+     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+     "url": "https://cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-     "published_shanghai": "2026-12-31 20:31",
+     "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+     "published_shanghai": "2026-12-31 23:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.098
-    },
-    {
-     "id": "6762a82ef807f0ab",
-     "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-     "url": "https://marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading.",
-     "published_shanghai": "2026-12-31 20:31",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0978
-    },
-    {
-     "id": "40e686649b2e7910",
-     "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-     "url": "https://marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Two questions to take into the new year: How did stocks get cheaper without falling?",
-     "published_shanghai": "2026-12-31 20:31",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0978
+     "weekly_score": 1.0961
     }
    ]
   },
@@ -478,7 +472,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 4.2445
+     "weekly_score": 3.995
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -502,7 +496,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.7013
+     "weekly_score": 1.6125
     },
     {
      "id": "07bac6b79bb3d639",
@@ -521,7 +515,7 @@
        "url": "https://engadget.com/2360764/trump-signs-death-bets-act"
       }
      ],
-     "weekly_score": 1.2353
+     "weekly_score": 1.1713
     },
     {
      "id": "c4e853704fb4e415",
@@ -540,7 +534,20 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 1.1526
+     "weekly_score": 1.0955
+    },
+    {
+     "id": "171abd35feabd1c9",
+     "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+     "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+     "published_shanghai": "2026-12-31 21:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0423
     },
     {
      "id": "5af119e19b120e2d",
@@ -553,20 +560,7 @@
      "published_shanghai": "2026-12-31 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0861
-    },
-    {
-     "id": "b5afab1d04afbd46",
-     "title": "Found on a CD: The Source For Microsoft Windows 3.1",
-     "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk].",
-     "published_shanghai": "2026-12-31 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9874
+     "weekly_score": 1.0209
     }
    ]
   },
@@ -577,8 +571,21 @@
    "count_7d": 14,
    "items": [
     {
+     "id": "e6bbaeef10d32239",
+     "title": "斗胆把语文书里的课文带到了现实",
+     "url": "https://www.youtube.com/watch?v=8cnx66d8dJ0",
+     "source_name": "林亦LYi",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "上学时看语文课本里的《清明上河图》两分钟就犯困，这次我把整幅 5.28 米长卷丢给 AI，花了一周把它搓成了能亲身走进去的 1:1 立体世界！",
+     "published_shanghai": "2026-12-31 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.021
+    },
+    {
      "id": "1a58c86108cfd65c",
-     "title": "What Is Claude Doing On Your Computer?",
+     "title": "What Anthropic Slipped Onto Your Computer",
      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
      "source_name": "Two Minute Papers",
      "category": "youtube",
@@ -587,7 +594,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9524
+     "weekly_score": 0.896
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -600,7 +607,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8888
+     "weekly_score": 0.8375
     },
     {
      "id": "b421839652c607a3",
@@ -613,7 +620,7 @@
      "published_shanghai": "2026-12-31 04:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8713
+     "weekly_score": 0.8254
     },
     {
      "id": "4247675b4111c1c2",
@@ -626,7 +633,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7287
+     "weekly_score": 0.6902
     },
     {
      "id": "a6288964721bdac5",
@@ -639,20 +646,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5416
-    },
-    {
-     "id": "346356adbc3b34dd",
-     "title": "Looking Back at 2026",
-     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
-     "source_name": "Asianometry",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
-     "published_shanghai": "2026-12-28 07:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3835
+     "weekly_score": 0.5202
     }
    ]
   }
