@@ -1,7 +1,7 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 14:49",
+ "updated_at_shanghai": "2026-12-31 17:41",
  "total_items_7d": 967,
  "total_selected": 36,
  "categories": [
@@ -9,27 +9,8 @@
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 222,
+   "count_7d": 227,
    "items": [
-    {
-     "id": "d4e6b146874ff053",
-     "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-     "url": "https://hallattorneys.com/dockets/anthropic",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 35 位 · 152 分 · 30 条讨论。",
-     "published_shanghai": "2026-12-31 13:56",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-       "url": "https://cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
-      }
-     ],
-     "weekly_score": 2.1969
-    },
     {
      "id": "b612e2aaf432ab3e",
      "title": "Ladybird is now available for Windows",
@@ -37,11 +18,56 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 1061 分 · 491 条讨论。",
+     "summary": "HN 热榜第 2 位 · 1142 分 · 528 条讨论。",
      "published_shanghai": "2026-12-31 00:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0428
+     "weekly_score": 1.9369
+    },
+    {
+     "id": "49c312667cd9e4e3",
+     "title": "SpaceX used Anthropic AI to train Grok",
+     "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 35 位 · 518 分 · 418 条讨论。",
+     "published_shanghai": "2026-12-31 02:09",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Engadget",
+       "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+       "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
+      }
+     ],
+     "weekly_score": 1.9291
+    },
+    {
+     "id": "d0a81b67be95e66f",
+     "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
+     "url": "https://infoq.cn/article/jykKeNfwExF3imqZfjEM",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付。",
+     "published_shanghai": "2026-12-31 18:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1
+    },
+    {
+     "id": "c4ddfd6952159efe",
+     "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
+     "url": "https://infoq.cn/article/sO7irahYBCZD4916Q8iB",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "邀您参与：2026 WorkBuddy企业版年度评选！",
+     "published_shanghai": "2026-12-31 17:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0846
     },
     {
      "id": "1fb256ce62b78d40",
@@ -50,11 +76,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 33,250 stars · 2,574 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 33,532 stars · 2,574 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0289
+     "weekly_score": 0.9777
     },
     {
      "id": "ec69a2bf50504db9",
@@ -67,33 +93,7 @@
      "published_shanghai": "2026-12-31 00:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9751
-    },
-    {
-     "id": "0d88eaa1830b5f51",
-     "title": "OpenBMB/VoxCPM",
-     "url": "https://github.com/OpenBMB/VoxCPM",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Python · 46,926 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
-     "published_shanghai": "2026-12-30 20:32",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9651
-    },
-    {
-     "id": "1d9594aaa21ea4a4",
-     "title": "11 Engineering Milestones to Expect in 2027",
-     "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
-     "source_name": "IEEE Spectrum",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades.",
-     "published_shanghai": "2026-12-30 23:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9539
+     "weekly_score": 0.9249
     }
    ]
   },
@@ -101,8 +101,34 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 172,
+   "count_7d": 171,
    "items": [
+    {
+     "id": "164bb65831e422eb",
+     "title": "Chip Industry Two Weeks In Review",
+     "url": "https://semiengineering.com/chip-industry-two-weeks-in-review",
+     "source_name": "Semiconductor Engineering",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum.",
+     "published_shanghai": "2026-12-31 16:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.3529
+    },
+    {
+     "id": "1d8035e72de463f7",
+     "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+     "url": "https://eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
+     "source_name": "EE Times",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth.",
+     "published_shanghai": "2026-12-31 17:30",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2951
+    },
     {
      "id": "5adde4ac32c74854",
      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
@@ -125,7 +151,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2846
+     "weekly_score": 1.2361
     },
     {
      "id": "6f68f5d339cdd3fb",
@@ -144,59 +170,33 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.2583
+     "weekly_score": 1.1951
     },
     {
-     "id": "538e17bafa9ffb38",
-     "title": "Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review",
-     "url": "https://servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review",
-     "source_name": "ServeTheHome",
+     "id": "c40fe60ee13c23ee",
+     "title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+     "url": "https://datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network",
+     "source_name": "Data Center Dynamics",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Today we are checking out Cable Matters' 10Gb Ethernet to USB adapter, a compact USB Type-C to 10GBASE-T adapter based on the Realtek RTL8159 chipset.",
-     "published_shanghai": "2026-12-31 12:16",
+     "summary": "$3.2m pre-seed ODC startup taps flight-proven manufacturer for tricky engineering challenges.",
+     "published_shanghai": "2026-12-31 16:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1395
+     "weekly_score": 1.1593
     },
     {
-     "id": "ec07bff6d70a2b34",
-     "title": "众泰汽车：争取各方支持应对股价异动危机",
-     "url": "https://36kr.com/newsflashes/4135773638878980",
+     "id": "2b2637d21af0d910",
+     "title": "财政部：1-11月全国国有及国有控股企业利润总额同比增长1.4%",
+     "url": "https://36kr.com/newsflashes/4135942569715461",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "众泰汽车发布《致全体员工的一封信》称，近日，公司股价出现了较大幅度的下跌。",
-     "published_shanghai": "2026-12-31 14:46",
+     "summary": "据财政部，1-11月，全国国有及国有控股企业（以下称国有企业）营业总收入同比下降3.3%，利润总额同比增长1.4%。",
+     "published_shanghai": "2026-12-31 17:38",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0998
-    },
-    {
-     "id": "6287631a546eed95",
-     "title": "华发集团、格力集团等6家珠海国企与多家银行签署《战略合作框架协议》",
-     "url": "https://36kr.com/newsflashes/4135767822608129",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "12月31日上午，“政银协同稳预期 金融赋能促发展——金融支持珠海高质量发展”战略合作签约仪式在广州举行。",
-     "published_shanghai": "2026-12-31 14:40",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0975
-    },
-    {
-     "id": "4a5e86f350823140",
-     "title": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
-     "url": "https://theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "The National Security Agency and other agencies on Wednesday advised companies with increased urgency to transition away from using specific encryption methods it said were particularly threatened by AI cryptography.",
-     "published_shanghai": "2026-12-31 10:04",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0897
+     "weekly_score": 1.0991
     }
    ]
   },
@@ -204,7 +204,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 236,
+   "count_7d": 231,
    "items": [
     {
      "id": "f125990c7f055bc2",
@@ -215,7 +215,7 @@
      "kind": "article",
      "summary": "But only if he’s willing to give up on toppling the government.",
      "published_shanghai": "2026-12-31 00:23",
-     "cluster_count": 7,
+     "cluster_count": 6,
      "related_links": [
       {
        "source_name": "NYT World",
@@ -231,14 +231,76 @@
        "source_name": "NPR World",
        "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
        "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
-       "url": "https://france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
       }
      ],
-     "weekly_score": 7.0122
+     "weekly_score": 5.2731
+    },
+    {
+     "id": "57bff6ed8859a224",
+     "title": "Oil rises as Trump considers new strikes on Iran",
+     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "US president is weighing major military strikes but has yet to make a final decision.",
+     "published_shanghai": "2026-12-31 16:45",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+       "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+       "url": "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+      }
+     ],
+     "weekly_score": 2.8143
+    },
+    {
+     "id": "1f39b1eec35a3f32",
+     "title": "Dozens feared dead after avalanche buries Kashmir village",
+     "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+     "published_shanghai": "2026-12-31 17:34",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+       "url": "https://aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
+      }
+     ],
+     "weekly_score": 2.7083
+    },
+    {
+     "id": "5d23b5726963ec22",
+     "title": "Tour Bus Crash in Turkey Kills at Least 23",
+     "url": "https://nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.",
+     "published_shanghai": "2026-12-31 17:13",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+       "url": "https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+       "url": "https://aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25"
+      }
+     ],
+     "weekly_score": 2.6039
     },
     {
      "id": "a52d8d25310c0d4b",
@@ -257,36 +319,12 @@
        "url": "https://france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
       }
      ],
-     "weekly_score": 2.1867
+     "weekly_score": 2.0702
     },
     {
-     "id": "e6d63f4928f517bd",
-     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-     "url": "https://bbc.co.uk/news/articles/c6877pgrel7jo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-     "published_shanghai": "2026-12-30 23:32",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
-       "url": "https://macrumors.com/2026/12/30/meta-ai-chief-ai-comments"
-      },
-      {
-       "source_name": "Engadget",
-       "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-       "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
-      }
-     ],
-     "weekly_score": 2.1257
-    },
-    {
-     "id": "16d31e3d80f6e694",
-     "title": "Copper jumps after Trump imposes new tariff",
-     "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+     "id": "efbfd80569902eba",
+     "title": "Copper surges after Trump imposes new tariff",
+     "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
@@ -296,49 +334,11 @@
      "related_links": [
       {
        "source_name": "Investing.com News",
-       "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+       "title": "Trump imposes 15% import duty on refined copper from January 1",
        "url": "https://investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
       }
      ],
-     "weekly_score": 1.8972
-    },
-    {
-     "id": "ede437ab45ae1fb8",
-     "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
-     "url": "https://wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_worldnews",
-     "source_name": "WSJ World News",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Rubio has been in the spotlight over the strike.",
-     "published_shanghai": "2026-12-31 11:03",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-       "url": "https://bbc.co.uk/news/articles/c9gkkg7pr32no"
-      }
-     ],
-     "weekly_score": 1.6283
-    },
-    {
-     "id": "7fbfa77bb838c481",
-     "title": "Trump Collects Cuba Endorsements at Mar-a-Lago",
-     "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago",
-     "source_name": "Foreign Policy",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Latin American leaders offered rare praise for U.S. strikes on the island.",
-     "published_shanghai": "2026-12-31 06:14",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
-       "url": "https://france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
-      }
-     ],
-     "weekly_score": 1.4796
+     "weekly_score": 1.7874
     }
    ]
   },
@@ -346,7 +346,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 112,
+   "count_7d": 116,
    "items": [
     {
      "id": "5ea4a2cf2c4391b3",
@@ -365,7 +365,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5152
+     "weekly_score": 1.433
     },
     {
      "id": "2273493f6f77069f",
@@ -384,7 +384,7 @@
        "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
       }
      ],
-     "weekly_score": 1.3289
+     "weekly_score": 1.26
     },
     {
      "id": "e5aa72f3be4a1cfa",
@@ -403,7 +403,20 @@
        "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
       }
      ],
-     "weekly_score": 1.3217
+     "weekly_score": 1.2535
+    },
+    {
+     "id": "2f5811100762c415",
+     "title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
+     "url": "https://wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Treasury yields rose sharply in holiday-thinned trade as higher oil prices added to inflationary pressures.",
+     "published_shanghai": "2026-12-31 16:39",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1746
     },
     {
      "id": "6d475f1fbf6e56b6",
@@ -416,33 +429,20 @@
      "published_shanghai": "2026-12-31 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1566
+     "weekly_score": 1.0904
     },
     {
-     "id": "75d198bb7bff2d26",
-     "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
-     "url": "https://wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
+     "id": "c3e24389975ccb09",
+     "title": "Regulatory perspectives on agentic banking, commerce and the new payments stack",
+     "url": "https://bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack",
+     "source_name": "国际清算银行 BIS 央行讲话",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Stocks followed a downbeat lead from the U.S. overnight, as artificial-intelligence trades again lost ground and minutes from the Federal Reserve’s last meeting cemented expectations for more rate hikes ahead.",
-     "published_shanghai": "2026-12-31 12:07",
+     "summary": "Opening remarks by Mr Brian Langrin, Governor of the Bank of Jamaica, for the panel at the TBRX 2026, Green Island, 4 December 2026.",
+     "published_shanghai": "2026-12-31 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1357
-    },
-    {
-     "id": "52425f7e7b29876c",
-     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-     "source_name": "美联储新闻稿",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026.",
-     "published_shanghai": "2026-12-31 03:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0278
+     "weekly_score": 0.9878
     }
    ]
   },
@@ -450,18 +450,18 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 211,
+   "count_7d": 210,
    "items": [
     {
-     "id": "e4cc479a2737279c",
-     "title": "Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring",
-     "url": "https://gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+     "id": "b00e763bf1c8c7b4",
+     "title": "Motorola Razr 27 images leak",
+     "url": "https://gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
      "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Motorola is unveiling its first wide foldable on January 6 at CES 2027, and legendary leaker Evan Blass has now shared images of accessories for the Razr Flex 27.",
-     "published_shanghai": "2026-12-31 08:02",
-     "cluster_count": 3,
+     "summary": "Motorola is expected to unveil the Razr Flex 27, its first wide foldable, on January 6 at CES 2027, and it will not be alone.",
+     "published_shanghai": "2026-12-31 16:57",
+     "cluster_count": 5,
      "related_links": [
       {
        "source_name": "Android Authority",
@@ -474,7 +474,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.0837
+     "weekly_score": 4.508
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -498,7 +498,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.8953
+     "weekly_score": 1.7947
     },
     {
      "id": "07bac6b79bb3d639",
@@ -517,7 +517,7 @@
        "url": "https://engadget.com/2360764/trump-signs-death-bets-act"
       }
      ],
-     "weekly_score": 1.375
+     "weekly_score": 1.3028
     },
     {
      "id": "c4e853704fb4e415",
@@ -536,7 +536,7 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 1.278
+     "weekly_score": 1.2134
     },
     {
      "id": "6fd7b356ce3eb2ce",
@@ -555,20 +555,20 @@
        "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
       }
      ],
-     "weekly_score": 1.0636
+     "weekly_score": 1.0093
     },
     {
-     "id": "fda5da34c3c22108",
-     "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
-     "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983",
+     "id": "b8f5b06332b0394d",
+     "title": "The Morris Worm Source Code Surfaces",
+     "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one.",
-     "published_shanghai": "2026-12-31 14:00",
+     "summary": "These days, a malicious piece of software isn’t earth-shattering news.",
+     "published_shanghai": "2026-12-31 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9842
+     "weekly_score": 0.986
     }
    ]
   },
@@ -576,7 +576,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 14,
+   "count_7d": 12,
    "items": [
     {
      "id": "b421839652c607a3",
@@ -589,7 +589,7 @@
      "published_shanghai": "2026-12-31 04:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9717
+     "weekly_score": 0.9198
     },
     {
      "id": "4247675b4111c1c2",
@@ -598,11 +598,11 @@
      "source_name": "All-In Podcast",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…",
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6909
+     "weekly_score": 0.7693
     },
     {
      "id": "a6288964721bdac5",
@@ -611,24 +611,11 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.",
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5002
-    },
-    {
-     "id": "932224b1fd260ca0",
-     "title": "The World’s New Longest Flight",
-     "url": "https://www.youtube.com/watch?v=CuWzr9_h_6E",
-     "source_name": "Wendover Productions",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "",
-     "published_shanghai": "2026-12-30 00:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.4296
+     "weekly_score": 0.5643
     },
     {
      "id": "346356adbc3b34dd",
@@ -637,11 +624,11 @@
      "source_name": "Asianometry",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3384
+     "weekly_score": 0.3906
     },
     {
      "id": "6560cbe4223fed89",
@@ -650,11 +637,24 @@
      "source_name": "Branch Education",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3133
+     "weekly_score": 0.3613
+    },
+    {
+     "id": "b5d12443b1b6f650",
+     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
+     "published_shanghai": "2026-12-28 05:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3548
     }
    ]
   }
