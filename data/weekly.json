@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 05:28",
- "total_items_7d": 975,
+ "updated_at_shanghai": "2026-12-31 08:13",
+ "total_items_7d": 969,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 213,
+   "count_7d": 214,
    "items": [
     {
      "id": "49c312667cd9e4e3",
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 7 位 · 324 分 · 221 条讨论。",
+     "summary": "HN 热榜第 36 位 · 418 分 · 357 条讨论。",
      "published_shanghai": "2026-12-31 02:09",
      "cluster_count": 2,
      "related_links": [
@@ -28,7 +28,7 @@
        "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
       }
      ],
-     "weekly_score": 2.8874
+     "weekly_score": 2.2208
     },
     {
      "id": "b612e2aaf432ab3e",
@@ -37,11 +37,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 677 分 · 314 条讨论。",
+     "summary": "HN 热榜第 2 位 · 855 分 · 430 条讨论。",
      "published_shanghai": "2026-12-31 00:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.2156
+     "weekly_score": 2.2052
     },
     {
      "id": "1fb256ce62b78d40",
@@ -50,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 32,491 stars · 2,631 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 32,627 stars · 2,574 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2246
+     "weekly_score": 1.1616
     },
     {
      "id": "ec69a2bf50504db9",
@@ -67,7 +67,7 @@
      "published_shanghai": "2026-12-31 00:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1672
+     "weekly_score": 1.1053
     },
     {
      "id": "0d88eaa1830b5f51",
@@ -76,11 +76,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 46,619 stars · 487 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "summary": "Python · 46,684 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1446
+     "weekly_score": 1.0895
     },
     {
      "id": "1d9594aaa21ea4a4",
@@ -93,7 +93,7 @@
      "published_shanghai": "2026-12-30 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1397
+     "weekly_score": 1.0799
     }
    ]
   },
@@ -101,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 185,
+   "count_7d": 182,
    "items": [
     {
      "id": "6f68f5d339cdd3fb",
@@ -120,7 +120,7 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.5002
+     "weekly_score": 1.4223
     },
     {
      "id": "5adde4ac32c74854",
@@ -144,7 +144,20 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4702
+     "weekly_score": 1.4104
+    },
+    {
+     "id": "15f5f6c2c85491c8",
+     "title": "Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss",
+     "url": "https://theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Coinbase said an attacker on Christmas Day used a flaw in how the company processes Solana transactions, allowing the attacker to withdraw money they never truly deposited with the crypto firm.",
+     "published_shanghai": "2026-12-31 06:44",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1638
     },
     {
      "id": "d6fc9cae08356277",
@@ -157,46 +170,33 @@
      "published_shanghai": "2026-12-31 04:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1841
+     "weekly_score": 1.1192
     },
     {
-     "id": "8e469ddbb630854d",
-     "title": "SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation",
-     "url": "https://theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation",
-     "source_name": "The Information",
+     "id": "3f8263ae06e3d7e8",
+     "title": "受市场环境变化等��重因素影响，港股市场多只新股暂缓上市",
+     "url": "https://36kr.com/newsflashes/4135377321060103",
+     "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "SpaceX and Tesla shut off employee access to Anthropic’s Claude last month after Anthropic complained about SpaceX engineers covertly distilling Claude to train SpaceX’s Grok model, The New York Times reported.",
-     "published_shanghai": "2026-12-31 02:35",
+     "summary": "近期，港股市场再次出现多起新股在挂牌前夕暂缓上市的案例。",
+     "published_shanghai": "2026-12-31 08:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1311
+     "weekly_score": 1.0999
     },
     {
-     "id": "764379d7f64c7a03",
-     "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
-     "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed",
-     "source_name": "Semiconductor Engineering",
+     "id": "f9c2c603794b8a00",
+     "title": "韩国通胀升温，考验已加息三次的央行",
+     "url": "https://36kr.com/newsflashes/4135374802233092",
+     "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027.",
-     "published_shanghai": "2026-12-30 16:01",
+     "summary": "韩国12月通胀升温，凸显出尽管韩国央行今年已三次加息，但是控制物价压力的难度仍大。",
+     "published_shanghai": "2026-12-31 08:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0728
-    },
-    {
-     "id": "4b44534b6be56b53",
-     "title": "The AI boom is creating a new opportunity in urban mining",
-     "url": "https://datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining",
-     "source_name": "Data Center Dynamics",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "A product's useful life is not necessarily the end of its value.",
-     "published_shanghai": "2026-12-30 23:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0628
+     "weekly_score": 1.0996
     }
    ]
   },
@@ -204,7 +204,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 238,
+   "count_7d": 235,
    "items": [
     {
      "id": "f125990c7f055bc2",
@@ -238,7 +238,31 @@
        "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
       }
      ],
-     "weekly_score": 12.0903
+     "weekly_score": 11.4488
+    },
+    {
+     "id": "a52d8d25310c0d4b",
+     "title": "Watch: On the ground in Cuba after US strikes",
+     "url": "https://bbc.co.uk/news/videos/c83vv9ry3v1ro",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+     "published_shanghai": "2026-12-31 03:59",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "Financial Times · World",
+       "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+       "url": "https://ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Legal experts say US strikes on Cuba may be unconstitutional",
+       "url": "https://france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional"
+      }
+     ],
+     "weekly_score": 3.643
     },
     {
      "id": "e6d63f4928f517bd",
@@ -262,45 +286,26 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 2.5416
+     "weekly_score": 2.4077
     },
     {
-     "id": "3dc61393d2397a4d",
-     "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
-     "url": "https://ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "7fbfa77bb838c481",
+     "title": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+     "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago",
+     "source_name": "Foreign Policy",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands.",
-     "published_shanghai": "2026-12-31 01:46",
+     "summary": "Latin American leaders offered rare praise for U.S. strikes on the island.",
+     "published_shanghai": "2026-12-31 06:14",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "BBC World",
-       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-       "url": "https://bbc.co.uk/news/articles/c5y448l1mv9ko"
+       "source_name": "France 24",
+       "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+       "url": "https://france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
       }
      ],
-     "weekly_score": 1.7781
-    },
-    {
-     "id": "8b515ec42594c35a",
-     "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
-     "url": "https://nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.",
-     "published_shanghai": "2026-12-31 05:21",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-       "url": "https://aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia"
-      }
-     ],
-     "weekly_score": 1.7542
+     "weekly_score": 1.6878
     },
     {
      "id": "2df9a34f34040170",
@@ -319,26 +324,26 @@
        "url": "https://wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
       }
      ],
-     "weekly_score": 1.5967
+     "weekly_score": 1.5147
     },
     {
-     "id": "8da341c0a0812737",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "url": "https://bbc.co.uk/news/articles/cw3dd82971jgo",
-     "source_name": "BBC World",
+     "id": "8ae335ccf2c92b93",
+     "title": "FirstFT: 2028 campaign impact of Trump’s Cuba strikes",
+     "url": "https://ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-     "published_shanghai": "2026-12-30 18:47",
+     "summary": "Also in today’s newsletter: big year for large hedge funds.",
+     "published_shanghai": "2026-12-30 17:51",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "9to5Google",
-       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+       "source_name": "Foreign Policy",
+       "title": "How the World Is Reacting to Trump’s Cuba Strikes",
+       "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
       }
      ],
-     "weekly_score": 1.5492
+     "weekly_score": 1.4452
     }
    ]
   },
@@ -346,7 +351,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 113,
+   "count_7d": 114,
    "items": [
     {
      "id": "5ea4a2cf2c4391b3",
@@ -355,8 +360,8 @@
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Gain insight on U.S. starter-home sales, bitcoin and more in the latest Market Talks covering financial services.",
-     "published_shanghai": "2026-12-31 01:34",
+     "summary": "Find insight on the Bank of Korea, bitcoin and more in the latest Market Talks covering financial services.",
+     "published_shanghai": "2026-12-31 05:59",
      "cluster_count": 2,
      "related_links": [
       {
@@ -365,7 +370,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6703
+     "weekly_score": 1.7281
     },
     {
      "id": "2273493f6f77069f",
@@ -384,7 +389,7 @@
        "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
       }
      ],
-     "weekly_score": 1.5914
+     "weekly_score": 1.5068
     },
     {
      "id": "e5aa72f3be4a1cfa",
@@ -403,7 +408,7 @@
        "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
       }
      ],
-     "weekly_score": 1.5822
+     "weekly_score": 1.4983
     },
     {
      "id": "52425f7e7b29876c",
@@ -416,33 +421,33 @@
      "published_shanghai": "2026-12-31 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2354
+     "weekly_score": 1.1686
     },
     {
-     "id": "575aa9d2f7bff5ff",
-     "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
-     "url": "https://wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+     "id": "6108b53064f3aa54",
+     "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
+     "url": "https://wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "U.S. stocks fell sharply after the Federal Reserve’s latest meeting minutes confirmed expectations of more interest rate hikes in the new year.",
-     "published_shanghai": "2026-12-31 05:23",
+     "summary": "Draft legislation would give public pension funds more power to force left-wing shareholder votes.",
+     "published_shanghai": "2026-12-31 06:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1979
+     "weekly_score": 1.1566
     },
     {
-     "id": "897b604baedc9016",
-     "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-     "url": "https://marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+     "id": "c70b483bac8ec454",
+     "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+     "url": "https://marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain.",
-     "published_shanghai": "2026-12-31 04:21",
+     "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected.",
+     "published_shanghai": "2026-12-31 06:42",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0748
+     "weekly_score": 1.0661
     }
    ]
   },
@@ -450,8 +455,32 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 213,
+   "count_7d": 212,
    "items": [
+    {
+     "id": "e4cc479a2737279c",
+     "title": "Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring",
+     "url": "https://gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Motorola is unveiling its first wide foldable on January 6 at CES 2027, and legendary leaker Evan Blass has now shared images of accessories for the Razr Flex 27.",
+     "published_shanghai": "2026-12-31 08:02",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Android Authority",
+       "title": "Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit",
+       "url": "https://androidauthority.com/motorola-razr-flex-case-leak-3751127"
+      },
+      {
+       "source_name": "9to5Google",
+       "title": "Motorola Razr Flex’s odd Qi2 charging placement shows up in accessories leak",
+       "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
+      }
+     ],
+     "weekly_score": 2.3815
+    },
     {
      "id": "c4e853704fb4e415",
      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -474,7 +503,7 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 2.2815
+     "weekly_score": 2.1622
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -498,50 +527,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 2.2785
-    },
-    {
-     "id": "5301fe912a7748ca",
-     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
-     "url": "https://tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
-     "source_name": "Tom's Hardware",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential.",
-     "published_shanghai": "2026-12-30 19:00",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "The Information",
-       "title": "Hackers Steal Code from Google’s Gemini Models",
-       "url": "https://theinformation.com/briefings/hackers-steal-code-googles-gemini-models"
-      },
-      {
-       "source_name": "Android Authority",
-       "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
-       "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
-      }
-     ],
-     "weekly_score": 1.7442
-    },
-    {
-     "id": "f00382291574e53e",
-     "title": "Apple's titanium iPhone 20 Pro special edition could shrink a bit",
-     "url": "https://gsmarena.com/apples_titanium_iphone_20_pro_special_edition_could_shrink_a_bit-news-76121.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple dropped titanium from its Pro iPhones with the 17 Pro generation and stuck with aluminum for the iPhone 18 Pro and iPhone 18 Pro Max, but the material keeps coming up for next year's anniversary models.",
-     "published_shanghai": "2026-12-31 01:31",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
-       "url": "https://macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller"
-      }
-     ],
-     "weekly_score": 1.4739
+     "weekly_score": 2.1552
     },
     {
      "id": "6fd7b356ce3eb2ce",
@@ -560,20 +546,39 @@
        "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
       }
      ],
-     "weekly_score": 1.2715
+     "weekly_score": 1.2045
     },
     {
-     "id": "2405ae9b1c6fa789",
-     "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-     "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
-     "source_name": "Ars Technica",
+     "id": "5301fe912a7748ca",
+     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+     "url": "https://tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+     "source_name": "Tom's Hardware",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
-     "published_shanghai": "2026-12-31 05:07",
+     "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential.",
+     "published_shanghai": "2026-12-30 19:00",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Android Authority",
+       "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+       "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
+      }
+     ],
+     "weekly_score": 1.1072
+    },
+    {
+     "id": "ff3f8826e91c8ff7",
+     "title": "The EPA won’t pull the plug on its online archive just yet",
+     "url": "https://theverge.com/policy/1063798/epa-web-archive-delay",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "After initially setting a December 31st deadline to shutter its searchable web archive, the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records.",
+     "published_shanghai": "2026-12-31 06:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0924
+     "weekly_score": 1.0724
     }
    ]
   },
@@ -581,7 +586,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 13,
+   "count_7d": 12,
    "items": [
     {
      "id": "4247675b4111c1c2",
@@ -594,7 +599,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9791
+     "weekly_score": 0.9256
     },
     {
      "id": "a6288964721bdac5",
@@ -607,20 +612,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6811
-    },
-    {
-     "id": "bb9ad0313bb54201",
-     "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
-     "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
-     "source_name": "Latent Space",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "A voice agent says goodbye. You say goodbye. Who hangs up? That tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hultman Kramer (@kwindla), Daily cofounder, Pipecat creator and Head of Open Source at Deepgram, joins swyx to explain how he tests a whole phone call, what…",
-     "published_shanghai": "2026-12-30 05:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6403
+     "weekly_score": 0.6513
     },
     {
      "id": "346356adbc3b34dd",
@@ -633,7 +625,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4271
+     "weekly_score": 0.4178
     },
     {
      "id": "6560cbe4223fed89",
@@ -646,7 +638,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3962
+     "weekly_score": 0.3873
     },
     {
      "id": "b5d12443b1b6f650",
@@ -659,7 +651,20 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3871
+     "weekly_score": 0.3788
+    },
+    {
+     "id": "88ea5b94b66b2f0c",
+     "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
+     "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
+     "source_name": "SemiAnalysis",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is \"yeah, that's a given.\" Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to…",
+     "published_shanghai": "2026-12-25 04:31",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3149
     }
    ]
   }
