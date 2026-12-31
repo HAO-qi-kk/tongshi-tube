@@ -1,29 +1,16 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 23:38",
- "total_items_7d": 958,
+ "updated_at_shanghai": "2027-01-01 02:30",
+ "total_items_7d": 966,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 215,
+   "count_7d": 220,
    "items": [
-    {
-     "id": "30ad3e9051d1066c",
-     "title": "Claude Sift Beacon Evidence",
-     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 2 位 · 931 分 · 352 条讨论。",
-     "published_shanghai": "2026-12-31 16:50",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.2906
-    },
     {
      "id": "4ec137916908a673",
      "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -31,11 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 142 分 · 57 条讨论。",
+     "summary": "HN 热榜第 1 位 · 838 分 · 320 条讨论。",
      "published_shanghai": "2026-12-31 23:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9249
+     "weekly_score": 2.404
+    },
+    {
+     "id": "30ad3e9051d1066c",
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 3 位 · 1218 分 · 412 条讨论。",
+     "published_shanghai": "2026-12-31 16:50",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 2.1839
     },
     {
      "id": "ea2319d768610080",
@@ -48,7 +48,7 @@
      "published_shanghai": "2026-12-31 20:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3021
+     "weekly_score": 1.229
     },
     {
      "id": "6e0cd561a54e9035",
@@ -67,7 +67,7 @@
        "url": "https://solidot.org/story?sid=86302"
       }
      ],
-     "weekly_score": 1.2979
+     "weekly_score": 1.2258
     },
     {
      "id": "dbfc016a9cf576e7",
@@ -80,7 +80,7 @@
      "published_shanghai": "2026-12-31 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2569
+     "weekly_score": 1.1853
     },
     {
      "id": "8b9c66e00bd03bc2",
@@ -89,11 +89,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 9,153 stars · 430 stars today Render Anything Engine: tell your AI what to make.",
+     "summary": "TypeScript · 9,287 stars · 430 stars today Render Anything Engine: tell your AI what to make.",
      "published_shanghai": "2026-12-31 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1754
+     "weekly_score": 1.1091
     }
    ]
   },
@@ -101,8 +101,85 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 163,
+   "count_7d": 168,
    "items": [
+    {
+     "id": "824a38c02a5277a5",
+     "title": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data",
+     "url": "https://theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "An unauthorized party gained access to a Datadog system earlier this week and was able to obtain sensitive information.",
+     "published_shanghai": "2027-01-01 01:30",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Investing.com News",
+       "title": "Hackers breached Datadog system and accessed partner data, The Information reports",
+       "url": "https://investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996"
+      }
+     ],
+     "weekly_score": 1.8792
+    },
+    {
+     "id": "1260a87b725fb2bf",
+     "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+     "url": "https://datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network",
+     "source_name": "Data Center Dynamics",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Starlink for the Moon.",
+     "published_shanghai": "2027-01-01 00:46",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "The Information",
+       "title": "SpaceX Seeks FCC Approval for 605-Satellite Moon Network",
+       "url": "https://theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network"
+      }
+     ],
+     "weekly_score": 1.8506
+    },
+    {
+     "id": "1977d78a0998fbe1",
+     "title": "2026 in Review: Readers’ Top 10 Articles",
+     "url": "https://eetimes.com/2026-in-review-readers-top-10-articles",
+     "source_name": "EE Times",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition.",
+     "published_shanghai": "2026-12-31 23:39",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.226
+    },
+    {
+     "id": "6ddf119ff215703c",
+     "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
+     "url": "https://theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Meta Platforms’ Chief AI Officer Alexandr Wang told employees that he doesn’t believe humans are “stupid or replaceable” in an internal apology over remarks he made at a private AI gathering that were reported.",
+     "published_shanghai": "2027-01-01 02:28",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1994
+    },
+    {
+     "id": "b6423bb273d655e2",
+     "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+     "url": "https://datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal",
+     "source_name": "Data Center Dynamics",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Requires $8bn in additional capital spending.",
+     "published_shanghai": "2027-01-01 01:03",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1643
+    },
     {
      "id": "164bb65831e422eb",
      "title": "Chip Industry Two Weeks In Review",
@@ -114,89 +191,7 @@
      "published_shanghai": "2026-12-31 16:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2002
-    },
-    {
-     "id": "1e2aaf0030c6547c",
-     "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
-     "url": "https://theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "In July 2025, Elon Musk finally achieved his dream: His AI company, xAI, had built the “world’s smartest artificial intelligence,” as he put it in a post on X.",
-     "published_shanghai": "2026-12-31 22:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1606
-    },
-    {
-     "id": "5adde4ac32c74854",
-     "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
-     "url": "https://datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case",
-     "source_name": "Data Center Knowledge",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips.",
-     "published_shanghai": "2026-12-29 21:33",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "TechCrunch",
-       "title": "Megaspeed now faces criminal charges in Singapore",
-       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-       "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 1.1484
-    },
-    {
-     "id": "1d8035e72de463f7",
-     "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
-     "url": "https://eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth",
-     "source_name": "EE Times",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth.",
-     "published_shanghai": "2026-12-31 17:30",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1474
-    },
-    {
-     "id": "00ef330ca4454d8a",
-     "title": "Wide Bandgap Monthly Insights – December 2026",
-     "url": "https://powerelectronicsnews.com/wide-bandgap-monthly-insights-december-2026",
-     "source_name": "Power Electronics News (SiC/GaN)",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials!",
-     "published_shanghai": "2026-12-31 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1367
-    },
-    {
-     "id": "6f68f5d339cdd3fb",
-     "title": "2027 is a crunch year for AI data centers",
-     "url": "https://eenewseurope.com/en/2027-is-a-crunch-year-for-ai-data-centers",
-     "source_name": "EE News Europe",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "2027 is a crunch year for AI data center development.",
-     "published_shanghai": "2026-12-30 21:37",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Data Center Knowledge",
-       "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
-       "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
-      }
-     ],
-     "weekly_score": 1.0801
+     "weekly_score": 1.1349
     }
    ]
   },
@@ -204,23 +199,23 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 239,
+   "count_7d": 238,
    "items": [
     {
      "id": "9a4b7f43ca41a5c7",
-     "title": "Oil rises as Trump considers new strikes on Iran",
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
      "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "US president is weighing military action but has yet to make a final decision.",
-     "published_shanghai": "2026-12-31 22:44",
-     "cluster_count": 6,
+     "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East.",
+     "published_shanghai": "2027-01-01 02:08",
+     "cluster_count": 5,
      "related_links": [
       {
        "source_name": "WSJ Markets",
-       "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
-       "url": "https://wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main"
+       "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+       "url": "https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
       },
       {
        "source_name": "CNBC Top News",
@@ -228,17 +223,12 @@
        "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       },
       {
-       "source_name": "NYT World",
-       "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-       "url": "https://nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
-      },
-      {
        "source_name": "WSJ World News",
        "title": "Trump Is Considering New Strikes on Iran",
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 8.3132
+     "weekly_score": 5.4499
     },
     {
      "id": "f125990c7f055bc2",
@@ -267,7 +257,31 @@
        "url": "https://nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
       }
      ],
-     "weekly_score": 3.4118
+     "weekly_score": 3.2514
+    },
+    {
+     "id": "2e3d31815c5109d2",
+     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+     "published_shanghai": "2026-12-31 22:55",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+       "url": "https://aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+       "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+      }
+     ],
+     "weekly_score": 2.6651
     },
     {
      "id": "5d23b5726963ec22",
@@ -291,26 +305,7 @@
        "url": "https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
       }
      ],
-     "weekly_score": 2.4909
-    },
-    {
-     "id": "2e3d31815c5109d2",
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-     "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-     "published_shanghai": "2026-12-31 22:55",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "NPR World",
-       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-       "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-      }
-     ],
-     "weekly_score": 1.8907
+     "weekly_score": 2.3497
     },
     {
      "id": "1f39b1eec35a3f32",
@@ -320,7 +315,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-     "published_shanghai": "2026-12-31 21:29",
+     "published_shanghai": "2027-01-01 01:53",
      "cluster_count": 2,
      "related_links": [
       {
@@ -329,26 +324,26 @@
        "url": "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir"
       }
      ],
-     "weekly_score": 1.8353
+     "weekly_score": 1.894
     },
     {
-     "id": "efbfd80569902eba",
-     "title": "Copper surges after Trump imposes new tariff",
-     "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "c3c9d6601beceeb6",
+     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+     "url": "https://nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "15% levy on refined metal to take effect in January.",
-     "published_shanghai": "2026-12-31 17:49",
+     "summary": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
+     "published_shanghai": "2027-01-01 02:17",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "CNBC Top News",
-       "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-       "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+       "source_name": "BBC World",
+       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+       "url": "https://bbc.co.uk/news/articles/cw0kkx3gdgz4o"
       }
      ],
-     "weekly_score": 1.704
+     "weekly_score": 1.7506
     }
    ]
   },
@@ -356,8 +351,46 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 115,
+   "count_7d": 113,
    "items": [
+    {
+     "id": "2831940d5a5dc0f6",
+     "title": "Energy & Utilities Roundup: Market Talk",
+     "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main",
+     "source_name": "WSJ Markets",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Gain insight on NRG, Pacific Gas and Electric and more in the latest Market Talks covering energy and Utilities.",
+     "published_shanghai": "2027-01-01 01:32",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Energy & Utilities Roundup: Market Talk",
+       "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.7733
+    },
+    {
+     "id": "1ed8596e09bef67b",
+     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+     "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1.",
+     "published_shanghai": "2027-01-01 02:04",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Financial Times · World",
+       "title": "Copper surges after Trump imposes new tariff",
+       "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+      }
+     ],
+     "weekly_score": 1.7428
+    },
     {
      "id": "538479cc29939ee3",
      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
@@ -375,72 +408,52 @@
        "url": "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids"
       }
      ],
-     "weekly_score": 1.585
+     "weekly_score": 1.497
     },
     {
-     "id": "95086d5196fbead7",
-     "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
-     "url": "https://wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
+     "id": "f0b5945c7cf801d8",
+     "title": "Nvidia: The Center Of The AI Trade Going Into 2027",
+     "url": "https://seekingalpha.com/article/4981346-nvidia-the-centre-of-the-ai-trade-going-into-2027",
+     "source_name": "Seeking Alpha",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Nvidia: The Center Of The AI Trade Going Into 2027.",
+     "published_shanghai": "2027-01-01 01:26",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Tom's Hardware",
+       "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+       "url": "https://tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail"
+      }
+     ],
+     "weekly_score": 1.4072
+    },
+    {
+     "id": "a6d7482b0b5e72e1",
+     "title": "Auto & Transport Roundup: Market Talk",
+     "url": "https://wsj.com/business/auto-transport-roundup-market-talk-cc25a70e?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Watch WSJ’s exclusive look inside how New York is overhauling America’s busiest international gateway with private money for new Terminals 1 and 6.",
-     "published_shanghai": "2026-12-31 23:02",
+     "summary": "Find insight on Tesla and more in the latest Market Talks covering the auto and transport sector.",
+     "published_shanghai": "2027-01-01 01:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1853
+     "weekly_score": 1.1732
     },
     {
-     "id": "4825e10cbafc0728",
-     "title": "Trump Drives Markets With Oil and Copper Jump",
-     "url": "https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
-     "source_name": "WSJ Markets",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "U.S. stocks slipped on the last day of the year, but the main action is in commodities, where President Trump is driving some big moves.",
-     "published_shanghai": "2026-12-31 23:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1849
-    },
-    {
-     "id": "c4437cb92bd4ba1e",
-     "title": "Happy families make better businesses",
-     "url": "https://ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together.",
-     "published_shanghai": "2026-12-31 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1138
-    },
-    {
-     "id": "16728b973a652480",
-     "title": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-     "url": "https://marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+     "id": "fa0d024c6dd848d7",
+     "title": "How the stock market has been transformed heading into 2027",
+     "url": "https://marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-     "published_shanghai": "2026-12-31 23:32",
+     "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+     "published_shanghai": "2027-01-01 02:16",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0979
-    },
-    {
-     "id": "3a6e9bbbb99ec18d",
-     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-     "url": "https://cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-     "published_shanghai": "2026-12-31 23:27",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0961
+     "weekly_score": 1.0946
     }
    ]
   },
@@ -448,7 +461,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 212,
+   "count_7d": 213,
    "items": [
     {
      "id": "b00e763bf1c8c7b4",
@@ -472,7 +485,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 3.995
+     "weekly_score": 3.7764
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -496,7 +509,69 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.6125
+     "weekly_score": 1.5344
+    },
+    {
+     "id": "eb562e845acba85b",
+     "title": "Why You Should Update Your iPhone Software Before the New Year",
+     "url": "https://macrumors.com/2026/12/31/why-should-update-iphone-before-new-year",
+     "source_name": "MacRumors",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "iPhone hackers are rapidly developing software exploits that could give them access to users' online accounts without a download or even a tap on a website, according to researchers.",
+     "published_shanghai": "2027-01-01 01:16",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Mac",
+       "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+       "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone"
+      }
+     ],
+     "weekly_score": 1.2467
+    },
+    {
+     "id": "490ac496336bec19",
+     "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+     "url": "https://macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find",
+     "source_name": "MacRumors",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "WhatsApp is testing a new feature for iOS that pulls together your recently received photos, videos, and links shared over the platform into a single hub.",
+     "published_shanghai": "2027-01-01 00:06",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Mac",
+       "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+       "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone"
+      }
+     ],
+     "weekly_score": 1.217
+    },
+    {
+     "id": "f362635c5315f883",
+     "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+     "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838",
+     "source_name": "Android Authority",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The company says that no user data was accessed.",
+     "published_shanghai": "2026-12-30 14:38",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
+      },
+      {
+       "source_name": "Solidot",
+       "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+       "url": "https://solidot.org/story?sid=86291"
+      }
+     ],
+     "weekly_score": 1.1337
     },
     {
      "id": "07bac6b79bb3d639",
@@ -515,52 +590,7 @@
        "url": "https://engadget.com/2360764/trump-signs-death-bets-act"
       }
      ],
-     "weekly_score": 1.1713
-    },
-    {
-     "id": "c4e853704fb4e415",
-     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-     "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
-     "published_shanghai": "2026-12-30 22:28",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Hacker Stole Google Gemini AI Code",
-       "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
-      }
-     ],
-     "weekly_score": 1.0955
-    },
-    {
-     "id": "171abd35feabd1c9",
-     "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-     "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-     "published_shanghai": "2026-12-31 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0423
-    },
-    {
-     "id": "5af119e19b120e2d",
-     "title": "The best cars Ars Technica drove in 2026",
-     "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
-     "published_shanghai": "2026-12-31 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0209
+     "weekly_score": 1.1151
     }
    ]
   },
@@ -572,7 +602,7 @@
    "items": [
     {
      "id": "e6bbaeef10d32239",
-     "title": "斗胆把语文书里的课文带到了现实",
+     "title": "给AI丢了一张《清明上河图》，三天后它居然真把北宋造出来了",
      "url": "https://www.youtube.com/watch?v=8cnx66d8dJ0",
      "source_name": "林亦LYi",
      "category": "youtube",
@@ -581,11 +611,11 @@
      "published_shanghai": "2026-12-31 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.021
+     "weekly_score": 0.9637
     },
     {
      "id": "1a58c86108cfd65c",
-     "title": "What Anthropic Slipped Onto Your Computer",
+     "title": "What Anthropic Just Slipped Onto Your Computer",
      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
      "source_name": "Two Minute Papers",
      "category": "youtube",
@@ -594,7 +624,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.896
+     "weekly_score": 0.8463
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -607,7 +637,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8375
+     "weekly_score": 0.7924
     },
     {
      "id": "b421839652c607a3",
@@ -620,7 +650,7 @@
      "published_shanghai": "2026-12-31 04:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8254
+     "weekly_score": 0.7851
     },
     {
      "id": "4247675b4111c1c2",
@@ -633,7 +663,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6902
+     "weekly_score": 0.6564
     },
     {
      "id": "a6288964721bdac5",
@@ -646,7 +676,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5202
+     "weekly_score": 0.5014
     }
    ]
   }
