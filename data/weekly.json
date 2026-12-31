@@ -1,16 +1,35 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 11:41",
- "total_items_7d": 965,
+ "updated_at_shanghai": "2026-12-31 14:49",
+ "total_items_7d": 967,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 214,
+   "count_7d": 222,
    "items": [
+    {
+     "id": "d4e6b146874ff053",
+     "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+     "url": "https://hallattorneys.com/dockets/anthropic",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 35 位 · 152 分 · 30 条讨论。",
+     "published_shanghai": "2026-12-31 13:56",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+       "url": "https://cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+      }
+     ],
+     "weekly_score": 2.1969
+    },
     {
      "id": "b612e2aaf432ab3e",
      "title": "Ladybird is now available for Windows",
@@ -18,30 +37,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 978 分 · 466 条讨论。",
+     "summary": "HN 热榜第 2 位 · 1061 分 · 491 条讨论。",
      "published_shanghai": "2026-12-31 00:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.151
-    },
-    {
-     "id": "49c312667cd9e4e3",
-     "title": "SpaceX used Anthropic AI to train Grok",
-     "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 31 位 · 471 分 · 393 条讨论。",
-     "published_shanghai": "2026-12-31 02:09",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Engadget",
-       "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-       "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
-      }
-     ],
-     "weekly_score": 2.1208
+     "weekly_score": 2.0428
     },
     {
      "id": "1fb256ce62b78d40",
@@ -50,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 32,984 stars · 2,574 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 33,250 stars · 2,574 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0889
+     "weekly_score": 1.0289
     },
     {
      "id": "ec69a2bf50504db9",
@@ -67,7 +67,7 @@
      "published_shanghai": "2026-12-31 00:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.034
+     "weekly_score": 0.9751
     },
     {
      "id": "0d88eaa1830b5f51",
@@ -76,11 +76,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 46,835 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "summary": "Python · 46,926 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0214
+     "weekly_score": 0.9651
     },
     {
      "id": "1d9594aaa21ea4a4",
@@ -93,7 +93,7 @@
      "published_shanghai": "2026-12-30 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0109
+     "weekly_score": 0.9539
     }
    ]
   },
@@ -101,7 +101,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 178,
+   "count_7d": 172,
    "items": [
     {
      "id": "5adde4ac32c74854",
@@ -125,7 +125,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.3418
+     "weekly_score": 1.2846
     },
     {
      "id": "6f68f5d339cdd3fb",
@@ -144,7 +144,46 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.3324
+     "weekly_score": 1.2583
+    },
+    {
+     "id": "538e17bafa9ffb38",
+     "title": "Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review",
+     "url": "https://servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review",
+     "source_name": "ServeTheHome",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Today we are checking out Cable Matters' 10Gb Ethernet to USB adapter, a compact USB Type-C to 10GBASE-T adapter based on the Realtek RTL8159 chipset.",
+     "published_shanghai": "2026-12-31 12:16",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1395
+    },
+    {
+     "id": "ec07bff6d70a2b34",
+     "title": "众泰汽车：争取各方支持应对股价异动危机",
+     "url": "https://36kr.com/newsflashes/4135773638878980",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "众泰汽车发布《致全体员工的一封信》称，近日，公司股价出现了较大幅度的下跌。",
+     "published_shanghai": "2026-12-31 14:46",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0998
+    },
+    {
+     "id": "6287631a546eed95",
+     "title": "华发集团、格力集团等6家珠海国企与多家银行签署《战略合作框架协议》",
+     "url": "https://36kr.com/newsflashes/4135767822608129",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "12月31日上午，“政银协同稳预期 金融赋能促发展——金融支持珠海高质量发展”战略合作签约仪式在广州举行。",
+     "published_shanghai": "2026-12-31 14:40",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0975
     },
     {
      "id": "4a5e86f350823140",
@@ -157,46 +196,7 @@
      "published_shanghai": "2026-12-31 10:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1612
-    },
-    {
-     "id": "80f2697ebac97f83",
-     "title": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
-     "url": "https://theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei",
-     "source_name": "The Information",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "“Anthropic is making security its top priority in the new year,” wrote CEO Dario Amodei in a social media post Wednesday.",
-     "published_shanghai": "2026-12-31 09:10",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.14
-    },
-    {
-     "id": "f10489d65d0748e6",
-     "title": "A股三大指数午间休盘集体上涨，网络安全概念爆发",
-     "url": "https://36kr.com/newsflashes/4135583619130883",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "A股三大指数午间休盘集体上涨，沪指涨0.15%，深成指涨0.96%，创业板指涨0.47%；网络安全概念爆发，奇安信、格尔软件、中新赛克等多股涨停；AI短剧概念走强，奥飞娱乐、慈文传媒涨停；银行、油气板块跌幅居前。",
-     "published_shanghai": "2026-12-31 11:33",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0975
-    },
-    {
-     "id": "83e90c4471dfca46",
-     "title": "美国将从1月1日起对精炼铜征收15%关税",
-     "url": "https://36kr.com/newsflashes/4135569203308293",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "白宫表示，特朗普签署公告，调整美国铜进口政策，将从2027年1月1日起对精炼铜征收15%的关税。",
-     "published_shanghai": "2026-12-31 11:18",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0919
+     "weekly_score": 1.0897
     }
    ]
   },
@@ -204,7 +204,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 234,
+   "count_7d": 236,
    "items": [
     {
      "id": "f125990c7f055bc2",
@@ -238,7 +238,7 @@
        "url": "https://france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims"
       }
      ],
-     "weekly_score": 7.437
+     "weekly_score": 7.0122
     },
     {
      "id": "a52d8d25310c0d4b",
@@ -249,20 +249,15 @@
      "kind": "article",
      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
      "published_shanghai": "2026-12-31 03:59",
-     "cluster_count": 5,
+     "cluster_count": 3,
      "related_links": [
-      {
-       "source_name": "Financial Times · World",
-       "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
-       "url": "https://ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1"
-      },
       {
        "source_name": "France 24",
        "title": "South Africans voice solidarity after US strikes on Cuba",
        "url": "https://france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
       }
      ],
-     "weekly_score": 4.7004
+     "weekly_score": 2.1867
     },
     {
      "id": "e6d63f4928f517bd",
@@ -286,7 +281,26 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 2.2532
+     "weekly_score": 2.1257
+    },
+    {
+     "id": "16d31e3d80f6e694",
+     "title": "Copper jumps after Trump imposes new tariff",
+     "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "15% levy on refined metal to take effect in January.",
+     "published_shanghai": "2026-12-31 14:15",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Investing.com News",
+       "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+       "url": "https://investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+      }
+     ],
+     "weekly_score": 1.8972
     },
     {
      "id": "ede437ab45ae1fb8",
@@ -305,7 +319,7 @@
        "url": "https://bbc.co.uk/news/articles/c9gkkg7pr32no"
       }
      ],
-     "weekly_score": 1.7361
+     "weekly_score": 1.6283
     },
     {
      "id": "7fbfa77bb838c481",
@@ -324,26 +338,7 @@
        "url": "https://france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
       }
      ],
-     "weekly_score": 1.5737
-    },
-    {
-     "id": "2df9a34f34040170",
-     "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
-     "url": "https://ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%.",
-     "published_shanghai": "2026-12-30 20:21",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "WSJ Markets",
-       "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
-       "url": "https://wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
-      }
-     ],
-     "weekly_score": 1.42
+     "weekly_score": 1.4796
     }
    ]
   },
@@ -351,7 +346,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 114,
+   "count_7d": 112,
    "items": [
     {
      "id": "5ea4a2cf2c4391b3",
@@ -370,7 +365,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6115
+     "weekly_score": 1.5152
     },
     {
      "id": "2273493f6f77069f",
@@ -389,7 +384,7 @@
        "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
       }
      ],
-     "weekly_score": 1.4094
+     "weekly_score": 1.3289
     },
     {
      "id": "e5aa72f3be4a1cfa",
@@ -408,20 +403,33 @@
        "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
       }
      ],
-     "weekly_score": 1.4016
+     "weekly_score": 1.3217
     },
     {
-     "id": "9f95a67de210f4e1",
-     "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
-     "url": "https://wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
+     "id": "6d475f1fbf6e56b6",
+     "title": "Offshore wind developers threaten to cancel or delay European projects",
+     "url": "https://ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs.",
+     "published_shanghai": "2026-12-31 13:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1566
+    },
+    {
+     "id": "75d198bb7bff2d26",
+     "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
+     "url": "https://wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
      "source_name": "WSJ Markets",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth.",
-     "published_shanghai": "2026-12-31 10:00",
+     "summary": "Stocks followed a downbeat lead from the U.S. overnight, as artificial-intelligence trades again lost ground and minutes from the Federal Reserve’s last meeting cemented expectations for more rate hikes ahead.",
+     "published_shanghai": "2026-12-31 12:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1594
+     "weekly_score": 1.1357
     },
     {
      "id": "52425f7e7b29876c",
@@ -434,19 +442,6 @@
      "published_shanghai": "2026-12-31 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0915
-    },
-    {
-     "id": "16728b973a652480",
-     "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-     "url": "https://marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-     "published_shanghai": "2026-12-31 08:22",
-     "cluster_count": 1,
-     "related_links": [],
      "weekly_score": 1.0278
     }
    ]
@@ -455,7 +450,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 212,
+   "count_7d": 211,
    "items": [
     {
      "id": "e4cc479a2737279c",
@@ -479,7 +474,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.2182
+     "weekly_score": 2.0837
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -503,7 +498,26 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 2.0129
+     "weekly_score": 1.8953
+    },
+    {
+     "id": "07bac6b79bb3d639",
+     "title": "Trump signs ban on prediction market gambling involving war and death",
+     "url": "https://theverge.com/news/1063637/death-bets-prediction-market-law",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi.",
+     "published_shanghai": "2026-12-31 02:25",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Engadget",
+       "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+       "url": "https://engadget.com/2360764/trump-signs-death-bets-act"
+      }
+     ],
+     "weekly_score": 1.375
     },
     {
      "id": "c4e853704fb4e415",
@@ -522,7 +536,7 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 1.354
+     "weekly_score": 1.278
     },
     {
      "id": "6fd7b356ce3eb2ce",
@@ -541,39 +555,20 @@
        "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
       }
      ],
-     "weekly_score": 1.1274
+     "weekly_score": 1.0636
     },
     {
-     "id": "5301fe912a7748ca",
-     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
-     "url": "https://tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
-     "source_name": "Tom's Hardware",
+     "id": "fda5da34c3c22108",
+     "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+     "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983",
+     "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential.",
-     "published_shanghai": "2026-12-30 19:00",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Android Authority",
-       "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
-       "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
-      }
-     ],
-     "weekly_score": 1.0389
-    },
-    {
-     "id": "ff3f8826e91c8ff7",
-     "title": "The EPA won’t pull the plug on its online archive just yet",
-     "url": "https://theverge.com/policy/1063798/epa-web-archive-delay",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "After initially setting a December 31st deadline to shutter its searchable web archive, the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records.",
-     "published_shanghai": "2026-12-31 06:59",
+     "summary": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one.",
+     "published_shanghai": "2026-12-31 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9995
+     "weekly_score": 0.9842
     }
    ]
   },
@@ -581,7 +576,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 13,
+   "count_7d": 14,
    "items": [
     {
      "id": "b421839652c607a3",
@@ -590,11 +585,11 @@
      "source_name": "SemiAnalysis",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Anthropic ends 2026 worth over $2 trillion. Tell New York that in January and it would have been \"very shocking,\" says Joey Brookhart. Now, \"it's just one more double.\" Jordan Nanos (@JordanNanos) sits down with Andrew Megalaa, Joey Brookhart (@SaasquatchC) and Sagar Kumathe to explain why cyber is the next staircase…",
      "published_shanghai": "2026-12-31 04:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8777
+     "weekly_score": 0.9717
     },
     {
      "id": "4247675b4111c1c2",
@@ -607,7 +602,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7342
+     "weekly_score": 0.6909
     },
     {
      "id": "a6288964721bdac5",
@@ -616,37 +611,24 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.",
+     "summary": "",
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6169
+     "weekly_score": 0.5002
     },
     {
-     "id": "6560cbe4223fed89",
-     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
-     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
-     "source_name": "Branch Education",
+     "id": "932224b1fd260ca0",
+     "title": "The World’s New Longest Flight",
+     "url": "https://www.youtube.com/watch?v=CuWzr9_h_6E",
+     "source_name": "Wendover Productions",
      "category": "youtube",
      "kind": "video",
-     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
-     "published_shanghai": "2026-12-28 08:25",
+     "summary": "",
+     "published_shanghai": "2026-12-30 00:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3771
-    },
-    {
-     "id": "b5d12443b1b6f650",
-     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
-     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
-     "published_shanghai": "2026-12-28 05:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3693
+     "weekly_score": 0.4296
     },
     {
      "id": "346356adbc3b34dd",
@@ -659,7 +641,20 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3459
+     "weekly_score": 0.3384
+    },
+    {
+     "id": "6560cbe4223fed89",
+     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
+     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
+     "source_name": "Branch Education",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "",
+     "published_shanghai": "2026-12-28 08:25",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3133
     }
    ]
   }

@@ -21,7 +21,7 @@
 "duration_seconds": 3589,
 "is_short": false,
 "published_utc": "2026-12-14T15:30:09Z",
-"views": 121135
+"views": 121546
 },
 "-VWZ3pDm94c": {
 "duration_seconds": 1022,
@@ -199,7 +199,7 @@
 "duration_seconds": 3157,
 "is_short": false,
 "published_utc": "2026-12-15T15:30:30Z",
-"views": 30534
+"views": 30573
 },
 "1a_GyeqyQuk": {
 "duration_seconds": 5277,
@@ -405,7 +405,7 @@
 "duration_seconds": 3141,
 "is_short": false,
 "published_utc": "2026-12-17T16:46:29Z",
-"views": 23140
+"views": 23172
 },
 "3m4YYczUUQ0": {
 "duration_seconds": 1091,
@@ -514,7 +514,7 @@
 "duration_seconds": 2656,
 "is_short": false,
 "published_utc": "2026-12-01T15:30:03Z",
-"views": 21524
+"views": 21533
 },
 "5UYzv09kq2E": {
 "duration_seconds": 1762,
@@ -586,7 +586,10 @@
 },
 "6UtaGcy2Q2U": {
 "duration_seconds": 2079,
-"is_short": false
+"is_short": false,
+"likes": 25106,
+"published_utc": "2026-11-30T00:28:53Z",
+"views": 858596
 },
 "6Vz6FdzikMQ": {
 "duration_seconds": 1500,
@@ -596,7 +599,7 @@
 "duration_seconds": 3155,
 "is_short": false,
 "published_utc": "2026-12-22T15:30:07Z",
-"views": 72204
+"views": 72451
 },
 "6YIsxfqqMiU": {
 "duration_seconds": 914,
@@ -780,7 +783,7 @@
 "duration_seconds": 2805,
 "is_short": false,
 "published_utc": "2026-12-21T15:30:02Z",
-"views": 25660
+"views": 25803
 },
 "8h-gfrVYyAU": {
 "duration_seconds": 3335,
@@ -1250,7 +1253,7 @@
 "duration_seconds": 1450,
 "is_short": false,
 "published_utc": "2026-12-16T14:55:08Z",
-"views": 136629
+"views": 136945
 },
 "GfbUaQ32tRE": {
 "duration_seconds": 42,
@@ -1314,7 +1317,7 @@
 "duration_seconds": 2578,
 "is_short": false,
 "published_utc": "2026-12-09T16:00:48Z",
-"views": 12933
+"views": 12946
 },
 "I0FtrWmzwQg": {
 "duration_seconds": 2251,
@@ -1605,7 +1608,7 @@
 "duration_seconds": 2941,
 "is_short": false,
 "published_utc": "2026-12-10T15:30:22Z",
-"views": 68389
+"views": 68588
 },
 "MpgUFrsIWSQ": {
 "duration_seconds": 2326,
@@ -1947,7 +1950,7 @@
 "duration_seconds": 3341,
 "is_short": false,
 "published_utc": "2026-12-11T15:30:33Z",
-"views": 102537
+"views": 102660
 },
 "RT0mp4f4QIs": {
 "duration_seconds": 1339,
@@ -2104,7 +2107,7 @@
 "duration_seconds": 2984,
 "is_short": false,
 "published_utc": "2026-12-18T15:30:34Z",
-"views": 39257
+"views": 39387
 },
 "TGsr-HC0sEE": {
 "duration_seconds": 715,
@@ -3667,7 +3670,7 @@
 "duration_seconds": 1417,
 "is_short": false,
 "published_utc": "2026-12-08T15:30:06Z",
-"views": 61963
+"views": 62053
 },
 "lzlI-O3it9c": {
 "duration_seconds": 97,
@@ -3824,7 +3827,7 @@
 "duration_seconds": 2789,
 "is_short": false,
 "published_utc": "2026-12-06T16:13:59Z",
-"views": 1345554
+"views": 1348839
 },
 "of9_wpOhGWw": {
 "duration_seconds": 1310,
@@ -4251,7 +4254,7 @@
 "duration_seconds": 2604,
 "is_short": false,
 "published_utc": "2026-12-04T15:30:02Z",
-"views": 10062
+"views": 10063
 },
 "vfblosYYRkA": {
 "duration_seconds": 83,
