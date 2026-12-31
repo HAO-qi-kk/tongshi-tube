@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2026-12-31 08:13",
- "total_items_7d": 969,
+ "updated_at_shanghai": "2026-12-31 08:29",
+ "total_items_7d": 968,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 214,
+   "count_7d": 212,
    "items": [
     {
      "id": "49c312667cd9e4e3",
@@ -18,7 +18,7 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 36 位 · 418 分 · 357 条讨论。",
+     "summary": "HN 热榜第 24 位 · 429 分 · 366 条讨论。",
      "published_shanghai": "2026-12-31 02:09",
      "cluster_count": 2,
      "related_links": [
@@ -28,7 +28,7 @@
        "url": "https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
       }
      ],
-     "weekly_score": 2.2208
+     "weekly_score": 2.2188
     },
     {
      "id": "b612e2aaf432ab3e",
@@ -37,11 +37,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 855 分 · 430 条讨论。",
+     "summary": "HN 热榜第 2 位 · 864 分 · 437 条讨论。",
      "published_shanghai": "2026-12-31 00:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.2052
+     "weekly_score": 2.2004
     },
     {
      "id": "1fb256ce62b78d40",
@@ -50,11 +50,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "TypeScript · 32,627 stars · 2,574 stars today Cursor plugin specification and official plugins.",
+     "summary": "TypeScript · 32,651 stars · 2,574 stars today Cursor plugin specification and official plugins.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1616
+     "weekly_score": 1.1556
     },
     {
      "id": "ec69a2bf50504db9",
@@ -67,7 +67,7 @@
      "published_shanghai": "2026-12-31 00:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1053
+     "weekly_score": 1.0995
     },
     {
      "id": "0d88eaa1830b5f51",
@@ -76,11 +76,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 46,684 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
+     "summary": "Python · 46,695 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.",
      "published_shanghai": "2026-12-30 20:32",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0895
+     "weekly_score": 1.0839
     },
     {
      "id": "1d9594aaa21ea4a4",
@@ -93,7 +93,7 @@
      "published_shanghai": "2026-12-30 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0799
+     "weekly_score": 1.0742
     }
    ]
   },
@@ -120,7 +120,7 @@
        "url": "https://datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers"
       }
      ],
-     "weekly_score": 1.4223
+     "weekly_score": 1.4149
     },
     {
      "id": "5adde4ac32c74854",
@@ -144,7 +144,7 @@
        "url": "https://wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4104
+     "weekly_score": 1.4049
     },
     {
      "id": "15f5f6c2c85491c8",
@@ -157,7 +157,7 @@
      "published_shanghai": "2026-12-31 06:44",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1638
+     "weekly_score": 1.1573
     },
     {
      "id": "d6fc9cae08356277",
@@ -170,33 +170,33 @@
      "published_shanghai": "2026-12-31 04:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1192
+     "weekly_score": 1.113
     },
     {
-     "id": "3f8263ae06e3d7e8",
-     "title": "受市场环境变化等��重因素影响，港股市场多只新股暂缓上市",
-     "url": "https://36kr.com/newsflashes/4135377321060103",
+     "id": "9e50acb27210dda5",
+     "title": "英国被敦促放宽财政规则，以150亿英镑投资支持人工智能",
+     "url": "https://36kr.com/newsflashes/4135385580889859",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "近期，港股市场再次出现多起新股在挂牌前夕暂缓上市的案例。",
-     "published_shanghai": "2026-12-31 08:12",
+     "summary": "公共政策研究所（IPPR）智库表示，英国政府应放宽借贷限制，以便释放150亿英镑（约合190亿美元）的资金用于人工智能领域的投资。",
+     "published_shanghai": "2026-12-31 08:28",
      "cluster_count": 1,
      "related_links": [],
      "weekly_score": 1.0999
     },
     {
-     "id": "f9c2c603794b8a00",
-     "title": "韩国通胀升温，考验已加息三次的央行",
-     "url": "https://36kr.com/newsflashes/4135374802233092",
+     "id": "daa68e34b6ab1e83",
+     "title": "中信建投：稀土管理罚则公布，战略价值继续强化",
+     "url": "https://36kr.com/newsflashes/4135384866743815",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "韩国12月通胀升温，凸显出尽管韩国央行今年已三次加息，但是控制物价压力的难度仍大。",
-     "published_shanghai": "2026-12-31 08:11",
+     "summary": "中信建投研报称，近日工信部公布《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》，第一次对六类违规行为的罚则细节公布了可计算的处罚标准，是稀土行业管控限严的进一步细化。",
+     "published_shanghai": "2026-12-31 08:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0996
+     "weekly_score": 1.099
     }
    ]
   },
@@ -238,7 +238,7 @@
        "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
       }
      ],
-     "weekly_score": 11.4488
+     "weekly_score": 11.3887
     },
     {
      "id": "a52d8d25310c0d4b",
@@ -262,7 +262,7 @@
        "url": "https://france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional"
       }
      ],
-     "weekly_score": 3.643
+     "weekly_score": 3.6232
     },
     {
      "id": "e6d63f4928f517bd",
@@ -286,7 +286,7 @@
        "url": "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
       }
      ],
-     "weekly_score": 2.4077
+     "weekly_score": 2.3951
     },
     {
      "id": "7fbfa77bb838c481",
@@ -305,7 +305,7 @@
        "url": "https://france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
       }
      ],
-     "weekly_score": 1.6878
+     "weekly_score": 1.6784
     },
     {
      "id": "2df9a34f34040170",
@@ -324,7 +324,7 @@
        "url": "https://wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
       }
      ],
-     "weekly_score": 1.5147
+     "weekly_score": 1.5068
     },
     {
      "id": "8ae335ccf2c92b93",
@@ -343,7 +343,7 @@
        "url": "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia"
       }
      ],
-     "weekly_score": 1.4452
+     "weekly_score": 1.4378
     }
    ]
   },
@@ -370,7 +370,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7281
+     "weekly_score": 1.7185
     },
     {
      "id": "2273493f6f77069f",
@@ -389,7 +389,7 @@
        "url": "https://france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move"
       }
      ],
-     "weekly_score": 1.5068
+     "weekly_score": 1.4989
     },
     {
      "id": "e5aa72f3be4a1cfa",
@@ -408,7 +408,7 @@
        "url": "https://france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
       }
      ],
-     "weekly_score": 1.4983
+     "weekly_score": 1.4905
     },
     {
      "id": "52425f7e7b29876c",
@@ -421,7 +421,7 @@
      "published_shanghai": "2026-12-31 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1686
+     "weekly_score": 1.1623
     },
     {
      "id": "6108b53064f3aa54",
@@ -434,20 +434,20 @@
      "published_shanghai": "2026-12-31 06:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1566
+     "weekly_score": 1.1502
     },
     {
-     "id": "c70b483bac8ec454",
-     "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-     "url": "https://marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+     "id": "16728b973a652480",
+     "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+     "url": "https://marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected.",
-     "published_shanghai": "2026-12-31 06:42",
+     "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+     "published_shanghai": "2026-12-31 08:22",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0661
+     "weekly_score": 1.0973
     }
    ]
   },
@@ -479,7 +479,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.3815
+     "weekly_score": 2.3678
     },
     {
      "id": "c4e853704fb4e415",
@@ -503,7 +503,7 @@
        "url": "https://macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code"
       }
      ],
-     "weekly_score": 2.1622
+     "weekly_score": 2.151
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -527,7 +527,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 2.1552
+     "weekly_score": 2.1436
     },
     {
      "id": "6fd7b356ce3eb2ce",
@@ -546,7 +546,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964"
       }
      ],
-     "weekly_score": 1.2045
+     "weekly_score": 1.1983
     },
     {
      "id": "5301fe912a7748ca",
@@ -565,7 +565,7 @@
        "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838"
       }
      ],
-     "weekly_score": 1.1072
+     "weekly_score": 1.1016
     },
     {
      "id": "ff3f8826e91c8ff7",
@@ -578,7 +578,7 @@
      "published_shanghai": "2026-12-31 06:59",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0724
+     "weekly_score": 1.0664
     }
    ]
   },
@@ -586,8 +586,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 12,
+   "count_7d": 13,
    "items": [
+    {
+     "id": "b421839652c607a3",
+     "title": "2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)",
+     "url": "https://www.youtube.com/watch?v=WWa8ItzqNO8",
+     "source_name": "SemiAnalysis",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Anthropic ends 2026 worth over $2 trillion. Tell New York that in January and it would have been \"very shocking,\" says Joey Brookhart. Now, \"it's just one more double.\" Jordan Nanos (@JordanNanos) sits down with Andrew Megalaa, Joey Brookhart (@SaasquatchC) and Sagar Kumathe to explain why cyber is the next staircase…",
+     "published_shanghai": "2026-12-31 04:15",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1002
+    },
     {
      "id": "4247675b4111c1c2",
      "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
@@ -599,7 +612,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9256
+     "weekly_score": 0.9205
     },
     {
      "id": "a6288964721bdac5",
@@ -612,7 +625,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6513
+     "weekly_score": 0.6485
     },
     {
      "id": "346356adbc3b34dd",
@@ -625,7 +638,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4178
+     "weekly_score": 0.4169
     },
     {
      "id": "6560cbe4223fed89",
@@ -638,7 +651,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3873
+     "weekly_score": 0.3865
     },
     {
      "id": "b5d12443b1b6f650",
@@ -651,20 +664,7 @@
      "published_shanghai": "2026-12-28 05:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3788
-    },
-    {
-     "id": "88ea5b94b66b2f0c",
-     "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
-     "url": "https://www.youtube.com/watch?v=ak0hRffAS_0",
-     "source_name": "SemiAnalysis",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is \"yeah, that's a given.\" Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to…",
-     "published_shanghai": "2026-12-25 04:31",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3149
+     "weekly_score": 0.3781
     }
    ]
   }

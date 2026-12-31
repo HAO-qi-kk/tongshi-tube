@@ -1,22 +1,22 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2026-12-31 08:12（上海时间 UTC+8）
-- 数据更新：2026-12-31 08:12（上海时间 UTC+8）
+- 生成时间：2026-12-31 08:28（上海时间 UTC+8）
+- 数据更新：2026-12-31 08:28（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
 ## 前沿科技与学术开源（6 条 / 24h 内共 148 条）
 
 1. **Ladybird is now available for Windows**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 00:50
-   - 摘要：HN 热榜第 2 位 · 855 分 · 430 条讨论。
+   - 摘要：HN 热榜第 2 位 · 864 分 · 437 条讨论。
    - 链接：https://ladybird.org/posts/windows-alpha ｜ 讨论：https://news.ycombinator.com/item?id=51120999
 2. **How LLMs work, an intuitive and visual guide**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 00:38
-   - 摘要：HN 热榜第 4 位 · 663 分 · 140 条讨论。
+   - 摘要：HN 热榜第 3 位 · 676 分 · 141 条讨论。
    - 链接：https://jonathanlhuang.com/llms ｜ 讨论：https://news.ycombinator.com/item?id=51120884
 3. **cursor/plugins**
    - 来源：GitHub Trending ｜ 时间：2026-12-30 20:32 首次收录
-   - 摘要：TypeScript · 32,627 stars · 2,574 stars today Cursor plugin specification and official plugins.
+   - 摘要：TypeScript · 32,651 stars · 2,574 stars today Cursor plugin specification and official plugins.
    - 链接：https://github.com/cursor/plugins
 4. **Creating your own luck in the tech industry with swyx**
    - 来源：The Pragmatic Engineer ｜ 时间：2026-12-31 00:11
@@ -24,14 +24,14 @@
    - 链接：https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech
 5. **OpenBMB/VoxCPM**
    - 来源：GitHub Trending ｜ 时间：2026-12-30 20:32 首次收录
-   - 摘要：Python · 46,684 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life…
+   - 摘要：Python · 46,695 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life…
    - 链接：https://github.com/OpenBMB/VoxCPM
 6. **11 Engineering Milestones to Expect in 2027**
    - 来源：IEEE Spectrum ｜ 时间：2026-12-30 23:00
    - 摘要：Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades.
    - 链接：https://spectrum.ieee.org/engineering-milestones-in-2027
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 79 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 80 条）
 
 1. **Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss**
    - 来源：The Information ｜ 时间：2026-12-31 06:44
@@ -41,14 +41,14 @@
    - 来源：The Information ｜ 时间：2026-12-31 04:49
    - 摘要：I hope your holidays, whatever they may be, were festive and spent with family and friends.
    - 链接：https://theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy
-3. **受市场环境变化等��重因素影响，港股市场多只新股暂缓上市**
-   - 来源：36氪 ｜ 时间：2026-12-31 08:12
-   - 摘要：近期，港股市场再次出现多起新股在挂牌前夕暂缓上市的案例。
-   - 链接：https://36kr.com/newsflashes/4135377321060103
-4. **韩国通胀升温，考验已加息三次的央行**
-   - 来源：36氪 ｜ 时间：2026-12-31 08:11
-   - 摘要：韩国12月通胀升温，凸显出尽管韩国央行今年已三次加息，但是控制物价压力的难度仍大。
-   - 链接：https://36kr.com/newsflashes/4135374802233092
+3. **英国被敦促放宽财政规则，以150亿英镑投资支持人工智能**
+   - 来源：36氪 ｜ 时间：2026-12-31 08:28
+   - 摘要：公共政策研究所（IPPR）智库表示，英国政府应放宽借贷限制，以便释放150亿英镑（约合190亿美元）的资金用于人工智能领域的投资。
+   - 链接：https://36kr.com/newsflashes/4135385580889859
+4. **中信建投：稀土管理罚则公布，战略价值继续强化**
+   - 来源：36氪 ｜ 时间：2026-12-31 08:26
+   - 摘要：中信建投研报称，近日工信部公布《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》，第一次对六类违规行为的罚则细节公布了可计算的处罚标准，是稀土行业管控限严的进一步细化。
+   - 链接：https://36kr.com/newsflashes/4135384866743815
 5. **What This Year’s Special Reports Say About Where Chips Are Headed**
    - 来源：Semiconductor Engineering ｜ 时间：2026-12-30 16:01
    - 摘要：Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027.
@@ -89,7 +89,7 @@
    - 摘要：Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security.
    - 链接：https://ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1
 
-## 二级市场与美股宏观（6 条 / 24h 内共 93 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 94 条）
 
 1. **Financial Services Roundup: Market Talk**
    - 来源：WSJ Markets ｜ 时间：2026-12-31 05:59
@@ -103,18 +103,18 @@
    - 来源：WSJ Markets ｜ 时间：2026-12-31 06:26
    - 摘要：Draft legislation would give public pension funds more power to force left-wing shareholder votes.
    - 链接：https://wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main
-4. **Stock futures are flat as traders limp into final trading day of 2026: Live updates**
+4. **Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk**
+   - 来源：CNBC Top News ｜ 时间：2026-12-31 08:24
+   - 摘要：Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing…
+   - 链接：https://cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html
+5. **Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-31 08:22
+   - 摘要：Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.
+   - 链接：https://marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories
+6. **Stock futures are flat as traders limp into final trading day of 2026: Live updates**
    - 来源：CNBC Top News ｜ 时间：2026-12-31 07:59
    - 摘要：The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.
    - 链接：https://cnbc.com/2026/12/30/stock-market-today-live-updates.html
-5. **This tiny Asian country is set to be the first to fly tourists in air taxis**
-   - 来源：CNBC Top News ｜ 时间：2026-12-31 07:13
-   - 摘要：Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.
-   - 链接：https://cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html
-6. **Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-31 06:42
-   - 摘要：Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate…
-   - 链接：https://marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories
 
 ## 数码与手机圈（6 条 / 24h 内共 117 条）
 
@@ -146,12 +146,16 @@
    - 摘要：The administration's approach to science is even more confused than it needs to be.
    - 链接：https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four
 
-## 精选 YouTube 硬核频道（1 条 / 24h 内共 1 条）
+## 精选 YouTube 硬核频道（2 条 / 24h 内共 2 条）
 
-1. **All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba（1:20:37）**
+1. **2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)（44:01）**
+   - 来源：SemiAnalysis · 半导体与硬科技 ｜ 时间：2026-12-31 04:15
+   - 摘要：Anthropic ends 2026 worth over $2 trillion.
+   - 链接：https://www.youtube.com/watch?v=WWa8ItzqNO8
+2. **All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba（1:20:37）**
    - 来源：All-In Podcast · VC 与金融量化 ｜ 时间：2026-12-31 04:26
    - 摘要：(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business…
    - 链接：https://www.youtube.com/watch?v=jCzAQb0EQgE
 
 ---
-候选合计：31 条。
+候选合计：32 条。

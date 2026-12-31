@@ -1,23 +1,23 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2026-12-31 08:13（上海时间 UTC+8）
+- 更新时间：2026-12-31 08:29（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 214 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 212 条）
 
 1. **SpaceX used Anthropic AI to train Grok** 【多源 · 2 家报道】
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 02:09
-   - 摘要：HN 热榜第 36 位 · 418 分 · 357 条讨论。
+   - 摘要：HN 热榜第 24 位 · 429 分 · 366 条讨论。
    - 链接：https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
    - 关联报道：[Engadget](https://engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok)
 2. **Ladybird is now available for Windows**
    - 来源：Hacker News 热榜 ｜ 时间：2026-12-31 00:50
-   - 摘要：HN 热榜第 2 位 · 855 分 · 430 条讨论。
+   - 摘要：HN 热榜第 2 位 · 864 分 · 437 条讨论。
    - 链接：https://ladybird.org/posts/windows-alpha
 3. **cursor/plugins**
    - 来源：GitHub Trending ｜ 时间：2026-12-30 20:32
-   - 摘要：TypeScript · 32,627 stars · 2,574 stars today Cursor plugin specification and official plugins.
+   - 摘要：TypeScript · 32,651 stars · 2,574 stars today Cursor plugin specification and official plugins.
    - 链接：https://github.com/cursor/plugins
 4. **Creating your own luck in the tech industry with swyx**
    - 来源：The Pragmatic Engineer ｜ 时间：2026-12-31 00:11
@@ -25,7 +25,7 @@
    - 链接：https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech
 5. **OpenBMB/VoxCPM**
    - 来源：GitHub Trending ｜ 时间：2026-12-30 20:32
-   - 摘要：Python · 46,684 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.
+   - 摘要：Python · 46,695 stars · 495 stars today VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning.
    - 链接：https://github.com/OpenBMB/VoxCPM
 6. **11 Engineering Milestones to Expect in 2027**
    - 来源：IEEE Spectrum ｜ 时间：2026-12-30 23:00
@@ -52,14 +52,14 @@
    - 来源：The Information ｜ 时间：2026-12-31 04:49
    - 摘要：I hope your holidays, whatever they may be, were festive and spent with family and friends.
    - 链接：https://theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy
-5. **受市场环境变化等��重因素影响，港股市场多只新股暂缓上市**
-   - 来源：36氪 ｜ 时间：2026-12-31 08:12
-   - 摘要：近期，港股市场再次出现多起新股在挂牌前夕暂缓上市的案例。
-   - 链接：https://36kr.com/newsflashes/4135377321060103
-6. **韩国通胀升温，考验已加息三次的央行**
-   - 来源：36氪 ｜ 时间：2026-12-31 08:11
-   - 摘要：韩国12月通胀升温，凸显出尽管韩国央行今年已三次加息，但是控制物价压力的难度仍大。
-   - 链接：https://36kr.com/newsflashes/4135374802233092
+5. **英国被敦促放宽财政规则，以150亿英镑投资支持人工智能**
+   - 来源：36氪 ｜ 时间：2026-12-31 08:28
+   - 摘要：公共政策研究所（IPPR）智库表示，英国政府应放宽借贷限制，以便释放150亿英镑（约合190亿美元）的资金用于人工智能领域的投资。
+   - 链接：https://36kr.com/newsflashes/4135385580889859
+6. **中信建投：稀土管理罚则公布，战略价值继续强化**
+   - 来源：36氪 ｜ 时间：2026-12-31 08:26
+   - 摘要：中信建投研报称，近日工信部公布《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》，第一次对六类违规行为的罚则细节公布了可计算的处罚标准，是稀土行业管控限严的进一步细化。
+   - 链接：https://36kr.com/newsflashes/4135384866743815
 
 ## 国际政治与地缘局势（精选 6 条 / 近 7 天共 235 条）
 
@@ -119,10 +119,10 @@
    - 来源：WSJ Markets ｜ 时间：2026-12-31 06:26
    - 摘要：Draft legislation would give public pension funds more power to force left-wing shareholder votes.
    - 链接：https://wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main
-6. **Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’**
-   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-31 06:42
-   - 摘要：Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected.
-   - 链接：https://marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories
+6. **Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way**
+   - 来源：MarketWatch Top Stories ｜ 时间：2026-12-31 08:22
+   - 摘要：Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.
+   - 链接：https://marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories
 
 ## 数码与手机圈（精选 6 条 / 近 7 天共 212 条）
 
@@ -156,29 +156,29 @@
    - 摘要：After initially setting a December 31st deadline to shutter its searchable web archive, the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records.
    - 链接：https://theverge.com/policy/1063798/epa-web-archive-delay
 
-## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 12 条）
+## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 13 条）
 
-1. **All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba**
+1. **2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)**
+   - 来源：SemiAnalysis ｜ 时间：2026-12-31 04:15
+   - 摘要：Anthropic ends 2026 worth over $2 trillion. Tell New York that in January and it would have been "very shocking," says Joey Brookhart. Now, "it's just one more double." Jordan Nanos (@JordanNanos) sits down with Andrew Megalaa, Joey Brookhart (@SaasquatchC) and Sagar Kumathe to explain why cyber is the next staircase…
+   - 链接：https://www.youtube.com/watch?v=WWa8ItzqNO8
+2. **All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba**
    - 来源：All-In Podcast ｜ 时间：2026-12-31 04:26
    - 摘要：(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…
    - 链接：https://www.youtube.com/watch?v=jCzAQb0EQgE
-2. **Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics**
+3. **Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics**
    - 来源：Gamers Nexus ｜ 时间：2026-12-30 03:57
    - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.
    - 链接：https://www.youtube.com/watch?v=dXMw4_hcWpQ
-3. **Looking Back at 2026**
+4. **Looking Back at 2026**
    - 来源：Asianometry ｜ 时间：2026-12-28 07:00
    - 摘要：Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…
    - 链接：https://www.youtube.com/watch?v=so5AeaU7srU
-4. **PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?**
+5. **PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?**
    - 来源：Branch Education ｜ 时间：2026-12-28 08:25
    - 摘要：To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.
    - 链接：https://www.youtube.com/watch?v=wXCV1rCd6rg
-5. **HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy**
+6. **HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy**
    - 来源：Gamers Nexus ｜ 时间：2026-12-28 05:35
    - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…
    - 链接：https://www.youtube.com/watch?v=dq1M4FwWnoA
-6. **2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)**
-   - 来源：SemiAnalysis ｜ 时间：2026-12-25 04:31
-   - 摘要：SemiAnalysis forecast 50 gigawatts of new datacenter capacity in 2027 (worldwide, outside China), and people pushed back. Now the answer is "yeah, that's a given." Jordan Nanos (@JordanNanos) sits down with Jeremie Eliahou Ontiveros (@JeremieEO) and Reyk Knuhtsen (@robotknower) to explain why Jeremie expects SpaceX to…
-   - 链接：https://www.youtube.com/watch?v=ak0hRffAS_0
