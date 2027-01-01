@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-01 20:36",
- "total_items_7d": 970,
+ "updated_at_shanghai": "2027-01-01 23:39",
+ "total_items_7d": 960,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 218,
+   "count_7d": 215,
    "items": [
     {
      "id": "32cc0a7aa8e26327",
@@ -18,24 +18,50 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 514 分 · 129 条讨论。",
+     "summary": "HN 热榜第 2 位 · 807 分 · 198 条讨论。",
      "published_shanghai": "2027-01-01 15:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0549
+     "weekly_score": 2.1293
     },
     {
-     "id": "90f724a692a382dd",
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "url": "https://river.ai/river-1-base",
+     "id": "095f8c565d731018",
+     "title": "localhost has automatic subdomains",
+     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 906 分 · 226 条讨论。",
-     "published_shanghai": "2027-01-01 02:35",
+     "summary": "HN 热榜第 1 位 · 316 分 · 69 条讨论。",
+     "published_shanghai": "2027-01-01 20:46",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.7573
+     "weekly_score": 1.9862
+    },
+    {
+     "id": "2c030d42b5d93798",
+     "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+     "url": "https://spectrum.ieee.org/rd-spending",
+     "source_name": "IEEE Spectrum",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010.",
+     "published_shanghai": "2027-01-01 22:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.2564
+    },
+    {
+     "id": "acc86ca587ec7607",
+     "title": "DavidHDev/react-bits",
+     "url": "https://github.com/DavidHDev/react-bits",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "JavaScript · 56,299 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
+     "published_shanghai": "2027-01-01 20:36",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0413
     },
     {
      "id": "da12b857cd5b1f4f",
@@ -44,24 +70,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Go · 6,596 stars · 271 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
+     "summary": "Go · 6,701 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.241
-    },
-    {
-     "id": "84b5d8495d13b75e",
-     "title": "google/osv-scanner",
-     "url": "https://github.com/google/osv-scanner",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Go · 12,403 stars · 358 stars today Vulnerability scanner written in Go which uses the data provided by https://osv.dev.",
-     "published_shanghai": "2027-01-01 20:36",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1555
+     "weekly_score": 1.0355
     },
     {
      "id": "2affec3b5715ba73",
@@ -74,20 +87,7 @@
      "published_shanghai": "2027-01-01 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0863
-    },
-    {
-     "id": "8e204d1f278a01f7",
-     "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
-     "url": "https://infoq.cn/article/XUJczZGryHpMICzoBc2d",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量。",
-     "published_shanghai": "2027-01-01 19:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0641
+     "weekly_score": 1.0205
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 170,
+   "count_7d": 171,
    "items": [
     {
      "id": "522221170324845f",
@@ -114,72 +114,72 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.3826
+     "weekly_score": 1.3094
     },
     {
-     "id": "0ea22bb3ef99d598",
-     "title": "YIT and atNorth expand data center partnership with €290m deal",
-     "url": "https://eenewseurope.com/en/yit-and-atnorth-expand-data-center-partnership-with-e290m-deal",
-     "source_name": "EE News Europe",
+     "id": "458a77dbbe56a827",
+     "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+     "url": "https://eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap",
+     "source_name": "EE Times",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Nordic data center services provider atNorth has awarded Finnish construction company YIT a €290 million contract to build a third data center at its FIN04 campus in Kouvola, Finland.",
-     "published_shanghai": "2027-01-01 17:30",
+     "summary": "Connected systems now outlast the chips inside them.",
+     "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.032
+     "weekly_score": 1.2564
     },
     {
-     "id": "8920c0d873086c39",
-     "title": "Can a Robotic Puppy Offer Companionship? Tombot Prepares First Shipments",
-     "url": "https://eenewseurope.com/en/tombot-jennie-robotic-puppy",
-     "source_name": "EE News Europe",
+     "id": "c78572f6789b03af",
+     "title": "Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control",
+     "url": "https://eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control",
+     "source_name": "EE Times",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "When Alzheimer’s disease made it unsafe for his mother to keep her dog, Tom Stevens began searching for an alternative.",
-     "published_shanghai": "2027-01-01 17:00",
+     "summary": "When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative.",
+     "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0216
+     "weekly_score": 1.2309
     },
     {
-     "id": "20cd32de35898563",
-     "title": "STH Q4 2026 Letter from the Editor Everything is Different",
-     "url": "https://servethehome.com/sth-q4-2026-letter-from-the-editor-everything-is-different",
-     "source_name": "ServeTheHome",
+     "id": "db1347d21325d1aa",
+     "title": "Predictions 2027: Nvidia Scandal Could Spark a Third Trump Impeachment",
+     "url": "https://theinformation.com/articles/predictions-2027-nvidia-scandal-spark-third-trump-impeachment",
+     "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "In our STH Q4 2026 Letter from the Editor we go into all that has happend in Q3 from the changing industry, to the behind-the-scenes.",
-     "published_shanghai": "2027-01-01 11:58",
+     "summary": "Jensen Huang owes his return to running Nvidia in no small part to President Donald Trump, who intervened on his behalf in November during his brief ouster.",
+     "published_shanghai": "2027-01-01 22:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0082
+     "weekly_score": 1.1602
     },
     {
-     "id": "5295ca9ac3d55edd",
-     "title": "今天全社会跨区域人员流动量预计20553万人次",
-     "url": "https://36kr.com/newsflashes/4137253077362179",
-     "source_name": "36氪",
+     "id": "46a94f9fe8f17387",
+     "title": "How Photonics is Used in Wide Bandgap Semiconductor Processing",
+     "url": "https://powerelectronicsnews.com/how-photonics-is-used-in-wide-bandgap-semiconductor-processing",
+     "source_name": "Power Electronics News (SiC/GaN)",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "记者从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。",
-     "published_shanghai": "2027-01-01 15:51",
+     "summary": "How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection.",
+     "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9981
+     "weekly_score": 1.1362
     },
     {
-     "id": "0b956a0c5674fc50",
-     "title": "我国完成万米级浮空风电试验验证",
-     "url": "https://36kr.com/newsflashes/4137175671842563",
-     "source_name": "36氪",
+     "id": "dcfeee8a9a2f606e",
+     "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
+     "url": "https://powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight",
+     "source_name": "Power Electronics News (SiC/GaN)",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "今天（1月1日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。",
-     "published_shanghai": "2027-01-01 15:00",
+     "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints.",
+     "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9813
+     "weekly_score": 1.1362
     }
    ]
   },
@@ -187,28 +187,57 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 240,
+   "count_7d": 233,
    "items": [
     {
-     "id": "eb711d650e7c9728",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://bbc.co.uk/news/articles/cxr556j571y1o",
+     "id": "f6bf4ce18fe7bbbe",
+     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
      "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-     "published_shanghai": "2027-01-01 12:10",
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "published_shanghai": "2027-01-01 19:03",
+     "cluster_count": 5,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "Israeli strikes in Gaza kill at least 14",
+       "url": "https://theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+      },
+      {
+       "source_name": "NYT World",
+       "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+       "url": "https://nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+      },
+      {
+       "source_name": "France 24",
+       "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+       "url": "https://france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
+      }
+     ],
+     "weekly_score": 5.2665
+    },
+    {
+     "id": "66abc114812bec4d",
+     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "url": "https://aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+     "source_name": "Al Jazeera",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+     "published_shanghai": "2027-01-01 22:16",
      "cluster_count": 4,
      "related_links": [
       {
-       "source_name": "CNBC Top News",
-       "title": "Trump hikes Canada auto tariffs to 35%",
-       "url": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+       "source_name": "BBC World",
+       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+       "url": "https://bbc.co.uk/news/articles/cxr556j571y1o"
       },
       {
-       "source_name": "The Guardian World",
-       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-       "url": "https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+       "source_name": "France 24",
+       "title": "Trump escalates trade war with Canada over vehicle tariffs",
+       "url": "https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
       },
       {
        "source_name": "WSJ World News",
@@ -216,7 +245,26 @@
        "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 3.5306
+     "weekly_score": 3.3911
+    },
+    {
+     "id": "539e7ca6d0a996be",
+     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+     "url": "https://bbc.co.uk/news/articles/c6d99l5721g3o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+     "published_shanghai": "2027-01-01 18:41",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Trump raises Castro family on Cuba",
+       "url": "https://france24.com/en/trump-raises-castro-family-on-cuba"
+      }
+     ],
+     "weekly_score": 2.4529
     },
     {
      "id": "9a4b7f43ca41a5c7",
@@ -240,31 +288,26 @@
        "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       }
      ],
-     "weekly_score": 2.1939
+     "weekly_score": 2.0742
     },
     {
-     "id": "2e3d31815c5109d2",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo",
-     "source_name": "BBC World",
+     "id": "843f21062b7ffc1b",
+     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+     "url": "https://ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-     "published_shanghai": "2027-01-01 04:15",
-     "cluster_count": 3,
+     "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing.",
+     "published_shanghai": "2027-01-01 19:00",
+     "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-       "url": "https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-       "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+       "source_name": "CNBC Top News",
+       "title": "Trump hikes Canada auto tariffs to 35%",
+       "url": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
       }
      ],
-     "weekly_score": 2.0833
+     "weekly_score": 1.7441
     },
     {
      "id": "72bc810c3fd6ca69",
@@ -274,7 +317,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-     "published_shanghai": "2027-01-01 19:31",
+     "published_shanghai": "2027-01-01 22:16",
      "cluster_count": 2,
      "related_links": [
       {
@@ -283,45 +326,7 @@
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7194
-    },
-    {
-     "id": "59f1869d4f27dfd6",
-     "title": "From Havana: Cuba on edge amid fears of another US attack",
-     "url": "https://aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-     "published_shanghai": "2027-01-01 16:12",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-       "url": "https://theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
-      }
-     ],
-     "weekly_score": 1.4609
-    },
-    {
-     "id": "efbfd80569902eba",
-     "title": "Copper surges after Trump imposes new tariff",
-     "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "15% levy on refined metal imports due to take effect from January 1.",
-     "published_shanghai": "2027-01-01 04:31",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-       "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-      }
-     ],
-     "weekly_score": 1.3998
+     "weekly_score": 1.709
     }
    ]
   },
@@ -329,7 +334,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 115,
+   "count_7d": 112,
    "items": [
     {
      "id": "901e524d16fe8cd7",
@@ -348,7 +353,7 @@
        "url": "https://investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669"
       }
      ],
-     "weekly_score": 1.6972
+     "weekly_score": 1.5951
     },
     {
      "id": "10c03da0a00cbac6",
@@ -367,7 +372,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.363
+     "weekly_score": 1.2892
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -386,46 +391,46 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.3555
+     "weekly_score": 1.2822
     },
     {
-     "id": "b7fd157d646bdd4f",
-     "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-     "url": "https://ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "e9cbd7b2a61bca85",
+     "title": "Net Interest Survey",
+     "url": "https://netinterest.co/p/net-interest-survey",
+     "source_name": "Net Interest",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry.",
-     "published_shanghai": "2027-01-01 19:17",
+     "summary": "Happy New Year, readers.",
+     "published_shanghai": "2027-01-01 22:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1677
+     "weekly_score": 1.2818
     },
     {
-     "id": "843f21062b7ffc1b",
-     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-     "url": "https://ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
+     "id": "216aa22d1fc88069",
+     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+     "url": "https://cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
+     "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing.",
-     "published_shanghai": "2027-01-01 19:00",
+     "summary": "Anthropic's chief technology officer said it had found mistakes while reviewing its user privacy practices and anti-fraud systems.",
+     "published_shanghai": "2027-01-01 22:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1609
+     "weekly_score": 1.1352
     },
     {
-     "id": "b4510fabf9805586",
-     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "id": "b4f833189d9bc7b1",
+     "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+     "url": "https://marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "published_shanghai": "2027-01-01 20:15",
+     "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.",
+     "published_shanghai": "2027-01-01 22:51",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.092
+     "weekly_score": 1.082
     }
    ]
   },
@@ -433,7 +438,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 217,
+   "count_7d": 221,
    "items": [
     {
      "id": "b00e763bf1c8c7b4",
@@ -457,44 +462,46 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.7359
+     "weekly_score": 2.6074
     },
     {
-     "id": "51e32ad56f3b1e35",
-     "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera",
-     "url": "https://gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Recent leaks suggest the upcoming Galaxy S27 Ultra could drop its 3x telephoto while offering only a small improvement to the 5x zoom camera.",
-     "published_shanghai": "2026-12-31 03:09",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
-       "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report"
-      },
-      {
-       "source_name": "Android Authority",
-       "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
-       "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
-      }
-     ],
-     "weekly_score": 1.1643
-    },
-    {
-     "id": "5085c481458e89d5",
-     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+     "id": "afafe1689a9ad90f",
+     "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+     "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2",
      "source_name": "Ars Technica",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-     "published_shanghai": "2027-01-01 20:00",
+     "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+     "published_shanghai": "2027-01-01 22:11",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0867
+     "weekly_score": 1.0672
+    },
+    {
+     "id": "33aa856b55748742",
+     "title": "What to expect at CES 2027",
+     "url": "https://theverge.com/tech/1063871/ces-2027-what-to-expect",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas.",
+     "published_shanghai": "2027-01-01 21:25",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0507
+    },
+    {
+     "id": "6b50f1fd28641bf7",
+     "title": "Strange prehistoric squid was the chunkiest of its kind",
+     "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+     "published_shanghai": "2027-01-01 21:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0415
     },
     {
      "id": "67b23db1869f2093",
@@ -513,33 +520,26 @@
        "url": "https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete"
       }
      ],
-     "weekly_score": 1.0675
+     "weekly_score": 1.0101
     },
     {
-     "id": "6eea78f2f3fd1186",
-     "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
-     "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left",
-     "source_name": "Hackaday",
+     "id": "1f6b9cd3881a1ff5",
+     "title": "Honor's first wide foldable will debut at MWC 2027 with ARRI imaging",
+     "url": "https://gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php",
+     "source_name": "GSMArena",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner.",
-     "published_shanghai": "2027-01-01 20:00",
-     "cluster_count": 1,
-     "related_links": [],
+     "summary": "Honor's first wide foldable is expected to debut in March 2027, reportedly as the Magic V7, and today Honor CEO Li Jian has confirmed where: at next year's MWC, which is taking place between March 1 and March 4.",
+     "published_shanghai": "2026-12-31 22:01",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Google",
+       "title": "Honor confirms its wide foldable will debut at MWC 2027",
+       "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027"
+      }
+     ],
      "weekly_score": 0.9879
-    },
-    {
-     "id": "bffcddb27128ff8f",
-     "title": "Blendy, CAD for Android",
-     "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane.",
-     "published_shanghai": "2027-01-01 17:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9287
     }
    ]
   },
@@ -547,34 +547,8 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 10,
+   "count_7d": 8,
    "items": [
-    {
-     "id": "01de40a626263563",
-     "title": "How The Economist writes an Obituary, with Ann Wroe | The Economist",
-     "url": "https://www.youtube.com/watch?v=KdYu_tYctlw",
-     "source_name": "The Economist",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "“A pope and a pauper deserve the same space,” says Ann Wroe, The Economist’s obituaries editor. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 In return for her time—she is the paper’s longest-serving journalist—and her talent as one of its finest writers, Ann Wroe has won what she believes is the…",
-     "published_shanghai": "2026-12-31 23:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.7278
-    },
-    {
-     "id": "e6bbaeef10d32239",
-     "title": "给AI丢了一张《清明上河图》，三天后它居然真把北宋造出来了",
-     "url": "https://www.youtube.com/watch?v=8cnx66d8dJ0",
-     "source_name": "林亦LYi",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "上学时看语文课本里的《清明上河图》两分钟就犯困，这次我把整幅 5.28 米长卷丢给 AI，花了一周把它搓成了能亲身走进去的 1:1 立体世界！",
-     "published_shanghai": "2026-12-31 20:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.6916
-    },
     {
      "id": "1a58c86108cfd65c",
      "title": "What Anthropic Just Slipped Onto Your Computer",
@@ -586,7 +560,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6107
+     "weekly_score": 0.5815
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -599,7 +573,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5781
+     "weekly_score": 0.5515
     },
     {
      "id": "a6288964721bdac5",
@@ -612,7 +586,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4119
+     "weekly_score": 0.4008
     },
     {
      "id": "346356adbc3b34dd",
@@ -625,7 +599,33 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3429
+     "weekly_score": 0.3394
+    },
+    {
+     "id": "6560cbe4223fed89",
+     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
+     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
+     "source_name": "Branch Education",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
+     "published_shanghai": "2026-12-28 08:25",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3126
+    },
+    {
+     "id": "b5d12443b1b6f650",
+     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
+     "published_shanghai": "2026-12-28 05:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3097
     }
    ]
   }
