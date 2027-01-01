@@ -1,7 +1,7 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-02 02:25",
+ "updated_at_shanghai": "2027-01-02 05:25",
  "total_items_7d": 972,
  "total_selected": 36,
  "categories": [
@@ -9,21 +9,8 @@
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 217,
+   "count_7d": 214,
    "items": [
-    {
-     "id": "095f8c565d731018",
-     "title": "localhost has automatic subdomains",
-     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 2 位 · 604 分 · 129 条讨论。",
-     "published_shanghai": "2027-01-01 20:46",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.0811
-    },
     {
      "id": "f74c9ceea52e0484",
      "title": "TRELLIS.3",
@@ -31,11 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 140 分 · 49 条讨论。",
+     "summary": "HN 热榜第 1 位 · 456 分 · 148 条讨论。",
      "published_shanghai": "2027-01-02 01:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8953
+     "weekly_score": 2.0464
+    },
+    {
+     "id": "095f8c565d731018",
+     "title": "localhost has automatic subdomains",
+     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 3 位 · 756 分 · 173 条讨论。",
+     "published_shanghai": "2027-01-01 20:46",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 2.0463
     },
     {
      "id": "acc86ca587ec7607",
@@ -44,11 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 56,424 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
+     "summary": "JavaScript · 56,571 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9845
+     "weekly_score": 0.9282
     },
     {
      "id": "da12b857cd5b1f4f",
@@ -57,11 +57,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Go · 6,799 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
+     "summary": "Go · 6,857 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9791
+     "weekly_score": 0.9231
     },
     {
      "id": "2affec3b5715ba73",
@@ -74,7 +74,7 @@
      "published_shanghai": "2027-01-01 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9652
+     "weekly_score": 0.9102
     },
     {
      "id": "8e204d1f278a01f7",
@@ -87,7 +87,7 @@
      "published_shanghai": "2027-01-01 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9463
+     "weekly_score": 0.8928
     }
    ]
   },
@@ -114,7 +114,7 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.2476
+     "weekly_score": 1.1865
     },
     {
      "id": "458a77dbbe56a827",
@@ -127,7 +127,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1873
+     "weekly_score": 1.1186
     },
     {
      "id": "c78572f6789b03af",
@@ -140,7 +140,7 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1636
+     "weekly_score": 1.0968
     },
     {
      "id": "db1347d21325d1aa",
@@ -153,7 +153,7 @@
      "published_shanghai": "2027-01-01 22:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0963
+     "weekly_score": 1.0329
     },
     {
      "id": "46a94f9fe8f17387",
@@ -166,7 +166,7 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0741
+     "weekly_score": 1.0125
     },
     {
      "id": "dcfeee8a9a2f606e",
@@ -179,7 +179,7 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0741
+     "weekly_score": 1.0125
     }
    ]
   },
@@ -187,7 +187,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 240,
+   "count_7d": 243,
    "items": [
     {
      "id": "66abc114812bec4d",
@@ -198,7 +198,7 @@
      "kind": "article",
      "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
      "published_shanghai": "2027-01-01 22:16",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "BBC World",
@@ -206,60 +206,12 @@
        "url": "https://bbc.co.uk/news/articles/cxr556j571y1o"
       },
       {
-       "source_name": "France 24",
-       "title": "Trump escalates trade war with Canada over vehicle tariffs",
-       "url": "https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
-      },
-      {
        "source_name": "WSJ World News",
        "title": "Trump Raises Tariffs on Canadian Autos to 35%",
        "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 3.2038
-    },
-    {
-     "id": "539e7ca6d0a996be",
-     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-     "url": "https://bbc.co.uk/news/articles/c6d99l5721g3o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-     "published_shanghai": "2027-01-01 18:41",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Trump raises Castro family on Cuba",
-       "url": "https://france24.com/en/trump-raises-castro-family-on-cuba"
-      }
-     ],
-     "weekly_score": 2.3212
-    },
-    {
-     "id": "9a4b7f43ca41a5c7",
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East.",
-     "published_shanghai": "2027-01-01 07:03",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "WSJ Markets",
-       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-       "url": "https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
-      },
-      {
-       "source_name": "CNBC Top News",
-       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-       "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-      }
-     ],
-     "weekly_score": 1.9733
+     "weekly_score": 2.068
     },
     {
      "id": "f6bf4ce18fe7bbbe",
@@ -269,16 +221,35 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-     "published_shanghai": "2027-01-02 00:22",
+     "published_shanghai": "2027-01-02 04:09",
      "cluster_count": 2,
      "related_links": [
       {
        "source_name": "The Guardian World",
-       "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+       "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
        "url": "https://theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
       }
      ],
-     "weekly_score": 1.8387
+     "weekly_score": 1.869
+    },
+    {
+     "id": "11ccc65437b9e75b",
+     "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+     "url": "https://ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic.",
+     "published_shanghai": "2027-01-02 02:47",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+       "url": "https://cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+      }
+     ],
+     "weekly_score": 1.817
     },
     {
      "id": "72bc810c3fd6ca69",
@@ -288,7 +259,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-     "published_shanghai": "2027-01-02 02:14",
+     "published_shanghai": "2027-01-02 04:11",
      "cluster_count": 2,
      "related_links": [
       {
@@ -297,7 +268,7 @@
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7516
+     "weekly_score": 1.7143
     },
     {
      "id": "fc71100ca9c149c5",
@@ -307,7 +278,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month.",
-     "published_shanghai": "2027-01-02 02:04",
+     "published_shanghai": "2027-01-02 04:00",
      "cluster_count": 2,
      "related_links": [
       {
@@ -316,7 +287,26 @@
        "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza"
       }
      ],
-     "weekly_score": 1.7455
+     "weekly_score": 1.7078
+    },
+    {
+     "id": "843f21062b7ffc1b",
+     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+     "url": "https://ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing.",
+     "published_shanghai": "2027-01-01 19:00",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Trump hikes Canada auto tariffs to 35%",
+       "url": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      }
+     ],
+     "weekly_score": 1.557
     }
    ]
   },
@@ -324,7 +314,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 116,
+   "count_7d": 114,
    "items": [
     {
      "id": "10c03da0a00cbac6",
@@ -343,7 +333,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.227
+     "weekly_score": 1.1652
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -362,7 +352,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2206
+     "weekly_score": 1.1594
     },
     {
      "id": "e9cbd7b2a61bca85",
@@ -375,20 +365,7 @@
      "published_shanghai": "2027-01-01 22:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2107
-    },
-    {
-     "id": "11ccc65437b9e75b",
-     "title": "Iran plans regional meeting as fears rise of new US military strikes",
-     "url": "https://ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Foreign ministry says five nations expected in Tehran to discuss ‘shared threats and challenges’.",
-     "published_shanghai": "2027-01-02 01:36",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1799
+     "weekly_score": 1.1402
     },
     {
      "id": "e1ccc6b917259fb6",
@@ -401,7 +378,7 @@
      "published_shanghai": "2027-01-02 02:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0919
+     "weekly_score": 1.0268
     },
     {
      "id": "94955353d705b0b1",
@@ -414,7 +391,20 @@
      "published_shanghai": "2027-01-02 02:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0903
+     "weekly_score": 1.0254
+    },
+    {
+     "id": "03ca052a7902098d",
+     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "url": "https://cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
+     "published_shanghai": "2027-01-02 01:29",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0148
     }
    ]
   },
@@ -422,7 +412,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 218,
+   "count_7d": 219,
    "items": [
     {
      "id": "5b8532d4e2275346",
@@ -446,7 +436,7 @@
        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027"
       }
      ],
-     "weekly_score": 2.6093
+     "weekly_score": 2.4539
     },
     {
      "id": "b00e763bf1c8c7b4",
@@ -470,7 +460,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.4984
+     "weekly_score": 2.3909
     },
     {
      "id": "51b5915430bea004",
@@ -489,7 +479,33 @@
        "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed"
       }
      ],
-     "weekly_score": 1.3771
+     "weekly_score": 1.2959
+    },
+    {
+     "id": "8091b7a6b48478e2",
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder?",
+     "published_shanghai": "2027-01-02 05:08",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0939
+    },
+    {
+     "id": "1fdbdad862711678",
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "published_shanghai": "2027-01-02 03:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0472
     },
     {
      "id": "8f7b5a162d0fc240",
@@ -502,33 +518,7 @@
      "published_shanghai": "2027-01-02 01:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0684
-    },
-    {
-     "id": "774bc38cec7a6169",
-     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-     "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
-     "published_shanghai": "2027-01-02 00:56",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0668
-    },
-    {
-     "id": "4729e91e296628db",
-     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
-     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s.",
-     "published_shanghai": "2027-01-02 00:21",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0539
+     "weekly_score": 1.0052
     }
    ]
   },
@@ -536,8 +526,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 9,
+   "count_7d": 10,
    "items": [
+    {
+     "id": "9a75ed6311d1fa91",
+     "title": "WTF Happened to Computers? | Disappointment PC Build 2026",
+     "url": "https://www.youtube.com/watch?v=sFWFpCcFlXw",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Get the LIMITED NV OUROBOROS Disappointment Shirt in Cotton: https://store.gamersnexus.net/products/disappointment-pc-2026-ouroboros-cotton Or in a highly breathable Tri-Blend!",
+     "published_shanghai": "2027-01-02 02:27",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.035
+    },
     {
      "id": "8536342a94dbb1bd",
      "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
@@ -549,7 +552,7 @@
      "published_shanghai": "2027-01-01 21:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9015
+     "weekly_score": 0.8496
     },
     {
      "id": "1a58c86108cfd65c",
@@ -562,7 +565,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5569
+     "weekly_score": 0.5324
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -575,7 +578,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5291
+     "weekly_score": 0.5069
     },
     {
      "id": "a6288964721bdac5",
@@ -588,7 +591,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3915
+     "weekly_score": 0.3822
     },
     {
      "id": "346356adbc3b34dd",
@@ -601,20 +604,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3365
-    },
-    {
-     "id": "6560cbe4223fed89",
-     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
-     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
-     "source_name": "Branch Education",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
-     "published_shanghai": "2026-12-28 08:25",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3098
+     "weekly_score": 0.3336
     }
    ]
   }

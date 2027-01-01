@@ -1,26 +1,26 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2027-01-02 02:25（上海时间 UTC+8）
+- 更新时间：2027-01-02 05:25（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 217 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 214 条）
 
-1. **localhost has automatic subdomains**
-   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 20:46
-   - 摘要：HN 热榜第 2 位 · 604 分 · 129 条讨论。
-   - 链接：https://charemza.name/blog/posts/development/tips/subdomains-of-localhost
-2. **TRELLIS.3**
+1. **TRELLIS.3**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-02 01:06
-   - 摘要：HN 热榜第 1 位 · 140 分 · 49 条讨论。
+   - 摘要：HN 热榜第 1 位 · 456 分 · 148 条讨论。
    - 链接：https://microsoft.github.io/TRELLIS.3
+2. **localhost has automatic subdomains**
+   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 20:46
+   - 摘要：HN 热榜第 3 位 · 756 分 · 173 条讨论。
+   - 链接：https://charemza.name/blog/posts/development/tips/subdomains-of-localhost
 3. **DavidHDev/react-bits**
    - 来源：GitHub Trending ｜ 时间：2027-01-01 20:36
-   - 摘要：JavaScript · 56,424 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.
+   - 摘要：JavaScript · 56,571 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.
    - 链接：https://github.com/DavidHDev/react-bits
 4. **t8y2/motty**
    - 来源：GitHub Trending ｜ 时间：2027-01-01 20:36
-   - 摘要：Go · 6,799 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.
+   - 摘要：Go · 6,857 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.
    - 链接：https://github.com/t8y2/motty
 5. **深入解析 Honeycomb 从 Lambda 函数向托管实例的转型**
    - 来源：InfoQ 中文 ｜ 时间：2027-01-01 20:00
@@ -59,40 +59,40 @@
    - 摘要：Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints.
    - 链接：https://powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 240 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 243 条）
 
-1. **Trump raises Canada car tariffs: Why it’s a major escalation of trade war** 【多源 · 4 家报道】
+1. **Trump raises Canada car tariffs: Why it’s a major escalation of trade war** 【多源 · 3 家报道】
    - 来源：Al Jazeera ｜ 时间：2027-01-01 22:16
    - 摘要：Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.
    - 链接：https://aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war
-   - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cxr556j571y1o)；[France 24](https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs)；[WSJ World News](https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews)
-2. **Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country** 【多源 · 3 家报道】
-   - 来源：BBC World ｜ 时间：2027-01-01 18:41
-   - 摘要：President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
-   - 链接：https://bbc.co.uk/news/articles/c6d99l5721g3o
-   - 关联报道：[France 24](https://france24.com/en/trump-raises-castro-family-on-cuba)
-3. **Oil and Treasury yields jump as Trump weighs new strikes on Iran** 【多源 · 3 家报道】
-   - 来源：Financial Times · World ｜ 时间：2027-01-01 07:03
-   - 摘要：Traders fret over spectre of fresh flare-up of hostilities in the Middle East.
-   - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1
-   - 关联报道：[WSJ Markets](https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main)；[CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)
-4. **Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say** 【多源 · 2 家报道】
-   - 来源：BBC World ｜ 时间：2027-01-02 00:22
+   - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cxr556j571y1o)；[WSJ World News](https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews)
+2. **Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say** 【多源 · 2 家报道】
+   - 来源：BBC World ｜ 时间：2027-01-02 04:09
    - 摘要：There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
    - 链接：https://bbc.co.uk/news/articles/cmzxx0gyj8k0o
    - 关联报道：[The Guardian World](https://theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank)
-5. **Iran to Host Talks With Regional Powers as Trump Weighs Strikes** 【多源 · 2 家报道】
-   - 来源：NYT World ｜ 时间：2027-01-02 02:14
+3. **UK withdraws diplomats from Iran as fears rise of new US military strikes** 【多源 · 2 家报道】
+   - 来源：Financial Times · World ｜ 时间：2027-01-02 02:47
+   - 摘要：Donald Trump has been weighing renewed attacks against the Islamic republic.
+   - 链接：https://ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1
+   - 关联报道：[CNBC Top News](https://cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html)
+4. **Iran to Host Talks With Regional Powers as Trump Weighs Strikes** 【多源 · 2 家报道】
+   - 来源：NYT World ｜ 时间：2027-01-02 04:11
    - 摘要：The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.
    - 链接：https://nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html
    - 关联报道：[WSJ World News](https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
-6. **Israeli Strikes Kill 18 People in Gaza, Health Officials Say** 【多源 · 2 家报道】
-   - 来源：NYT World ｜ 时间：2027-01-02 02:04
+5. **Israeli Strikes Kill 18 People in Gaza, Health Officials Say** 【多源 · 2 家报道】
+   - 来源：NYT World ｜ 时间：2027-01-02 04:00
    - 摘要：The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month.
    - 链接：https://nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html
    - 关联报道：[France 24](https://france24.com/en/14-killed-in-israeli-strikes-on-gaza)
+6. **US auto suppliers seek a future beyond the car industry as Trump tariffs bite** 【多源 · 2 家报道】
+   - 来源：Financial Times · World ｜ 时间：2027-01-01 19:00
+   - 摘要：Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing.
+   - 链接：https://ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1
+   - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 116 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 114 条）
 
 1. **Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2027-01-01 06:14
@@ -108,20 +108,20 @@
    - 来源：Net Interest ｜ 时间：2027-01-01 22:57
    - 摘要：Happy New Year, readers.
    - 链接：https://netinterest.co/p/net-interest-survey
-4. **Iran plans regional meeting as fears rise of new US military strikes**
-   - 来源：Financial Times ｜ 时间：2027-01-02 01:36
-   - 摘要：Foreign ministry says five nations expected in Tehran to discuss ‘shared threats and challenges’.
-   - 链接：https://ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1
-5. **6 stocks that look attractive because they are beaten down by tax-loss selling**
+4. **6 stocks that look attractive because they are beaten down by tax-loss selling**
    - 来源：MarketWatch Top Stories ｜ 时间：2027-01-02 02:04
    - 摘要：January can be a good time for investors to get healthy discounts on quality stocks.
    - 链接：https://marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories
-6. **‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.**
+5. **‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.**
    - 来源：MarketWatch Top Stories ｜ 时间：2027-01-02 02:00
    - 摘要：“She had unmonitored access to their entire estate but denied taking anything.”
    - 链接：https://marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories
+6. **Cuba, Nicaragua depending on China for drone systems, US intelligence says**
+   - 来源：CNBC Top News ｜ 时间：2027-01-02 01:29
+   - 摘要：Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's "offensive drone and missile program."
+   - 链接：https://cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 218 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 219 条）
 
 1. **Google raises Pixel 11 prices by up to $350** 【多源 · 3 家报道】
    - 来源：The Verge ｜ 时间：2027-01-02 02:03
@@ -138,42 +138,42 @@
    - 摘要：Users with Plaud AI’s recording hardware and a data subscription received a notice from the company stating a “cybersecurity incident” took place.
    - 链接：https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts
    - 关联报道：[9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed)
-4. **Bacterial debris can reset cells' internal clocks**
+4. **Plaud says a hacker may have accessed your private recordings and conversations**
+   - 来源：The Verge ｜ 时间：2027-01-02 05:08
+   - 摘要：Has someone ever recorded you with a Plaud AI voice recorder?
+   - 链接：https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+5. **Exotic quantum vortexes can be modeled with soap bubbles**
+   - 来源：Ars Technica ｜ 时间：2027-01-02 03:01
+   - 摘要：Math describing a soap solution flowing past an obstacle matches quantum behavior.
+   - 链接：https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles
+6. **Bacterial debris can reset cells' internal clocks**
    - 来源：Ars Technica ｜ 时间：2027-01-02 01:01
    - 摘要：Different cells respond differently, and we don't know what mediates the effect.
    - 链接：https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks
-5. **Anthropic says it ‘unintentionally’ sent chat and location data to a third party**
-   - 来源：The Verge ｜ 时间：2027-01-02 00:56
-   - 摘要：Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.
-   - 链接：https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
-6. **Meet the NSA's top secret hidden figures: the Queens of Code**
-   - 来源：Ars Technica ｜ 时间：2027-01-02 00:21
-   - 摘要：Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s.
-   - 链接：https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code
 
-## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 9 条）
+## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 10 条）
 
-1. **Why Vision and Language Models Converge on One Reality — Phillip Isola**
+1. **WTF Happened to Computers? | Disappointment PC Build 2026**
+   - 来源：Gamers Nexus ｜ 时间：2027-01-02 02:27
+   - 摘要：Get the LIMITED NV OUROBOROS Disappointment Shirt in Cotton: https://store.gamersnexus.net/products/disappointment-pc-2026-ouroboros-cotton Or in a highly breathable Tri-Blend!
+   - 链接：https://www.youtube.com/watch?v=sFWFpCcFlXw
+2. **Why Vision and Language Models Converge on One Reality — Phillip Isola**
    - 来源：Machine Learning Street Talk ｜ 时间：2027-01-01 21:21
    - 摘要：Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked Prof. Phillip Isola (MIT) at NeurIPS 2026 in Sydney.
    - 链接：https://www.youtube.com/watch?v=4WIcjTNSbVw
-2. **What Anthropic Just Slipped Onto Your Computer**
+3. **What Anthropic Just Slipped Onto Your Computer**
    - 来源：Two Minute Papers ｜ 时间：2026-12-31 18:15
    - 摘要：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md…
    - 链接：https://www.youtube.com/watch?v=wcggb08BiX4
-3. **eevBLAB 145 - The Monty Hall Problem EXPLAINED**
+4. **eevBLAB 145 - The Monty Hall Problem EXPLAINED**
    - 来源：EEVblog ｜ 时间：2026-12-31 14:50
    - 摘要：I posted an explainer on X and still a lot of people don't understand the classic Monty Hall Problem, so I did this video. Let me explain and play some demos to show you that your odds are not 50/50.
    - 链接：https://www.youtube.com/watch?v=4yEXrWGgl80
-4. **Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics**
+5. **Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics**
    - 来源：Gamers Nexus ｜ 时间：2026-12-30 03:57
    - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.
    - 链接：https://www.youtube.com/watch?v=dXMw4_hcWpQ
-5. **Looking Back at 2026**
+6. **Looking Back at 2026**
    - 来源：Asianometry ｜ 时间：2026-12-28 07:00
    - 摘要：Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…
    - 链接：https://www.youtube.com/watch?v=so5AeaU7srU
-6. **PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?**
-   - 来源：Branch Education ｜ 时间：2026-12-28 08:25
-   - 摘要：To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.
-   - 链接：https://www.youtube.com/watch?v=wXCV1rCd6rg
