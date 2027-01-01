@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-01 17:40",
- "total_items_7d": 965,
+ "updated_at_shanghai": "2027-01-01 20:36",
+ "total_items_7d": 970,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 214,
+   "count_7d": 218,
    "items": [
     {
      "id": "32cc0a7aa8e26327",
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 209 分 · 52 条讨论。",
+     "summary": "HN 热榜第 1 位 · 514 分 · 129 条讨论。",
      "published_shanghai": "2027-01-01 15:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.916
+     "weekly_score": 2.0549
     },
     {
      "id": "90f724a692a382dd",
@@ -31,69 +31,63 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 4 位 · 848 分 · 206 条讨论。",
+     "summary": "HN 热榜第 5 位 · 906 分 · 226 条讨论。",
      "published_shanghai": "2027-01-01 02:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8439
+     "weekly_score": 1.7573
     },
     {
-     "id": "6bb33f57fe9d573e",
-     "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
-     "url": "https://infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq",
+     "id": "da12b857cd5b1f4f",
+     "title": "t8y2/motty",
+     "url": "https://github.com/t8y2/motty",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "Go · 6,596 stars · 271 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
+     "published_shanghai": "2027-01-01 20:36",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.241
+    },
+    {
+     "id": "84b5d8495d13b75e",
+     "title": "google/osv-scanner",
+     "url": "https://github.com/google/osv-scanner",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "Go · 12,403 stars · 358 stars today Vulnerability scanner written in Go which uses the data provided by https://osv.dev.",
+     "published_shanghai": "2027-01-01 20:36",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1555
+    },
+    {
+     "id": "2affec3b5715ba73",
+     "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+     "url": "https://infoq.cn/article/kEKqctkW7Yy80g924VkL",
      "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议。",
-     "published_shanghai": "2027-01-01 18:00",
+     "summary": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型。",
+     "published_shanghai": "2027-01-01 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1
+     "weekly_score": 1.0863
     },
     {
-     "id": "5835376434a0ee38",
-     "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
-     "url": "https://spectrum.ieee.org/computer-science-board-game",
-     "source_name": "IEEE Spectrum",
+     "id": "8e204d1f278a01f7",
+     "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+     "url": "https://infoq.cn/article/XUJczZGryHpMICzoBc2d",
+     "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared.",
-     "published_shanghai": "2027-01-01 03:00",
+     "summary": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量。",
+     "published_shanghai": "2027-01-01 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9736
-    },
-    {
-     "id": "6e0cd561a54e9035",
-     "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
-     "url": "https://oschina.net/news/504694/ladybird-windows-alpha",
-     "source_name": "开源中国 OSChina",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。",
-     "published_shanghai": "2026-12-31 18:35",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Solidot",
-       "title": "新浏览器 Ladybird 释出首个 Windows 版本",
-       "url": "https://solidot.org/story?sid=86302"
-      }
-     ],
-     "weekly_score": 0.9279
-    },
-    {
-     "id": "ea2319d768610080",
-     "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
-     "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
-     "source_name": "Ahead of AI (Sebastian Raschka)",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027.",
-     "published_shanghai": "2026-12-31 20:06",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9267
+     "weekly_score": 1.0641
     }
    ]
   },
@@ -103,25 +97,6 @@
    "short": "商业硬科技",
    "count_7d": 170,
    "items": [
-    {
-     "id": "70952c9e1b374176",
-     "title": "US to set 15% tariff on refined copper imports",
-     "url": "https://datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports",
-     "source_name": "Data Center Dynamics",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "New year, new costs.",
-     "published_shanghai": "2027-01-01 06:30",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Trump announces 15 percent tariff on copper imports to US",
-       "url": "https://aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
-      }
-     ],
-     "weekly_score": 1.5345
-    },
     {
      "id": "522221170324845f",
      "title": "FCC Gives Approval for Second Space Data Center Constellation",
@@ -139,7 +114,7 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.4591
+     "weekly_score": 1.3826
     },
     {
      "id": "0ea22bb3ef99d598",
@@ -152,7 +127,7 @@
      "published_shanghai": "2027-01-01 17:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0961
+     "weekly_score": 1.032
     },
     {
      "id": "8920c0d873086c39",
@@ -165,7 +140,7 @@
      "published_shanghai": "2027-01-01 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0849
+     "weekly_score": 1.0216
     },
     {
      "id": "20cd32de35898563",
@@ -178,7 +153,7 @@
      "published_shanghai": "2027-01-01 11:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0682
+     "weekly_score": 1.0082
     },
     {
      "id": "5295ca9ac3d55edd",
@@ -191,7 +166,20 @@
      "published_shanghai": "2027-01-01 15:51",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0594
+     "weekly_score": 0.9981
+    },
+    {
+     "id": "0b956a0c5674fc50",
+     "title": "我国完成万米级浮空风电试验验证",
+     "url": "https://36kr.com/newsflashes/4137175671842563",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "今天（1月1日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。",
+     "published_shanghai": "2027-01-01 15:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9813
     }
    ]
   },
@@ -199,7 +187,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 238,
+   "count_7d": 240,
    "items": [
     {
      "id": "eb711d650e7c9728",
@@ -228,31 +216,7 @@
        "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 3.7414
-    },
-    {
-     "id": "e39049582e8461cf",
-     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-     "url": "https://bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-     "published_shanghai": "2027-01-01 14:13",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Financial Times · World",
-       "title": "Trump says ‘nothing imminent’ on Iran",
-       "url": "https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Trump Is Considering New Strikes on Iran",
-       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 2.6718
+     "weekly_score": 3.5306
     },
     {
      "id": "9a4b7f43ca41a5c7",
@@ -276,7 +240,50 @@
        "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       }
      ],
-     "weekly_score": 2.3189
+     "weekly_score": 2.1939
+    },
+    {
+     "id": "2e3d31815c5109d2",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+     "published_shanghai": "2027-01-01 04:15",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+       "url": "https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+       "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+      }
+     ],
+     "weekly_score": 2.0833
+    },
+    {
+     "id": "72bc810c3fd6ca69",
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "url": "https://nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+     "published_shanghai": "2027-01-01 19:31",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "WSJ World News",
+       "title": "Trump Is Considering New Strikes on Iran",
+       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 1.7194
     },
     {
      "id": "59f1869d4f27dfd6",
@@ -295,7 +302,7 @@
        "url": "https://theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
       }
      ],
-     "weekly_score": 1.5508
+     "weekly_score": 1.4609
     },
     {
      "id": "efbfd80569902eba",
@@ -314,26 +321,7 @@
        "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
       }
      ],
-     "weekly_score": 1.478
-    },
-    {
-     "id": "c3c9d6601beceeb6",
-     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-     "url": "https://nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
-     "published_shanghai": "2027-01-01 03:18",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-       "url": "https://bbc.co.uk/news/articles/cw0kkx3gdgz4o"
-      }
-     ],
-     "weekly_score": 1.3241
+     "weekly_score": 1.3998
     }
    ]
   },
@@ -341,8 +329,27 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 116,
+   "count_7d": 115,
    "items": [
+    {
+     "id": "901e524d16fe8cd7",
+     "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+     "url": "https://cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
+     "published_shanghai": "2027-01-01 18:53",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Investing.com News",
+       "title": "BYD posts weakest sales growth in six years as competition intensifies",
+       "url": "https://investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669"
+      }
+     ],
+     "weekly_score": 1.6972
+    },
     {
      "id": "10c03da0a00cbac6",
      "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
@@ -360,7 +367,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4401
+     "weekly_score": 1.363
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -379,65 +386,46 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.4319
+     "weekly_score": 1.3555
     },
     {
-     "id": "538479cc29939ee3",
-     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-     "url": "https://cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
-     "published_shanghai": "2026-12-31 18:33",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Engadget",
-       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-       "url": "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids"
-      }
-     ],
-     "weekly_score": 1.1333
-    },
-    {
-     "id": "e8860eb086a468e6",
-     "title": "This is the year to celebrate our humanity",
-     "url": "https://ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+     "id": "b7fd157d646bdd4f",
+     "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+     "url": "https://ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency.",
-     "published_shanghai": "2027-01-01 13:00",
+     "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry.",
+     "published_shanghai": "2027-01-01 19:17",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0905
+     "weekly_score": 1.1677
     },
     {
-     "id": "c32d72e7329af236",
-     "title": "Kering chief’s comments could breach code of ethics, experts say",
-     "url": "https://ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+     "id": "843f21062b7ffc1b",
+     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+     "url": "https://ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall.",
-     "published_shanghai": "2027-01-01 13:00",
+     "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing.",
+     "published_shanghai": "2027-01-01 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0905
+     "weekly_score": 1.1609
     },
     {
-     "id": "af5dde798070c71e",
-     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-     "url": "https://cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-     "source_name": "CNBC Top News",
+     "id": "b4510fabf9805586",
+     "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+     "url": "https://marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027.",
-     "published_shanghai": "2027-01-01 16:05",
+     "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+     "published_shanghai": "2027-01-01 20:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0645
+     "weekly_score": 1.092
     }
    ]
   },
@@ -445,7 +433,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 216,
+   "count_7d": 217,
    "items": [
     {
      "id": "b00e763bf1c8c7b4",
@@ -469,7 +457,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.8714
+     "weekly_score": 2.7359
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -493,7 +481,20 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.2124
+     "weekly_score": 1.1643
+    },
+    {
+     "id": "5085c481458e89d5",
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+     "source_name": "Ars Technica",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+     "published_shanghai": "2027-01-01 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0867
     },
     {
      "id": "67b23db1869f2093",
@@ -512,7 +513,20 @@
        "url": "https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete"
       }
      ],
-     "weekly_score": 1.1274
+     "weekly_score": 1.0675
+    },
+    {
+     "id": "6eea78f2f3fd1186",
+     "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+     "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner.",
+     "published_shanghai": "2027-01-01 20:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9879
     },
     {
      "id": "bffcddb27128ff8f",
@@ -525,44 +539,7 @@
      "published_shanghai": "2027-01-01 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9862
-    },
-    {
-     "id": "f362635c5315f883",
-     "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
-     "url": "https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838",
-     "source_name": "Android Authority",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "The company says that no user data was accessed.",
-     "published_shanghai": "2026-12-30 14:38",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-       "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied"
-      },
-      {
-       "source_name": "Solidot",
-       "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-       "url": "https://solidot.org/story?sid=86291"
-      }
-     ],
      "weekly_score": 0.9287
-    },
-    {
-     "id": "6f53e8e0274808e6",
-     "title": "DIY E-Paper Clamshell Typer",
-     "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design?",
-     "published_shanghai": "2027-01-01 14:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9275
     }
    ]
   },
@@ -570,7 +547,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 11,
+   "count_7d": 10,
    "items": [
     {
      "id": "01de40a626263563",
@@ -583,7 +560,7 @@
      "published_shanghai": "2026-12-31 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7662
+     "weekly_score": 0.7278
     },
     {
      "id": "e6bbaeef10d32239",
@@ -596,7 +573,7 @@
      "published_shanghai": "2026-12-31 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7269
+     "weekly_score": 0.6916
     },
     {
      "id": "1a58c86108cfd65c",
@@ -609,7 +586,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6413
+     "weekly_score": 0.6107
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -622,20 +599,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6059
-    },
-    {
-     "id": "4247675b4111c1c2",
-     "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
-     "url": "https://www.youtube.com/watch?v=jCzAQb0EQgE",
-     "source_name": "All-In Podcast",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…",
-     "published_shanghai": "2026-12-31 04:26",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.5167
+     "weekly_score": 0.5781
     },
     {
      "id": "a6288964721bdac5",
@@ -648,7 +612,20 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4235
+     "weekly_score": 0.4119
+    },
+    {
+     "id": "346356adbc3b34dd",
+     "title": "Looking Back at 2026",
+     "url": "https://www.youtube.com/watch?v=so5AeaU7srU",
+     "source_name": "Asianometry",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
+     "published_shanghai": "2026-12-28 07:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3429
     }
    ]
   }
