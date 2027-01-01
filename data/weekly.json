@@ -1,29 +1,16 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-01 23:39",
- "total_items_7d": 960,
+ "updated_at_shanghai": "2027-01-02 02:25",
+ "total_items_7d": 972,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 215,
+   "count_7d": 217,
    "items": [
-    {
-     "id": "32cc0a7aa8e26327",
-     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-     "url": "https://github.com/openai/codex/issues/71902",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 2 位 · 807 分 · 198 条讨论。",
-     "published_shanghai": "2027-01-01 15:21",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.1293
-    },
     {
      "id": "095f8c565d731018",
      "title": "localhost has automatic subdomains",
@@ -31,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 316 分 · 69 条讨论。",
+     "summary": "HN 热榜第 2 位 · 604 分 · 129 条讨论。",
      "published_shanghai": "2027-01-01 20:46",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9862
+     "weekly_score": 2.0811
     },
     {
-     "id": "2c030d42b5d93798",
-     "title": "The Trillion-Dollar Dead Heat in R&D Spending",
-     "url": "https://spectrum.ieee.org/rd-spending",
-     "source_name": "IEEE Spectrum",
+     "id": "f74c9ceea52e0484",
+     "title": "TRELLIS.3",
+     "url": "https://microsoft.github.io/TRELLIS.3",
+     "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010.",
-     "published_shanghai": "2027-01-01 22:00",
+     "summary": "HN 热榜第 1 位 · 140 分 · 49 条讨论。",
+     "published_shanghai": "2027-01-02 01:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2564
+     "weekly_score": 1.8953
     },
     {
      "id": "acc86ca587ec7607",
@@ -57,11 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 56,299 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
+     "summary": "JavaScript · 56,424 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0413
+     "weekly_score": 0.9845
     },
     {
      "id": "da12b857cd5b1f4f",
@@ -70,11 +57,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Go · 6,701 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
+     "summary": "Go · 6,799 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0355
+     "weekly_score": 0.9791
     },
     {
      "id": "2affec3b5715ba73",
@@ -87,7 +74,20 @@
      "published_shanghai": "2027-01-01 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0205
+     "weekly_score": 0.9652
+    },
+    {
+     "id": "8e204d1f278a01f7",
+     "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+     "url": "https://infoq.cn/article/XUJczZGryHpMICzoBc2d",
+     "source_name": "InfoQ 中文",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量。",
+     "published_shanghai": "2027-01-01 19:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9463
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 171,
+   "count_7d": 172,
    "items": [
     {
      "id": "522221170324845f",
@@ -114,7 +114,7 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.3094
+     "weekly_score": 1.2476
     },
     {
      "id": "458a77dbbe56a827",
@@ -127,7 +127,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2564
+     "weekly_score": 1.1873
     },
     {
      "id": "c78572f6789b03af",
@@ -140,7 +140,7 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2309
+     "weekly_score": 1.1636
     },
     {
      "id": "db1347d21325d1aa",
@@ -153,7 +153,7 @@
      "published_shanghai": "2027-01-01 22:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1602
+     "weekly_score": 1.0963
     },
     {
      "id": "46a94f9fe8f17387",
@@ -166,7 +166,7 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1362
+     "weekly_score": 1.0741
     },
     {
      "id": "dcfeee8a9a2f606e",
@@ -179,7 +179,7 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1362
+     "weekly_score": 1.0741
     }
    ]
   },
@@ -187,37 +187,8 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 233,
+   "count_7d": 240,
    "items": [
-    {
-     "id": "f6bf4ce18fe7bbbe",
-     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-     "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-     "published_shanghai": "2027-01-01 19:03",
-     "cluster_count": 5,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "Israeli strikes in Gaza kill at least 14",
-       "url": "https://theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
-      },
-      {
-       "source_name": "NYT World",
-       "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-       "url": "https://nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-       "url": "https://france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
-      }
-     ],
-     "weekly_score": 5.2665
-    },
     {
      "id": "66abc114812bec4d",
      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
@@ -245,7 +216,7 @@
        "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 3.3911
+     "weekly_score": 3.2038
     },
     {
      "id": "539e7ca6d0a996be",
@@ -264,7 +235,7 @@
        "url": "https://france24.com/en/trump-raises-castro-family-on-cuba"
       }
      ],
-     "weekly_score": 2.4529
+     "weekly_score": 2.3212
     },
     {
      "id": "9a4b7f43ca41a5c7",
@@ -288,26 +259,26 @@
        "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       }
      ],
-     "weekly_score": 2.0742
+     "weekly_score": 1.9733
     },
     {
-     "id": "843f21062b7ffc1b",
-     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-     "url": "https://ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "f6bf4ce18fe7bbbe",
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing.",
-     "published_shanghai": "2027-01-01 19:00",
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "published_shanghai": "2027-01-02 00:22",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "CNBC Top News",
-       "title": "Trump hikes Canada auto tariffs to 35%",
-       "url": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+       "source_name": "The Guardian World",
+       "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+       "url": "https://theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
       }
      ],
-     "weekly_score": 1.7441
+     "weekly_score": 1.8387
     },
     {
      "id": "72bc810c3fd6ca69",
@@ -317,7 +288,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-     "published_shanghai": "2027-01-01 22:16",
+     "published_shanghai": "2027-01-02 02:14",
      "cluster_count": 2,
      "related_links": [
       {
@@ -326,7 +297,26 @@
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.709
+     "weekly_score": 1.7516
+    },
+    {
+     "id": "fc71100ca9c149c5",
+     "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+     "url": "https://nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month.",
+     "published_shanghai": "2027-01-02 02:04",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "14 killed in Israeli strikes on Gaza",
+       "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza"
+      }
+     ],
+     "weekly_score": 1.7455
     }
    ]
   },
@@ -334,27 +324,8 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 112,
+   "count_7d": 116,
    "items": [
-    {
-     "id": "901e524d16fe8cd7",
-     "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
-     "url": "https://cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
-     "published_shanghai": "2027-01-01 18:53",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Investing.com News",
-       "title": "BYD posts weakest sales growth in six years as competition intensifies",
-       "url": "https://investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669"
-      }
-     ],
-     "weekly_score": 1.5951
-    },
     {
      "id": "10c03da0a00cbac6",
      "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
@@ -372,7 +343,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2892
+     "weekly_score": 1.227
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -391,7 +362,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.2822
+     "weekly_score": 1.2206
     },
     {
      "id": "e9cbd7b2a61bca85",
@@ -404,33 +375,46 @@
      "published_shanghai": "2027-01-01 22:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.2818
+     "weekly_score": 1.2107
     },
     {
-     "id": "216aa22d1fc88069",
-     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-     "url": "https://cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html",
-     "source_name": "CNBC Top News",
+     "id": "11ccc65437b9e75b",
+     "title": "Iran plans regional meeting as fears rise of new US military strikes",
+     "url": "https://ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Anthropic's chief technology officer said it had found mistakes while reviewing its user privacy practices and anti-fraud systems.",
-     "published_shanghai": "2027-01-01 22:21",
+     "summary": "Foreign ministry says five nations expected in Tehran to discuss ‘shared threats and challenges’.",
+     "published_shanghai": "2027-01-02 01:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1352
+     "weekly_score": 1.1799
     },
     {
-     "id": "b4f833189d9bc7b1",
-     "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-     "url": "https://marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+     "id": "e1ccc6b917259fb6",
+     "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+     "url": "https://marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
      "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.",
-     "published_shanghai": "2027-01-01 22:51",
+     "summary": "January can be a good time for investors to get healthy discounts on quality stocks.",
+     "published_shanghai": "2027-01-02 02:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.082
+     "weekly_score": 1.0919
+    },
+    {
+     "id": "94955353d705b0b1",
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "url": "https://marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "published_shanghai": "2027-01-02 02:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0903
     }
    ]
   },
@@ -438,8 +422,32 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 221,
+   "count_7d": 218,
    "items": [
+    {
+     "id": "5b8532d4e2275346",
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "source_name": "The Verge",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
+     "published_shanghai": "2027-01-02 02:03",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "GSMArena",
+       "title": "Google Pixel 11 series prices go up across the board",
+       "url": "https://gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php"
+      },
+      {
+       "source_name": "9to5Google",
+       "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+       "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027"
+      }
+     ],
+     "weekly_score": 2.6093
+    },
     {
      "id": "b00e763bf1c8c7b4",
      "title": "Motorola Razr 27 images leak",
@@ -462,84 +470,65 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.6074
+     "weekly_score": 2.4984
     },
     {
-     "id": "afafe1689a9ad90f",
-     "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-     "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2",
+     "id": "51b5915430bea004",
+     "title": "Plaud says data breach compromised user recordings and AI transcripts",
+     "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts",
+     "source_name": "9to5Google",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Users with Plaud AI’s recording hardware and a data subscription received a notice from the company stating a “cybersecurity incident” took place.",
+     "published_shanghai": "2027-01-02 00:18",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "9to5Mac",
+       "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+       "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed"
+      }
+     ],
+     "weekly_score": 1.3771
+    },
+    {
+     "id": "8f7b5a162d0fc240",
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
      "source_name": "Ars Technica",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
-     "published_shanghai": "2027-01-01 22:11",
+     "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+     "published_shanghai": "2027-01-02 01:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0672
+     "weekly_score": 1.0684
     },
     {
-     "id": "33aa856b55748742",
-     "title": "What to expect at CES 2027",
-     "url": "https://theverge.com/tech/1063871/ces-2027-what-to-expect",
+     "id": "774bc38cec7a6169",
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
      "source_name": "The Verge",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas.",
-     "published_shanghai": "2027-01-01 21:25",
+     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+     "published_shanghai": "2027-01-02 00:56",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0507
+     "weekly_score": 1.0668
     },
     {
-     "id": "6b50f1fd28641bf7",
-     "title": "Strange prehistoric squid was the chunkiest of its kind",
-     "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+     "id": "4729e91e296628db",
+     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
      "source_name": "Ars Technica",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
-     "published_shanghai": "2027-01-01 21:00",
+     "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s.",
+     "published_shanghai": "2027-01-02 00:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0415
-    },
-    {
-     "id": "67b23db1869f2093",
-     "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
-     "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete",
-     "source_name": "9to5Mac",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category.",
-     "published_shanghai": "2027-01-01 05:25",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "MacRumors",
-       "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
-       "url": "https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete"
-      }
-     ],
-     "weekly_score": 1.0101
-    },
-    {
-     "id": "1f6b9cd3881a1ff5",
-     "title": "Honor's first wide foldable will debut at MWC 2027 with ARRI imaging",
-     "url": "https://gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Honor's first wide foldable is expected to debut in March 2027, reportedly as the Magic V7, and today Honor CEO Li Jian has confirmed where: at next year's MWC, which is taking place between March 1 and March 4.",
-     "published_shanghai": "2026-12-31 22:01",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "9to5Google",
-       "title": "Honor confirms its wide foldable will debut at MWC 2027",
-       "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027"
-      }
-     ],
-     "weekly_score": 0.9879
+     "weekly_score": 1.0539
     }
    ]
   },
@@ -547,8 +536,21 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 8,
+   "count_7d": 9,
    "items": [
+    {
+     "id": "8536342a94dbb1bd",
+     "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+     "url": "https://www.youtube.com/watch?v=4WIcjTNSbVw",
+     "source_name": "Machine Learning Street Talk",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked Prof. Phillip Isola (MIT) at NeurIPS 2026 in Sydney.",
+     "published_shanghai": "2027-01-01 21:21",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9015
+    },
     {
      "id": "1a58c86108cfd65c",
      "title": "What Anthropic Just Slipped Onto Your Computer",
@@ -560,7 +562,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5815
+     "weekly_score": 0.5569
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -573,7 +575,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5515
+     "weekly_score": 0.5291
     },
     {
      "id": "a6288964721bdac5",
@@ -586,7 +588,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4008
+     "weekly_score": 0.3915
     },
     {
      "id": "346356adbc3b34dd",
@@ -599,7 +601,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3394
+     "weekly_score": 0.3365
     },
     {
      "id": "6560cbe4223fed89",
@@ -612,20 +614,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3126
-    },
-    {
-     "id": "b5d12443b1b6f650",
-     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
-     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
-     "published_shanghai": "2026-12-28 05:35",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3097
+     "weekly_score": 0.3098
     }
    ]
   }
