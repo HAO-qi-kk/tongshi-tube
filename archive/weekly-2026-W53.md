@@ -1,18 +1,18 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2027-01-01 08:12（上海时间 UTC+8）
+- 更新时间：2027-01-01 08:31（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 217 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 215 条）
 
 1. **Grok 5**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 04:43
-   - 摘要：HN 热榜第 5 位 · 580 分 · 411 条讨论。
+   - 摘要：HN 热榜第 6 位 · 601 分 · 430 条讨论。
    - 链接：https://spacexsi.com/news/grok-5
 2. **River-1-Base: 2.66T-parameter open-weight model**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 02:35
-   - 摘要：HN 热榜第 1 位 · 481 分 · 114 条讨论。
+   - 摘要：HN 热榜第 1 位 · 503 分 · 120 条讨论。
    - 链接：https://river.ai/river-1-base
 3. **Engineer Turns Basic Computer Science Into a Family Board Game**
    - 来源：IEEE Spectrum ｜ 时间：2027-01-01 03:00
@@ -87,11 +87,11 @@
    - 摘要：15% levy on refined metal imports due to take effect from January 1.
    - 链接：https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
-6. **UN Condemns drone strike that killed Al Jazeera cameraman in Sudan** 【多源 · 2 家报道】
-   - 来源：Al Jazeera ｜ 时间：2027-01-01 05:17
-   - 摘要：UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman.
-   - 链接：https://aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan
-   - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cw0kkx3gdgz4o)
+6. **Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes** 【多源 · 2 家报道】
+   - 来源：Al Jazeera ｜ 时间：2027-01-01 08:00
+   - 摘要：Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.
+   - 链接：https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes
+   - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html)
 
 ## 二级市场与美股宏观（精选 6 条 / 近 7 天共 113 条）
 

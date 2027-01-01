@@ -1,18 +1,18 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2027-01-01 08:12（上海时间 UTC+8）
-- 数据更新：2027-01-01 08:12（上海时间 UTC+8）
+- 生成时间：2027-01-01 08:31（上海时间 UTC+8）
+- 数据更新：2027-01-01 08:31（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 155 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 160 条）
 
 1. **Grok 5**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 04:43
-   - 摘要：HN 热榜第 5 位 · 580 分 · 411 条讨论。
+   - 摘要：HN 热榜第 6 位 · 601 分 · 430 条讨论。
    - 链接：https://spacexsi.com/news/grok-5 ｜ 讨论：https://news.ycombinator.com/item?id=51138528
 2. **River-1-Base: 2.66T-parameter open-weight model**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 02:35
-   - 摘要：HN 热榜第 1 位 · 481 分 · 114 条讨论。
+   - 摘要：HN 热榜第 1 位 · 503 分 · 120 条讨论。
    - 链接：https://river.ai/river-1-base ｜ 讨论：https://news.ycombinator.com/item?id=51136885
 3. **Engineer Turns Basic Computer Science Into a Family Board Game**
    - 来源：IEEE Spectrum ｜ 时间：2027-01-01 03:00
@@ -84,10 +84,10 @@
    - 摘要：In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.
    - 链接：https://nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
    - 相关报道（共 3 源）：[The Guardian World](https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed) · [France 24](https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people)
-6. **Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall**
-   - 来源：WSJ World News ｜ 时间：2027-01-01 08:00
-   - 摘要：A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.
-   - 链接：https://wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews
+6. **Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones**
+   - 来源：NYT World ｜ 时间：2027-01-01 08:21
+   - 摘要：Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business.
+   - 链接：https://nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
 
 ## 二级市场与美股宏观（6 条 / 24h 内共 87 条）
 
@@ -118,7 +118,7 @@
    - 摘要：The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.
    - 链接：https://cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
 
-## 数码与手机圈（6 条 / 24h 内共 110 条）
+## 数码与手机圈（6 条 / 24h 内共 109 条）
 
 1. **Motorola Razr 27 images leak**
    - 来源：GSMArena ｜ 时间：2026-12-31 16:57

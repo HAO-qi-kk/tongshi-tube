@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-01 08:12",
- "total_items_7d": 965,
+ "updated_at_shanghai": "2027-01-01 08:31",
+ "total_items_7d": 963,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 217,
+   "count_7d": 215,
    "items": [
     {
      "id": "bf63ea3e0bc63a71",
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 580 分 · 411 条讨论。",
+     "summary": "HN 热榜第 6 位 · 601 分 · 430 条讨论。",
      "published_shanghai": "2027-01-01 04:43",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0607
+     "weekly_score": 2.033
     },
     {
      "id": "90f724a692a382dd",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 481 分 · 114 条讨论。",
+     "summary": "HN 热榜第 1 位 · 503 分 · 120 条讨论。",
      "published_shanghai": "2027-01-01 02:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0133
+     "weekly_score": 2.0185
     },
     {
      "id": "5835376434a0ee38",
@@ -48,7 +48,7 @@
      "published_shanghai": "2027-01-01 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1687
+     "weekly_score": 1.1614
     },
     {
      "id": "ea2319d768610080",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-31 20:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1002
+     "weekly_score": 1.0937
     },
     {
      "id": "6e0cd561a54e9035",
@@ -80,7 +80,7 @@
        "url": "https://solidot.org/story?sid=86302"
       }
      ],
-     "weekly_score": 1.0988
+     "weekly_score": 1.0923
     },
     {
      "id": "46903891b53a1a32",
@@ -93,7 +93,7 @@
      "published_shanghai": "2027-01-01 06:53",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0705
+     "weekly_score": 1.0636
     }
    ]
   },
@@ -120,7 +120,7 @@
        "url": "https://tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
       }
      ],
-     "weekly_score": 1.7067
+     "weekly_score": 1.6959
     },
     {
      "id": "55af666775f25a15",
@@ -133,7 +133,7 @@
      "published_shanghai": "2027-01-01 08:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1959
+     "weekly_score": 1.1881
     },
     {
      "id": "7840e085b02c5ac1",
@@ -146,7 +146,7 @@
      "published_shanghai": "2027-01-01 04:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1925
+     "weekly_score": 1.1849
     },
     {
      "id": "70952c9e1b374176",
@@ -159,7 +159,7 @@
      "published_shanghai": "2027-01-01 06:30",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1585
+     "weekly_score": 1.1511
     },
     {
      "id": "1977d78a0998fbe1",
@@ -172,7 +172,7 @@
      "published_shanghai": "2026-12-31 23:39",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.094
+     "weekly_score": 1.0873
     },
     {
      "id": "b6423bb273d655e2",
@@ -185,7 +185,7 @@
      "published_shanghai": "2027-01-01 01:03",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0378
+     "weekly_score": 1.0313
     }
    ]
   },
@@ -222,7 +222,7 @@
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 5.3631
+     "weekly_score": 5.3284
     },
     {
      "id": "eb711d650e7c9728",
@@ -251,7 +251,7 @@
        "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 4.1522
+     "weekly_score": 4.1257
     },
     {
      "id": "2e3d31815c5109d2",
@@ -275,7 +275,7 @@
        "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
       }
      ],
-     "weekly_score": 2.6448
+     "weekly_score": 2.6281
     },
     {
      "id": "5d23b5726963ec22",
@@ -299,7 +299,7 @@
        "url": "https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
       }
      ],
-     "weekly_score": 2.102
+     "weekly_score": 2.0894
     },
     {
      "id": "efbfd80569902eba",
@@ -318,26 +318,26 @@
        "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
       }
      ],
-     "weekly_score": 1.7783
+     "weekly_score": 1.767
     },
     {
-     "id": "d45640471ddffe6c",
-     "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-     "url": "https://aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan",
+     "id": "a22aa9a662ce12bb",
+     "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+     "url": "https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
      "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman.",
-     "published_shanghai": "2027-01-01 05:17",
+     "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+     "published_shanghai": "2027-01-01 08:00",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "BBC World",
-       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-       "url": "https://bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+       "source_name": "CNBC Top News",
+       "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+       "url": "https://cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
       }
      ],
-     "weekly_score": 1.5055
+     "weekly_score": 1.5812
     }
    ]
   },
@@ -364,7 +364,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7372
+     "weekly_score": 1.7261
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -383,7 +383,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7265
+     "weekly_score": 1.7155
     },
     {
      "id": "538479cc29939ee3",
@@ -402,7 +402,7 @@
        "url": "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids"
       }
      ],
-     "weekly_score": 1.3421
+     "weekly_score": 1.3343
     },
     {
      "id": "9505c3a2e90124e8",
@@ -415,7 +415,7 @@
      "published_shanghai": "2027-01-01 07:47",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0907
+     "weekly_score": 1.0836
     },
     {
      "id": "b4510fabf9805586",
@@ -428,7 +428,7 @@
      "published_shanghai": "2027-01-01 07:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0843
+     "weekly_score": 1.0773
     },
     {
      "id": "b4f833189d9bc7b1",
@@ -441,7 +441,7 @@
      "published_shanghai": "2027-01-01 07:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0754
+     "weekly_score": 1.0684
     }
    ]
   },
@@ -473,7 +473,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 3.3902
+     "weekly_score": 3.3715
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -497,7 +497,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.3973
+     "weekly_score": 1.3904
     },
     {
      "id": "67b23db1869f2093",
@@ -516,7 +516,7 @@
        "url": "https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete"
       }
      ],
-     "weekly_score": 1.3584
+     "weekly_score": 1.3498
     },
     {
      "id": "79be26ee7cdfd0bf",
@@ -529,7 +529,7 @@
      "published_shanghai": "2027-01-01 06:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0692
+     "weekly_score": 1.0623
     },
     {
      "id": "f362635c5315f883",
@@ -553,7 +553,7 @@
        "url": "https://solidot.org/story?sid=86291"
       }
      ],
-     "weekly_score": 1.0463
+     "weekly_score": 1.042
     },
     {
      "id": "07bac6b79bb3d639",
@@ -572,7 +572,7 @@
        "url": "https://engadget.com/2360764/trump-signs-death-bets-act"
       }
      ],
-     "weekly_score": 1.0162
+     "weekly_score": 1.0112
     }
    ]
   },
@@ -593,7 +593,7 @@
      "published_shanghai": "2026-12-31 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.914
+     "weekly_score": 0.9084
     },
     {
      "id": "e6bbaeef10d32239",
@@ -606,7 +606,7 @@
      "published_shanghai": "2026-12-31 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8628
+     "weekly_score": 0.8577
     },
     {
      "id": "1a58c86108cfd65c",
@@ -619,7 +619,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.759
+     "weekly_score": 0.7546
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -632,7 +632,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7129
+     "weekly_score": 0.7089
     },
     {
      "id": "4247675b4111c1c2",
@@ -645,7 +645,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5969
+     "weekly_score": 0.5939
     },
     {
      "id": "a6288964721bdac5",
@@ -658,7 +658,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4682
+     "weekly_score": 0.4665
     }
    ]
   }
