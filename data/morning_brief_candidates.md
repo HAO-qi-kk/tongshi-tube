@@ -1,19 +1,19 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2027-01-01 08:31（上海时间 UTC+8）
-- 数据更新：2027-01-01 08:31（上海时间 UTC+8）
+- 生成时间：2027-01-01 11:44（上海时间 UTC+8）
+- 数据更新：2027-01-01 11:44（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 160 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 150 条）
 
-1. **Grok 5**
-   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 04:43
-   - 摘要：HN 热榜第 6 位 · 601 分 · 430 条讨论。
-   - 链接：https://spacexsi.com/news/grok-5 ｜ 讨论：https://news.ycombinator.com/item?id=51138528
-2. **River-1-Base: 2.66T-parameter open-weight model**
+1. **River-1-Base: 2.66T-parameter open-weight model**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 02:35
-   - 摘要：HN 热榜第 1 位 · 503 分 · 120 条讨论。
+   - 摘要：HN 热榜第 3 位 · 659 分 · 161 条讨论。
    - 链接：https://river.ai/river-1-base ｜ 讨论：https://news.ycombinator.com/item?id=51136885
+2. **Grok 5**
+   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 04:43
+   - 摘要：HN 热榜第 10 位 · 778 分 · 560 条讨论。
+   - 链接：https://spacexsi.com/news/grok-5 ｜ 讨论：https://news.ycombinator.com/item?id=51138528
 3. **Engineer Turns Basic Computer Science Into a Family Board Game**
    - 来源：IEEE Spectrum ｜ 时间：2027-01-01 03:00
    - 摘要：Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared.
@@ -29,67 +29,66 @@
    - 来源：InfoQ 中文 ｜ 时间：2027-01-01 06:44
    - 链接：https://infoq.cn/article/dvlBk8Ef92u5bF5A4eAR
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 91 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 83 条）
 
-1. **OpenAI, Tesla Run Out of Time on Year-End Deadlines**
-   - 来源：The Information ｜ 时间：2027-01-01 08:02
-   - 摘要：By the time this newsletter publishes, there will be less than five hours before the ball drops in New York’s Times Square.
-   - 链接：https://theinformation.com/articles/openai-tesla-run-time-year-end-deadlines
-2. **2026 in Review: 10 Major Semiconductor and Electronics Acquisitions**
-   - 来源：EE Times ｜ 时间：2027-01-01 04:00
-   - 摘要：See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.
-   - 链接：https://eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions
-3. **Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks**
-   - 来源：The Information ｜ 时间：2027-01-01 02:28
-   - 摘要：Meta Platforms’ Chief AI Officer Alexandr Wang told employees that he doesn’t believe humans are “stupid or replaceable” in an internal apology over…
-   - 链接：https://theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks
-   - 相关报道（共 2 源）：[Tom's Hardware](https://tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio)
-4. **US to set 15% tariff on refined copper imports**
+1. **US to set 15% tariff on refined copper imports**
    - 来源：Data Center Dynamics ｜ 时间：2027-01-01 06:30
    - 摘要：New year, new costs.
    - 链接：https://datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports
-5. **2026 in Review: Readers’ Top 10 Articles**
-   - 来源：EE Times ｜ 时间：2026-12-31 23:39
-   - 摘要：Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition.
-   - 链接：https://eetimes.com/2026-in-review-readers-top-10-articles
-6. **Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal**
-   - 来源：Data Center Dynamics ｜ 时间：2027-01-01 01:03
-   - 摘要：Requires $8bn in additional capital spending.
-   - 链接：https://datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal
+   - 相关报道（共 2 源）：[Al Jazeera](https://aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us)
+2. **OpenAI, Tesla Run Out of Time on Year-End Deadlines**
+   - 来源：The Information ｜ 时间：2027-01-01 08:02
+   - 摘要：By the time this newsletter publishes, there will be less than five hours before the ball drops in New York’s Times Square.
+   - 链接：https://theinformation.com/articles/openai-tesla-run-time-year-end-deadlines
+3. **2026 in Review: 10 Major Semiconductor and Electronics Acquisitions**
+   - 来源：EE Times ｜ 时间：2027-01-01 04:00
+   - 摘要：See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.
+   - 链接：https://eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions
+4. **民用无人机唯一产品识别码国标今起实施**
+   - 来源：36氪 ｜ 时间：2027-01-01 11:29
+   - 摘要：《民用无人驾驶航空器唯一产品识别码》强制性国家标准今天起正式实施。
+   - 链接：https://36kr.com/newsflashes/4136995762808576
+5. **知情人士：唐华寅已离职理想汽车，将投身运动健康领域创业**
+   - 来源：36氪 ｜ 时间：2027-01-01 11:27
+   - 摘要：从多方确认，原理想汽车整车电动产品负责人唐华寅确已离职。
+   - 链接：https://36kr.com/newsflashes/4136993876403976
+6. **Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI**
+   - 来源：The Information ｜ 时间：2027-01-01 05:49
+   - 摘要：Virginia is entering a state of emergency due to “escalating cyber threats and ongoing cyberattacks” affecting the state’s agencies, Gov.
+   - 链接：https://theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai
 
-## 国际政治与地缘局势（6 条 / 24h 内共 157 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 155 条）
 
-1. **Oil and Treasury yields jump as Trump weighs new strikes on Iran**
-   - 来源：Financial Times · World ｜ 时间：2027-01-01 07:03
-   - 摘要：Traders fret over spectre of fresh flare-up of hostilities in the Middle East.
-   - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1
-   - 相关报道（共 5 源）：[WSJ Markets](https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main) · [CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html) · [WSJ World News](https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
-2. **Trump raises US auto tariffs on Canada in trade war escalation**
+1. **Trump raises US auto tariffs on Canada in trade war escalation**
    - 来源：BBC World ｜ 时间：2027-01-01 07:49
    - 摘要：Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
    - 链接：https://bbc.co.uk/news/articles/cxr556j571y1o
    - 相关报道（共 4 源）：[CNBC Top News](https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html) · [The Guardian World](https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts) · [WSJ World News](https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews)
-3. **Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations**
+2. **Oil and Treasury yields jump as Trump weighs new strikes on Iran**
+   - 来源：Financial Times · World ｜ 时间：2027-01-01 07:03
+   - 摘要：Traders fret over spectre of fresh flare-up of hostilities in the Middle East.
+   - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1
+   - 相关报道（共 4 源）：[WSJ Markets](https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main) · [CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html) · [WSJ World News](https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
+3. **Trump says ‘nothing imminent’ on Iran**
+   - 来源：Financial Times · World ｜ 时间：2027-01-01 10:55
+   - 摘要：Oil prices rose on Thursday on speculation that the US is planning fresh strikes.
+   - 链接：https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800
+   - 相关报道（共 3 源）：[Al Jazeera](https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps)
+4. **Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations**
    - 来源：BBC World ｜ 时间：2027-01-01 04:15
    - 摘要：The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first…
    - 链接：https://bbc.co.uk/news/articles/ckz66dxqwvqyo
    - 相关报道（共 3 源）：[France 24](https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire) · [NPR World](https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)
-4. **Copper surges after Trump imposes new tariff**
-   - 来源：Financial Times · World ｜ 时间：2027-01-01 04:31
-   - 摘要：15% levy on refined metal imports due to take effect from January 1.
-   - 链接：https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1
-   - 相关报道（共 2 源）：[CNBC Top News](https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
-5. **Tour Bus Crash in Turkey Kills at Least 23**
-   - 来源：NYT World ｜ 时间：2026-12-31 21:00
-   - 摘要：In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.
-   - 链接：https://nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
-   - 相关报道（共 3 源）：[The Guardian World](https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed) · [France 24](https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people)
-6. **Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones**
-   - 来源：NYT World ｜ 时间：2027-01-01 08:21
-   - 摘要：Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business.
-   - 链接：https://nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
+5. **New Year’s 2027: Celebrations Around the World**
+   - 来源：NYT World ｜ 时间：2027-01-01 11:04
+   - 摘要：See how people across the globe ushered in the new year.
+   - 链接：https://nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
+6. **The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground**
+   - 来源：WSJ World News ｜ 时间：2027-01-01 11:00
+   - 摘要：Five years in, the country’s property slump has left deep scars on the economy.
+   - 链接：https://wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews
 
-## 二级市场与美股宏观（6 条 / 24h 内共 87 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 81 条）
 
 1. **Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.**
    - 来源：WSJ Markets ｜ 时间：2027-01-01 06:14
@@ -118,7 +117,7 @@
    - 摘要：The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.
    - 链接：https://cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
 
-## 数码与手机圈（6 条 / 24h 内共 109 条）
+## 数码与手机圈（6 条 / 24h 内共 105 条）
 
 1. **Motorola Razr 27 images leak**
    - 来源：GSMArena ｜ 时间：2026-12-31 16:57
@@ -129,23 +128,22 @@
    - 来源：The Verge ｜ 时间：2027-01-01 06:50
    - 摘要：At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the…
    - 链接：https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
-3. **What made California storms bad enough to postpone the Rose Parade**
+3. **Nanobots On The Brain**
+   - 来源：Hackaday ｜ 时间：2027-01-01 11:00
+   - 摘要：Normally our brains do not want bits of the outside world wandering into them.
+   - 链接：https://hackaday.com/2026/12/31/nanobots-on-the-brain
+4. **Happy New Year!**
+   - 来源：GSMArena ｜ 时间：2027-01-01 09:02
+   - 摘要：Another year has come and gone, and it's time to welcome 2027!
+   - 链接：https://gsmarena.com/happy_new_year-news-76078.php
+5. **What made California storms bad enough to postpone the Rose Parade**
    - 来源：The Verge ｜ 时间：2027-01-01 03:24
    - 摘要：California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day.
    - 链接：https://theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
-4. **A Look Inside the ESP32-S3’s Multi-Die Package**
+6. **A Look Inside the ESP32-S3’s Multi-Die Package**
    - 来源：Hackaday ｜ 时间：2027-01-01 08:00
    - 摘要：With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE…
    - 链接：https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package
-5. **Every 15-inch MacBook Pro with a Touch Bar is now obsolete**
-   - 来源：9to5Mac ｜ 时间：2027-01-01 05:25
-   - 摘要：Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category.
-   - 链接：https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete
-   - 相关报道（共 2 源）：[MacRumors](https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete)
-6. **Galaxy Z Fold9 S Pen return gets backed by a second report**
-   - 来源：GSMArena ｜ 时间：2027-01-01 05:01
-   - 摘要：Samsung's book-style foldables supported the S Pen from the Galaxy Z Fold3 through the Galaxy Z Fold6, before the company dropped it with the Galaxy…
-   - 链接：https://gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php
 
 ## 精选 YouTube 硬核频道（4 条 / 24h 内共 4 条）
 

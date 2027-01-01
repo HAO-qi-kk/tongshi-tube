@@ -1,19 +1,19 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2027-01-01 08:31（上海时间 UTC+8）
+- 更新时间：2027-01-01 11:44（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 215 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 211 条）
 
-1. **Grok 5**
-   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 04:43
-   - 摘要：HN 热榜第 6 位 · 601 分 · 430 条讨论。
-   - 链接：https://spacexsi.com/news/grok-5
-2. **River-1-Base: 2.66T-parameter open-weight model**
+1. **River-1-Base: 2.66T-parameter open-weight model**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 02:35
-   - 摘要：HN 热榜第 1 位 · 503 分 · 120 条讨论。
+   - 摘要：HN 热榜第 3 位 · 659 分 · 161 条讨论。
    - 链接：https://river.ai/river-1-base
+2. **Grok 5**
+   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 04:43
+   - 摘要：HN 热榜第 10 位 · 778 分 · 560 条讨论。
+   - 链接：https://spacexsi.com/news/grok-5
 3. **Engineer Turns Basic Computer Science Into a Family Board Game**
    - 来源：IEEE Spectrum ｜ 时间：2027-01-01 03:00
    - 摘要：Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared.
@@ -34,11 +34,11 @@
 
 ## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 170 条）
 
-1. **Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks** 【多源 · 2 家报道】
-   - 来源：The Information ｜ 时间：2027-01-01 02:28
-   - 摘要：Meta Platforms’ Chief AI Officer Alexandr Wang told employees that he doesn’t believe humans are “stupid or replaceable” in an internal apology over remarks he made at a private AI gathering that were reported.
-   - 链接：https://theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks
-   - 关联报道：[Tom's Hardware](https://tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio)
+1. **US to set 15% tariff on refined copper imports** 【多源 · 2 家报道】
+   - 来源：Data Center Dynamics ｜ 时间：2027-01-01 06:30
+   - 摘要：New year, new costs.
+   - 链接：https://datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports
+   - 关联报道：[Al Jazeera](https://aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us)
 2. **OpenAI, Tesla Run Out of Time on Year-End Deadlines**
    - 来源：The Information ｜ 时间：2027-01-01 08:02
    - 摘要：By the time this newsletter publishes, there will be less than five hours before the ball drops in New York’s Times Square.
@@ -47,53 +47,53 @@
    - 来源：EE Times ｜ 时间：2027-01-01 04:00
    - 摘要：See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.
    - 链接：https://eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions
-4. **US to set 15% tariff on refined copper imports**
-   - 来源：Data Center Dynamics ｜ 时间：2027-01-01 06:30
-   - 摘要：New year, new costs.
-   - 链接：https://datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports
-5. **2026 in Review: Readers’ Top 10 Articles**
-   - 来源：EE Times ｜ 时间：2026-12-31 23:39
-   - 摘要：Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition.
-   - 链接：https://eetimes.com/2026-in-review-readers-top-10-articles
-6. **Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal**
-   - 来源：Data Center Dynamics ｜ 时间：2027-01-01 01:03
-   - 摘要：Requires $8bn in additional capital spending.
-   - 链接：https://datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal
+4. **民用无人机唯一产品识别码国标今起实施**
+   - 来源：36氪 ｜ 时间：2027-01-01 11:29
+   - 摘要：《民用无人驾驶航空器唯一产品识别码》强制性国家标准今天起正式实施。
+   - 链接：https://36kr.com/newsflashes/4136995762808576
+5. **知情人士：唐华寅已离职理想汽车，将投身运动健康领域创业**
+   - 来源：36氪 ｜ 时间：2027-01-01 11:27
+   - 摘要：从多方确认，原理想汽车整车电动产品负责人唐华寅确已离职。
+   - 链接：https://36kr.com/newsflashes/4136993876403976
+6. **Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI**
+   - 来源：The Information ｜ 时间：2027-01-01 05:49
+   - 摘要：Virginia is entering a state of emergency due to “escalating cyber threats and ongoing cyberattacks” affecting the state’s agencies, Gov.
+   - 链接：https://theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 238 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 235 条）
 
-1. **Oil and Treasury yields jump as Trump weighs new strikes on Iran** 【多源 · 5 家报道】
-   - 来源：Financial Times · World ｜ 时间：2027-01-01 07:03
-   - 摘要：Traders fret over spectre of fresh flare-up of hostilities in the Middle East.
-   - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1
-   - 关联报道：[WSJ Markets](https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main)；[CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)；[WSJ World News](https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
-2. **Trump raises US auto tariffs on Canada in trade war escalation** 【多源 · 4 家报道】
+1. **Trump raises US auto tariffs on Canada in trade war escalation** 【多源 · 4 家报道】
    - 来源：BBC World ｜ 时间：2027-01-01 07:49
    - 摘要：Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
    - 链接：https://bbc.co.uk/news/articles/cxr556j571y1o
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html)；[The Guardian World](https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts)；[WSJ World News](https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews)
-3. **Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations** 【多源 · 3 家报道】
+2. **Oil and Treasury yields jump as Trump weighs new strikes on Iran** 【多源 · 4 家报道】
+   - 来源：Financial Times · World ｜ 时间：2027-01-01 07:03
+   - 摘要：Traders fret over spectre of fresh flare-up of hostilities in the Middle East.
+   - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1
+   - 关联报道：[WSJ Markets](https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main)；[CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)；[WSJ World News](https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
+3. **Trump says ‘nothing imminent’ on Iran** 【多源 · 3 家报道】
+   - 来源：Financial Times · World ｜ 时间：2027-01-01 10:55
+   - 摘要：Oil prices rose on Thursday on speculation that the US is planning fresh strikes.
+   - 链接：https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800
+   - 关联报道：[Al Jazeera](https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps)
+4. **Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations** 【多源 · 3 家报道】
    - 来源：BBC World ｜ 时间：2027-01-01 04:15
    - 摘要：The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
    - 链接：https://bbc.co.uk/news/articles/ckz66dxqwvqyo
    - 关联报道：[France 24](https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire)；[NPR World](https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)
-4. **Tour Bus Crash in Turkey Kills at Least 23** 【多源 · 3 家报道】
+5. **Tour Bus Crash in Turkey Kills at Least 23** 【多源 · 3 家报道】
    - 来源：NYT World ｜ 时间：2026-12-31 21:00
    - 摘要：In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.
    - 链接：https://nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
    - 关联报道：[The Guardian World](https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed)；[France 24](https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people)
-5. **Copper surges after Trump imposes new tariff** 【多源 · 2 家报道】
-   - 来源：Financial Times · World ｜ 时间：2027-01-01 04:31
-   - 摘要：15% levy on refined metal imports due to take effect from January 1.
-   - 链接：https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1
-   - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
-6. **Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes** 【多源 · 2 家报道】
-   - 来源：Al Jazeera ｜ 时间：2027-01-01 08:00
-   - 摘要：Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.
-   - 链接：https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes
-   - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html)
+6. **US raises tariffs on Canadian autos from 25 to 35 percent** 【多源 · 2 家报道】
+   - 来源：Al Jazeera ｜ 时间：2027-01-01 08:17
+   - 摘要：Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.
+   - 链接：https://aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent
+   - 关联报道：[Investing.com News](https://investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 113 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 112 条）
 
 1. **Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2027-01-01 06:14
@@ -123,7 +123,7 @@
    - 摘要：Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.
    - 链接：https://marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories
 
-## 数码与手机圈（精选 6 条 / 近 7 天共 216 条）
+## 数码与手机圈（精选 6 条 / 近 7 天共 217 条）
 
 1. **Motorola Razr 27 images leak** 【多源 · 5 家报道】
    - 来源：GSMArena ｜ 时间：2026-12-31 16:57
@@ -140,20 +140,19 @@
    - 摘要：Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category.
    - 链接：https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete
    - 关联报道：[MacRumors](https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete)
-4. **2026’s biggest power play**
-   - 来源：The Verge ｜ 时间：2027-01-01 06:50
-   - 摘要：At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.
-   - 链接：https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
-5. **Google says an attacker made off with Gemini 4 Hydrogen and Carbon code** 【多源 · 3 家报道】
+4. **Google says an attacker made off with Gemini 4 Hydrogen and Carbon code** 【多源 · 3 家报道】
    - 来源：Android Authority ｜ 时间：2026-12-30 14:38
    - 摘要：The company says that no user data was accessed.
    - 链接：https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838
    - 关联报道：[9to5Google](https://9to5google.com/2026/12/29/google-intrusion-gemini-copied)；[Solidot](https://solidot.org/story?sid=86291)
-6. **Trump signs ban on prediction market gambling involving war and death** 【多源 · 2 家报道】
-   - 来源：The Verge ｜ 时间：2026-12-31 02:25
-   - 摘要：On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi.
-   - 链接：https://theverge.com/news/1063637/death-bets-prediction-market-law
-   - 关联报道：[Engadget](https://engadget.com/2360764/trump-signs-death-bets-act)
+5. **2026’s biggest power play**
+   - 来源：The Verge ｜ 时间：2027-01-01 06:50
+   - 摘要：At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.
+   - 链接：https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+6. **Nanobots On The Brain**
+   - 来源：Hackaday ｜ 时间：2027-01-01 11:00
+   - 摘要：Normally our brains do not want bits of the outside world wandering into them.
+   - 链接：https://hackaday.com/2026/12/31/nanobots-on-the-brain
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 11 条）
 

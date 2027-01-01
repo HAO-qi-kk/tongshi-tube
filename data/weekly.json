@@ -1,29 +1,16 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-01 08:31",
- "total_items_7d": 963,
+ "updated_at_shanghai": "2027-01-01 11:44",
+ "total_items_7d": 956,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 215,
+   "count_7d": 211,
    "items": [
-    {
-     "id": "bf63ea3e0bc63a71",
-     "title": "Grok 5",
-     "url": "https://spacexsi.com/news/grok-5",
-     "source_name": "Hacker News 热榜",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "HN 热榜第 6 位 · 601 分 · 430 条讨论。",
-     "published_shanghai": "2027-01-01 04:43",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 2.033
-    },
     {
      "id": "90f724a692a382dd",
      "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -31,11 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 503 分 · 120 条讨论。",
+     "summary": "HN 热榜第 3 位 · 659 分 · 161 条讨论。",
      "published_shanghai": "2027-01-01 02:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0185
+     "weekly_score": 1.9553
+    },
+    {
+     "id": "bf63ea3e0bc63a71",
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 10 位 · 778 分 · 560 条讨论。",
+     "published_shanghai": "2027-01-01 04:43",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.9107
     },
     {
      "id": "5835376434a0ee38",
@@ -48,7 +48,7 @@
      "published_shanghai": "2027-01-01 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1614
+     "weekly_score": 1.09
     },
     {
      "id": "ea2319d768610080",
@@ -61,7 +61,7 @@
      "published_shanghai": "2026-12-31 20:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0937
+     "weekly_score": 1.0302
     },
     {
      "id": "6e0cd561a54e9035",
@@ -80,7 +80,7 @@
        "url": "https://solidot.org/story?sid=86302"
       }
      ],
-     "weekly_score": 1.0923
+     "weekly_score": 1.0299
     },
     {
      "id": "46903891b53a1a32",
@@ -93,7 +93,7 @@
      "published_shanghai": "2027-01-01 06:53",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0636
+     "weekly_score": 0.9963
     }
    ]
   },
@@ -104,23 +104,23 @@
    "count_7d": 170,
    "items": [
     {
-     "id": "6ddf119ff215703c",
-     "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
-     "url": "https://theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
-     "source_name": "The Information",
+     "id": "70952c9e1b374176",
+     "title": "US to set 15% tariff on refined copper imports",
+     "url": "https://datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports",
+     "source_name": "Data Center Dynamics",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Meta Platforms’ Chief AI Officer Alexandr Wang told employees that he doesn’t believe humans are “stupid or replaceable” in an internal apology over remarks he made at a private AI gathering that were reported.",
-     "published_shanghai": "2027-01-01 02:28",
+     "summary": "New year, new costs.",
+     "published_shanghai": "2027-01-01 06:30",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "Tom's Hardware",
-       "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
-       "url": "https://tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
+       "source_name": "Al Jazeera",
+       "title": "Trump announces 15 percent tariff on copper imports to US",
+       "url": "https://aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
       }
      ],
-     "weekly_score": 1.6959
+     "weekly_score": 1.7238
     },
     {
      "id": "55af666775f25a15",
@@ -133,7 +133,7 @@
      "published_shanghai": "2027-01-01 08:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1881
+     "weekly_score": 1.1122
     },
     {
      "id": "7840e085b02c5ac1",
@@ -146,46 +146,46 @@
      "published_shanghai": "2027-01-01 04:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1849
+     "weekly_score": 1.1115
     },
     {
-     "id": "70952c9e1b374176",
-     "title": "US to set 15% tariff on refined copper imports",
-     "url": "https://datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports",
-     "source_name": "Data Center Dynamics",
+     "id": "80ba3fe7cc79f3b8",
+     "title": "民用无人机唯一产品识别码国标今起实施",
+     "url": "https://36kr.com/newsflashes/4136995762808576",
+     "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "New year, new costs.",
-     "published_shanghai": "2027-01-01 06:30",
+     "summary": "《民用无人驾驶航空器唯一产品识别码》强制性国家标准今天起正式实施。",
+     "published_shanghai": "2027-01-01 11:29",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1511
+     "weekly_score": 1.0945
     },
     {
-     "id": "1977d78a0998fbe1",
-     "title": "2026 in Review: Readers’ Top 10 Articles",
-     "url": "https://eetimes.com/2026-in-review-readers-top-10-articles",
-     "source_name": "EE Times",
+     "id": "78ee7e71257b34cc",
+     "title": "知情人士：唐华寅已离职理想汽车，将投身运动健康领域创业",
+     "url": "https://36kr.com/newsflashes/4136993876403976",
+     "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition.",
-     "published_shanghai": "2026-12-31 23:39",
+     "summary": "从多方确认，原理想汽车整车电动产品负责人唐华寅确已离职。",
+     "published_shanghai": "2027-01-01 11:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0873
+     "weekly_score": 1.0938
     },
     {
-     "id": "b6423bb273d655e2",
-     "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
-     "url": "https://datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal",
-     "source_name": "Data Center Dynamics",
+     "id": "830efac21e3346cb",
+     "title": "Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI",
+     "url": "https://theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai",
+     "source_name": "The Information",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Requires $8bn in additional capital spending.",
-     "published_shanghai": "2027-01-01 01:03",
+     "summary": "Virginia is entering a state of emergency due to “escalating cyber threats and ongoing cyberattacks” affecting the state’s agencies, Gov.",
+     "published_shanghai": "2027-01-01 05:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0313
+     "weekly_score": 1.0639
     }
    ]
   },
@@ -193,37 +193,8 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 238,
+   "count_7d": 235,
    "items": [
-    {
-     "id": "9a4b7f43ca41a5c7",
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East.",
-     "published_shanghai": "2027-01-01 07:03",
-     "cluster_count": 5,
-     "related_links": [
-      {
-       "source_name": "WSJ Markets",
-       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-       "url": "https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
-      },
-      {
-       "source_name": "CNBC Top News",
-       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-       "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Trump Is Considering New Strikes on Iran",
-       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 5.3284
-    },
     {
      "id": "eb711d650e7c9728",
      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -251,7 +222,55 @@
        "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 4.1257
+     "weekly_score": 3.8625
+    },
+    {
+     "id": "9a4b7f43ca41a5c7",
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "url": "https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East.",
+     "published_shanghai": "2027-01-01 07:03",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "WSJ Markets",
+       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+       "url": "https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
+      },
+      {
+       "source_name": "CNBC Top News",
+       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+       "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Trump Is Considering New Strikes on Iran",
+       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 3.6105
+    },
+    {
+     "id": "42aa5b91880bdb19",
+     "title": "Trump says ‘nothing imminent’ on Iran",
+     "url": "https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes.",
+     "published_shanghai": "2027-01-01 10:55",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Al Jazeera",
+       "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+       "url": "https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+      }
+     ],
+     "weekly_score": 2.6693
     },
     {
      "id": "2e3d31815c5109d2",
@@ -275,7 +294,7 @@
        "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
       }
      ],
-     "weekly_score": 2.6281
+     "weekly_score": 2.4647
     },
     {
      "id": "5d23b5726963ec22",
@@ -299,45 +318,26 @@
        "url": "https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
       }
      ],
-     "weekly_score": 2.0894
+     "weekly_score": 1.9671
     },
     {
-     "id": "efbfd80569902eba",
-     "title": "Copper surges after Trump imposes new tariff",
-     "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "15% levy on refined metal imports due to take effect from January 1.",
-     "published_shanghai": "2027-01-01 04:31",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-       "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-      }
-     ],
-     "weekly_score": 1.767
-    },
-    {
-     "id": "a22aa9a662ce12bb",
-     "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-     "url": "https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "id": "e85df1ccba625f9c",
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
      "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
-     "published_shanghai": "2027-01-01 08:00",
+     "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+     "published_shanghai": "2027-01-01 08:17",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "CNBC Top News",
-       "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-       "url": "https://cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+       "source_name": "Investing.com News",
+       "title": "US raises tariff on Canadian autos, intensifying trade war",
+       "url": "https://investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
       }
      ],
-     "weekly_score": 1.5812
+     "weekly_score": 1.489
     }
    ]
   },
@@ -345,7 +345,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 113,
+   "count_7d": 112,
    "items": [
     {
      "id": "10c03da0a00cbac6",
@@ -364,7 +364,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7261
+     "weekly_score": 1.6173
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -383,7 +383,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7155
+     "weekly_score": 1.6076
     },
     {
      "id": "538479cc29939ee3",
@@ -402,7 +402,7 @@
        "url": "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids"
       }
      ],
-     "weekly_score": 1.3343
+     "weekly_score": 1.2579
     },
     {
      "id": "9505c3a2e90124e8",
@@ -415,7 +415,7 @@
      "published_shanghai": "2027-01-01 07:47",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0836
+     "weekly_score": 1.0146
     },
     {
      "id": "b4510fabf9805586",
@@ -428,7 +428,7 @@
      "published_shanghai": "2027-01-01 07:31",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0773
+     "weekly_score": 1.0088
     },
     {
      "id": "b4f833189d9bc7b1",
@@ -441,7 +441,7 @@
      "published_shanghai": "2027-01-01 07:07",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0684
+     "weekly_score": 1.0007
     }
    ]
   },
@@ -449,7 +449,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 216,
+   "count_7d": 217,
    "items": [
     {
      "id": "b00e763bf1c8c7b4",
@@ -473,7 +473,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 3.3715
+     "weekly_score": 3.1808
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -497,7 +497,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.3904
+     "weekly_score": 1.3226
     },
     {
      "id": "67b23db1869f2093",
@@ -516,20 +516,7 @@
        "url": "https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete"
       }
      ],
-     "weekly_score": 1.3498
-    },
-    {
-     "id": "79be26ee7cdfd0bf",
-     "title": "2026’s biggest power play",
-     "url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
-     "published_shanghai": "2027-01-01 06:50",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0623
+     "weekly_score": 1.2653
     },
     {
      "id": "f362635c5315f883",
@@ -553,26 +540,33 @@
        "url": "https://solidot.org/story?sid=86291"
       }
      ],
-     "weekly_score": 1.042
+     "weekly_score": 0.9988
     },
     {
-     "id": "07bac6b79bb3d639",
-     "title": "Trump signs ban on prediction market gambling involving war and death",
-     "url": "https://theverge.com/news/1063637/death-bets-prediction-market-law",
+     "id": "79be26ee7cdfd0bf",
+     "title": "2026’s biggest power play",
+     "url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
      "source_name": "The Verge",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi.",
-     "published_shanghai": "2026-12-31 02:25",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "Engadget",
-       "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-       "url": "https://engadget.com/2360764/trump-signs-death-bets-act"
-      }
-     ],
-     "weekly_score": 1.0112
+     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
+     "published_shanghai": "2027-01-01 06:50",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9951
+    },
+    {
+     "id": "91656da96a79a412",
+     "title": "Nanobots On The Brain",
+     "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Normally our brains do not want bits of the outside world wandering into them.",
+     "published_shanghai": "2027-01-01 11:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.985
     }
    ]
   },
@@ -593,7 +587,7 @@
      "published_shanghai": "2026-12-31 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9084
+     "weekly_score": 0.8543
     },
     {
      "id": "e6bbaeef10d32239",
@@ -606,7 +600,7 @@
      "published_shanghai": "2026-12-31 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8577
+     "weekly_score": 0.8079
     },
     {
      "id": "1a58c86108cfd65c",
@@ -619,7 +613,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7546
+     "weekly_score": 0.7115
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -632,7 +626,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7089
+     "weekly_score": 0.6697
     },
     {
      "id": "4247675b4111c1c2",
@@ -645,7 +639,7 @@
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5939
+     "weekly_score": 0.5645
     },
     {
      "id": "a6288964721bdac5",
@@ -658,7 +652,7 @@
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4665
+     "weekly_score": 0.4502
     }
    ]
   }
