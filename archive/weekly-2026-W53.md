@@ -1,36 +1,36 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2027-01-01 14:52（上海时间 UTC+8）
+- 更新时间：2027-01-01 17:40（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 206 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 214 条）
 
-1. **River-1-Base: 2.66T-parameter open-weight model**
+1. **Codex Desktop sends raw Git diffs to analytics with analytics disabled**
+   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 15:21
+   - 摘要：HN 热榜第 1 位 · 209 分 · 52 条讨论。
+   - 链接：https://github.com/openai/codex/issues/71902
+2. **River-1-Base: 2.66T-parameter open-weight model**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 02:35
-   - 摘要：HN 热榜第 2 位 · 772 分 · 184 条讨论。
+   - 摘要：HN 热榜第 4 位 · 848 分 · 206 条讨论。
    - 链接：https://river.ai/river-1-base
-2. **Claude Sift Beacon Evidence**
-   - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 00:22
-   - 摘要：HN 热榜第 5 位 · 813 分 · 601 条讨论。
-   - 链接：https://github.com/DavidBellamy/claude-sift-beacon-evidence
-3. **Engineer Turns Basic Computer Science Into a Family Board Game**
+3. **Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议**
+   - 来源：InfoQ 中文 ｜ 时间：2027-01-01 18:00
+   - 摘要：Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议。
+   - 链接：https://infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq
+4. **Engineer Turns Basic Computer Science Into a Family Board Game**
    - 来源：IEEE Spectrum ｜ 时间：2027-01-01 03:00
    - 摘要：Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared.
    - 链接：https://spectrum.ieee.org/computer-science-board-game
-4. **独立开源浏览器 Ladybird 发布 Windows 版本** 【多源 · 2 家报道】
+5. **独立开源浏览器 Ladybird 发布 Windows 版本** 【多源 · 2 家报道】
    - 来源：开源中国 OSChina ｜ 时间：2026-12-31 18:35
    - 摘要：Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。
    - 链接：https://oschina.net/news/504694/ladybird-windows-alpha
    - 关联报道：[Solidot](https://solidot.org/story?sid=86302)
-5. **The State of LLMs 2026: What Changed, What Worked, and What’s Next**
+6. **The State of LLMs 2026: What Changed, What Worked, and What’s Next**
    - 来源：Ahead of AI (Sebastian Raschka) ｜ 时间：2026-12-31 20:06
    - 摘要：A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027.
    - 链接：https://magazine.sebastianraschka.com/p/the-state-of-llms-2026
-6. **2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！**
-   - 来源：InfoQ 中文 ｜ 时间：2027-01-01 08:12
-   - 摘要：2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！
-   - 链接：https://infoq.cn/article/vNw7VdFXOToJl4x4F4GP
 
 ## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 170 条）
 
@@ -44,55 +44,55 @@
    - 摘要：The U.S. Federal Communications Commission gave its second approval for a data center constellation in space on Thursday.
    - 链接：https://theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation
    - 关联报道：[Engadget](https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center)
-3. **STH Q4 2026 Letter from the Editor Everything is Different**
+3. **YIT and atNorth expand data center partnership with €290m deal**
+   - 来源：EE News Europe ｜ 时间：2027-01-01 17:30
+   - 摘要：Nordic data center services provider atNorth has awarded Finnish construction company YIT a €290 million contract to build a third data center at its FIN04 campus in Kouvola, Finland.
+   - 链接：https://eenewseurope.com/en/yit-and-atnorth-expand-data-center-partnership-with-e290m-deal
+4. **Can a Robotic Puppy Offer Companionship? Tombot Prepares First Shipments**
+   - 来源：EE News Europe ｜ 时间：2027-01-01 17:00
+   - 摘要：When Alzheimer’s disease made it unsafe for his mother to keep her dog, Tom Stevens began searching for an alternative.
+   - 链接：https://eenewseurope.com/en/tombot-jennie-robotic-puppy
+5. **STH Q4 2026 Letter from the Editor Everything is Different**
    - 来源：ServeTheHome ｜ 时间：2027-01-01 11:58
    - 摘要：In our STH Q4 2026 Letter from the Editor we go into all that has happend in Q3 from the changing industry, to the behind-the-scenes.
    - 链接：https://servethehome.com/sth-q4-2026-letter-from-the-editor-everything-is-different
-4. **美国再次批准太空数据中心项目**
-   - 来源：36氪 ｜ 时间：2027-01-01 14:32
-   - 摘要：美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。
-   - 链接：https://36kr.com/newsflashes/4137175300122120
-5. **金饰克价结束连跌，周生生单日上涨18元**
-   - 来源：36氪 ｜ 时间：2027-01-01 14:09
-   - 摘要：国内品牌金饰克价今日集体上调，此前已连跌4天。
-   - 链接：https://36kr.com/newsflashes/4137121024058889
-6. **2026 in Review: 10 Major Semiconductor and Electronics Acquisitions**
-   - 来源：EE Times ｜ 时间：2027-01-01 04:00
-   - 摘要：See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.
-   - 链接：https://eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions
+6. **今天全社会跨区域人员流动量预计20553万人次**
+   - 来源：36氪 ｜ 时间：2027-01-01 15:51
+   - 摘要：记者从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。
+   - 链接：https://36kr.com/newsflashes/4137253077362179
 
-## 国际政治与地缘局势（精选 6 条 / 近 7 天共 235 条）
+## 国际政治与地缘局势（精选 6 条 / 近 7 天共 238 条）
 
 1. **Trump raises US auto tariffs on Canada in trade war escalation** 【多源 · 4 家报道】
    - 来源：BBC World ｜ 时间：2027-01-01 12:10
    - 摘要：Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.
    - 链接：https://bbc.co.uk/news/articles/cxr556j571y1o
    - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html)；[The Guardian World](https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts)；[WSJ World News](https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews)
-2. **Oil and Treasury yields jump as Trump weighs new strikes on Iran** 【多源 · 4 家报道】
+2. **'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes** 【多源 · 3 家报道】
+   - 来源：BBC World ｜ 时间：2027-01-01 14:13
+   - 摘要：President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.
+   - 链接：https://bbc.co.uk/news/articles/ckeqqr4qwpv7o
+   - 关联报道：[Financial Times · World](https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800)；[WSJ World News](https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
+3. **Oil and Treasury yields jump as Trump weighs new strikes on Iran** 【多源 · 3 家报道】
    - 来源：Financial Times · World ｜ 时间：2027-01-01 07:03
    - 摘要：Traders fret over spectre of fresh flare-up of hostilities in the Middle East.
    - 链接：https://ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1
-   - 关联报道：[WSJ Markets](https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main)；[CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)；[WSJ World News](https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews)
-3. **Trump says ‘nothing imminent’ on Iran** 【多源 · 3 家报道】
-   - 来源：Financial Times · World ｜ 时间：2027-01-01 10:55
-   - 摘要：Oil prices rose on Thursday on speculation that the US is planning fresh strikes.
-   - 链接：https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800
-   - 关联报道：[Al Jazeera](https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps)
-4. **Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations** 【多源 · 3 家报道】
-   - 来源：BBC World ｜ 时间：2027-01-01 04:15
-   - 摘要：The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
-   - 链接：https://bbc.co.uk/news/articles/ckz66dxqwvqyo
-   - 关联报道：[France 24](https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire)；[NPR World](https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)
-5. **Tour Bus Crash in Turkey Kills at Least 23** 【多源 · 3 家报道】
-   - 来源：NYT World ｜ 时间：2026-12-31 21:00
-   - 摘要：In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.
-   - 链接：https://nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html
-   - 关联报道：[The Guardian World](https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed)；[France 24](https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people)
-6. **Trump Can Still Strike a Deal With Cuba** 【多源 · 3 家报道】
-   - 来源：Foreign Policy ｜ 时间：2026-12-31 00:23
-   - 摘要：But only if he’s willing to give up on toppling the government.
-   - 链接：https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states
-   - 关联报道：[WSJ World News](https://wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews)；[NPR World](https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike)
+   - 关联报道：[WSJ Markets](https://wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main)；[CNBC Top News](https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)
+4. **From Havana: Cuba on edge amid fears of another US attack** 【多源 · 2 家报道】
+   - 来源：Al Jazeera ｜ 时间：2027-01-01 16:12
+   - 摘要：Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.
+   - 链接：https://aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana
+   - 关联报道：[The Guardian World](https://theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua)
+5. **Copper surges after Trump imposes new tariff** 【多源 · 2 家报道】
+   - 来源：Financial Times · World ｜ 时间：2027-01-01 04:31
+   - 摘要：15% levy on refined metal imports due to take effect from January 1.
+   - 链接：https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1
+   - 关联报道：[CNBC Top News](https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
+6. **Al Jazeera Journalist Killed in Strikes on Sudan Hotel** 【多源 · 2 家报道】
+   - 来源：NYT World ｜ 时间：2027-01-01 03:18
+   - 摘要：Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.
+   - 链接：https://nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
+   - 关联报道：[BBC World](https://bbc.co.uk/news/articles/cw0kkx3gdgz4o)
 
 ## 二级市场与美股宏观（精选 6 条 / 近 7 天共 116 条）
 
@@ -119,10 +119,10 @@
    - 来源：Financial Times ｜ 时间：2027-01-01 13:00
    - 摘要：Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall.
    - 链接：https://ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1
-6. **Planning commission approves Trump's DC golf course project despite overwhelming public opposition**
-   - 来源：CNBC Top News ｜ 时间：2027-01-01 07:47
-   - 摘要：The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in.
-   - 链接：https://cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html
+6. **Will the Iran war end in 2027? Why experts see a prolonged standoff**
+   - 来源：CNBC Top News ｜ 时间：2027-01-01 16:05
+   - 摘要：A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027.
+   - 链接：https://cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
 
 ## 数码与手机圈（精选 6 条 / 近 7 天共 216 条）
 
@@ -141,37 +141,43 @@
    - 摘要：Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category.
    - 链接：https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete
    - 关联报道：[MacRumors](https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete)
-4. **DIY E-Paper Clamshell Typer**
-   - 来源：Hackaday ｜ 时间：2027-01-01 14:00
-   - 摘要：What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design?
-   - 链接：https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer
+4. **Blendy, CAD for Android**
+   - 来源：Hackaday ｜ 时间：2027-01-01 17:00
+   - 摘要：Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane.
+   - 链接：https://hackaday.com/2027/01/01/blendy-cad-for-android
 5. **Google says an attacker made off with Gemini 4 Hydrogen and Carbon code** 【多源 · 3 家报道】
    - 来源：Android Authority ｜ 时间：2026-12-30 14:38
    - 摘要：The company says that no user data was accessed.
    - 链接：https://androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838
    - 关联报道：[9to5Google](https://9to5google.com/2026/12/29/google-intrusion-gemini-copied)；[Solidot](https://solidot.org/story?sid=86291)
-6. **2026’s biggest power play**
-   - 来源：The Verge ｜ 时间：2027-01-01 06:50
-   - 摘要：At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.
-   - 链接：https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+6. **DIY E-Paper Clamshell Typer**
+   - 来源：Hackaday ｜ 时间：2027-01-01 14:00
+   - 摘要：What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design?
+   - 链接：https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer
 
-## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 12 条）
+## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 11 条）
 
 1. **How The Economist writes an Obituary, with Ann Wroe | The Economist**
    - 来源：The Economist ｜ 时间：2026-12-31 23:00
+   - 摘要：“A pope and a pauper deserve the same space,” says Ann Wroe, The Economist’s obituaries editor. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 In return for her time—she is the paper’s longest-serving journalist—and her talent as one of its finest writers, Ann Wroe has won what she believes is the…
    - 链接：https://www.youtube.com/watch?v=KdYu_tYctlw
 2. **给AI丢了一张《清明上河图》，三天后它居然真把北宋造出来了**
    - 来源：林亦LYi ｜ 时间：2026-12-31 20:00
+   - 摘要：上学时看语文课本里的《清明上河图》两分钟就犯困，这次我把整幅 5.28 米长卷丢给 AI，花了一周把它搓成了能亲身走进去的 1:1 立体世界！
    - 链接：https://www.youtube.com/watch?v=8cnx66d8dJ0
 3. **What Anthropic Just Slipped Onto Your Computer**
    - 来源：Two Minute Papers ｜ 时间：2026-12-31 18:15
+   - 摘要：❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md…
    - 链接：https://www.youtube.com/watch?v=wcggb08BiX4
 4. **eevBLAB 145 - The Monty Hall Problem EXPLAINED**
    - 来源：EEVblog ｜ 时间：2026-12-31 14:50
+   - 摘要：I posted an explainer on X and still a lot of people don't understand the classic Monty Hall Problem, so I did this video. Let me explain and play some demos to show you that your odds are not 50/50.
    - 链接：https://www.youtube.com/watch?v=4yEXrWGgl80
 5. **All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba**
    - 来源：All-In Podcast ｜ 时间：2026-12-31 04:26
+   - 摘要：(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…
    - 链接：https://www.youtube.com/watch?v=jCzAQb0EQgE
 6. **Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics**
    - 来源：Gamers Nexus ｜ 时间：2026-12-30 03:57
+   - 摘要：Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.
    - 链接：https://www.youtube.com/watch?v=dXMw4_hcWpQ

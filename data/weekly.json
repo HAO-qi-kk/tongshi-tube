@@ -1,16 +1,29 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-01 14:52",
- "total_items_7d": 955,
+ "updated_at_shanghai": "2027-01-01 17:40",
+ "total_items_7d": 965,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 206,
+   "count_7d": 214,
    "items": [
+    {
+     "id": "32cc0a7aa8e26327",
+     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "url": "https://github.com/openai/codex/issues/71902",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 1 位 · 209 分 · 52 条讨论。",
+     "published_shanghai": "2027-01-01 15:21",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.916
+    },
     {
      "id": "90f724a692a382dd",
      "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -18,24 +31,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 772 分 · 184 条讨论。",
+     "summary": "HN 热榜第 4 位 · 848 分 · 206 条讨论。",
      "published_shanghai": "2027-01-01 02:35",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9493
+     "weekly_score": 1.8439
     },
     {
-     "id": "30ad3e9051d1066c",
-     "title": "Claude Sift Beacon Evidence",
-     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-     "source_name": "Hacker News 热榜",
+     "id": "6bb33f57fe9d573e",
+     "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+     "url": "https://infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq",
+     "source_name": "InfoQ 中文",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 813 分 · 601 条讨论。",
-     "published_shanghai": "2027-01-01 00:22",
+     "summary": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议。",
+     "published_shanghai": "2027-01-01 18:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.815
+     "weekly_score": 1.1
     },
     {
      "id": "5835376434a0ee38",
@@ -48,7 +61,7 @@
      "published_shanghai": "2027-01-01 03:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.027
+     "weekly_score": 0.9736
     },
     {
      "id": "6e0cd561a54e9035",
@@ -67,7 +80,7 @@
        "url": "https://solidot.org/story?sid=86302"
       }
      ],
-     "weekly_score": 0.9748
+     "weekly_score": 0.9279
     },
     {
      "id": "ea2319d768610080",
@@ -80,20 +93,7 @@
      "published_shanghai": "2026-12-31 20:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9742
-    },
-    {
-     "id": "23c528c61e55c261",
-     "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
-     "url": "https://infoq.cn/article/vNw7VdFXOToJl4x4F4GP",
-     "source_name": "InfoQ 中文",
-     "category": "tech_ai",
-     "kind": "article",
-     "summary": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
-     "published_shanghai": "2027-01-01 08:12",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9613
+     "weekly_score": 0.9267
     }
    ]
   },
@@ -120,7 +120,7 @@
        "url": "https://aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
       }
      ],
-     "weekly_score": 1.6214
+     "weekly_score": 1.5345
     },
     {
      "id": "522221170324845f",
@@ -139,7 +139,33 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.5396
+     "weekly_score": 1.4591
+    },
+    {
+     "id": "0ea22bb3ef99d598",
+     "title": "YIT and atNorth expand data center partnership with €290m deal",
+     "url": "https://eenewseurope.com/en/yit-and-atnorth-expand-data-center-partnership-with-e290m-deal",
+     "source_name": "EE News Europe",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Nordic data center services provider atNorth has awarded Finnish construction company YIT a €290 million contract to build a third data center at its FIN04 campus in Kouvola, Finland.",
+     "published_shanghai": "2027-01-01 17:30",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0961
+    },
+    {
+     "id": "8920c0d873086c39",
+     "title": "Can a Robotic Puppy Offer Companionship? Tombot Prepares First Shipments",
+     "url": "https://eenewseurope.com/en/tombot-jennie-robotic-puppy",
+     "source_name": "EE News Europe",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "When Alzheimer’s disease made it unsafe for his mother to keep her dog, Tom Stevens began searching for an alternative.",
+     "published_shanghai": "2027-01-01 17:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0849
     },
     {
      "id": "20cd32de35898563",
@@ -152,46 +178,20 @@
      "published_shanghai": "2027-01-01 11:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1314
+     "weekly_score": 1.0682
     },
     {
-     "id": "52b923ee956944df",
-     "title": "美国再次批准太空数据中心项目",
-     "url": "https://36kr.com/newsflashes/4137175300122120",
+     "id": "5295ca9ac3d55edd",
+     "title": "今天全社会跨区域人员流动量预计20553万人次",
+     "url": "https://36kr.com/newsflashes/4137253077362179",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。",
-     "published_shanghai": "2027-01-01 14:32",
+     "summary": "记者从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。",
+     "published_shanghai": "2027-01-01 15:51",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0934
-    },
-    {
-     "id": "235ed2c63dc58d6f",
-     "title": "金饰克价结束连跌，周生生单日上涨18元",
-     "url": "https://36kr.com/newsflashes/4137121024058889",
-     "source_name": "36氪",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "国内品牌金饰克价今日集体上调，此前已连跌4天。",
-     "published_shanghai": "2027-01-01 14:09",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0847
-    },
-    {
-     "id": "7840e085b02c5ac1",
-     "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
-     "url": "https://eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions",
-     "source_name": "EE Times",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.",
-     "published_shanghai": "2027-01-01 04:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0467
+     "weekly_score": 1.0594
     }
    ]
   },
@@ -199,7 +199,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 235,
+   "count_7d": 238,
    "items": [
     {
      "id": "eb711d650e7c9728",
@@ -228,7 +228,31 @@
        "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 3.9628
+     "weekly_score": 3.7414
+    },
+    {
+     "id": "e39049582e8461cf",
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+     "published_shanghai": "2027-01-01 14:13",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "Financial Times · World",
+       "title": "Trump says ‘nothing imminent’ on Iran",
+       "url": "https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "Trump Is Considering New Strikes on Iran",
+       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
+      }
+     ],
+     "weekly_score": 2.6718
     },
     {
      "id": "9a4b7f43ca41a5c7",
@@ -239,7 +263,7 @@
      "kind": "article",
      "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East.",
      "published_shanghai": "2027-01-01 07:03",
-     "cluster_count": 4,
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "WSJ Markets",
@@ -250,105 +274,66 @@
        "source_name": "CNBC Top News",
        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
        "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Trump Is Considering New Strikes on Iran",
-       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 3.395
+     "weekly_score": 2.3189
     },
     {
-     "id": "42aa5b91880bdb19",
-     "title": "Trump says ‘nothing imminent’ on Iran",
-     "url": "https://ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-     "source_name": "Financial Times · World",
+     "id": "59f1869d4f27dfd6",
+     "title": "From Havana: Cuba on edge amid fears of another US attack",
+     "url": "https://aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana",
+     "source_name": "Al Jazeera",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes.",
-     "published_shanghai": "2027-01-01 10:55",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "Al Jazeera",
-       "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-       "url": "https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
-      }
-     ],
-     "weekly_score": 2.5051
-    },
-    {
-     "id": "2e3d31815c5109d2",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "url": "https://bbc.co.uk/news/articles/ckz66dxqwvqyo",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-     "published_shanghai": "2027-01-01 04:15",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-       "url": "https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-       "url": "https://npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-      }
-     ],
-     "weekly_score": 2.3209
-    },
-    {
-     "id": "5d23b5726963ec22",
-     "title": "Tour Bus Crash in Turkey Kills at Least 23",
-     "url": "https://nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.",
-     "published_shanghai": "2026-12-31 21:00",
-     "cluster_count": 3,
+     "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+     "published_shanghai": "2027-01-01 16:12",
+     "cluster_count": 2,
      "related_links": [
       {
        "source_name": "The Guardian World",
-       "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-       "url": "https://theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
-      },
-      {
-       "source_name": "France 24",
-       "title": "Bus crash on highway in northeast Turkey kills 23 people",
-       "url": "https://france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people"
+       "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+       "url": "https://theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
       }
      ],
-     "weekly_score": 1.8592
+     "weekly_score": 1.5508
     },
     {
-     "id": "f125990c7f055bc2",
-     "title": "Trump Can Still Strike a Deal With Cuba",
-     "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states",
-     "source_name": "Foreign Policy",
+     "id": "efbfd80569902eba",
+     "title": "Copper surges after Trump imposes new tariff",
+     "url": "https://ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "But only if he’s willing to give up on toppling the government.",
-     "published_shanghai": "2026-12-31 00:23",
-     "cluster_count": 3,
+     "summary": "15% levy on refined metal imports due to take effect from January 1.",
+     "published_shanghai": "2027-01-01 04:31",
+     "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
-       "url": "https://wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews"
-      },
-      {
-       "source_name": "NPR World",
-       "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-       "url": "https://npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike"
+       "source_name": "CNBC Top News",
+       "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+       "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
       }
      ],
-     "weekly_score": 1.3351
+     "weekly_score": 1.478
+    },
+    {
+     "id": "c3c9d6601beceeb6",
+     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+     "url": "https://nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
+     "published_shanghai": "2027-01-01 03:18",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "BBC World",
+       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+       "url": "https://bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+      }
+     ],
+     "weekly_score": 1.3241
     }
    ]
   },
@@ -375,7 +360,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5215
+     "weekly_score": 1.4401
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -394,7 +379,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.5125
+     "weekly_score": 1.4319
     },
     {
      "id": "538479cc29939ee3",
@@ -413,7 +398,7 @@
        "url": "https://engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids"
       }
      ],
-     "weekly_score": 1.1904
+     "weekly_score": 1.1333
     },
     {
      "id": "e8860eb086a468e6",
@@ -426,7 +411,7 @@
      "published_shanghai": "2027-01-01 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1556
+     "weekly_score": 1.0905
     },
     {
      "id": "c32d72e7329af236",
@@ -439,20 +424,20 @@
      "published_shanghai": "2027-01-01 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1556
+     "weekly_score": 1.0905
     },
     {
-     "id": "9505c3a2e90124e8",
-     "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
-     "url": "https://cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+     "id": "af5dde798070c71e",
+     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+     "url": "https://cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in.",
-     "published_shanghai": "2027-01-01 07:47",
+     "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027.",
+     "published_shanghai": "2027-01-01 16:05",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9537
+     "weekly_score": 1.0645
     }
    ]
   },
@@ -484,7 +469,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 3.0134
+     "weekly_score": 2.8714
     },
     {
      "id": "51e32ad56f3b1e35",
@@ -508,7 +493,7 @@
        "url": "https://androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912"
       }
      ],
-     "weekly_score": 1.2629
+     "weekly_score": 1.2124
     },
     {
      "id": "67b23db1869f2093",
@@ -527,20 +512,20 @@
        "url": "https://macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete"
       }
      ],
-     "weekly_score": 1.1906
+     "weekly_score": 1.1274
     },
     {
-     "id": "6f53e8e0274808e6",
-     "title": "DIY E-Paper Clamshell Typer",
-     "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer",
+     "id": "bffcddb27128ff8f",
+     "title": "Blendy, CAD for Android",
+     "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android",
      "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design?",
-     "published_shanghai": "2027-01-01 14:00",
+     "summary": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane.",
+     "published_shanghai": "2027-01-01 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9832
+     "weekly_score": 0.9862
     },
     {
      "id": "f362635c5315f883",
@@ -564,20 +549,20 @@
        "url": "https://solidot.org/story?sid=86291"
       }
      ],
-     "weekly_score": 0.9608
+     "weekly_score": 0.9287
     },
     {
-     "id": "79be26ee7cdfd0bf",
-     "title": "2026’s biggest power play",
-     "url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-     "source_name": "The Verge",
+     "id": "6f53e8e0274808e6",
+     "title": "DIY E-Paper Clamshell Typer",
+     "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer",
+     "source_name": "Hackaday",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
-     "published_shanghai": "2027-01-01 06:50",
+     "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design?",
+     "published_shanghai": "2027-01-01 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9358
+     "weekly_score": 0.9275
     }
    ]
   },
@@ -585,7 +570,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 12,
+   "count_7d": 11,
    "items": [
     {
      "id": "01de40a626263563",
@@ -594,11 +579,11 @@
      "source_name": "The Economist",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "“A pope and a pauper deserve the same space,” says Ann Wroe, The Economist’s obituaries editor. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 In return for her time—she is the paper’s longest-serving journalist—and her talent as one of its finest writers, Ann Wroe has won what she believes is the…",
      "published_shanghai": "2026-12-31 23:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6856
+     "weekly_score": 0.7662
     },
     {
      "id": "e6bbaeef10d32239",
@@ -607,11 +592,11 @@
      "source_name": "林亦LYi",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "上学时看语文课本里的《清明上河图》两分钟就犯困，这次我把整幅 5.28 米长卷丢给 AI，花了一周把它搓成了能亲身走进去的 1:1 立体世界！",
      "published_shanghai": "2026-12-31 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6495
+     "weekly_score": 0.7269
     },
     {
      "id": "1a58c86108cfd65c",
@@ -620,11 +605,11 @@
      "source_name": "Two Minute Papers",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md…",
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5725
+     "weekly_score": 0.6413
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -633,11 +618,11 @@
      "source_name": "EEVblog",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "I posted an explainer on X and still a lot of people don't understand the classic Monty Hall Problem, so I did this video. Let me explain and play some demos to show you that your odds are not 50/50.",
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5399
+     "weekly_score": 0.6059
     },
     {
      "id": "4247675b4111c1c2",
@@ -646,11 +631,11 @@
      "source_name": "All-In Podcast",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "(0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk)…",
      "published_shanghai": "2026-12-31 04:26",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4578
+     "weekly_score": 0.5167
     },
     {
      "id": "a6288964721bdac5",
@@ -659,11 +644,11 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.",
      "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3704
+     "weekly_score": 0.4235
     }
    ]
   }
