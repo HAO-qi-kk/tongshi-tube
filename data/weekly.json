@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-02 08:28",
- "total_items_7d": 959,
+ "updated_at_shanghai": "2027-01-02 11:36",
+ "total_items_7d": 965,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 210,
+   "count_7d": 217,
    "items": [
     {
      "id": "f74c9ceea52e0484",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 645 分 · 217 条讨论。",
+     "summary": "HN 热榜第 3 位 · 717 分 · 239 条讨论。",
      "published_shanghai": "2027-01-02 01:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0438
+     "weekly_score": 1.948
     },
     {
-     "id": "095f8c565d731018",
-     "title": "localhost has automatic subdomains",
-     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+     "id": "ca07ed9e350d65ff",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 8 位 · 855 分 · 196 条讨论。",
-     "published_shanghai": "2027-01-01 20:46",
+     "summary": "HN 热榜第 2 位 · 63 分 · 16 条讨论。",
+     "published_shanghai": "2027-01-02 09:14",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8516
+     "weekly_score": 1.7639
     },
     {
      "id": "acc86ca587ec7607",
@@ -44,11 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 56,683 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
+     "summary": "JavaScript · 56,800 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8844
+     "weekly_score": 0.8346
     },
     {
      "id": "2affec3b5715ba73",
@@ -61,7 +61,7 @@
      "published_shanghai": "2027-01-01 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8585
+     "weekly_score": 0.8104
     },
     {
      "id": "8e204d1f278a01f7",
@@ -74,7 +74,7 @@
      "published_shanghai": "2027-01-01 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8425
+     "weekly_score": 0.7957
     },
     {
      "id": "b01295803dfe9891",
@@ -83,11 +83,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 86,595 stars · 200 stars today Run and train LLMs and diffusion models locally.",
+     "summary": "Python · 86,642 stars · 200 stars today Run and train LLMs and diffusion models locally.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8051
+     "weekly_score": 0.7598
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 171,
+   "count_7d": 172,
    "items": [
     {
      "id": "7c34676f2377dcb3",
@@ -114,7 +114,33 @@
        "url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor"
       }
      ],
-     "weekly_score": 1.9004
+     "weekly_score": 1.7831
+    },
+    {
+     "id": "09938fdf4531621a",
+     "title": "上汽集团2026全年销售451.3万辆",
+     "url": "https://36kr.com/newsflashes/4138350195828480",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "上汽集团官微1月2日消息，12月，上汽集团销售整车49.6万辆，同比增长近25%，单月销量重回榜首；2026全年销售整车451.3万辆，同比实现正增长，自主品牌销量占比超过七成。",
+     "published_shanghai": "2027-01-02 11:21",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0952
+    },
+    {
+     "id": "d8f593c68842ba5f",
+     "title": "国际油价暗盘持续飙升 WTI原油一度涨超8%",
+     "url": "https://36kr.com/newsflashes/4138383228265984",
+     "source_name": "36氪",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "国际油价暗盘持续飙升，截至10点04分，布伦特原油暗盘涨超6%，报95.62美元/桶，纽约原油暗盘涨超8%，报87.3美元/桶。",
+     "published_shanghai": "2027-01-02 11:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0875
     },
     {
      "id": "2135bd808ed0aa91",
@@ -127,7 +153,7 @@
      "published_shanghai": "2027-01-02 06:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.154
+     "weekly_score": 1.0836
     },
     {
      "id": "522221170324845f",
@@ -146,7 +172,7 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.1291
+     "weekly_score": 1.0755
     },
     {
      "id": "458a77dbbe56a827",
@@ -159,33 +185,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0539
-    },
-    {
-     "id": "c78572f6789b03af",
-     "title": "Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control",
-     "url": "https://eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control",
-     "source_name": "EE Times",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "When Oxford Optronix hit a wall with its legacy ERP, the team found a user-friendly, flexible, and affordable alternative.",
-     "published_shanghai": "2027-01-01 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.034
-    },
-    {
-     "id": "b93024585bb3991d",
-     "title": "WeChat HarmonyOS App Passes 100 Million Installs, a First for Non-Huawei Apps",
-     "url": "https://pandaily.com/wechat-harmonyos-app-installs-surpass-100-million",
-     "source_name": "Pandaily",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "The HarmonyOS version of WeChat passed 100 million installs on January 1, which IT Home reported as the first such milestone for a non-Huawei official app on HarmonyOS.",
-     "published_shanghai": "2027-01-02 07:19",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9766
+     "weekly_score": 0.9939
     }
    ]
   },
@@ -193,7 +193,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 239,
+   "count_7d": 237,
    "items": [
     {
      "id": "0277833f71ceeb74",
@@ -202,46 +202,27 @@
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Tehran says it has retaliated against US and Israeli targets.",
+     "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil.",
      "published_shanghai": "2027-01-02 07:14",
-     "cluster_count": 4,
+     "cluster_count": 7,
      "related_links": [
       {
        "source_name": "The Guardian World",
-       "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+       "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
        "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
       },
       {
        "source_name": "Al Jazeera",
-       "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+       "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
        "url": "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
-      }
-     ],
-     "weekly_score": 3.8735
-    },
-    {
-     "id": "30ebadac47771d95",
-     "title": "Explosions rock Tehran and other Iranian cities",
-     "url": "https://ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic.",
-     "published_shanghai": "2027-01-02 07:02",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
-       "url": "https://cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html"
       },
       {
-       "source_name": "Al Jazeera",
-       "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-       "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+       "source_name": "France 24",
+       "title": "US and Israel launch strikes on Iran",
+       "url": "https://france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
       }
      ],
-     "weekly_score": 2.7841
+     "weekly_score": 8.8498
     },
     {
      "id": "eb711d650e7c9728",
@@ -265,7 +246,7 @@
        "url": "https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
       }
      ],
-     "weekly_score": 1.9414
+     "weekly_score": 1.8403
     },
     {
      "id": "d81584159dbc77b9",
@@ -284,7 +265,26 @@
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.8883
+     "weekly_score": 1.772
+    },
+    {
+     "id": "30ebadac47771d95",
+     "title": "Explosions rock Tehran and other Iranian cities",
+     "url": "https://ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic.",
+     "published_shanghai": "2027-01-02 07:02",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+       "url": "https://cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html"
+      }
+     ],
+     "weekly_score": 1.7478
     },
     {
      "id": "fc71100ca9c149c5",
@@ -303,7 +303,7 @@
        "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza"
       }
      ],
-     "weekly_score": 1.7281
+     "weekly_score": 1.6218
     },
     {
      "id": "be58d74c2fa273aa",
@@ -322,7 +322,7 @@
        "url": "https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
       }
      ],
-     "weekly_score": 1.653
+     "weekly_score": 1.5531
     }
    ]
   },
@@ -330,24 +330,19 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 114,
+   "count_7d": 115,
    "items": [
     {
-     "id": "6b5744496ee5be10",
-     "title": "Trump says the U.S. has launched airstrikes against Iran",
-     "url": "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-     "source_name": "CNBC Top News",
+     "id": "69e2e976e0b695e4",
+     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "url": "https://marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+     "source_name": "MarketWatch Top Stories",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-     "published_shanghai": "2027-01-02 08:25",
-     "cluster_count": 4,
+     "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+     "published_shanghai": "2027-01-02 10:26",
+     "cluster_count": 3,
      "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-       "url": "https://theguardian.com/world/2027/jan/01/iran-explosions-trump"
-      },
       {
        "source_name": "WSJ World News",
        "title": "U.S. and Israel Launch Airstrikes Against Iran",
@@ -359,7 +354,20 @@
        "url": "https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
       }
      ],
-     "weekly_score": 3.8338
+     "weekly_score": 2.568
+    },
+    {
+     "id": "350599e4ffb34a5c",
+     "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+     "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "US president accuses Tehran of planning ‘assassination campaign’ against top officials.",
+     "published_shanghai": "2027-01-02 10:14",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1676
     },
     {
      "id": "7d2d44974df17b24",
@@ -372,7 +380,20 @@
      "published_shanghai": "2027-01-02 08:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1554
+     "weekly_score": 1.0842
+    },
+    {
+     "id": "6b5744496ee5be10",
+     "title": "Trump says the U.S. has launched airstrikes against Iran",
+     "url": "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+     "published_shanghai": "2027-01-02 09:47",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0604
     },
     {
      "id": "10c03da0a00cbac6",
@@ -391,7 +412,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1072
+     "weekly_score": 1.0533
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -410,33 +431,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1017
-    },
-    {
-     "id": "e9cbd7b2a61bca85",
-     "title": "Net Interest Survey",
-     "url": "https://netinterest.co/p/net-interest-survey",
-     "source_name": "Net Interest",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Happy New Year, readers.",
-     "published_shanghai": "2027-01-01 22:57",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0738
-    },
-    {
-     "id": "e1ccc6b917259fb6",
-     "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-     "url": "https://marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "January can be a good time for investors to get healthy discounts on quality stocks.",
-     "published_shanghai": "2027-01-02 02:04",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9656
+     "weekly_score": 1.0482
     }
    ]
   },
@@ -444,7 +439,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 217,
+   "count_7d": 216,
    "items": [
     {
      "id": "5b8532d4e2275346",
@@ -455,8 +450,13 @@
      "kind": "article",
      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
      "published_shanghai": "2027-01-02 02:03",
-     "cluster_count": 3,
+     "cluster_count": 4,
      "related_links": [
+      {
+       "source_name": "Android Authority",
+       "title": "Google quietly hikes Pixel 11 prices by up to $350!",
+       "url": "https://androidauthority.com/google-pixel-11-price-hike-january-2027-3751268"
+      },
       {
        "source_name": "GSMArena",
        "title": "Google Pixel 11 series prices go up across the board",
@@ -468,7 +468,7 @@
        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027"
       }
      ],
-     "weekly_score": 2.3074
+     "weekly_score": 3.169
     },
     {
      "id": "b00e763bf1c8c7b4",
@@ -492,7 +492,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.289
+     "weekly_score": 2.1946
     },
     {
      "id": "51b5915430bea004",
@@ -511,7 +511,33 @@
        "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed"
       }
      ],
-     "weekly_score": 1.2196
+     "weekly_score": 1.1487
+    },
+    {
+     "id": "a1d4392d71b6f4f1",
+     "title": "2026 Winners and losers: Xiaomi",
+     "url": "https://gsmarena.com/2026_winners_and_losers_xiaomi-news-75953.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Xiaomi had no shortage of big moves in 2026.",
+     "published_shanghai": "2027-01-02 11:04",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9897
+    },
+    {
+     "id": "b430d965bcbecb4a",
+     "title": "Passively Detecting Airplanes with Weather Radar",
+     "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex.",
+     "published_shanghai": "2027-01-02 11:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9886
     },
     {
      "id": "8091b7a6b48478e2",
@@ -524,33 +550,7 @@
      "published_shanghai": "2027-01-02 05:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0436
-    },
-    {
-     "id": "89e6af219523808c",
-     "title": "Samsung Galaxy Z Fold9, Flip9, and TriFold2 memory options leak",
-     "url": "https://gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Samsung's 2027 foldables may not bring any big surprises in the memory department.",
-     "published_shanghai": "2027-01-02 08:11",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9941
-    },
-    {
-     "id": "4248904d0ae8f8e5",
-     "title": "Old School No Code Animated LED Sign",
-     "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign",
-     "source_name": "Hackaday",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Do you like soldering piles of through hole components?",
-     "published_shanghai": "2027-01-02 08:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9904
+     "weekly_score": 0.9803
     }
    ]
   },
@@ -571,7 +571,7 @@
      "published_shanghai": "2027-01-02 02:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9731
+     "weekly_score": 0.9156
     },
     {
      "id": "8536342a94dbb1bd",
@@ -580,11 +580,11 @@
      "source_name": "Machine Learning Street Talk",
      "category": "youtube",
      "kind": "video",
-     "summary": "Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked Prof. Phillip Isola (MIT) at NeurIPS 2026 in Sydney.",
+     "summary": "",
      "published_shanghai": "2027-01-01 21:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8008
+     "weekly_score": 0.6421
     },
     {
      "id": "1a58c86108cfd65c",
@@ -597,7 +597,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5094
+     "weekly_score": 0.488
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -606,11 +606,24 @@
      "source_name": "EEVblog",
      "category": "youtube",
      "kind": "video",
-     "summary": "I posted an explainer on X and still a lot of people don't understand the classic Monty Hall Problem, so I did this video. Let me explain and play some demos to show you that your odds are not 50/50.",
+     "summary": "",
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4859
+     "weekly_score": 0.3965
+    },
+    {
+     "id": "b5d12443b1b6f650",
+     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
+     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+     "source_name": "Gamers Nexus",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
+     "published_shanghai": "2026-12-28 05:35",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.2999
     },
     {
      "id": "346356adbc3b34dd",
@@ -619,24 +632,11 @@
      "source_name": "Asianometry",
      "category": "youtube",
      "kind": "video",
-     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
+     "summary": "",
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3308
-    },
-    {
-     "id": "6560cbe4223fed89",
-     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
-     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
-     "source_name": "Branch Education",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
-     "published_shanghai": "2026-12-28 08:25",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3044
+     "weekly_score": 0.2791
     }
    ]
   }
