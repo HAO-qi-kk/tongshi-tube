@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-02 05:25",
- "total_items_7d": 972,
+ "updated_at_shanghai": "2027-01-02 08:12",
+ "total_items_7d": 959,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 214,
+   "count_7d": 208,
    "items": [
     {
      "id": "f74c9ceea52e0484",
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 456 分 · 148 条讨论。",
+     "summary": "HN 热榜第 2 位 · 633 分 · 216 条讨论。",
      "published_shanghai": "2027-01-02 01:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0464
+     "weekly_score": 2.0454
     },
     {
      "id": "095f8c565d731018",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 756 分 · 173 条讨论。",
+     "summary": "HN 热榜第 8 位 · 846 分 · 194 条讨论。",
      "published_shanghai": "2027-01-01 20:46",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0463
+     "weekly_score": 1.8553
     },
     {
      "id": "acc86ca587ec7607",
@@ -44,24 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 56,571 stars · 374 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
+     "summary": "JavaScript · 56,676 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9282
-    },
-    {
-     "id": "da12b857cd5b1f4f",
-     "title": "t8y2/motty",
-     "url": "https://github.com/t8y2/motty",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Go · 6,857 stars · 160 stars today SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.",
-     "published_shanghai": "2027-01-01 20:36",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9231
+     "weekly_score": 0.889
     },
     {
      "id": "2affec3b5715ba73",
@@ -74,7 +61,7 @@
      "published_shanghai": "2027-01-01 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9102
+     "weekly_score": 0.8629
     },
     {
      "id": "8e204d1f278a01f7",
@@ -87,7 +74,20 @@
      "published_shanghai": "2027-01-01 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8928
+     "weekly_score": 0.8468
+    },
+    {
+     "id": "b01295803dfe9891",
+     "title": "unslothai/unsloth",
+     "url": "https://github.com/unslothai/unsloth",
+     "source_name": "GitHub Trending",
+     "category": "tech_ai",
+     "kind": "repo",
+     "summary": "Python · 86,591 stars · 200 stars today Run and train LLMs and diffusion models locally.",
+     "published_shanghai": "2027-01-01 20:36",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.8093
     }
    ]
   },
@@ -97,6 +97,38 @@
    "short": "商业硬科技",
    "count_7d": 172,
    "items": [
+    {
+     "id": "7c34676f2377dcb3",
+     "title": "Anthropic Says It Mistakenly Shared User Data with Vendor",
+     "url": "https://theinformation.com/briefings/anthropic-says-mistakenly-shared-user-data-vendor",
+     "source_name": "The Information",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "Anthropic said it accidentally shared user information with an outside vendor, including some mobile location data, the latest incident to fuel criticism of the AI giant’s treatment of its customers.",
+     "published_shanghai": "2027-01-02 08:01",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "Engadget",
+       "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+       "url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor"
+      }
+     ],
+     "weekly_score": 1.911
+    },
+    {
+     "id": "2135bd808ed0aa91",
+     "title": "JetKVM Mini Wired Quick Look",
+     "url": "https://servethehome.com/jetkvm-mini-wired-quick-look",
+     "source_name": "ServeTheHome",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "We take a quick look at the JetKVM Mini, a small, $39, remote KVM device that is super useful, especially at that price.",
+     "published_shanghai": "2027-01-02 06:34",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1604
+    },
     {
      "id": "522221170324845f",
      "title": "FCC Gives Approval for Second Space Data Center Constellation",
@@ -114,7 +146,7 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.1865
+     "weekly_score": 1.1339
     },
     {
      "id": "458a77dbbe56a827",
@@ -127,7 +159,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1186
+     "weekly_score": 1.0594
     },
     {
      "id": "c78572f6789b03af",
@@ -140,46 +172,20 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0968
+     "weekly_score": 1.0393
     },
     {
-     "id": "db1347d21325d1aa",
-     "title": "Predictions 2027: Nvidia Scandal Could Spark a Third Trump Impeachment",
-     "url": "https://theinformation.com/articles/predictions-2027-nvidia-scandal-spark-third-trump-impeachment",
-     "source_name": "The Information",
+     "id": "b93024585bb3991d",
+     "title": "WeChat HarmonyOS App Passes 100 Million Installs, a First for Non-Huawei Apps",
+     "url": "https://pandaily.com/wechat-harmonyos-app-installs-surpass-100-million",
+     "source_name": "Pandaily",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "Jensen Huang owes his return to running Nvidia in no small part to President Donald Trump, who intervened on his behalf in November during his brief ouster.",
-     "published_shanghai": "2027-01-01 22:01",
+     "summary": "The HarmonyOS version of WeChat passed 100 million installs on January 1, which IT Home reported as the first such milestone for a non-Huawei official app on HarmonyOS.",
+     "published_shanghai": "2027-01-02 07:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0329
-    },
-    {
-     "id": "46a94f9fe8f17387",
-     "title": "How Photonics is Used in Wide Bandgap Semiconductor Processing",
-     "url": "https://powerelectronicsnews.com/how-photonics-is-used-in-wide-bandgap-semiconductor-processing",
-     "source_name": "Power Electronics News (SiC/GaN)",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "How laser pulse shaping, stage accuracy, and optical inspection affect SiC wafer slicing and defect detection.",
-     "published_shanghai": "2027-01-01 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0125
-    },
-    {
-     "id": "dcfeee8a9a2f606e",
-     "title": "Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights",
-     "url": "https://powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight",
-     "source_name": "Power Electronics News (SiC/GaN)",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints.",
-     "published_shanghai": "2027-01-01 21:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0125
+     "weekly_score": 0.9821
     }
    ]
   },
@@ -187,79 +193,94 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 243,
+   "count_7d": 239,
    "items": [
     {
-     "id": "66abc114812bec4d",
-     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-     "url": "https://aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
-     "source_name": "Al Jazeera",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
-     "published_shanghai": "2027-01-01 22:16",
-     "cluster_count": 3,
-     "related_links": [
-      {
-       "source_name": "BBC World",
-       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-       "url": "https://bbc.co.uk/news/articles/cxr556j571y1o"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "Trump Raises Tariffs on Canadian Autos to 35%",
-       "url": "https://wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews"
-      }
-     ],
-     "weekly_score": 2.068
-    },
-    {
-     "id": "f6bf4ce18fe7bbbe",
-     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-     "url": "https://bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-     "published_shanghai": "2027-01-02 04:09",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "The Guardian World",
-       "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-       "url": "https://theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
-      }
-     ],
-     "weekly_score": 1.869
-    },
-    {
-     "id": "11ccc65437b9e75b",
-     "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-     "url": "https://ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+     "id": "0277833f71ceeb74",
+     "title": "US launches new strikes on Iran",
+     "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic.",
-     "published_shanghai": "2027-01-02 02:47",
-     "cluster_count": 2,
+     "summary": "Donald Trump says Washington has launched missile, aerial and drone attacks.",
+     "published_shanghai": "2027-01-02 07:14",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+       "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Trump says US and Israel have resumed strikes on Iran",
+       "url": "https://aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran"
+      },
+      {
+       "source_name": "BBC World",
+       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+       "url": "https://bbc.co.uk/news/articles/c6zjjnpp0nmko"
+      }
+     ],
+     "weekly_score": 4.1043
+    },
+    {
+     "id": "30ebadac47771d95",
+     "title": "Explosions rock Tehran and other Iranian cities",
+     "url": "https://ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic.",
+     "published_shanghai": "2027-01-02 07:02",
+     "cluster_count": 3,
      "related_links": [
       {
        "source_name": "CNBC Top News",
-       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-       "url": "https://cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+       "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+       "url": "https://cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+       "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
       }
      ],
-     "weekly_score": 1.817
+     "weekly_score": 2.7998
     },
     {
-     "id": "72bc810c3fd6ca69",
-     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "url": "https://nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-     "source_name": "NYT World",
+     "id": "eb711d650e7c9728",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://bbc.co.uk/news/articles/cxr556j571y1o",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-     "published_shanghai": "2027-01-02 04:11",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "published_shanghai": "2027-01-01 12:10",
+     "cluster_count": 3,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Trump hikes Canada auto tariffs to 35%",
+       "url": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      },
+      {
+       "source_name": "The Guardian World",
+       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+       "url": "https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+      }
+     ],
+     "weekly_score": 1.9503
+    },
+    {
+     "id": "d81584159dbc77b9",
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "url": "https://bbc.co.uk/news/articles/cv4gg681zw37o",
+     "source_name": "BBC World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+     "published_shanghai": "2027-01-02 07:42",
      "cluster_count": 2,
      "related_links": [
       {
@@ -268,7 +289,7 @@
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7143
+     "weekly_score": 1.8988
     },
     {
      "id": "fc71100ca9c149c5",
@@ -278,7 +299,7 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month.",
-     "published_shanghai": "2027-01-02 04:00",
+     "published_shanghai": "2027-01-02 07:38",
      "cluster_count": 2,
      "related_links": [
       {
@@ -287,26 +308,26 @@
        "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza"
       }
      ],
-     "weekly_score": 1.7078
+     "weekly_score": 1.7378
     },
     {
-     "id": "843f21062b7ffc1b",
-     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-     "url": "https://ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-     "source_name": "Financial Times · World",
+     "id": "be58d74c2fa273aa",
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "url": "https://nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "source_name": "NYT World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing.",
-     "published_shanghai": "2027-01-01 19:00",
+     "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+     "published_shanghai": "2027-01-02 05:28",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "CNBC Top News",
-       "title": "Trump hikes Canada auto tariffs to 35%",
-       "url": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+       "source_name": "France 24",
+       "title": "Trump escalates trade war with Canada over vehicle tariffs",
+       "url": "https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
       }
      ],
-     "weekly_score": 1.557
+     "weekly_score": 1.6621
     }
    ]
   },
@@ -314,8 +335,37 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 114,
+   "count_7d": 115,
    "items": [
+    {
+     "id": "6b5744496ee5be10",
+     "title": "Trump says the U.S. has launched airstrikes against Iran",
+     "url": "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Trump says the U.S. has launched airstrikes against Iran.",
+     "published_shanghai": "2027-01-02 08:07",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "The Guardian World",
+       "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+       "url": "https://theguardian.com/world/2027/jan/01/iran-explosions-trump"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "U.S. and Israel Launch Airstrikes Against Iran",
+       "url": "https://wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews"
+      },
+      {
+       "source_name": "NPR World",
+       "title": "The U.S. and Israel have launched new strikes against Iran",
+       "url": "https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+      }
+     ],
+     "weekly_score": 3.8312
+    },
     {
      "id": "10c03da0a00cbac6",
      "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
@@ -333,7 +383,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1652
+     "weekly_score": 1.1121
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -352,7 +402,20 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1594
+     "weekly_score": 1.1068
+    },
+    {
+     "id": "7d2d44974df17b24",
+     "title": "JetBlue flight lands in Florida with nose gear up",
+     "url": "https://cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "JetBlue flight lands in Florida with nose gear up.",
+     "published_shanghai": "2027-01-02 08:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0962
     },
     {
      "id": "e9cbd7b2a61bca85",
@@ -365,7 +428,7 @@
      "published_shanghai": "2027-01-01 22:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1402
+     "weekly_score": 1.0794
     },
     {
      "id": "e1ccc6b917259fb6",
@@ -378,33 +441,7 @@
      "published_shanghai": "2027-01-02 02:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0268
-    },
-    {
-     "id": "94955353d705b0b1",
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "url": "https://marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "source_name": "MarketWatch Top Stories",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "published_shanghai": "2027-01-02 02:00",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0254
-    },
-    {
-     "id": "03ca052a7902098d",
-     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-     "url": "https://cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
-     "published_shanghai": "2027-01-02 01:29",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0148
+     "weekly_score": 0.9708
     }
    ]
   },
@@ -412,7 +449,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 219,
+   "count_7d": 217,
    "items": [
     {
      "id": "5b8532d4e2275346",
@@ -436,7 +473,7 @@
        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027"
       }
      ],
-     "weekly_score": 2.4539
+     "weekly_score": 2.3199
     },
     {
      "id": "b00e763bf1c8c7b4",
@@ -460,7 +497,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.3909
+     "weekly_score": 2.298
     },
     {
      "id": "51b5915430bea004",
@@ -479,7 +516,7 @@
        "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed"
       }
      ],
-     "weekly_score": 1.2959
+     "weekly_score": 1.2263
     },
     {
      "id": "8091b7a6b48478e2",
@@ -489,10 +526,23 @@
      "category": "gadgets_mobile",
      "kind": "article",
      "summary": "Has someone ever recorded you with a Plaud AI voice recorder?",
-     "published_shanghai": "2027-01-02 05:08",
+     "published_shanghai": "2027-01-02 05:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0939
+     "weekly_score": 1.0494
+    },
+    {
+     "id": "4248904d0ae8f8e5",
+     "title": "Old School No Code Animated LED Sign",
+     "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Do you like soldering piles of through hole components?",
+     "published_shanghai": "2027-01-02 08:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.996
     },
     {
      "id": "1fdbdad862711678",
@@ -505,20 +555,7 @@
      "published_shanghai": "2027-01-02 03:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0472
-    },
-    {
-     "id": "8f7b5a162d0fc240",
-     "title": "Bacterial debris can reset cells' internal clocks",
-     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Different cells respond differently, and we don't know what mediates the effect.",
-     "published_shanghai": "2027-01-02 01:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0052
+     "weekly_score": 0.9897
     }
    ]
   },
@@ -526,7 +563,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 10,
+   "count_7d": 8,
    "items": [
     {
      "id": "9a75ed6311d1fa91",
@@ -539,7 +576,7 @@
      "published_shanghai": "2027-01-02 02:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.035
+     "weekly_score": 0.9784
     },
     {
      "id": "8536342a94dbb1bd",
@@ -552,7 +589,7 @@
      "published_shanghai": "2027-01-01 21:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8496
+     "weekly_score": 0.805
     },
     {
      "id": "1a58c86108cfd65c",
@@ -565,7 +602,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5324
+     "weekly_score": 0.5114
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -578,20 +615,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5069
-    },
-    {
-     "id": "a6288964721bdac5",
-     "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
-     "url": "https://www.youtube.com/watch?v=dXMw4_hcWpQ",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY We're deep-diving Valve's SteamOS, including interviews with technical contributors to Linux and Linux accessories.",
-     "published_shanghai": "2026-12-30 03:57",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3822
+     "weekly_score": 0.4877
     },
     {
      "id": "346356adbc3b34dd",
@@ -604,7 +628,20 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3336
+     "weekly_score": 0.3311
+    },
+    {
+     "id": "6560cbe4223fed89",
+     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
+     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
+     "source_name": "Branch Education",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
+     "published_shanghai": "2026-12-28 08:25",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.3046
     }
    ]
   }
