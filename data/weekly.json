@@ -1,16 +1,29 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-02 11:36",
- "total_items_7d": 965,
+ "updated_at_shanghai": "2027-01-02 14:31",
+ "total_items_7d": 975,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 217,
+   "count_7d": 222,
    "items": [
+    {
+     "id": "c270a114198d9a98",
+     "title": "Stewart Brand has died",
+     "url": "https://nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+     "source_name": "Hacker News 热榜",
+     "category": "tech_ai",
+     "kind": "article",
+     "summary": "HN 热榜第 1 位 · 322 分 · 53 条讨论。",
+     "published_shanghai": "2027-01-02 10:42",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.9552
+    },
     {
      "id": "f74c9ceea52e0484",
      "title": "TRELLIS.3",
@@ -18,76 +31,63 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 3 位 · 717 分 · 239 条讨论。",
+     "summary": "HN 热榜第 5 位 · 764 分 · 243 条讨论。",
      "published_shanghai": "2027-01-02 01:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.948
+     "weekly_score": 1.8197
     },
     {
-     "id": "ca07ed9e350d65ff",
-     "title": "2026 in LLMs: The year of tools in a loop",
-     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-     "source_name": "Hacker News 热榜",
+     "id": "83307abb14b368f8",
+     "title": "My AI Predictions for 2027",
+     "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+     "source_name": "Ahead of AI (Sebastian Raschka)",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 63 分 · 16 条讨论。",
-     "published_shanghai": "2027-01-02 09:14",
+     "summary": "Happy New Year!",
+     "published_shanghai": "2027-01-02 13:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.7639
+     "weekly_score": 1.3636
     },
     {
-     "id": "acc86ca587ec7607",
-     "title": "DavidHDev/react-bits",
-     "url": "https://github.com/DavidHDev/react-bits",
-     "source_name": "GitHub Trending",
-     "category": "tech_ai",
-     "kind": "repo",
-     "summary": "JavaScript · 56,800 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
-     "published_shanghai": "2027-01-01 20:36",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.8346
-    },
-    {
-     "id": "2affec3b5715ba73",
-     "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
-     "url": "https://infoq.cn/article/kEKqctkW7Yy80g924VkL",
-     "source_name": "InfoQ 中文",
+     "id": "2c030d42b5d93798",
+     "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+     "url": "https://spectrum.ieee.org/rd-spending",
+     "source_name": "IEEE Spectrum",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型。",
-     "published_shanghai": "2027-01-01 20:00",
+     "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010.",
+     "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8104
+     "weekly_score": 0.9418
     },
     {
-     "id": "8e204d1f278a01f7",
-     "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
-     "url": "https://infoq.cn/article/XUJczZGryHpMICzoBc2d",
-     "source_name": "InfoQ 中文",
+     "id": "ed8be17efa559bf7",
+     "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+     "url": "https://arxiv.org/abs/2612.49216",
+     "source_name": "arXiv cs.AI",
      "category": "tech_ai",
-     "kind": "article",
-     "summary": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量。",
-     "published_shanghai": "2027-01-01 19:00",
+     "kind": "paper",
+     "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.",
+     "published_shanghai": "2027-01-02 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7957
+     "weekly_score": 0.8727
     },
     {
-     "id": "b01295803dfe9891",
-     "title": "unslothai/unsloth",
-     "url": "https://github.com/unslothai/unsloth",
-     "source_name": "GitHub Trending",
+     "id": "53f01f9d4d73e329",
+     "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+     "url": "https://arxiv.org/abs/2612.49247",
+     "source_name": "arXiv cs.AI",
      "category": "tech_ai",
-     "kind": "repo",
-     "summary": "Python · 86,642 stars · 200 stars today Run and train LLMs and diffusion models locally.",
-     "published_shanghai": "2027-01-01 20:36",
+     "kind": "paper",
+     "summary": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art.",
+     "published_shanghai": "2027-01-02 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7598
+     "weekly_score": 0.8727
     }
    ]
   },
@@ -114,46 +114,33 @@
        "url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor"
       }
      ],
-     "weekly_score": 1.7831
+     "weekly_score": 1.6816
     },
     {
-     "id": "09938fdf4531621a",
-     "title": "上汽集团2026全年销售451.3万辆",
-     "url": "https://36kr.com/newsflashes/4138350195828480",
+     "id": "be207c6a08015f44",
+     "title": "江苏省：2027年鼓励“新三样”上下游企业建立长效合作机制与“一站式”回收利用服务模式 推动新能源汽车“车电一体报废”回收拆解",
+     "url": "https://36kr.com/newsflashes/4138443170080515",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "上汽集团官微1月2日消息，12月，上汽集团销售整车49.6万辆，同比增长近25%，单月销量重回榜首；2026全年销售整车451.3万辆，同比实现正增长，自主品牌销量占比超过七成。",
-     "published_shanghai": "2027-01-02 11:21",
+     "summary": "江苏省发展改革委、省财政厅发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。",
+     "published_shanghai": "2027-01-02 14:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0952
+     "weekly_score": 1.0988
     },
     {
-     "id": "d8f593c68842ba5f",
-     "title": "国际油价暗盘持续飙升 WTI原油一度涨超8%",
-     "url": "https://36kr.com/newsflashes/4138383228265984",
+     "id": "e643a3fa53f995ad",
+     "title": "总投资6.89亿元，海口空港综保区扩区建设项目开工",
+     "url": "https://36kr.com/newsflashes/4138439205266950",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "国际油价暗盘持续飙升，截至10点04分，布伦特原油暗盘涨超6%，报95.62美元/桶，纽约原油暗盘涨超8%，报87.3美元/桶。",
-     "published_shanghai": "2027-01-02 11:01",
+     "summary": "据海口日报，1月1日上午，海口空港综合保税区扩区建设项目开工仪式在海口空港综合保税区举行。",
+     "published_shanghai": "2027-01-02 13:58",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0875
-    },
-    {
-     "id": "2135bd808ed0aa91",
-     "title": "JetKVM Mini Wired Quick Look",
-     "url": "https://servethehome.com/jetkvm-mini-wired-quick-look",
-     "source_name": "ServeTheHome",
-     "category": "vc_hardtech",
-     "kind": "article",
-     "summary": "We take a quick look at the JetKVM Mini, a small, $39, remote KVM device that is super useful, especially at that price.",
-     "published_shanghai": "2027-01-02 06:34",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0836
+     "weekly_score": 1.0884
     },
     {
      "id": "522221170324845f",
@@ -172,7 +159,20 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.0755
+     "weekly_score": 1.0289
+    },
+    {
+     "id": "2135bd808ed0aa91",
+     "title": "JetKVM Mini Wired Quick Look",
+     "url": "https://servethehome.com/jetkvm-mini-wired-quick-look",
+     "source_name": "ServeTheHome",
+     "category": "vc_hardtech",
+     "kind": "article",
+     "summary": "We take a quick look at the JetKVM Mini, a small, $39, remote KVM device that is super useful, especially at that price.",
+     "published_shanghai": "2027-01-02 06:34",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.0225
     },
     {
      "id": "458a77dbbe56a827",
@@ -185,7 +185,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9939
+     "weekly_score": 0.9418
     }
    ]
   },
@@ -193,28 +193,28 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 237,
+   "count_7d": 238,
    "items": [
     {
-     "id": "0277833f71ceeb74",
-     "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
-     "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-     "source_name": "Financial Times · World",
+     "id": "1494d5bec805eb14",
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "url": "https://bbc.co.uk/news/articles/ck9ddqxx042do",
+     "source_name": "BBC World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil.",
-     "published_shanghai": "2027-01-02 07:14",
-     "cluster_count": 7,
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "published_shanghai": "2027-01-02 14:21",
+     "cluster_count": 6,
      "related_links": [
       {
-       "source_name": "The Guardian World",
-       "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
-       "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+       "source_name": "Financial Times · World",
+       "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+       "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
       },
       {
        "source_name": "Al Jazeera",
-       "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-       "url": "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+       "title": "US and Israel attack Iran again: What we know so far",
+       "url": "https://aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
       },
       {
        "source_name": "France 24",
@@ -222,7 +222,36 @@
        "url": "https://france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
       }
      ],
-     "weekly_score": 8.8498
+     "weekly_score": 8.0373
+    },
+    {
+     "id": "410e8c061c400bae",
+     "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+     "url": "https://theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "source_name": "The Guardian World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live.",
+     "published_shanghai": "2027-01-02 10:14",
+     "cluster_count": 4,
+     "related_links": [
+      {
+       "source_name": "CNBC Top News",
+       "title": "Trump says the U.S. has launched airstrikes against Iran",
+       "url": "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+      },
+      {
+       "source_name": "WSJ World News",
+       "title": "U.S. and Israel Launch Airstrikes Against Iran",
+       "url": "https://wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews"
+      },
+      {
+       "source_name": "Al Jazeera",
+       "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+       "url": "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+      }
+     ],
+     "weekly_score": 3.5175
     },
     {
      "id": "eb711d650e7c9728",
@@ -246,26 +275,26 @@
        "url": "https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
       }
      ],
-     "weekly_score": 1.8403
+     "weekly_score": 1.7526
     },
     {
-     "id": "d81584159dbc77b9",
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "url": "https://bbc.co.uk/news/articles/cv4gg681zw37o",
-     "source_name": "BBC World",
+     "id": "b155cd4e44d03e08",
+     "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+     "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-     "published_shanghai": "2027-01-02 07:42",
+     "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran.",
+     "published_shanghai": "2027-01-02 14:07",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "WSJ World News",
-       "title": "Trump Is Considering New Strikes on Iran",
-       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
+       "source_name": "France 24",
+       "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+       "url": "https://france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
       }
      ],
-     "weekly_score": 1.772
+     "weekly_score": 1.7451
     },
     {
      "id": "30ebadac47771d95",
@@ -284,7 +313,7 @@
        "url": "https://cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html"
       }
      ],
-     "weekly_score": 1.7478
+     "weekly_score": 1.6492
     },
     {
      "id": "fc71100ca9c149c5",
@@ -303,26 +332,7 @@
        "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza"
       }
      ],
-     "weekly_score": 1.6218
-    },
-    {
-     "id": "be58d74c2fa273aa",
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-     "url": "https://nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-     "source_name": "NYT World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
-     "published_shanghai": "2027-01-02 05:28",
-     "cluster_count": 2,
-     "related_links": [
-      {
-       "source_name": "France 24",
-       "title": "Trump escalates trade war with Canada over vehicle tariffs",
-       "url": "https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
-      }
-     ],
-     "weekly_score": 1.5531
+     "weekly_score": 1.5297
     }
    ]
   },
@@ -330,7 +340,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 115,
+   "count_7d": 114,
    "items": [
     {
      "id": "69e2e976e0b695e4",
@@ -341,33 +351,41 @@
      "kind": "article",
      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
      "published_shanghai": "2027-01-02 10:26",
-     "cluster_count": 3,
+     "cluster_count": 2,
      "related_links": [
-      {
-       "source_name": "WSJ World News",
-       "title": "U.S. and Israel Launch Airstrikes Against Iran",
-       "url": "https://wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews"
-      },
       {
        "source_name": "NPR World",
        "title": "The U.S. and Israel have launched new strikes against Iran",
        "url": "https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
       }
      ],
-     "weekly_score": 2.568
+     "weekly_score": 1.6181
     },
     {
-     "id": "350599e4ffb34a5c",
-     "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
-     "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+     "id": "8b492d05be526ab6",
+     "title": "Trump gambles with new offensive against a hardened Iran",
+     "url": "https://ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
      "source_name": "Financial Times",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "US president accuses Tehran of planning ‘assassination campaign’ against top officials.",
-     "published_shanghai": "2027-01-02 10:14",
+     "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader.",
+     "published_shanghai": "2027-01-02 14:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1676
+     "weekly_score": 1.1959
+    },
+    {
+     "id": "da6f25a4fdd57f58",
+     "title": "Penguin Random House owner targets AI earnings boost",
+     "url": "https://ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+     "source_name": "Financial Times",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings.",
+     "published_shanghai": "2027-01-02 13:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1637
     },
     {
      "id": "7d2d44974df17b24",
@@ -380,20 +398,7 @@
      "published_shanghai": "2027-01-02 08:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0842
-    },
-    {
-     "id": "6b5744496ee5be10",
-     "title": "Trump says the U.S. has launched airstrikes against Iran",
-     "url": "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-     "published_shanghai": "2027-01-02 09:47",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0604
+     "weekly_score": 1.0225
     },
     {
      "id": "10c03da0a00cbac6",
@@ -412,7 +417,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.0533
+     "weekly_score": 1.0064
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -431,7 +436,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.0482
+     "weekly_score": 1.0019
     }
    ]
   },
@@ -439,7 +444,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 216,
+   "count_7d": 220,
    "items": [
     {
      "id": "5b8532d4e2275346",
@@ -468,31 +473,7 @@
        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027"
       }
      ],
-     "weekly_score": 3.169
-    },
-    {
-     "id": "b00e763bf1c8c7b4",
-     "title": "Motorola Razr 27 images leak",
-     "url": "https://gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
-     "source_name": "GSMArena",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Motorola is expected to unveil the Razr Flex 27, its first wide foldable, on January 6 at CES 2027, and it will not be alone.",
-     "published_shanghai": "2026-12-31 16:57",
-     "cluster_count": 5,
-     "related_links": [
-      {
-       "source_name": "Android Authority",
-       "title": "Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit",
-       "url": "https://androidauthority.com/motorola-razr-flex-case-leak-3751127"
-      },
-      {
-       "source_name": "9to5Google",
-       "title": "Motorola Razr Flex’s odd Qi2 charging placement shows up in accessories leak",
-       "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
-      }
-     ],
-     "weekly_score": 2.1946
+     "weekly_score": 2.9974
     },
     {
      "id": "51b5915430bea004",
@@ -511,7 +492,33 @@
        "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed"
       }
      ],
-     "weekly_score": 1.1487
+     "weekly_score": 1.0872
+    },
+    {
+     "id": "02ba8624a1b8c619",
+     "title": "Honor Power3 hands-on image leaks showing off its burgundy design",
+     "url": "https://gsmarena.com/honor_power3_handson_image_leaks_showing_off_its_burgundy_design-news-76146.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Honor confirmed the Power3 at its Global Creator Festival in Shenzhen last month, but a hands-on photo has now surfaced, giving a much clearer look at the phone in a definitely-not-iPhone-inspired burgundy color.",
+     "published_shanghai": "2027-01-02 14:02",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9906
+    },
+    {
+     "id": "e31f9219178be76e",
+     "title": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+     "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms.",
+     "published_shanghai": "2027-01-02 14:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9901
     },
     {
      "id": "a1d4392d71b6f4f1",
@@ -524,33 +531,20 @@
      "published_shanghai": "2027-01-02 11:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9897
+     "weekly_score": 0.932
     },
     {
-     "id": "b430d965bcbecb4a",
-     "title": "Passively Detecting Airplanes with Weather Radar",
-     "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar",
-     "source_name": "Hackaday",
+     "id": "e242cff099fa731a",
+     "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+     "url": "https://sspai.com/post/121503",
+     "source_name": "少数派",
      "category": "gadgets_mobile",
      "kind": "article",
-     "summary": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex.",
-     "published_shanghai": "2027-01-02 11:00",
+     "summary": "怎么让两块不同的屏幕在日常调节时，观感始终同步？",
+     "published_shanghai": "2027-01-02 11:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9886
-    },
-    {
-     "id": "8091b7a6b48478e2",
-     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-     "url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-     "source_name": "The Verge",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Has someone ever recorded you with a Plaud AI voice recorder?",
-     "published_shanghai": "2027-01-02 05:55",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9803
+     "weekly_score": 0.9315
     }
    ]
   },
@@ -558,7 +552,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 8,
+   "count_7d": 9,
    "items": [
     {
      "id": "9a75ed6311d1fa91",
@@ -567,11 +561,11 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "Get the LIMITED NV OUROBOROS Disappointment Shirt in Cotton: https://store.gamersnexus.net/products/disappointment-pc-2026-ouroboros-cotton Or in a highly breathable Tri-Blend!",
+     "summary": "",
      "published_shanghai": "2027-01-02 02:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9156
+     "weekly_score": 0.7358
     },
     {
      "id": "8536342a94dbb1bd",
@@ -584,7 +578,7 @@
      "published_shanghai": "2027-01-01 21:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6421
+     "weekly_score": 0.6086
     },
     {
      "id": "1a58c86108cfd65c",
@@ -597,7 +591,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.488
+     "weekly_score": 0.4695
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -610,20 +604,20 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3965
+     "weekly_score": 0.3822
     },
     {
-     "id": "b5d12443b1b6f650",
-     "title": "HW News - NZXT Rips Off RMA Customers, NVIDIA's $5/Hr GPU Rentals, Epic's AI Hypocrisy",
-     "url": "https://www.youtube.com/watch?v=dq1M4FwWnoA",
+     "id": "a6288964721bdac5",
+     "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
+     "url": "https://www.youtube.com/watch?v=dXMw4_hcWpQ",
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "Sponsor: Thermaltake View 590 TG on Newegg https://geni.us/7881VY In hardware news this past week, NZXT is back in the headlines for its nightmarish RMA process, NVIDIA is looking at rental GPU prices as it explores retaining ownership and installing geolocation trackers in GPUs, Epic says it loves AI -- but you're…",
-     "published_shanghai": "2026-12-28 05:35",
+     "summary": "",
+     "published_shanghai": "2026-12-30 03:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.2999
+     "weekly_score": 0.3046
     },
     {
      "id": "346356adbc3b34dd",
@@ -636,7 +630,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.2791
+     "weekly_score": 0.2772
     }
    ]
   }
