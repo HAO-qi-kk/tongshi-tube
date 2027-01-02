@@ -1,22 +1,22 @@
 # 通事晨报候选 · 过去 24 小时高权重条目
 
-- 生成时间：2027-01-02 08:11（上海时间 UTC+8）
-- 数据更新：2027-01-02 08:11（上海时间 UTC+8）
+- 生成时间：2027-01-02 08:28（上海时间 UTC+8）
+- 数据更新：2027-01-02 08:28（上海时间 UTC+8）
 - 说明：按「来源权重 × 时效 × 热度」排序，每个板块取 4–6 条，同一来源最多 2 条；已按链接与标题去重，已过滤 Shorts。纯程序生成，未经 AI 改写。
 
-## 前沿科技与学术开源（6 条 / 24h 内共 110 条）
+## 前沿科技与学术开源（6 条 / 24h 内共 111 条）
 
 1. **TRELLIS.3**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-02 01:06
-   - 摘要：HN 热榜第 2 位 · 633 分 · 216 条讨论。
+   - 摘要：HN 热榜第 2 位 · 645 分 · 217 条讨论。
    - 链接：https://microsoft.github.io/TRELLIS.3 ｜ 讨论：https://news.ycombinator.com/item?id=51148915
 2. **localhost has automatic subdomains**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 20:46
-   - 摘要：HN 热榜第 8 位 · 846 分 · 194 条讨论。
+   - 摘要：HN 热榜第 8 位 · 855 分 · 196 条讨论。
    - 链接：https://charemza.name/blog/posts/development/tips/subdomains-of-localhost ｜ 讨论：https://news.ycombinator.com/item?id=51146184
 3. **DavidHDev/react-bits**
    - 来源：GitHub Trending ｜ 时间：2027-01-01 20:36 首次收录
-   - 摘要：JavaScript · 56,676 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for…
+   - 摘要：JavaScript · 56,683 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for…
    - 链接：https://github.com/DavidHDev/react-bits
 4. **深入解析 Honeycomb 从 Lambda 函数向托管实例的转型**
    - 来源：InfoQ 中文 ｜ 时间：2027-01-01 20:00
@@ -26,10 +26,10 @@
    - 链接：https://infoq.cn/article/XUJczZGryHpMICzoBc2d
 6. **unslothai/unsloth**
    - 来源：GitHub Trending ｜ 时间：2027-01-01 20:36 首次收录
-   - 摘要：Python · 86,591 stars · 200 stars today Run and train LLMs and diffusion models locally.
+   - 摘要：Python · 86,595 stars · 200 stars today Run and train LLMs and diffusion models locally.
    - 链接：https://github.com/unslothai/unsloth
 
-## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 61 条）
+## 全球商业、VC 与硬科技产业（6 条 / 24h 内共 60 条）
 
 1. **Anthropic Says It Mistakenly Shared User Data with Vendor**
    - 来源：The Information ｜ 时间：2027-01-02 08:01
@@ -57,13 +57,13 @@
    - 摘要：MetaX CTO Yang Jian said at the MACA Open Source Annual Conference 2026 that the GPU maker has made open source a strategic choice, citing 70+ GitHub…
    - 链接：https://pandaily.com/metax-open-source-strategic-choice-maca-annual-conference
 
-## 国际政治与地缘局势（6 条 / 24h 内共 152 条）
+## 国际政治与地缘局势（6 条 / 24h 内共 150 条）
 
-1. **US launches new strikes on Iran**
+1. **US and Israel launch new strikes on Iran as Middle East war reignites**
    - 来源：Financial Times · World ｜ 时间：2027-01-02 07:14
-   - 摘要：Donald Trump says Washington has launched missile, aerial and drone attacks.
+   - 摘要：Tehran says it has retaliated against US and Israeli targets.
    - 链接：https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b
-   - 相关报道（共 4 源）：[The Guardian World](https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations) · [Al Jazeera](https://aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran) · [BBC World](https://bbc.co.uk/news/articles/c6zjjnpp0nmko)
+   - 相关报道（共 4 源）：[The Guardian World](https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations) · [Al Jazeera](https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran)
 2. **Explosions rock Tehran and other Iranian cities**
    - 来源：Financial Times · World ｜ 时间：2027-01-02 07:02
    - 摘要：Oil price has risen in anticipation of a fresh US assault on Islamic republic.
@@ -90,11 +90,11 @@
    - 链接：https://nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html
    - 相关报道（共 2 源）：[France 24](https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs)
 
-## 二级市场与美股宏观（6 条 / 24h 内共 60 条）
+## 二级市场与美股宏观（6 条 / 24h 内共 59 条）
 
 1. **Trump says the U.S. has launched airstrikes against Iran**
-   - 来源：CNBC Top News ｜ 时间：2027-01-02 08:07
-   - 摘要：Trump says the U.S.
+   - 来源：CNBC Top News ｜ 时间：2027-01-02 08:25
+   - 摘要：President Donald Trump warned Tehran the U.S.
    - 链接：https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html
    - 相关报道（共 4 源）：[The Guardian World](https://theguardian.com/world/2027/jan/01/iran-explosions-trump) · [WSJ World News](https://wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews) · [NPR World](https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran)
 2. **JetBlue flight lands in Florida with nose gear up**
@@ -117,7 +117,7 @@
    - 摘要：The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage…
    - 链接：https://ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1
 
-## 数码与手机圈（6 条 / 24h 内共 73 条）
+## 数码与手机圈（6 条 / 24h 内共 74 条）
 
 1. **Google raises Pixel 11 prices by up to $350**
    - 来源：The Verge ｜ 时间：2027-01-02 02:03
@@ -128,22 +128,22 @@
    - 来源：The Verge ｜ 时间：2027-01-02 05:55
    - 摘要：Has someone ever recorded you with a Plaud AI voice recorder?
    - 链接：https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
-3. **Old School No Code Animated LED Sign**
+3. **Samsung Galaxy Z Fold9, Flip9, and TriFold2 memory options leak**
+   - 来源：GSMArena ｜ 时间：2027-01-02 08:11
+   - 摘要：Samsung's 2027 foldables may not bring any big surprises in the memory department.
+   - 链接：https://gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php
+4. **Old School No Code Animated LED Sign**
    - 来源：Hackaday ｜ 时间：2027-01-02 08:00
    - 摘要：Do you like soldering piles of through hole components?
    - 链接：https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign
-4. **Exotic quantum vortexes can be modeled with soap bubbles**
+5. **Exotic quantum vortexes can be modeled with soap bubbles**
    - 来源：Ars Technica ｜ 时间：2027-01-02 03:01
    - 摘要：Math describing a soap solution flowing past an obstacle matches quantum behavior.
    - 链接：https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles
-5. **Bacterial debris can reset cells' internal clocks**
+6. **Bacterial debris can reset cells' internal clocks**
    - 来源：Ars Technica ｜ 时间：2027-01-02 01:01
    - 摘要：Different cells respond differently, and we don't know what mediates the effect.
    - 链接：https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks
-6. **HENON – A CubeSat In Harm’s Way**
-   - 来源：Hackaday ｜ 时间：2027-01-02 05:00
-   - 摘要：HENON’s xenon thruster under test " data-large-file="https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp?
-   - 链接：https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way
 
 ## 精选 YouTube 硬核频道（2 条 / 24h 内共 2 条）
 

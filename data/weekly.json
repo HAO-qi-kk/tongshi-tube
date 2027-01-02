@@ -1,7 +1,7 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-02 08:12",
+ "updated_at_shanghai": "2027-01-02 08:28",
  "total_items_7d": 959,
  "total_selected": 36,
  "categories": [
@@ -9,7 +9,7 @@
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 208,
+   "count_7d": 210,
    "items": [
     {
      "id": "f74c9ceea52e0484",
@@ -18,11 +18,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 2 位 · 633 分 · 216 条讨论。",
+     "summary": "HN 热榜第 2 位 · 645 分 · 217 条讨论。",
      "published_shanghai": "2027-01-02 01:06",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 2.0454
+     "weekly_score": 2.0438
     },
     {
      "id": "095f8c565d731018",
@@ -31,11 +31,11 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 8 位 · 846 分 · 194 条讨论。",
+     "summary": "HN 热榜第 8 位 · 855 分 · 196 条讨论。",
      "published_shanghai": "2027-01-01 20:46",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8553
+     "weekly_score": 1.8516
     },
     {
      "id": "acc86ca587ec7607",
@@ -44,11 +44,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "JavaScript · 56,676 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
+     "summary": "JavaScript · 56,683 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.889
+     "weekly_score": 0.8844
     },
     {
      "id": "2affec3b5715ba73",
@@ -61,7 +61,7 @@
      "published_shanghai": "2027-01-01 20:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8629
+     "weekly_score": 0.8585
     },
     {
      "id": "8e204d1f278a01f7",
@@ -74,7 +74,7 @@
      "published_shanghai": "2027-01-01 19:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8468
+     "weekly_score": 0.8425
     },
     {
      "id": "b01295803dfe9891",
@@ -83,11 +83,11 @@
      "source_name": "GitHub Trending",
      "category": "tech_ai",
      "kind": "repo",
-     "summary": "Python · 86,591 stars · 200 stars today Run and train LLMs and diffusion models locally.",
+     "summary": "Python · 86,595 stars · 200 stars today Run and train LLMs and diffusion models locally.",
      "published_shanghai": "2027-01-01 20:36",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8093
+     "weekly_score": 0.8051
     }
    ]
   },
@@ -95,7 +95,7 @@
    "id": "vc_hardtech",
    "name": "全球商业、VC 与硬科技产业",
    "short": "商业硬科技",
-   "count_7d": 172,
+   "count_7d": 171,
    "items": [
     {
      "id": "7c34676f2377dcb3",
@@ -114,7 +114,7 @@
        "url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor"
       }
      ],
-     "weekly_score": 1.911
+     "weekly_score": 1.9004
     },
     {
      "id": "2135bd808ed0aa91",
@@ -127,7 +127,7 @@
      "published_shanghai": "2027-01-02 06:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1604
+     "weekly_score": 1.154
     },
     {
      "id": "522221170324845f",
@@ -146,7 +146,7 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.1339
+     "weekly_score": 1.1291
     },
     {
      "id": "458a77dbbe56a827",
@@ -159,7 +159,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0594
+     "weekly_score": 1.0539
     },
     {
      "id": "c78572f6789b03af",
@@ -172,7 +172,7 @@
      "published_shanghai": "2027-01-01 21:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0393
+     "weekly_score": 1.034
     },
     {
      "id": "b93024585bb3991d",
@@ -185,7 +185,7 @@
      "published_shanghai": "2027-01-02 07:19",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9821
+     "weekly_score": 0.9766
     }
    ]
   },
@@ -197,12 +197,12 @@
    "items": [
     {
      "id": "0277833f71ceeb74",
-     "title": "US launches new strikes on Iran",
+     "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
      "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
      "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "Donald Trump says Washington has launched missile, aerial and drone attacks.",
+     "summary": "Tehran says it has retaliated against US and Israeli targets.",
      "published_shanghai": "2027-01-02 07:14",
      "cluster_count": 4,
      "related_links": [
@@ -213,16 +213,11 @@
       },
       {
        "source_name": "Al Jazeera",
-       "title": "Trump says US and Israel have resumed strikes on Iran",
-       "url": "https://aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran"
-      },
-      {
-       "source_name": "BBC World",
-       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-       "url": "https://bbc.co.uk/news/articles/c6zjjnpp0nmko"
+       "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+       "url": "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
       }
      ],
-     "weekly_score": 4.1043
+     "weekly_score": 3.8735
     },
     {
      "id": "30ebadac47771d95",
@@ -246,7 +241,7 @@
        "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
       }
      ],
-     "weekly_score": 2.7998
+     "weekly_score": 2.7841
     },
     {
      "id": "eb711d650e7c9728",
@@ -270,7 +265,7 @@
        "url": "https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
       }
      ],
-     "weekly_score": 1.9503
+     "weekly_score": 1.9414
     },
     {
      "id": "d81584159dbc77b9",
@@ -289,7 +284,7 @@
        "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.8988
+     "weekly_score": 1.8883
     },
     {
      "id": "fc71100ca9c149c5",
@@ -308,7 +303,7 @@
        "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza"
       }
      ],
-     "weekly_score": 1.7378
+     "weekly_score": 1.7281
     },
     {
      "id": "be58d74c2fa273aa",
@@ -327,7 +322,7 @@
        "url": "https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
       }
      ],
-     "weekly_score": 1.6621
+     "weekly_score": 1.653
     }
    ]
   },
@@ -335,7 +330,7 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 115,
+   "count_7d": 114,
    "items": [
     {
      "id": "6b5744496ee5be10",
@@ -344,8 +339,8 @@
      "source_name": "CNBC Top News",
      "category": "markets_macro",
      "kind": "article",
-     "summary": "Trump says the U.S. has launched airstrikes against Iran.",
-     "published_shanghai": "2027-01-02 08:07",
+     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+     "published_shanghai": "2027-01-02 08:25",
      "cluster_count": 4,
      "related_links": [
       {
@@ -364,7 +359,20 @@
        "url": "https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
       }
      ],
-     "weekly_score": 3.8312
+     "weekly_score": 3.8338
+    },
+    {
+     "id": "7d2d44974df17b24",
+     "title": "JetBlue flight lands in Florida with nose gear up",
+     "url": "https://cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "JetBlue flight lands in Florida with nose gear up.",
+     "published_shanghai": "2027-01-02 08:01",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 1.1554
     },
     {
      "id": "10c03da0a00cbac6",
@@ -383,7 +391,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1121
+     "weekly_score": 1.1072
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -402,20 +410,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.1068
-    },
-    {
-     "id": "7d2d44974df17b24",
-     "title": "JetBlue flight lands in Florida with nose gear up",
-     "url": "https://cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
-     "source_name": "CNBC Top News",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "JetBlue flight lands in Florida with nose gear up.",
-     "published_shanghai": "2027-01-02 08:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.0962
+     "weekly_score": 1.1017
     },
     {
      "id": "e9cbd7b2a61bca85",
@@ -428,7 +423,7 @@
      "published_shanghai": "2027-01-01 22:57",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0794
+     "weekly_score": 1.0738
     },
     {
      "id": "e1ccc6b917259fb6",
@@ -441,7 +436,7 @@
      "published_shanghai": "2027-01-02 02:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9708
+     "weekly_score": 0.9656
     }
    ]
   },
@@ -473,7 +468,7 @@
        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027"
       }
      ],
-     "weekly_score": 2.3199
+     "weekly_score": 2.3074
     },
     {
      "id": "b00e763bf1c8c7b4",
@@ -497,7 +492,7 @@
        "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak"
       }
      ],
-     "weekly_score": 2.298
+     "weekly_score": 2.289
     },
     {
      "id": "51b5915430bea004",
@@ -516,7 +511,7 @@
        "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed"
       }
      ],
-     "weekly_score": 1.2263
+     "weekly_score": 1.2196
     },
     {
      "id": "8091b7a6b48478e2",
@@ -529,7 +524,20 @@
      "published_shanghai": "2027-01-02 05:55",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0494
+     "weekly_score": 1.0436
+    },
+    {
+     "id": "89e6af219523808c",
+     "title": "Samsung Galaxy Z Fold9, Flip9, and TriFold2 memory options leak",
+     "url": "https://gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php",
+     "source_name": "GSMArena",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "Samsung's 2027 foldables may not bring any big surprises in the memory department.",
+     "published_shanghai": "2027-01-02 08:11",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9941
     },
     {
      "id": "4248904d0ae8f8e5",
@@ -542,20 +550,7 @@
      "published_shanghai": "2027-01-02 08:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.996
-    },
-    {
-     "id": "1fdbdad862711678",
-     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
-     "source_name": "Ars Technica",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
-     "published_shanghai": "2027-01-02 03:01",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9897
+     "weekly_score": 0.9904
     }
    ]
   },
@@ -576,7 +571,7 @@
      "published_shanghai": "2027-01-02 02:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9784
+     "weekly_score": 0.9731
     },
     {
      "id": "8536342a94dbb1bd",
@@ -589,7 +584,7 @@
      "published_shanghai": "2027-01-01 21:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.805
+     "weekly_score": 0.8008
     },
     {
      "id": "1a58c86108cfd65c",
@@ -602,7 +597,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.5114
+     "weekly_score": 0.5094
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -615,7 +610,7 @@
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4877
+     "weekly_score": 0.4859
     },
     {
      "id": "346356adbc3b34dd",
@@ -628,7 +623,7 @@
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3311
+     "weekly_score": 0.3308
     },
     {
      "id": "6560cbe4223fed89",
@@ -641,7 +636,7 @@
      "published_shanghai": "2026-12-28 08:25",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3046
+     "weekly_score": 0.3044
     }
    ]
   }

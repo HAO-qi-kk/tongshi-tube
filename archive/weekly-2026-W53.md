@@ -1,22 +1,22 @@
 # 通事硬核周报 · 2026-W53
 
 - 统计周期：2026-12-28 至 2027-01-03（上海时间 UTC+8，近 7 天窗口）
-- 更新时间：2027-01-02 08:12（上海时间 UTC+8）
+- 更新时间：2027-01-02 08:28（上海时间 UTC+8）
 - 筛选原则：优先保留跨源多方报道里程碑与高权重一手条目，自动剔除软广与短视频噪音。
 
-## 前沿科技与学术开源（精选 6 条 / 近 7 天共 208 条）
+## 前沿科技与学术开源（精选 6 条 / 近 7 天共 210 条）
 
 1. **TRELLIS.3**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-02 01:06
-   - 摘要：HN 热榜第 2 位 · 633 分 · 216 条讨论。
+   - 摘要：HN 热榜第 2 位 · 645 分 · 217 条讨论。
    - 链接：https://microsoft.github.io/TRELLIS.3
 2. **localhost has automatic subdomains**
    - 来源：Hacker News 热榜 ｜ 时间：2027-01-01 20:46
-   - 摘要：HN 热榜第 8 位 · 846 分 · 194 条讨论。
+   - 摘要：HN 热榜第 8 位 · 855 分 · 196 条讨论。
    - 链接：https://charemza.name/blog/posts/development/tips/subdomains-of-localhost
 3. **DavidHDev/react-bits**
    - 来源：GitHub Trending ｜ 时间：2027-01-01 20:36
-   - 摘要：JavaScript · 56,676 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.
+   - 摘要：JavaScript · 56,683 stars · 397 stars today The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences.
    - 链接：https://github.com/DavidHDev/react-bits
 4. **深入解析 Honeycomb 从 Lambda 函数向托管实例的转型**
    - 来源：InfoQ 中文 ｜ 时间：2027-01-01 20:00
@@ -28,10 +28,10 @@
    - 链接：https://infoq.cn/article/XUJczZGryHpMICzoBc2d
 6. **unslothai/unsloth**
    - 来源：GitHub Trending ｜ 时间：2027-01-01 20:36
-   - 摘要：Python · 86,591 stars · 200 stars today Run and train LLMs and diffusion models locally.
+   - 摘要：Python · 86,595 stars · 200 stars today Run and train LLMs and diffusion models locally.
    - 链接：https://github.com/unslothai/unsloth
 
-## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 172 条）
+## 全球商业、VC 与硬科技产业（精选 6 条 / 近 7 天共 171 条）
 
 1. **Anthropic Says It Mistakenly Shared User Data with Vendor** 【多源 · 2 家报道】
    - 来源：The Information ｜ 时间：2027-01-02 08:01
@@ -62,11 +62,11 @@
 
 ## 国际政治与地缘局势（精选 6 条 / 近 7 天共 239 条）
 
-1. **US launches new strikes on Iran** 【多源 · 4 家报道】
+1. **US and Israel launch new strikes on Iran as Middle East war reignites** 【多源 · 4 家报道】
    - 来源：Financial Times · World ｜ 时间：2027-01-02 07:14
-   - 摘要：Donald Trump says Washington has launched missile, aerial and drone attacks.
+   - 摘要：Tehran says it has retaliated against US and Israeli targets.
    - 链接：https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b
-   - 关联报道：[The Guardian World](https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)；[Al Jazeera](https://aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran)；[BBC World](https://bbc.co.uk/news/articles/c6zjjnpp0nmko)
+   - 关联报道：[The Guardian World](https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)；[Al Jazeera](https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran)
 2. **Explosions rock Tehran and other Iranian cities** 【多源 · 3 家报道】
    - 来源：Financial Times · World ｜ 时间：2027-01-02 07:02
    - 摘要：Oil price has risen in anticipation of a fresh US assault on Islamic republic.
@@ -93,27 +93,27 @@
    - 链接：https://nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html
    - 关联报道：[France 24](https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs)
 
-## 二级市场与美股宏观（精选 6 条 / 近 7 天共 115 条）
+## 二级市场与美股宏观（精选 6 条 / 近 7 天共 114 条）
 
 1. **Trump says the U.S. has launched airstrikes against Iran** 【多源 · 4 家报道】
-   - 来源：CNBC Top News ｜ 时间：2027-01-02 08:07
-   - 摘要：Trump says the U.S. has launched airstrikes against Iran.
+   - 来源：CNBC Top News ｜ 时间：2027-01-02 08:25
+   - 摘要：President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.
    - 链接：https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html
    - 关联报道：[The Guardian World](https://theguardian.com/world/2027/jan/01/iran-explosions-trump)；[WSJ World News](https://wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews)；[NPR World](https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran)
-2. **Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.** 【多源 · 2 家报道】
+2. **JetBlue flight lands in Florida with nose gear up**
+   - 来源：CNBC Top News ｜ 时间：2027-01-02 08:01
+   - 摘要：JetBlue flight lands in Florida with nose gear up.
+   - 链接：https://cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html
+3. **Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2027-01-01 06:14
    - 摘要：Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.
    - 链接：https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews)
-3. **Energy & Utilities Roundup: Market Talk** 【多源 · 2 家报道】
+4. **Energy & Utilities Roundup: Market Talk** 【多源 · 2 家报道】
    - 来源：WSJ Markets ｜ 时间：2027-01-01 05:56
    - 摘要：Gain insight on NRG, Pacific Gas and Electric and more in the latest Market Talks covering energy and Utilities.
    - 链接：https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main
    - 关联报道：[WSJ World News](https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews)
-4. **JetBlue flight lands in Florida with nose gear up**
-   - 来源：CNBC Top News ｜ 时间：2027-01-02 08:01
-   - 摘要：JetBlue flight lands in Florida with nose gear up.
-   - 链接：https://cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html
 5. **Net Interest Survey**
    - 来源：Net Interest ｜ 时间：2027-01-01 22:57
    - 摘要：Happy New Year, readers.
@@ -144,14 +144,14 @@
    - 来源：The Verge ｜ 时间：2027-01-02 05:55
    - 摘要：Has someone ever recorded you with a Plaud AI voice recorder?
    - 链接：https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
-5. **Old School No Code Animated LED Sign**
+5. **Samsung Galaxy Z Fold9, Flip9, and TriFold2 memory options leak**
+   - 来源：GSMArena ｜ 时间：2027-01-02 08:11
+   - 摘要：Samsung's 2027 foldables may not bring any big surprises in the memory department.
+   - 链接：https://gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php
+6. **Old School No Code Animated LED Sign**
    - 来源：Hackaday ｜ 时间：2027-01-02 08:00
    - 摘要：Do you like soldering piles of through hole components?
    - 链接：https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign
-6. **Exotic quantum vortexes can be modeled with soap bubbles**
-   - 来源：Ars Technica ｜ 时间：2027-01-02 03:01
-   - 摘要：Math describing a soap solution flowing past an obstacle matches quantum behavior.
-   - 链接：https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles
 
 ## 精选 YouTube 硬核频道（精选 6 条 / 近 7 天共 8 条）
 
