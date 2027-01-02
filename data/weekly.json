@@ -1,15 +1,15 @@
 {
  "week_id": "2026-W53",
  "range_label": "2026-12-28 至 2027-01-03",
- "updated_at_shanghai": "2027-01-02 14:31",
- "total_items_7d": 975,
+ "updated_at_shanghai": "2027-01-02 17:26",
+ "total_items_7d": 976,
  "total_selected": 36,
  "categories": [
   {
    "id": "tech_ai",
    "name": "前沿科技与学术开源",
    "short": "科技学术",
-   "count_7d": 222,
+   "count_7d": 224,
    "items": [
     {
      "id": "c270a114198d9a98",
@@ -18,24 +18,24 @@
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 1 位 · 322 分 · 53 条讨论。",
+     "summary": "HN 热榜第 1 位 · 490 分 · 85 条讨论。",
      "published_shanghai": "2027-01-02 10:42",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.9552
+     "weekly_score": 1.9762
     },
     {
-     "id": "f74c9ceea52e0484",
-     "title": "TRELLIS.3",
-     "url": "https://microsoft.github.io/TRELLIS.3",
+     "id": "020ae5a193fc7f69",
+     "title": "Blood language: More sweat and tears than proper benchmarking",
+     "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
      "source_name": "Hacker News 热榜",
      "category": "tech_ai",
      "kind": "article",
-     "summary": "HN 热榜第 5 位 · 764 分 · 243 条讨论。",
-     "published_shanghai": "2027-01-02 01:06",
+     "summary": "HN 热榜第 2 位 · 139 分 · 56 条讨论。",
+     "published_shanghai": "2027-01-02 13:49",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.8197
+     "weekly_score": 1.7812
     },
     {
      "id": "83307abb14b368f8",
@@ -48,7 +48,7 @@
      "published_shanghai": "2027-01-02 13:12",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.3636
+     "weekly_score": 1.2838
     },
     {
      "id": "2c030d42b5d93798",
@@ -61,7 +61,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9418
+     "weekly_score": 0.8932
     },
     {
      "id": "ed8be17efa559bf7",
@@ -74,7 +74,7 @@
      "published_shanghai": "2027-01-02 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8727
+     "weekly_score": 0.8217
     },
     {
      "id": "53f01f9d4d73e329",
@@ -87,7 +87,7 @@
      "published_shanghai": "2027-01-02 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.8727
+     "weekly_score": 0.8217
     }
    ]
   },
@@ -114,33 +114,33 @@
        "url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor"
       }
      ],
-     "weekly_score": 1.6816
+     "weekly_score": 1.5869
     },
     {
-     "id": "be207c6a08015f44",
-     "title": "江苏省：2027年鼓励“新三样”上下游企业建立长效合作机制与“一站式”回收利用服务模式 推动新能源汽车“车电一体报废”回收拆解",
-     "url": "https://36kr.com/newsflashes/4138443170080515",
+     "id": "97dabee7ed115188",
+     "title": "元旦假期第二天 全社会跨区域人员流动量预计18625万人次",
+     "url": "https://36kr.com/newsflashes/4138702254122505",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "江苏省发展改革委、省财政厅发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。",
-     "published_shanghai": "2027-01-02 14:25",
+     "summary": "从交通运输部了解到，今天，也就是元旦假期第2天，预计全社会跨区域人员流动量18625万人次，比2026年同期增长0.8%。",
+     "published_shanghai": "2027-01-02 17:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0988
+     "weekly_score": 1.0903
     },
     {
-     "id": "e643a3fa53f995ad",
-     "title": "总投资6.89亿元，海口空港综保区扩区建设项目开工",
-     "url": "https://36kr.com/newsflashes/4138439205266950",
+     "id": "e1c456ec364436c4",
+     "title": "奇瑞集团2026年全年销售汽车3023728辆 同比增长7.7%",
+     "url": "https://36kr.com/newsflashes/4138700694644486",
      "source_name": "36氪",
      "category": "vc_hardtech",
      "kind": "article",
-     "summary": "据海口日报，1月1日上午，海口空港综合保税区扩区建设项目开工仪式在海口空港综合保税区举行。",
-     "published_shanghai": "2027-01-02 13:58",
+     "summary": "奇瑞集团公布2026年度销量：集团全年销售汽车3,023,728辆，同比增长7.7%。",
+     "published_shanghai": "2027-01-02 16:44",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0884
+     "weekly_score": 1.0843
     },
     {
      "id": "522221170324845f",
@@ -159,7 +159,7 @@
        "url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
      ],
-     "weekly_score": 1.0289
+     "weekly_score": 0.9859
     },
     {
      "id": "2135bd808ed0aa91",
@@ -172,7 +172,7 @@
      "published_shanghai": "2027-01-02 06:34",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0225
+     "weekly_score": 0.9657
     },
     {
      "id": "458a77dbbe56a827",
@@ -185,7 +185,7 @@
      "published_shanghai": "2027-01-01 22:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9418
+     "weekly_score": 0.8932
     }
    ]
   },
@@ -193,7 +193,7 @@
    "id": "geopolitics",
    "name": "国际政治与地缘局势",
    "short": "国际地缘",
-   "count_7d": 238,
+   "count_7d": 241,
    "items": [
     {
      "id": "1494d5bec805eb14",
@@ -203,12 +203,12 @@
      "category": "geopolitics",
      "kind": "article",
      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-     "published_shanghai": "2027-01-02 14:21",
-     "cluster_count": 6,
+     "published_shanghai": "2027-01-02 16:23",
+     "cluster_count": 5,
      "related_links": [
       {
        "source_name": "Financial Times · World",
-       "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+       "title": "US and Israel launch strikes against Iran as Middle East war reignites",
        "url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
       },
       {
@@ -222,79 +222,50 @@
        "url": "https://france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
       }
      ],
-     "weekly_score": 8.0373
+     "weekly_score": 5.661
     },
     {
-     "id": "410e8c061c400bae",
-     "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-     "url": "https://theguardian.com/world/2027/jan/01/iran-explosions-trump",
-     "source_name": "The Guardian World",
+     "id": "8b492d05be526ab6",
+     "title": "Trump gambles against battle-hardened Iran",
+     "url": "https://ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+     "source_name": "Financial Times · World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live.",
-     "published_shanghai": "2027-01-02 10:14",
-     "cluster_count": 4,
-     "related_links": [
-      {
-       "source_name": "CNBC Top News",
-       "title": "Trump says the U.S. has launched airstrikes against Iran",
-       "url": "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
-      },
-      {
-       "source_name": "WSJ World News",
-       "title": "U.S. and Israel Launch Airstrikes Against Iran",
-       "url": "https://wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews"
-      },
-      {
-       "source_name": "Al Jazeera",
-       "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
-       "url": "https://aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
-      }
-     ],
-     "weekly_score": 3.5175
-    },
-    {
-     "id": "eb711d650e7c9728",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://bbc.co.uk/news/articles/cxr556j571y1o",
-     "source_name": "BBC World",
-     "category": "geopolitics",
-     "kind": "article",
-     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-     "published_shanghai": "2027-01-01 12:10",
+     "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader.",
+     "published_shanghai": "2027-01-02 14:19",
      "cluster_count": 3,
      "related_links": [
       {
        "source_name": "CNBC Top News",
-       "title": "Trump hikes Canada auto tariffs to 35%",
-       "url": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+       "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+       "url": "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
       },
       {
        "source_name": "The Guardian World",
-       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-       "url": "https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+       "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+       "url": "https://theguardian.com/world/2027/jan/01/iran-explosions-trump"
       }
      ],
-     "weekly_score": 1.7526
+     "weekly_score": 2.6896
     },
     {
-     "id": "b155cd4e44d03e08",
-     "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-     "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "id": "2c7044537256d8a4",
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "url": "https://theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
      "source_name": "The Guardian World",
      "category": "geopolitics",
      "kind": "article",
-     "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran.",
-     "published_shanghai": "2027-01-02 14:07",
+     "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates.",
+     "published_shanghai": "2027-01-02 17:01",
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "France 24",
-       "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
-       "url": "https://france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+       "source_name": "WSJ World News",
+       "title": "Trump Is Considering New Strikes on Iran",
+       "url": "https://wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.7451
+     "weekly_score": 1.7433
     },
     {
      "id": "30ebadac47771d95",
@@ -313,7 +284,7 @@
        "url": "https://cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html"
       }
      ],
-     "weekly_score": 1.6492
+     "weekly_score": 1.5572
     },
     {
      "id": "fc71100ca9c149c5",
@@ -332,7 +303,26 @@
        "url": "https://france24.com/en/14-killed-in-israeli-strikes-on-gaza"
       }
      ],
-     "weekly_score": 1.5297
+     "weekly_score": 1.4439
+    },
+    {
+     "id": "be58d74c2fa273aa",
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "url": "https://nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "source_name": "NYT World",
+     "category": "geopolitics",
+     "kind": "article",
+     "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+     "published_shanghai": "2027-01-02 05:28",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "France 24",
+       "title": "Trump escalates trade war with Canada over vehicle tariffs",
+       "url": "https://france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+      }
+     ],
+     "weekly_score": 1.3855
     }
    ]
   },
@@ -340,8 +330,27 @@
    "id": "markets_macro",
    "name": "二级市场与美股宏观",
    "short": "市场宏观",
-   "count_7d": 114,
+   "count_7d": 113,
    "items": [
+    {
+     "id": "c3cbb1dc9f44d999",
+     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "url": "https://cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+     "source_name": "CNBC Top News",
+     "category": "markets_macro",
+     "kind": "article",
+     "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+     "published_shanghai": "2027-01-02 16:56",
+     "cluster_count": 2,
+     "related_links": [
+      {
+       "source_name": "NPR World",
+       "title": "The U.S. and Israel have launched new strikes against Iran",
+       "url": "https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+      }
+     ],
+     "weekly_score": 1.74
+    },
     {
      "id": "69e2e976e0b695e4",
      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
@@ -354,25 +363,12 @@
      "cluster_count": 2,
      "related_links": [
       {
-       "source_name": "NPR World",
-       "title": "The U.S. and Israel have launched new strikes against Iran",
-       "url": "https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+       "source_name": "WSJ World News",
+       "title": "U.S. and Israel Launch Airstrikes Against Iran",
+       "url": "https://wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.6181
-    },
-    {
-     "id": "8b492d05be526ab6",
-     "title": "Trump gambles with new offensive against a hardened Iran",
-     "url": "https://ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
-     "source_name": "Financial Times",
-     "category": "markets_macro",
-     "kind": "article",
-     "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader.",
-     "published_shanghai": "2027-01-02 14:19",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 1.1959
+     "weekly_score": 1.5251
     },
     {
      "id": "da6f25a4fdd57f58",
@@ -385,7 +381,7 @@
      "published_shanghai": "2027-01-02 13:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.1637
+     "weekly_score": 1.0957
     },
     {
      "id": "7d2d44974df17b24",
@@ -398,7 +394,7 @@
      "published_shanghai": "2027-01-02 08:01",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 1.0225
+     "weekly_score": 0.9649
     },
     {
      "id": "10c03da0a00cbac6",
@@ -417,7 +413,7 @@
        "url": "https://wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.0064
+     "weekly_score": 0.9628
     },
     {
      "id": "2831940d5a5dc0f6",
@@ -436,7 +432,7 @@
        "url": "https://wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews"
       }
      ],
-     "weekly_score": 1.0019
+     "weekly_score": 0.9586
     }
    ]
   },
@@ -444,7 +440,7 @@
    "id": "gadgets_mobile",
    "name": "数码与手机圈",
    "short": "数码手机",
-   "count_7d": 220,
+   "count_7d": 219,
    "items": [
     {
      "id": "5b8532d4e2275346",
@@ -473,7 +469,7 @@
        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027"
       }
      ],
-     "weekly_score": 2.9974
+     "weekly_score": 2.8367
     },
     {
      "id": "51b5915430bea004",
@@ -492,7 +488,20 @@
        "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed"
       }
      ],
-     "weekly_score": 1.0872
+     "weekly_score": 1.0301
+    },
+    {
+     "id": "1c1fdccd5d428d09",
+     "title": "Open Source DIY Smart Candle",
+     "url": "https://hackaday.com/2027/01/02/open-source-diy-smart-candle",
+     "source_name": "Hackaday",
+     "category": "gadgets_mobile",
+     "kind": "article",
+     "summary": "There is no shortage of LED candle options, but what if you want to control one via your Home Assistant?",
+     "published_shanghai": "2027-01-02 17:00",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.9913
     },
     {
      "id": "02ba8624a1b8c619",
@@ -505,7 +514,7 @@
      "published_shanghai": "2027-01-02 14:02",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9906
+     "weekly_score": 0.9323
     },
     {
      "id": "e31f9219178be76e",
@@ -518,7 +527,7 @@
      "published_shanghai": "2027-01-02 14:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.9901
+     "weekly_score": 0.9318
     },
     {
      "id": "a1d4392d71b6f4f1",
@@ -531,20 +540,7 @@
      "published_shanghai": "2027-01-02 11:04",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.932
-    },
-    {
-     "id": "e242cff099fa731a",
-     "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
-     "url": "https://sspai.com/post/121503",
-     "source_name": "少数派",
-     "category": "gadgets_mobile",
-     "kind": "article",
-     "summary": "怎么让两块不同的屏幕在日常调节时，观感始终同步？",
-     "published_shanghai": "2027-01-02 11:02",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.9315
+     "weekly_score": 0.8784
     }
    ]
   },
@@ -552,7 +548,7 @@
    "id": "youtube",
    "name": "精选 YouTube 硬核频道",
    "short": "YouTube",
-   "count_7d": 9,
+   "count_7d": 7,
    "items": [
     {
      "id": "9a75ed6311d1fa91",
@@ -561,11 +557,11 @@
      "source_name": "Gamers Nexus",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Get the LIMITED NV OUROBOROS Disappointment Shirt in Cotton: https://store.gamersnexus.net/products/disappointment-pc-2026-ouroboros-cotton Or in a highly breathable Tri-Blend!",
      "published_shanghai": "2027-01-02 02:27",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.7358
+     "weekly_score": 0.8192
     },
     {
      "id": "8536342a94dbb1bd",
@@ -574,11 +570,11 @@
      "source_name": "Machine Learning Street Talk",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked Prof. Phillip Isola (MIT) at NeurIPS 2026 in Sydney.",
      "published_shanghai": "2027-01-01 21:21",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.6086
+     "weekly_score": 0.6793
     },
     {
      "id": "1a58c86108cfd65c",
@@ -591,7 +587,7 @@
      "published_shanghai": "2026-12-31 18:15",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.4695
+     "weekly_score": 0.4522
     },
     {
      "id": "c9f4c45a8fd275e4",
@@ -600,24 +596,11 @@
      "source_name": "EEVblog",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "I posted an explainer on X and still a lot of people don't understand the classic Monty Hall Problem, so I did this video. Let me explain and play some demos to show you that your odds are not 50/50.",
      "published_shanghai": "2026-12-31 14:50",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.3822
-    },
-    {
-     "id": "a6288964721bdac5",
-     "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
-     "url": "https://www.youtube.com/watch?v=dXMw4_hcWpQ",
-     "source_name": "Gamers Nexus",
-     "category": "youtube",
-     "kind": "video",
-     "summary": "",
-     "published_shanghai": "2026-12-30 03:57",
-     "cluster_count": 1,
-     "related_links": [],
-     "weekly_score": 0.3046
+     "weekly_score": 0.4339
     },
     {
      "id": "346356adbc3b34dd",
@@ -626,11 +609,24 @@
      "source_name": "Asianometry",
      "category": "youtube",
      "kind": "video",
-     "summary": "",
+     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod…",
      "published_shanghai": "2026-12-28 07:00",
      "cluster_count": 1,
      "related_links": [],
-     "weekly_score": 0.2772
+     "weekly_score": 0.324
+    },
+    {
+     "id": "6560cbe4223fed89",
+     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
+     "url": "https://www.youtube.com/watch?v=wXCV1rCd6rg",
+     "source_name": "Branch Education",
+     "category": "youtube",
+     "kind": "video",
+     "summary": "To learn more about how Huawei's UnifiedBus connects AI processors into SuperPoDs and SuperClusters, visit: https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai This is a dedicated video sponsored by Huawei.",
+     "published_shanghai": "2026-12-28 08:25",
+     "cluster_count": 1,
+     "related_links": [],
+     "weekly_score": 0.2979
     }
    ]
   }
